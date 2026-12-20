@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import type { BackupV1, Manifest } from '../domain/models.ts'
-import type { BackupV2, BackupV3, MistakeTag, StoredDailyPlan, StudentProfile } from '../domain/extended.ts'
+import type { BackupV2, BackupV3, BackupV4, MistakeTag, SavedTestPreset, StoredDailyPlan, StudentProfile } from '../domain/extended.ts'
 import { BackupV1Schema } from '../domain/schemas.ts'
 import { flag, marks } from '../domain/rules.ts'
 import { localDay } from '../utils/dates.ts'
@@ -57,6 +57,22 @@ const BackupV2Schema = BackupV1Schema.omit({ schema: true }).extend({
   mistakeTags: z.array(MistakeTagSchema).optional(),
 }).strict()
 
+const SavedTestPresetSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1).max(60),
+  quantKeys: z.array(z.string()),
+  reasonKeys: z.array(z.string()),
+  quantCount: z.number().int().min(0).max(200),
+  reasonCount: z.number().int().min(0).max(200),
+  levels: z.array(z.enum(['easy', 'medium', 'hard'])).min(1),
+  durationMinutes: z.number().int().min(1).max(240),
+  penaltyText: z.string().min(1),
+  shuffle: z.boolean(),
+  preferUnattempted: z.boolean(),
+  createdAt: z.number().int().min(0).max(Number.MAX_SAFE_INTEGER),
+  updatedAt: z.number().int().min(0).max(Number.MAX_SAFE_INTEGER),
+}).strict()
+
 const BackupV3Schema = BackupV1Schema.omit({ schema: true }).extend({
   schema: z.literal(3),
   profile: ProfileSchema.optional(),
@@ -64,9 +80,17 @@ const BackupV3Schema = BackupV1Schema.omit({ schema: true }).extend({
   dailyPlans: z.array(StoredDailyPlanSchema).optional(),
 }).strict()
 
-export type AnyBackup = BackupV1 | BackupV2 | BackupV3
+const BackupV4Schema = BackupV1Schema.omit({ schema: true }).extend({
+  schema: z.literal(4),
+  profile: ProfileSchema.optional(),
+  mistakeTags: z.array(MistakeTagSchema).optional(),
+  dailyPlans: z.array(StoredDailyPlanSchema).optional(),
+  customPresets: z.array(SavedTestPresetSchema).optional(),
+}).strict()
 
-export async function exportBackup(): Promise<{ blob: Blob; filename: string; backup: BackupV3 }> {
+export type AnyBackup = BackupV1 | BackupV2 | BackupV3 | BackupV4
+
+export async function exportBackup(): Promise<{ blob: Blob; filename: string; backup: BackupV4 }> {
   const control = await ensureControl()
   if (control.openId) {
     const open = await db.sessions.get(control.openId)
@@ -88,6 +112,7 @@ export async function exportBackup(): Promise<{ blob: Blob; filename: string; ba
       db.profile,
       db.mistakeTags,
       db.dailyPlans,
+      db.customPresets,
     ],
     async () => {
       const settings = (await db.settings.get('settings')) ?? DEFAULT_SETTINGS
@@ -106,9 +131,10 @@ export async function exportBackup(): Promise<{ blob: Blob; filename: string; ba
       }
       const mistakeTags: MistakeTag[] = await db.mistakeTags.toArray()
       const dailyPlans: StoredDailyPlan[] = await db.dailyPlans.toArray()
+      const customPresets: SavedTestPreset[] = await db.customPresets.toArray()
 
       return {
-        schema: 3 as const,
+        schema: 4 as const,
         version: control.catalogVersion ?? '0'.repeat(64),
         exportedAt: now,
         settings,
@@ -121,6 +147,7 @@ export async function exportBackup(): Promise<{ blob: Blob; filename: string; ba
         ...(profile ? { profile } : {}),
         ...(mistakeTags.length ? { mistakeTags } : {}),
         ...(dailyPlans.length ? { dailyPlans } : {}),
+        ...(customPresets.length ? { customPresets } : {}),
       }
     },
   )
@@ -144,6 +171,7 @@ export interface BackupValidationReport {
     snapshots: number
     mistakeTags: number
     dailyPlans: number
+    customPresets: number
   }
   changedDigestCount?: number
 }
@@ -162,7 +190,17 @@ export function validateBackupPayload(rawText: string, currentManifest: Manifest
       : undefined
 
   let b: AnyBackup
-  if (schemaNum === 3) {
+  if (schemaNum === 4) {
+    const res = BackupV4Schema.safeParse(parsed)
+    if (!res.success) {
+      return {
+        valid: false,
+        errors: res.error.issues.slice(0, 10).map(i => `${i.path.join('.') || 'root'}: ${i.message}`),
+        warnings: [],
+      }
+    }
+    b = res.data as BackupV4
+  } else if (schemaNum === 3) {
     const res = BackupV3Schema.safeParse(parsed)
     if (!res.success) {
       return {
@@ -286,8 +324,9 @@ export function validateBackupPayload(rawText: string, currentManifest: Manifest
       notes: b.notes.length,
       queue: b.queue.length,
       snapshots: b.snapshots.length,
-      mistakeTags: b.schema === 2 || b.schema === 3 ? (b.mistakeTags?.length ?? 0) : 0,
-      dailyPlans: b.schema === 3 ? (b.dailyPlans?.length ?? 0) : 0,
+      mistakeTags: b.schema === 2 || b.schema === 3 || b.schema === 4 ? (b.mistakeTags?.length ?? 0) : 0,
+      dailyPlans: b.schema === 3 || b.schema === 4 ? (b.dailyPlans?.length ?? 0) : 0,
+      customPresets: b.schema === 4 ? (b.customPresets?.length ?? 0) : 0,
     },
     changedDigestCount,
   }
@@ -309,6 +348,7 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
       db.profile,
       db.mistakeTags,
       db.dailyPlans,
+      db.customPresets,
     ],
     async () => {
       const control = await db.meta.get('control')
@@ -321,8 +361,9 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
         db.queue.clear(),
         db.snapshots.clear(),
         db.progress.clear(),
-        ...(backup.schema === 2 || backup.schema === 3 ? [db.mistakeTags.clear()] : []),
-        ...(backup.schema === 3 ? [db.dailyPlans.clear()] : []),
+        ...(backup.schema === 2 || backup.schema === 3 || backup.schema === 4 ? [db.mistakeTags.clear()] : []),
+        ...(backup.schema === 3 || backup.schema === 4 ? [db.dailyPlans.clear()] : []),
+        ...(backup.schema === 4 ? [db.customPresets.clear()] : []),
       ])
       await db.settings.put(backup.settings)
       if (backup.snapshots.length) await db.snapshots.bulkPut(backup.snapshots)
@@ -331,12 +372,15 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
       if (backup.bookmarks.length) await db.bookmarks.bulkPut(backup.bookmarks)
       if (backup.notes.length) await db.notes.bulkPut(backup.notes)
       if (backup.queue.length) await db.queue.bulkPut(backup.queue)
-      if (backup.schema === 2 || backup.schema === 3) {
+      if (backup.schema === 2 || backup.schema === 3 || backup.schema === 4) {
         if (backup.profile) await db.profile.put(backup.profile)
         if (backup.mistakeTags?.length) await db.mistakeTags.bulkPut(backup.mistakeTags)
       }
-      if (backup.schema === 3 && backup.dailyPlans?.length) {
+      if ((backup.schema === 3 || backup.schema === 4) && backup.dailyPlans?.length) {
         await db.dailyPlans.bulkPut(backup.dailyPlans)
+      }
+      if (backup.schema === 4 && backup.customPresets?.length) {
+        await db.customPresets.bulkPut(backup.customPresets)
       }
 
       const openSession = backup.sessions.find(s => s.status === 'active' || s.status === 'paused')
@@ -371,6 +415,7 @@ export async function resetAllProgress(): Promise<void> {
       db.profile,
       db.mistakeTags,
       db.dailyPlans,
+      db.customPresets,
     ],
     async () => {
       const control = await db.meta.get('control')
@@ -393,6 +438,7 @@ export async function resetAllProgress(): Promise<void> {
         db.profile.clear(),
         db.mistakeTags.clear(),
         db.dailyPlans.clear(),
+        db.customPresets.clear(),
       ])
       await db.settings.put(DEFAULT_SETTINGS)
       await db.meta.put({

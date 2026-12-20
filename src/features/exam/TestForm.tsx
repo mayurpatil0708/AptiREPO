@@ -1,7 +1,11 @@
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Check, Play, ShieldAlert } from 'lucide-react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { BookmarkPlus, Check, Play, ShieldAlert } from 'lucide-react'
 import type { Difficulty, Manifest, Mode, Pool, Snapshot } from '../../domain/models.ts'
+import type { SavedTestPreset } from '../../domain/extended.ts'
+import { db } from '../../store/db.ts'
+import { loadFilesBounded } from '../../data/catalog.ts'
 import {
   buildPoolCandidates,
   DIFFICULTY_ORDER,
@@ -11,9 +15,11 @@ import {
 } from '../../data/selection.ts'
 import { createSession, getOpenSession } from '../../store/repository.ts'
 import { parsePenaltyToHundredths } from '../../utils/format.ts'
+import { shuffleCopy } from '../../utils/shuffle.ts'
 import { Button } from '../../components/Button.tsx'
 import { Banner } from '../../components/Status.tsx'
 import { Dialog } from '../../components/Dialog.tsx'
+import { useToast } from '../../components/Toast.tsx'
 
 export interface TestFormProps {
   manifest: Manifest
@@ -26,8 +32,10 @@ export interface TestFormProps {
   initialLevels: Difficulty[]
   initialDuration: number
   initialPenalty: string
+  initialPreferUnattempted?: boolean
   requireBothSections?: boolean
   combinedTarget?: number | null
+  allowSavePreset?: boolean
 }
 
 export function TestForm({
@@ -41,10 +49,14 @@ export function TestForm({
   initialLevels,
   initialDuration,
   initialPenalty,
+  initialPreferUnattempted = false,
   requireBothSections = false,
   combinedTarget = null,
+  allowSavePreset = false,
 }: TestFormProps) {
   const navigate = useNavigate()
+  const { push } = useToast()
+  const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
   const quantTopics = useMemo(
     () => manifest.topics.filter(t => t.section === 'Quantitative Aptitude'),
     [manifest],
@@ -66,7 +78,10 @@ export function TestForm({
   const [duration, setDuration] = useState(initialDuration)
   const [penaltyText, setPenaltyText] = useState(initialPenalty)
   const [shuffle, setShuffle] = useState(true)
+  const [preferUnattempted, setPreferUnattempted] = useState(initialPreferUnattempted)
   const [showPicker, setShowPicker] = useState<'none' | 'quant' | 'reason'>('none')
+  const [saveOpen, setSaveOpen] = useState(false)
+  const [presetName, setPresetName] = useState('')
 
   const [preparing, setPreparing] = useState(false)
   const [starting, setStarting] = useState(false)
@@ -159,7 +174,35 @@ export function TestForm({
           pools.push(...resolvePools(orderPoolsForAllocation(rc, shuffle ? Math.floor(Math.random() * Math.max(1, rc.length)) : 0), reasonCount))
         }
       }
-      const snapshots = await sampleSnapshotsFromPools(manifest, pools, shuffle, true)
+      let snapshots: Snapshot[] = []
+      if (preferUnattempted) {
+        const reqs = pools.map(p => ({ topic: manifest.topics.find(t => t.key === p.topicKey)!, difficulty: p.difficulty }))
+        const loaded = await loadFilesBounded(manifest, reqs, 4)
+        const attemptedIds = new Set(attempts.filter(a => a.correct !== null).map(a => a.ref.id))
+        const seen = new Set<string>()
+        const picked: Snapshot[] = []
+        for (const p of pools) {
+          const topic = manifest.topics.find(t => t.key === p.topicKey)
+          const file = topic?.files.find(f => f.difficulty === p.difficulty)
+          const rows = loaded.get(`${p.topicKey}:${p.difficulty}`) ?? []
+          if (!topic || !file) continue
+          const fresh = rows.filter(r => !attemptedIds.has(r.id) && !seen.has(r.id))
+          const older = rows.filter(r => attemptedIds.has(r.id) && !seen.has(r.id))
+          const ordered = [...(shuffle ? shuffleCopy(fresh) : fresh), ...(shuffle ? shuffleCopy(older) : older)]
+          for (const row of ordered.slice(0, p.count)) {
+            seen.add(row.id)
+            picked.push({
+              ref: { id: row.id, topicKey: p.topicKey, difficulty: p.difficulty, sha256: file.sha256 },
+              row: { ...row, options: [row.options[0], row.options[1], row.options[2], row.options[3]] },
+            })
+          }
+        }
+        const q = picked.filter(s => s.row.section === 'Quantitative Aptitude')
+        const r = picked.filter(s => s.row.section === 'Reasoning Aptitude')
+        snapshots = [...(shuffle ? shuffleCopy(q) : q), ...(shuffle ? shuffleCopy(r) : r)]
+      } else {
+        snapshots = await sampleSnapshotsFromPools(manifest, pools, shuffle, true)
+      }
       setReadyData({ pools, snapshots, penaltyH })
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to prepare test data.')
@@ -218,7 +261,7 @@ export function TestForm({
             {combinedTarget === null && (
               <div className="flex items-center justify-between gap-2">
                 <label htmlFor="quant-count" className="text-sm text-[var(--muted)]">
-                  Questions
+                  Quantitative questions
                 </label>
                 <div className="flex items-center gap-2">
                   <input
@@ -275,7 +318,7 @@ export function TestForm({
             {combinedTarget === null && (
               <div className="flex items-center justify-between gap-2">
                 <label htmlFor="reason-count" className="text-sm text-[var(--muted)]">
-                  Questions
+                  Reasoning questions
                 </label>
                 <div className="flex items-center gap-2">
                   <input
@@ -383,28 +426,39 @@ export function TestForm({
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[var(--line)]">
-          <div className="text-sm text-[var(--ink)] tabular-nums space-x-4">
-            <span>Total: <strong>{totalWanted}</strong> questions</span>
-            <span>Max marks: <strong>{totalWanted}</strong></span>
+          <div className="text-[14px] text-[var(--ink)] tabular-nums flex flex-wrap gap-x-4 gap-y-1">
+            <span>Total: <strong>{totalWanted}</strong> Qs</span>
+            <span>Avg pace: <strong>{totalWanted > 0 && duration > 0 ? Math.round((duration * 60) / totalWanted) : 0} s/Q</strong></span>
             <span>Correct: <strong>+1</strong></span>
             <span>Wrong: <strong>{penaltyH ? `−${(penaltyH / 100).toFixed(2)}` : '0'}</strong></span>
             <span>Blank: <strong>0</strong></span>
           </div>
-          <label className="inline-flex items-center gap-2 text-sm cursor-pointer">
-            <input
-              type="checkbox"
-              checked={shuffle}
-              onChange={e => setShuffle(e.target.checked)}
-              className="w-4 h-4 accent-[var(--action)]"
-            />
-            <span>Shuffle questions</span>
-          </label>
+          <div className="flex flex-wrap items-center gap-4">
+            <label className="inline-flex items-center gap-2 text-sm cursor-pointer">
+              <input
+                type="checkbox"
+                checked={preferUnattempted}
+                onChange={e => setPreferUnattempted(e.target.checked)}
+                className="w-4 h-4 accent-[var(--action)]"
+              />
+              <span>Prioritize fresh</span>
+            </label>
+            <label className="inline-flex items-center gap-2 text-sm cursor-pointer">
+              <input
+                type="checkbox"
+                checked={shuffle}
+                onChange={e => setShuffle(e.target.checked)}
+                className="w-4 h-4 accent-[var(--action)]"
+              />
+              <span>Shuffle</span>
+            </label>
+          </div>
         </div>
 
         {previewAllocation.length > 0 && (
-          <details className="text-xs text-[var(--muted)]">
+          <details className="text-[13px] text-[var(--muted)]">
             <summary className="cursor-pointer font-medium text-[var(--ink)]">
-              Preview allocation ({previewAllocation.length} topic-level pools)
+              Preview distribution ({previewAllocation.length} topic selections)
             </summary>
             <div className="mt-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1.5 tabular-nums">
               {previewAllocation.map((p, i) => {
@@ -426,13 +480,70 @@ export function TestForm({
 
         {error && <Banner tone="danger" title="Error">{error}</Banner>}
 
-        <div className="flex justify-end">
-          <Button variant="primary" size="lg" disabled={!isValid} loading={preparing} onClick={prepareReady}>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          {allowSavePreset ? (
+            <Button variant="secondary" disabled={!isValid} onClick={() => { setPresetName(title.slice(0, 48)); setSaveOpen(true) }}>
+              <BookmarkPlus size={16} aria-hidden="true" /> Save as preset
+            </Button>
+          ) : <span />}
+          <Button variant="primary" size="lg" className="brand-button border-0" disabled={!isValid} loading={preparing} onClick={prepareReady}>
             <Check size={18} aria-hidden="true" />
-            <span>Review setup & preload questions</span>
+            <span>Review setup &amp; preload questions</span>
           </Button>
         </div>
       </div>
+
+      <Dialog
+        open={saveOpen}
+        title="Save custom test preset"
+        description="Stored locally on this device and included in backups."
+        onClose={() => setSaveOpen(false)}
+        footer={
+          <>
+            <Button variant="secondary" onClick={() => setSaveOpen(false)}>Cancel</Button>
+            <Button
+              variant="primary"
+              disabled={!presetName.trim()}
+              onClick={async () => {
+                const now = Date.now()
+                const row: SavedTestPreset = {
+                  id: `preset-${crypto.randomUUID()}`,
+                  name: presetName.trim().slice(0, 60),
+                  quantKeys,
+                  reasonKeys,
+                  quantCount: combinedTarget !== null ? Math.ceil(combinedTarget / 2) : quantCount,
+                  reasonCount: combinedTarget !== null ? Math.floor(combinedTarget / 2) : reasonCount,
+                  levels,
+                  durationMinutes: duration,
+                  penaltyText,
+                  shuffle,
+                  preferUnattempted,
+                  createdAt: now,
+                  updatedAt: now,
+                }
+                await db.customPresets.put(row)
+                setSaveOpen(false)
+                push({ tone: 'success', title: 'Preset saved', description: row.name })
+              }}
+            >
+              Save preset
+            </Button>
+          </>
+        }
+      >
+        <div className="space-y-1.5">
+          <label htmlFor="preset-name" className="block text-sm font-semibold text-[var(--ink)]">Preset name</label>
+          <input
+            id="preset-name"
+            type="text"
+            maxLength={60}
+            value={presetName}
+            onChange={e => setPresetName(e.target.value)}
+            placeholder="e.g., Weekend Quant Sprint"
+            className="w-full min-h-[44px] px-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)]"
+          />
+        </div>
+      </Dialog>
 
       {/* Ready Confirmation Dialog (preloaded BEFORE starting clock) */}
       <Dialog

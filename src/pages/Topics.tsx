@@ -6,7 +6,7 @@ import type { Difficulty, Section, TopicEntry } from '../domain/models.ts'
 import { db } from '../store/db.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
 import { computeAllTimeProgress } from '../features/analytics/aggregate.ts'
-import { TopicCard } from '../features/topics/TopicCard.tsx'
+import { TopicCard, type MatchedSubtopicInfo } from '../features/topics/TopicCard.tsx'
 import { Banner, EmptyState, SkeletonCard } from '../components/Status.tsx'
 import { Button } from '../components/Button.tsx'
 import { getTopicVisual } from '../utils/topicIcons.ts'
@@ -41,6 +41,24 @@ function topicCapacity(topic: TopicEntry): number {
   return topic.files.reduce((sum, f) => sum + f.count, 0)
 }
 
+function collectMatchedSubtopics(topic: TopicEntry, q: string): MatchedSubtopicInfo[] {
+  if (!q) return []
+  const map = new Map<string, MatchedSubtopicInfo>()
+  for (const f of topic.files) {
+    for (const [label, count] of f.subtopics) {
+      if (!label.toLowerCase().includes(q)) continue
+      let entry = map.get(label)
+      if (!entry) {
+        entry = { label, totalCount: 0, byDifficulty: {} }
+        map.set(label, entry)
+      }
+      entry.totalCount += count
+      entry.byDifficulty[f.difficulty] = (entry.byDifficulty[f.difficulty] ?? 0) + count
+    }
+  }
+  return Array.from(map.values()).sort((a, b) => b.totalCount - a.totalCount || a.label.localeCompare(b.label))
+}
+
 export default function Topics() {
   const [params, setParams] = useSearchParams()
   const { manifest, loading, error, retry } = useCatalog()
@@ -50,7 +68,6 @@ export default function Topics() {
 
   const [view, setView] = useState<'grid' | 'list'>(() => savedOnce?.view ?? 'grid')
 
-  // Restore query params if returning to bare /topics with saved state
   useEffect(() => {
     if (restoredRef.current) return
     if (!params.toString() && savedOnce?.search) {
@@ -58,7 +75,6 @@ export default function Topics() {
     }
   }, [params, savedOnce, setParams])
 
-  // Restore scroll position once manifest loads
   useEffect(() => {
     if (!manifest || restoredRef.current) return
     restoredRef.current = true
@@ -69,7 +85,6 @@ export default function Topics() {
     }
   }, [manifest, savedOnce])
 
-  // Persist current view, filters, and scroll position on change & leave
   useEffect(() => {
     const persist = () => {
       saveTopicsUI({
@@ -123,6 +138,17 @@ export default function Topics() {
       .slice(0, 3)
   }, [manifest, progress])
 
+  // Check if search finds matches in the OTHER section so students never hit a dead end
+  const otherSectionHits = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    if (!manifest || !q) return 0
+    return manifest.topics.filter(t => {
+      if (t.section === section) return false
+      if (t.topic.toLowerCase().includes(q) || t.folder.toLowerCase().includes(q)) return true
+      return collectMatchedSubtopics(t, q).length > 0
+    }).length
+  }, [manifest, section, query])
+
   const filteredTopics = useMemo(() => {
     if (!manifest) return []
     const q = query.trim().toLowerCase()
@@ -130,20 +156,11 @@ export default function Topics() {
       .filter(t => t.section === section)
       .map(t => {
         const nameMatch = !q || t.topic.toLowerCase().includes(q) || t.folder.toLowerCase().includes(q)
-        let matchedSubtopic: string | null = null
-        if (q) {
-          for (const f of t.files) {
-            const hit = f.subtopics.find(([label]) => label.toLowerCase().includes(q))
-            if (hit) {
-              matchedSubtopic = hit[0]
-              break
-            }
-          }
-        }
-        return { topic: t, nameMatch, matchedSubtopic }
+        const matchedSubtopics = q ? collectMatchedSubtopics(t, q) : []
+        return { topic: t, nameMatch, matchedSubtopics }
       })
-      .filter(({ topic: t, nameMatch, matchedSubtopic }) => {
-        if (q && !nameMatch && !matchedSubtopic) return false
+      .filter(({ topic: t, nameMatch, matchedSubtopics }) => {
+        if (q && !nameMatch && matchedSubtopics.length === 0) return false
         const tp = progress?.byTopic.get(t.key)
         const n = tp ? tp.byDifficulty.easy.n + tp.byDifficulty.medium.n + tp.byDifficulty.hard.n : 0
         const mastered = tp
@@ -163,6 +180,7 @@ export default function Topics() {
     }
 
     if (sort === 'mastery') return matched.slice().sort((a, b) => getStats(b.topic.key).mastery - getStats(a.topic.key).mastery)
+    if (sort === 'weakest') return matched.slice().sort((a, b) => (getStats(a.topic.key).n === 0 ? 999 : getStats(a.topic.key).mastery) - (getStats(b.topic.key).n === 0 ? 999 : getStats(b.topic.key).mastery))
     if (sort === 'accuracy') return matched.slice().sort((a, b) => getStats(b.topic.key).acc - getStats(a.topic.key).acc)
     if (sort === 'alpha') return matched.slice().sort((a, b) => a.topic.topic.localeCompare(b.topic.topic))
     if (sort === 'remaining') return matched.slice().sort((a, b) => getStats(a.topic.key).n - getStats(b.topic.key).n)
@@ -219,7 +237,7 @@ export default function Topics() {
         </Banner>
       )}
 
-      {/* Continue Learning Strip (wraps long titles gracefully) */}
+      {/* Continue Learning Strip */}
       {continueLearning.length > 0 && !query && (
         <section className="space-y-2.5 pb-4 border-b border-[var(--line)]">
           <h2 className="text-[13px] font-semibold text-[var(--muted)] m-0">
@@ -232,10 +250,11 @@ export default function Topics() {
               const tp = progress?.byTopic.get(t.key)
               const n = tp ? tp.byDifficulty.easy.n + tp.byDifficulty.medium.n + tp.byDifficulty.hard.n : 0
               const cap = topicCapacity(t)
+              const href = `/topics/${t.key}${levelFilter !== 'all' ? `?level=${levelFilter}` : ''}`
               return (
                 <Link
                   key={t.key}
-                  to={`/topics/${t.key}`}
+                  to={href}
                   onClick={() => saveTopicsUI({ search: params.toString(), view, scrollY: window.scrollY })}
                   className="py-3 sm:p-3.5 sm:surface-card flex items-center justify-between gap-3 no-underline hover:text-[var(--action)] transition-colors"
                 >
@@ -310,10 +329,10 @@ export default function Topics() {
           </div>
         </div>
 
-        {/* Compact Mobile Filters Row */}
+        {/* Filters Row */}
         <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 text-[13px]">
           <select
-            aria-label="Filter displayed difficulty stats"
+            aria-label="Filter difficulty"
             value={levelFilter}
             onChange={e => updateParam('level', e.target.value)}
             className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)]"
@@ -343,6 +362,7 @@ export default function Topics() {
             className="col-span-2 sm:col-span-1 min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)]"
           >
             <option value="source">Order: Default</option>
+            <option value="weakest">Order: Weakest first</option>
             <option value="mastery">Order: Highest mastery</option>
             <option value="accuracy">Order: Accuracy</option>
             <option value="remaining">Order: Most remaining</option>
@@ -356,6 +376,20 @@ export default function Topics() {
             </Button>
           )}
         </div>
+
+        {otherSectionHits > 0 && (
+          <Banner tone="info">
+            Found <strong>{otherSectionHits}</strong> matching {otherSectionHits === 1 ? 'topic' : 'topics'} in{' '}
+            <button
+              type="button"
+              onClick={() => updateParam('section', section === 'Quantitative Aptitude' ? 'reasoning' : 'quant')}
+              className="font-semibold text-[var(--action)] underline cursor-pointer bg-transparent border-0 p-0"
+            >
+              {section === 'Quantitative Aptitude' ? 'Reasoning Aptitude' : 'Quantitative Aptitude'}
+            </button>
+            .
+          </Banner>
+        )}
       </div>
 
       {/* Topic Grid or List */}
@@ -373,13 +407,14 @@ export default function Topics() {
         />
       ) : view === 'list' ? (
         <div className="surface-card divide-y divide-[var(--line)] px-4 sm:px-5">
-          {filteredTopics.map(({ topic, matchedSubtopic }) => (
+          {filteredTopics.map(({ topic, matchedSubtopics }) => (
             <TopicCard
               key={topic.key}
               topic={topic}
               progress={progress?.byTopic.get(topic.key)}
               levelFilter={levelFilter}
-              matchedSubtopic={matchedSubtopic}
+              searchQuery={query}
+              matchedSubtopics={matchedSubtopics}
               view="list"
               onOpen={() => saveTopicsUI({ search: params.toString(), view, scrollY: window.scrollY })}
             />
@@ -387,13 +422,14 @@ export default function Topics() {
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filteredTopics.map(({ topic, matchedSubtopic }) => (
+          {filteredTopics.map(({ topic, matchedSubtopics }) => (
             <TopicCard
               key={topic.key}
               topic={topic}
               progress={progress?.byTopic.get(topic.key)}
               levelFilter={levelFilter}
-              matchedSubtopic={matchedSubtopic}
+              searchQuery={query}
+              matchedSubtopics={matchedSubtopics}
               view="grid"
               onOpen={() => saveTopicsUI({ search: params.toString(), view, scrollY: window.scrollY })}
             />

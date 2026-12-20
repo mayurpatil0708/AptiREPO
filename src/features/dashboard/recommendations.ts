@@ -102,15 +102,12 @@ export function resolveDailyPlan(input: {
     }
   }
 
-  // Due revision items matching CURRENT catalog digests (independent of daily goal!)
-  const digestLookup = new Map<string, string>()
-  for (const t of input.manifest.topics) {
-    for (const f of t.files) digestLookup.set(`${t.key}:${f.difficulty}`, f.sha256)
-  }
+  // Due revision items matching CURRENT catalog topics (independent of daily goal!)
+  // Keep due items whose topic still exists even if explanation edits rotated file sha256
+  const validTopicKeys = new Set(input.manifest.topics.map(t => t.key))
   const eligibleDue = input.queue.filter(q => {
     if (now < q.dueAt) return false
-    const curSha = digestLookup.get(`${q.ref.topicKey}:${q.ref.difficulty}`)
-    return !curSha || curSha === q.ref.sha256
+    return validTopicKeys.has(q.ref.topicKey)
   })
   const dueRevisionTotal = eligibleDue.length
 
@@ -170,12 +167,17 @@ export function resolveDailyPlan(input: {
     const usedKeys = new Set<string>()
     let budgetLeft = dailyGoal
 
+    // Use student's preparation goal to influence topic-vs-revision emphasis deterministically
+    const revWeight =
+      input.profile.goal === 'cdac-campus' ? 0.4
+      : input.profile.goal === 'speed-accuracy' ? 0.3
+      : 0.35
     // 1. Revision slot if due items exist (capped to daily budget so goal=1 never exceeds 1!)
     if (dueRevisionTotal > 0 && budgetLeft > 0) {
       const revShare =
         dailyGoal === 1
           ? 1
-          : Math.min(dueRevisionTotal, Math.max(1, Math.min(MAX_PRACTICE_CHUNK, Math.ceil(dailyGoal * 0.35))))
+          : Math.min(dueRevisionTotal, Math.max(1, Math.min(MAX_PRACTICE_CHUNK, Math.ceil(dailyGoal * revWeight))))
       const target = Math.min(revShare, budgetLeft)
       if (target > 0) {
         slots.push({
@@ -218,11 +220,15 @@ export function resolveDailyPlan(input: {
       }
     }
 
-    // 3. Balanced Quantitative & Reasoning slots while budget remains
+    // 3. Balanced Quantitative & Reasoning slots weighted by preparation goal
+    const quantWeight =
+      input.profile.goal === 'product-roles' ? 0.65
+      : input.profile.goal === 'service-it' ? 0.5
+      : 0.55
     if (budgetLeft > 0) {
       const qPick = pickCandidateTopic('Quantitative Aptitude', usedKeys, input.profile.preferredDifficulty)
       if (qPick) {
-        const half = budgetLeft <= 2 ? budgetLeft : Math.min(MAX_PRACTICE_CHUNK, Math.ceil(budgetLeft * 0.55))
+        const half = budgetLeft <= 2 ? budgetLeft : Math.min(MAX_PRACTICE_CHUNK, Math.ceil(budgetLeft * quantWeight))
         const target = Math.min(half, freshAvailable(qPick.topic.key, qPick.difficulty))
         if (target > 0) {
           slots.push({

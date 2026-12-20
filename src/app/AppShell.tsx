@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
@@ -13,6 +13,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   RotateCcw,
+  Search,
   Settings,
   SlidersHorizontal,
   Sun,
@@ -23,6 +24,7 @@ import { DEFAULT_SETTINGS, saveSettings } from '../store/preferences.ts'
 import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
 import type { UserSettings } from '../domain/models.ts'
 import { BrandMark } from '../components/BrandMark.tsx'
+import { CommandPalette } from '../components/CommandPalette.tsx'
 import { formatRelativeDay } from '../utils/dates.ts'
 
 interface NavItem {
@@ -84,6 +86,7 @@ function themeLabel(theme: UserSettings['theme']): string {
 
 export function AppShell() {
   const [mobileMenu, setMobileMenu] = useState(false)
+  const [paletteOpen, setPaletteOpen] = useState(false)
   const location = useLocation()
   const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
   const profile = useLiveQuery(() => db.profile.get('profile'), [], DEFAULT_PROFILE)
@@ -92,6 +95,18 @@ export function AppShell() {
     const rows = await db.queue.toArray()
     return rows.filter(r => now >= r.dueAt).length
   }, [], 0)
+
+  // Global Ctrl+K / Cmd+K quick search (AppShell is never mounted on /exam/* or /practice/*)
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault()
+        setPaletteOpen(o => !o)
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [])
 
   const currentTheme = settings?.theme ?? 'system'
   const collapsed = profile?.sidebarCollapsed ?? false
@@ -152,6 +167,20 @@ export function AppShell() {
         </div>
 
         <nav aria-label="Main navigation" className="px-2.5 py-4 space-y-5 flex-1 overflow-y-auto">
+          <button
+            type="button"
+            onClick={() => setPaletteOpen(true)}
+            aria-label={collapsed ? 'Quick search' : undefined}
+            title="Quick search (Ctrl+K)"
+            className={`w-full min-h-[40px] ${collapsed ? 'px-0 justify-center' : 'px-3 justify-between'} rounded-xl border border-[var(--line)] bg-[var(--surface-alt)]/70 hover:border-[var(--line-strong)] text-[13px] font-medium text-[var(--muted)] hover:text-[var(--ink)] flex items-center cursor-pointer transition-colors`}
+          >
+            <span className="flex items-center gap-2">
+              <Search size={15} aria-hidden="true" />
+              {!collapsed && <span>Quick search…</span>}
+            </span>
+            {!collapsed && <kbd className="kbd-pill text-[11px]">Ctrl+K</kbd>}
+          </button>
+
           {NAV_GROUPS.map(group => (
             <div key={group.heading} className="space-y-1">
               {!collapsed && (
@@ -217,7 +246,7 @@ export function AppShell() {
           <button
             type="button"
             onClick={cycleTheme}
-            aria-label={`Switch theme (current: ${themeLabel(currentTheme)})`}
+            aria-label={collapsed ? `Switch theme (current: ${themeLabel(currentTheme)})` : undefined}
             title={`Theme: ${themeLabel(currentTheme)} (click to switch)`}
             className={`w-full min-h-[44px] ${collapsed ? 'px-0 justify-center' : 'px-3 justify-between'} rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] hover:border-[var(--line-strong)] text-[13px] font-semibold text-[var(--ink)] flex items-center cursor-pointer`}
           >
@@ -225,7 +254,7 @@ export function AppShell() {
               <ThemeIcon theme={currentTheme} />
               {!collapsed && <span>{themeLabel(currentTheme)}</span>}
             </span>
-            {!collapsed && <span className="text-[12px] font-medium text-[var(--muted)]">Switch</span>}
+            {!collapsed && <span className="text-[12px] font-medium text-[var(--muted)]">Switch<span className="sr-only"> theme</span></span>}
           </button>
 
           <NavLink
@@ -261,6 +290,14 @@ export function AppShell() {
             <span className="font-display font-bold text-[15px] tracking-tight">CCPP Studio</span>
           </NavLink>
           <div className="flex items-center gap-0.5">
+            <button
+              type="button"
+              onClick={() => setPaletteOpen(true)}
+              aria-label="Quick search"
+              className="btn-touch inline-flex items-center justify-center rounded-xl hover:bg-[var(--surface-alt)] text-[var(--ink)] cursor-pointer"
+            >
+              <Search size={18} aria-hidden="true" />
+            </button>
             <button
               type="button"
               onClick={cycleTheme}
@@ -373,6 +410,8 @@ export function AppShell() {
           })}
         </div>
       </nav>
+
+      <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
     </div>
   )
 }

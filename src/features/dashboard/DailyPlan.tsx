@@ -66,10 +66,14 @@ export function ActivityHeatmap({
 
       {!showTable ? (
         <div className="space-y-3 overflow-x-auto pb-1">
-          <div className="inline-grid grid-cols-[auto_repeat(12,minmax(16px,22px))] gap-1.5 items-center">
+          <div
+            className="inline-grid grid-cols-[auto_repeat(12,minmax(16px,22px))] gap-1.5 items-center"
+            role="img"
+            aria-label={`12-week activity heatmap: ${total12w} unique questions answered. Switch to Table view for daily details.`}
+          >
             {dayLabels.map((dl, rIdx) => (
               <div key={dl} className="contents">
-                <span className="text-[12px] font-medium text-[var(--muted)] pr-2 text-right">{dl}</span>
+                <span aria-hidden="true" className="text-[12px] font-medium text-[var(--muted)] pr-2 text-right">{dl}</span>
                 {weeks.map((col, wIdx) => {
                   const date = col[rIdx]!
                   const isFuture = date > today
@@ -78,7 +82,7 @@ export function ActivityHeatmap({
                     <div
                       key={`${wIdx}-${rIdx}`}
                       title={isFuture ? `${date}: future` : `${date}: ${count} unique answered`}
-                      aria-label={isFuture ? `${date}, future day` : `${date}, ${count} unique questions answered`}
+                      aria-hidden="true"
                       className={`w-4 h-4 sm:w-5 sm:h-5 rounded-[5px] border border-[var(--line)]/50 transition-transform duration-150 hover:scale-110 ${
                         isFuture ? 'opacity-25 hover:scale-100' : ''
                       } ${date === today ? 'ring-2 ring-[var(--action)] ring-offset-1 ring-offset-[var(--surface)]' : ''}`}

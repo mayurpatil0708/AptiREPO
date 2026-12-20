@@ -7,10 +7,12 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock,
-  Flag,
   Grid2x2,
   Keyboard,
-  PenTool,
+  Maximize2,
+  Minimize2,
+  Pencil,
+  StickyNote,
   XCircle,
 } from 'lucide-react'
 import type { Confidence, Option } from '../domain/models.ts'
@@ -60,6 +62,7 @@ export default function Practice() {
   const [noteOpen, setNoteOpen] = useState(false)
   const [helpOpen, setHelpOpen] = useState(false)
   const [navOpen, setNavOpen] = useState(false)
+  const [focusMode, setFocusMode] = useState(false)
   const [endOpen, setEndOpen] = useState(false)
   const [checking, setChecking] = useState(false)
   const [ending, setEnding] = useState(false)
@@ -261,7 +264,7 @@ export default function Practice() {
   }
 
   useShortcuts({
-    enabled: Boolean(settings?.shortcuts && session && !endOpen && !noteOpen && !helpOpen),
+    enabled: Boolean(settings?.shortcuts && session && !endOpen && !noteOpen && !helpOpen && !scratchOpen && !navOpen),
     isEditable: !isLocked && hasLease,
     allowBookmark: true,
     allowExplanation: isLocked,
@@ -333,13 +336,33 @@ export default function Practice() {
           <Button
             size="sm"
             variant="ghost"
-            onClick={() => setNavOpen(o => !o)}
-            aria-expanded={navOpen}
-            aria-label="Question navigator"
+            className="hidden sm:inline-flex"
+            onClick={() => {
+              const next = !focusMode
+              setFocusMode(next)
+              if (next && document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen().catch(() => {})
+              } else if (!next && document.fullscreenElement && document.exitFullscreen) {
+                document.exitFullscreen().catch(() => {})
+              }
+            }}
+            aria-pressed={focusMode}
+            aria-label={focusMode ? 'Exit focus mode' : 'Enter focus mode'}
           >
-            <Grid2x2 size={16} aria-hidden="true" />
-            <span className="hidden lg:inline">Questions</span>
+            {focusMode ? <Minimize2 size={16} aria-hidden="true" /> : <Maximize2 size={16} aria-hidden="true" />}
           </Button>
+          {!focusMode && (
+            <Button
+              size="sm"
+              variant="ghost"
+              onClick={() => setNavOpen(o => !o)}
+              aria-expanded={navOpen}
+              aria-label="Question navigator"
+            >
+              <Grid2x2 size={16} aria-hidden="true" />
+              <span className="hidden lg:inline">Questions</span>
+            </Button>
+          )}
           <Button
             size="sm"
             variant="ghost"
@@ -505,11 +528,11 @@ export default function Practice() {
                 <span>{isBookmarked ? 'Saved' : 'Bookmark'}</span>
               </Button>
               <Button size="sm" variant="ghost" onClick={() => setNoteOpen(true)}>
-                <Flag size={15} aria-hidden="true" />
+                <StickyNote size={15} aria-hidden="true" />
                 <span>Note</span>
               </Button>
               <Button size="sm" variant={scratchOpen ? 'secondary' : 'ghost'} onClick={() => setScratchOpen(o => !o)}>
-                <PenTool size={15} aria-hidden="true" />
+                <Pencil size={15} aria-hidden="true" />
                 <span>Scratchpad</span>
               </Button>
             </div>

@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowLeft, Printer, RotateCcw, TrendingDown, TrendingUp } from 'lucide-react'
-import type { AttemptRecord, Difficulty } from '../domain/models.ts'
+import { ArrowLeft, FileText, Printer, RotateCcw, TrendingDown, TrendingUp } from 'lucide-react'
+import type { AttemptRecord, Difficulty, TestSession } from '../domain/models.ts'
 import { db } from '../store/db.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
 import { createSession } from '../store/repository.ts'
@@ -12,6 +12,35 @@ import { HeroIllustration } from '../components/HeroIllustration.tsx'
 import { SimilarQuestionsButton } from '../components/SimilarQuestionsPanel.tsx'
 import { Button } from '../components/Button.tsx'
 import { EmptyState } from '../components/Status.tsx'
+
+function isComparableSession(current: TestSession, candidate: TestSession): boolean {
+  if (candidate.id === current.id || candidate.status !== 'submitted') return false
+  if (candidate.mode !== current.mode) return false
+  if (Boolean(candidate.deadlineAt) !== Boolean(current.deadlineAt)) return false
+  if (candidate.penaltyHundredths !== current.penaltyHundredths) return false
+
+  // Compare question count within ±20% or ±2 items
+  const curLen = current.items.length
+  const candLen = candidate.items.length
+  const maxGap = Math.max(2, Math.round(curLen * 0.2))
+  if (Math.abs(candLen - curLen) > maxGap) return false
+
+  // Compare section mix (Quant-only vs Reasoning-only vs Mixed)
+  const secSet = (s: TestSession) => {
+    const hasQ = s.items.some(i => i.ref.topicKey.startsWith('q-'))
+    const hasR = s.items.some(i => i.ref.topicKey.startsWith('r-'))
+    return `${hasQ ? 'Q' : ''}${hasR ? 'R' : ''}`
+  }
+  if (secSet(current) !== secSet(candidate)) return false
+
+  // Compare difficulty set overlap
+  const curDiffs = new Set(current.items.map(i => i.ref.difficulty))
+  const candDiffs = new Set(candidate.items.map(i => i.ref.difficulty))
+  if (curDiffs.size !== candDiffs.size) return false
+  for (const d of curDiffs) if (!candDiffs.has(d)) return false
+
+  return true
+}
 
 export default function Results() {
   const { sessionId } = useParams()
@@ -116,6 +145,7 @@ export default function Results() {
       total: attempts.length,
       marksH,
       totalActiveMs,
+      avgActiveMs: answered > 0 ? totalActiveMs / answered : 0,
       markedCount,
       bySec,
       byDiff,
@@ -125,20 +155,54 @@ export default function Results() {
     }
   }, [attempts, session, topicNameMap])
 
-  const firstWrongRef = summary.wrongRefs[0] ?? null
-  const firstWrongSnap = useLiveQuery(
-    async () => (firstWrongRef ? (await db.snapshots.get([firstWrongRef.ref.id, firstWrongRef.ref.sha256])) ?? null : null),
-    [firstWrongRef?.ref.id, firstWrongRef?.ref.sha256],
+  // Group mistakes by (topicKey, subtopic, difficulty) for targeted concept practice (#5)
+  const mistakeGroups = useMemo(() => {
+    const groups = new Map<
+      string,
+      { key: string; topicKey: string; topicName: string; subtopic: string; difficulty: Difficulty; count: number; rep: AttemptRecord }
+    >()
+    for (const a of summary.wrongRefs) {
+      const k = `${a.ref.topicKey}||${a.subtopic}||${a.ref.difficulty}`
+      const existing = groups.get(k)
+      if (existing) existing.count++
+      else {
+        groups.set(k, {
+          key: k,
+          topicKey: a.ref.topicKey,
+          topicName: topicNameMap.get(a.ref.topicKey) ?? a.ref.topicKey,
+          subtopic: a.subtopic,
+          difficulty: a.ref.difficulty,
+          count: 1,
+          rep: a,
+        })
+      }
+    }
+    return Array.from(groups.values()).sort((a, b) => b.count - a.count)
+  }, [summary.wrongRefs, topicNameMap])
+
+  const repSnaps = useLiveQuery(
+    async () => {
+      const pairs = await Promise.all(
+        mistakeGroups.map(async g => {
+          const snap = await db.snapshots.get([g.rep.ref.id, g.rep.ref.sha256])
+          return [g.key, snap] as const
+        }),
+      )
+      return new Map(pairs)
+    },
+    [mistakeGroups.map(g => g.key).join(',')],
   )
+
   const sessionItemIds = useMemo(
     () => new Set(session?.items.map(it => it.ref.id) ?? []),
     [session],
   )
 
-  const previousSameMode = useMemo(() => {
+  // Only compare truly comparable sessions (#8)
+  const previousComparable = useMemo(() => {
     if (!session || !session.submittedAt) return null
     const priors = allSubmitted
-      .filter(s => s.id !== session.id && s.mode === session.mode && s.submittedAt !== null && s.submittedAt < session.submittedAt!)
+      .filter(s => s.submittedAt !== null && s.submittedAt < session.submittedAt! && isComparableSession(session, s))
       .sort((a, b) => b.submittedAt! - a.submittedAt!)
     const prev = priors[0]
     if (!prev) return null
@@ -153,31 +217,24 @@ export default function Results() {
     }
   }, [session, allSubmitted, allAttempts, summary.accuracyVal])
 
-  // Single concrete observation backed directly by this session's numbers
+  // Concise personalized summary derived strictly from real session metrics
   const observation = useMemo(() => {
     if (summary.answered === 0) {
-      return 'No questions were answered before submitting. Try answering a few items next time to see your pacing and accuracy.'
+      return 'No questions were answered before submitting. Answer a few questions next time to see your strengths and pace.'
     }
+    const strongest = summary.topicRows.filter(r => r.answered >= 1 && r.c > 0).sort((a, b) => (b.acc ?? 0) - (a.acc ?? 0))[0]
     const weakest = summary.topicRows.find(r => r.answered >= 1 && r.w > 0)
-    const fastWrong = attempts.filter(a => a.flag === 'Fast & Wrong/Guess').length
-    const slowWrong = attempts.filter(a => a.flag === 'Slow & Wrong').length
-    if (summary.wrong === 0 && summary.blank === 0) {
-      return `Clean sweep — ${summary.correct} of ${summary.total} answered correctly in ${formatElapsed(summary.totalActiveMs)}.`
-    }
-    if (fastWrong >= 2) {
-      return `${fastWrong} misses were answered under target time — slowing down to verify conditions should lift your score fastest.`
-    }
-    if (slowWrong >= 2) {
-      return `${slowWrong} misses took longer than target time. Revisiting the worked steps will help speed up recognition.`
+    const parts = [`You answered ${summary.correct} of ${summary.answered} correctly.`]
+    if (strongest && summary.topicRows.length > 1 && strongest.acc !== null && strongest.acc >= 70) {
+      parts.push(`${strongest.name} was your strongest topic.`)
     }
     if (weakest) {
-      return `Most room to gain is in ${weakest.name} (${weakest.c} of ${weakest.answered} right here).`
+      parts.push(`${weakest.name} needs additional practice (${weakest.c}/${weakest.answered} right).`)
+    } else if (summary.blank > 0) {
+      parts.push(`${summary.blank} ${summary.blank === 1 ? 'question was' : 'questions were'} left blank.`)
     }
-    if (summary.blank > 0) {
-      return `${summary.blank} ${summary.blank === 1 ? 'question was' : 'questions were'} left blank — reviewing them untimed fills gaps quickly.`
-    }
-    return `You answered ${summary.correct} of ${summary.answered} correctly (${Math.round(summary.accuracyVal)}% accuracy) in ${formatElapsed(summary.totalActiveMs)}.`
-  }, [summary, attempts])
+    return parts.join(' ')
+  }, [summary])
 
   if (session === undefined) {
     return <div className="surface-card p-8 text-center text-sm text-[var(--muted)]">Loading results…</div>
@@ -186,6 +243,7 @@ export default function Results() {
   if (!session) {
     return (
       <EmptyState
+        headingAs="h1"
         title="Results not found"
         description="This session ID does not exist on this device."
         action={
@@ -201,6 +259,7 @@ export default function Results() {
     const dest = session.mode === 'mock' || session.mode === 'custom' ? `/exam/${session.id}` : `/practice/${session.id}`
     return (
       <EmptyState
+        headingAs="h1"
         title="Session still in progress"
         description="Submit this session to see scores and explanations."
         action={
@@ -251,20 +310,25 @@ export default function Results() {
         ? `Review ${summary.blank} unattempted`
         : `Review answers (${summary.total})`
 
-  const summaryLine = `${summary.correct} correct · ${summary.wrong} incorrect${summary.blank > 0 ? ` · ${summary.blank} blank` : ''} · ${formatElapsed(summary.totalActiveMs)}`
+  const summaryLine = `${summary.correct} correct · ${summary.wrong} incorrect${summary.blank > 0 ? ` · ${summary.blank} blank` : ''} · Total ${formatElapsed(summary.totalActiveMs)}${summary.answered > 0 ? ` (avg ${formatElapsed(summary.avgActiveMs)}/Q)` : ''}`
 
   return (
-    <div className="space-y-7">
-      <div className="flex flex-wrap items-center justify-between gap-2">
+    <div className="space-y-7 pb-8">
+      <div className="flex flex-wrap items-center justify-between gap-2 no-print">
         <Link to="/" className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[36px]">
           <ArrowLeft size={16} aria-hidden="true" /> Home
         </Link>
-        <Link
-          to="/analytics/report"
-          className="btn-touch inline-flex items-center gap-1.5 px-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[13px] font-semibold text-[var(--ink)] hover:bg-[var(--surface-alt)] no-underline"
-        >
-          <Printer size={14} aria-hidden="true" /> Print report
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Button size="sm" variant="secondary" onClick={() => window.print()}>
+            <Printer size={14} aria-hidden="true" /> Print this result
+          </Button>
+          <Link
+            to="/analytics/report"
+            className="btn-touch inline-flex items-center gap-1.5 px-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[13px] font-semibold text-[var(--ink)] hover:bg-[var(--surface-alt)] no-underline"
+          >
+            <FileText size={14} aria-hidden="true" /> Full report
+          </Link>
+        </div>
       </div>
 
       {/* Focused Learning Debrief Hero */}
@@ -291,37 +355,27 @@ export default function Results() {
             {observation}
           </p>
 
-          {previousSameMode && (
+          {previousComparable && (
             <div
               className={`inline-flex items-center gap-1.5 text-[13px] font-semibold tabular-nums ${
-                previousSameMode.deltaPp >= 0 ? 'text-[var(--success)]' : 'text-[var(--danger)]'
+                previousComparable.deltaPp >= 0 ? 'text-[var(--success)]' : 'text-[var(--danger)]'
               }`}
             >
-              {previousSameMode.deltaPp >= 0 ? <TrendingUp size={14} aria-hidden="true" /> : <TrendingDown size={14} aria-hidden="true" />}
+              {previousComparable.deltaPp >= 0 ? <TrendingUp size={14} aria-hidden="true" /> : <TrendingDown size={14} aria-hidden="true" />}
               <span>
-                {previousSameMode.deltaPp >= 0 ? '+' : ''}
-                {previousSameMode.deltaPp.toFixed(1)} pp vs previous {modeLabel(session.mode).toLowerCase()}
+                {previousComparable.deltaPp >= 0 ? '+' : ''}
+                {previousComparable.deltaPp.toFixed(1)} pp vs comparable prior attempt
               </span>
             </div>
           )}
 
-          <div className="flex flex-wrap items-center gap-2.5 pt-2">
+          <div className="flex flex-wrap items-center gap-2.5 pt-2 no-print">
             <Link
               to={primaryReviewHref}
               className="btn-touch brand-button min-h-[46px] inline-flex items-center justify-center gap-2 px-5 rounded-xl text-sm font-semibold no-underline"
             >
               {primaryReviewLabel}
             </Link>
-            {firstWrongSnap && (
-              <SimilarQuestionsButton
-                manifest={manifest}
-                source={firstWrongSnap}
-                excludeIds={sessionItemIds}
-                label="Practise similar questions"
-                variant="secondary"
-                size="md"
-              />
-            )}
             {summary.wrong > 0 && (
               <Button variant="secondary" loading={retrying} onClick={handleRetryMisses} className="min-h-[46px]">
                 <RotateCcw size={15} aria-hidden="true" /> Retry incorrect ({summary.wrong})
@@ -335,7 +389,56 @@ export default function Results() {
         </div>
       </section>
 
-      {/* Relevant Session Context (hide irrelevant timed warnings / zero marks) */}
+      {/* Grouped Mistake Concepts for Targeted Similar Practice (#5) */}
+      {mistakeGroups.length > 0 && (
+        <section className="space-y-3 no-print">
+          <div>
+            <h2 className="text-[16px] font-bold text-[var(--ink)] m-0">Practise weak concepts from this session</h2>
+            <p className="text-[13px] text-[var(--muted)] m-0 mt-0.5">
+              Choose a missed subtopic below to practise fresh matching questions at the same difficulty.
+            </p>
+          </div>
+          <div className="surface-card divide-y divide-[var(--line)] px-4 sm:px-5">
+            {mistakeGroups.map(g => {
+              const snap = repSnaps?.get(g.key)
+              const topic = manifest?.topics.find(t => t.key === g.topicKey)
+              const file = topic?.files.find(f => f.difficulty === g.difficulty)
+              const subTotal = file?.subtopics.find(([lbl]) => lbl === g.subtopic)?.[1] ?? 0
+              const attInSub = new Set(
+                allAttempts
+                  .filter(a => a.correct !== null && a.ref.topicKey === g.topicKey && a.ref.difficulty === g.difficulty && a.subtopic === g.subtopic)
+                  .map(a => a.ref.id),
+              ).size
+              const estFresh = Math.max(0, subTotal - attInSub)
+              return (
+                <div key={g.key} className="py-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div className="min-w-0 space-y-0.5">
+                    <div className="text-[14px] font-bold text-[var(--ink)]">
+                      {g.topicName} · {g.subtopic}
+                    </div>
+                    <div className="text-[13px] text-[var(--muted)] tabular-nums">
+                      {g.count} {g.count === 1 ? 'mistake' : 'mistakes'} · {diffLabel(g.difficulty)}
+                      {subTotal > 0 ? ` · ${estFresh} fresh available` : ''}
+                    </div>
+                  </div>
+                  {snap && (
+                    <SimilarQuestionsButton
+                      manifest={manifest}
+                      source={snap}
+                      excludeIds={sessionItemIds}
+                      label="Practise this concept"
+                      variant="secondary"
+                      size="sm"
+                    />
+                  )}
+                </div>
+              )
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* Relevant Session Context */}
       {(isTimed || session.penaltyHundredths > 0 || summary.markedCount > 0 || session.hiddenCount > 0) && (
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px] text-[var(--muted)] pb-4 border-b border-[var(--line)] tabular-nums">
           <span>Scoring: <strong className="text-[var(--ink)]">+1 right · {session.penaltyHundredths ? `−${(session.penaltyHundredths / 100).toFixed(2)}` : '0'} wrong</strong></span>
@@ -348,7 +451,7 @@ export default function Results() {
         </div>
       )}
 
-      {/* Flush Hairline Breakdowns (no nested borders) */}
+      {/* Flush Hairline Breakdowns */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <section className="space-y-3">
           <h2 className="text-[16px] font-bold text-[var(--ink)] m-0">By difficulty</h2>
@@ -419,7 +522,7 @@ export default function Results() {
                   <th scope="col" className="text-right py-2.5 px-2 font-semibold">Right / Answered</th>
                   <th scope="col" className="text-right py-2.5 px-2 font-semibold">Blank</th>
                   <th scope="col" className="text-right py-2.5 px-2 font-semibold">Avg time</th>
-                  <th scope="col" className="text-right py-2.5 pl-2 font-semibold">Action</th>
+                  <th scope="col" className="text-right py-2.5 pl-2 font-semibold no-print">Action</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[var(--line)]">
@@ -429,7 +532,7 @@ export default function Results() {
                     <td className="py-2.5 px-2 text-right font-semibold">{r.c}/{r.answered}</td>
                     <td className="py-2.5 px-2 text-right text-[var(--muted)]">{r.b}</td>
                     <td className="py-2.5 px-2 text-right text-[var(--muted)]">{r.answered > 0 ? formatElapsed(r.ms / r.answered) : '—'}</td>
-                    <td className="py-2.5 pl-2 text-right">
+                    <td className="py-2.5 pl-2 text-right no-print">
                       <Link to={`/topics/${r.key}`} className="text-[var(--action)] font-semibold hover:underline no-underline">
                         Practice
                       </Link>
@@ -442,8 +545,8 @@ export default function Results() {
         </section>
       )}
 
-      {/* Secondary Review & Follow-up Links */}
-      <div className="flex flex-wrap gap-2.5 pt-2">
+      {/* Secondary Review & Genuine Similar Test Action (#4) */}
+      <div className="flex flex-wrap gap-2.5 pt-2 no-print">
         <Link
           to={`/review/${session.id}/1?filter=all`}
           className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[14px] font-semibold text-[var(--ink)] hover:bg-[var(--surface-alt)] no-underline"
@@ -467,10 +570,16 @@ export default function Results() {
           </Link>
         )}
         <Link
-          to="/builder"
+          to={`/builder?from=${session.id}`}
           className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[14px] font-semibold text-[var(--ink)] hover:bg-[var(--surface-alt)] no-underline"
         >
           Create similar test
+        </Link>
+        <Link
+          to="/analytics"
+          className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[14px] font-semibold text-[var(--ink)] hover:bg-[var(--surface-alt)] no-underline"
+        >
+          View analytics
         </Link>
       </div>
     </div>

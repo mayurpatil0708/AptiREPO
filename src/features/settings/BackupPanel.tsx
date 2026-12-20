@@ -143,6 +143,15 @@ export function BackupPanel({
                 <div className="p-2 rounded-lg bg-[var(--surface-alt)]">Notes: <strong>{report.counts.notes}</strong></div>
                 <div className="p-2 rounded-lg bg-[var(--surface-alt)]">Queue: <strong>{report.counts.queue}</strong></div>
                 <div className="p-2 rounded-lg bg-[var(--surface-alt)]">Snapshots: <strong>{report.counts.snapshots}</strong></div>
+                {report.counts.mistakeTags > 0 && (
+                  <div className="p-2 rounded-lg bg-[var(--surface-alt)]">Mistake tags: <strong>{report.counts.mistakeTags}</strong></div>
+                )}
+                {report.counts.dailyPlans > 0 && (
+                  <div className="p-2 rounded-lg bg-[var(--surface-alt)]">Daily plans: <strong>{report.counts.dailyPlans}</strong></div>
+                )}
+                {report.counts.customPresets > 0 && (
+                  <div className="p-2 rounded-lg bg-[var(--surface-alt)]">Saved presets: <strong>{report.counts.customPresets}</strong></div>
+                )}
               </div>
               <div className="flex flex-wrap gap-2">
                 <Button variant="primary" loading={busy} onClick={handleRestore}>

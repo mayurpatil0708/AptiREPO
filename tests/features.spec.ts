@@ -28,7 +28,7 @@ function mkSnap(id: string, answerIndex: 0 | 1 | 2 | 3): Snapshot {
   }
 }
 
-describe('profile, mistake notebook, achievements & BackupV3 compatibility', () => {
+describe('profile, mistake notebook, achievements & BackupV4 compatibility', () => {
   beforeEach(async () => {
     await resetAllProgress()
   })
@@ -43,7 +43,7 @@ describe('profile, mistake notebook, achievements & BackupV3 compatibility', () 
     expect(daysUntilLocalDate('2026-12-25', '2026-12-20')).toBe(5)
   })
 
-  it('persists profile, mistake tags, and dailyPlans through BackupV3 export and restore', async () => {
+  it('persists profile, mistake tags, dailyPlans, and customPresets through BackupV4 export and restore', async () => {
     await saveProfile({ name: 'Sakshi', goal: 'cdac-campus', examDate: '2027-01-15', weeklyGoal: 120, onboardingCompleted: true })
     await db.dailyPlans.put({
       day: '2026-12-20',
@@ -62,6 +62,21 @@ describe('profile, mistake notebook, achievements & BackupV3 compatibility', () 
       ],
       updatedAt: Date.now(),
     })
+    await db.customPresets.put({
+      id: 'preset-1',
+      name: 'My Quant Sprint',
+      quantKeys: ['q-0000000000000001'],
+      reasonKeys: [],
+      quantCount: 15,
+      reasonCount: 0,
+      levels: ['medium', 'hard'],
+      durationMinutes: 20,
+      penaltyText: '0.25',
+      shuffle: true,
+      preferUnattempted: true,
+      createdAt: Date.now(),
+      updatedAt: Date.now(),
+    })
 
     const sess = await createSession({
       mode: 'practice',
@@ -78,23 +93,63 @@ describe('profile, mistake notebook, achievements & BackupV3 compatibility', () 
     await submitSession(sess.id, 'manual')
 
     const { backup } = await exportBackup()
-    expect(backup.schema).toBe(3)
+    expect(backup.schema).toBe(4)
     expect(backup.profile?.name).toBe('Sakshi')
     expect(backup.mistakeTags).toHaveLength(1)
     expect(backup.dailyPlans).toHaveLength(1)
+    expect(backup.customPresets).toHaveLength(1)
 
     const report = validateBackupPayload(JSON.stringify(backup), null)
     expect(report.valid).toBe(true)
     expect(report.counts?.mistakeTags).toBe(1)
+    expect(report.counts?.dailyPlans).toBe(1)
+    expect(report.counts?.customPresets).toBe(1)
 
     await resetAllProgress()
     expect(await db.profile.get('profile')).toBeUndefined()
     expect(await db.dailyPlans.count()).toBe(0)
+    expect(await db.customPresets.count()).toBe(0)
 
     await restoreBackup(report.backup!)
     expect((await db.profile.get('profile'))?.name).toBe('Sakshi')
     expect((await db.mistakeTags.get('x1'))?.category).toBe('calculation')
     expect((await db.dailyPlans.get('2026-12-20'))?.goalAtFreeze).toBe(15)
+    expect((await db.customPresets.get('preset-1'))?.name).toBe('My Quant Sprint')
+  })
+
+  it('accepts legacy schema-3 backup payloads seamlessly', async () => {
+    const v3 = JSON.stringify({
+      schema: 3,
+      version: 'e'.repeat(64),
+      exportedAt: Date.now(),
+      settings: {
+        id: 'settings',
+        theme: 'system',
+        fontPercent: 100,
+        dailyGoal: 15,
+        targetsSec: { easy: 45, medium: 60, hard: 90 },
+        timerAlerts: true,
+        shortcuts: true,
+        reduceMotion: false,
+      },
+      profile: {
+        ...DEFAULT_PROFILE,
+        name: 'Meera',
+        onboardingCompleted: true,
+      },
+      dailyPlans: [],
+      sessions: [],
+      attempts: [],
+      bookmarks: [],
+      notes: [],
+      queue: [],
+      snapshots: [],
+    })
+    const res = validateBackupPayload(v3, null)
+    expect(res.valid).toBe(true)
+    expect(res.backup?.schema).toBe(3)
+    await restoreBackup(res.backup!)
+    expect((await db.profile.get('profile'))?.name).toBe('Meera')
   })
 
   it('accepts legacy schema-1 backup payloads seamlessly', async () => {

@@ -100,6 +100,9 @@ export default function Home() {
   const profile = profileRow ?? DEFAULT_PROFILE
 
   const [onboardingOpen, setOnboardingOpen] = useState(false)
+  const [roadmapOpen, setRoadmapOpen] = useState(false)
+  const [timeMinutes, setTimeMinutes] = useState<5 | 10 | 15 | 30>(10)
+  const [timeCountOverride, setTimeCountOverride] = useState<number | null>(null)
   const [busyTask, setBusyTask] = useState<string | null>(null)
   const [conflictId, setConflictId] = useState<string | null>(null)
   const busyRef = useRef(false)
@@ -197,39 +200,67 @@ export default function Home() {
   const daysToExam = profile.examDate ? daysUntilLocalDate(profile.examDate) : null
   const totalDistinct = progress?.totalDistinct ?? 0
 
-  /** Balanced 10-question warm-up (5 Quantitative + 5 Reasoning). */
-  const startBalancedWarmup = async (extraPractice = false) => {
+  // Phase 5F: Historical solving pace for Smart Practice by Available Time
+  const paceEstimate = useMemo(() => {
+    const graded = (attempts ?? []).filter(a => a.correct !== null && a.activeMs > 0)
+    if (graded.length >= 5) {
+      const avgSec = Math.max(20, Math.min(240, Math.round(graded.reduce((s, a) => s + a.activeMs, 0) / graded.length / 1000)))
+      return { secPerQ: avgSec, source: 'based on your history' as const }
+    }
+    return { secPerQ: 60, source: 'default estimate' as const }
+  }, [attempts])
+  const suggestedTimeCount = Math.max(2, Math.min(40, Math.round((timeMinutes * 60) / paceEstimate.secPerQ)))
+  const effectiveTimeCount = timeCountOverride ?? suggestedTimeCount
+
+  // Phase 5A: Deterministic roadmap data when examDate is set
+  const roadmap = useMemo(() => {
+    if (!manifest || !progress || daysToExam === null || daysToExam < 0) return null
+    const startedTopics = manifest.topics.filter(t => {
+      const tp = progress.byTopic.get(t.key)
+      return tp && tp.byDifficulty.easy.n + tp.byDifficulty.medium.n + tp.byDifficulty.hard.n > 0
+    }).length
+    const remainingTopics = Math.max(0, manifest.topics.length - startedTopics)
+    const weeksLeft = Math.max(1, Math.ceil(daysToExam / 7))
+    const topicsPerWeek = remainingTopics > 0 ? Math.ceil(remainingTopics / weeksLeft) : 0
+    const mockCadence = daysToExam <= 7 ? '2–3 short timed mocks this week' : daysToExam <= 21 ? '2 timed mocks per week' : '1 timed mock every weekend'
+    return { startedTopics, remainingTopics, weeksLeft, topicsPerWeek, mockCadence }
+  }, [manifest, progress, daysToExam])
+
+  /** Balanced N-question practice sized to available minutes. */
+  const startBalancedSession = async (totalCount: number, label: string, busyKey: string) => {
     if (!manifest || busyRef.current) return
     busyRef.current = true
-    setBusyTask('warmup')
+    setBusyTask(busyKey)
     try {
       const existing = await getOpenSession()
       if (existing) {
         setConflictId(existing.id)
         return
       }
+      const qTarget = Math.ceil(totalCount / 2)
+      const rTarget = Math.max(0, totalCount - qTarget)
       const qTopics = manifest.topics.filter(t => t.section === 'Quantitative Aptitude')
       const rTopics = manifest.topics.filter(t => t.section === 'Reasoning Aptitude')
-      const qCount = Math.min(5, qTopics.reduce((s, t) => s + t.files.filter(f => f.difficulty !== 'hard').reduce((a, f) => a + f.count, 0), 0))
-      const rCount = Math.min(5, rTopics.reduce((s, t) => s + t.files.filter(f => f.difficulty !== 'hard').reduce((a, f) => a + f.count, 0), 0))
-      const qPools = resolvePools(
+      const qCount = Math.min(qTarget, qTopics.reduce((s, t) => s + t.files.reduce((a, f) => a + f.count, 0), 0))
+      const rCount = Math.min(rTarget, rTopics.reduce((s, t) => s + t.files.reduce((a, f) => a + f.count, 0), 0))
+      const qPools = qCount > 0 ? resolvePools(
         orderPoolsForAllocation(
           buildPoolCandidates(manifest, qTopics.map(t => t.key), ['easy', 'medium']),
           Math.floor(Math.random() * Math.max(1, qTopics.length)),
         ),
         qCount,
-      )
-      const rPools = resolvePools(
+      ) : []
+      const rPools = rCount > 0 ? resolvePools(
         orderPoolsForAllocation(
           buildPoolCandidates(manifest, rTopics.map(t => t.key), ['easy', 'medium']),
           Math.floor(Math.random() * Math.max(1, rTopics.length)),
         ),
         rCount,
-      )
+      ) : []
       const snaps = await sampleSnapshotsFromPools(manifest, [...qPools, ...rPools], true, true)
       const sess = await createSession({
         mode: 'practice',
-        label: extraPractice ? 'Extra practice (5 Quant + 5 Reasoning)' : 'Balanced warm-up (5 Quant + 5 Reasoning)',
+        label,
         version: manifest.version,
         pools: [...qPools, ...rPools],
         shuffled: true,
@@ -241,7 +272,7 @@ export default function Home() {
     } catch (err) {
       push({
         tone: 'danger',
-        title: 'Could not start warm-up',
+        title: 'Could not start session',
         description: err instanceof Error ? err.message : 'Please try again.',
       })
     } finally {
@@ -249,6 +280,14 @@ export default function Home() {
       busyRef.current = false
     }
   }
+
+  /** Balanced 10-question warm-up (5 Quantitative + 5 Reasoning). */
+  const startBalancedWarmup = async (extraPractice = false) =>
+    startBalancedSession(
+      10,
+      extraPractice ? 'Extra practice (5 Quant + 5 Reasoning)' : 'Balanced warm-up (5 Quant + 5 Reasoning)',
+      'warmup',
+    )
 
   /** Launch a specific resolved plan task using ONLY its remaining count and exact promised set. */
   const launchPlanTask = async (task: ResolvedPlanTask) => {
@@ -335,7 +374,7 @@ export default function Home() {
   // Neutral loading state while IndexedDB resolves so returning students never see a first-visit flash
   if (!localLoaded || (catLoading && !manifest)) {
     return (
-      <div className="space-y-6" aria-busy="true" aria-label="Loading your study workspace">
+      <div className="space-y-6" role="status" aria-busy="true" aria-label="Loading your study workspace">
         <SkeletonCard lines={2} />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           <div className="lg:col-span-8">
@@ -506,18 +545,19 @@ export default function Home() {
       {/* 12-Column Primary Workspace: Focus (8) + Daily Plan (4) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         {/* 8-Column Focus Area */}
-        <section className="lg:col-span-8 hero-card notebook-paper p-5 sm:p-8 flex flex-col justify-between gap-6">
+        <section className="lg:col-span-8 hero-card notebook-paper p-5 sm:p-7 flex flex-col justify-between gap-5">
           <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-5 items-center">
-            <div className="space-y-2.5 min-w-0">
+            <div className="space-y-2 min-w-0">
               {openSession ? (
                 <>
                   <p className="text-[13px] font-semibold text-[var(--action)] m-0">
                     {openSession.deadlineAt !== null ? 'Timed test in progress' : 'Continue where you left off'}
                   </p>
                   <h2 className="text-xl sm:text-2xl font-bold text-[var(--ink)] leading-snug m-0">
-                    Continue {openSession.label} · Question {openSession.cursor + 1} of {openSession.items.length}
+                    Continue {openSession.label}
                   </h2>
-                  <p className="text-[14px] text-[var(--muted)] m-0">
+                  <p className="text-[14px] text-[var(--muted)] m-0 tabular-nums">
+                    Question {openSession.cursor + 1} of {openSession.items.length} ·{' '}
                     {openSession.deadlineAt !== null
                       ? 'Your exam clock is still running. Return to submit your answers.'
                       : 'Your progress and drafts are saved on this device.'}
@@ -655,7 +695,7 @@ export default function Home() {
                         onClick={() => launchPlanTask(task)}
                         className="btn-touch px-3 rounded-lg border border-[var(--line)] bg-[var(--surface-alt)] hover:border-[var(--action)] hover:text-[var(--action)] text-[13px] font-semibold text-[var(--ink)] cursor-pointer shrink-0 disabled:opacity-50"
                       >
-                        Start
+                        {task.kind === 'revision' ? 'Revise' : 'Start'}
                       </button>
                     )}
                   </li>
@@ -741,9 +781,130 @@ export default function Home() {
             <Link to="/mock" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[36px]">
               Mock tests
             </Link>
+            {roadmap ? (
+              <button
+                type="button"
+                onClick={() => setRoadmapOpen(true)}
+                className="inline-flex items-center gap-1.5 font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 p-0 min-h-[36px]"
+              >
+                Study roadmap ({daysToExam}d left)
+              </button>
+            ) : (
+              <Link to="/settings" className="inline-flex items-center gap-1.5 font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[36px]">
+                Set exam date
+              </Link>
+            )}
           </div>
         </div>
       </section>
+
+      {/* Phase 5F: Smart Practice by Available Time */}
+      <section className="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
+        <div className="space-y-1 min-w-0">
+          <h2 className="text-[15px] font-bold text-[var(--ink)] m-0 flex items-center gap-2">
+            <Clock size={16} className="text-[var(--action)]" aria-hidden="true" />
+            Practice by available time
+          </h2>
+          <p className="text-[13px] text-[var(--muted)] m-0 tabular-nums">
+            Estimate: ~{paceEstimate.secPerQ} s/Q ({paceEstimate.source}). Balanced Quant &amp; Reasoning set.
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] p-0.5" role="group" aria-label="Available minutes">
+            {([5, 10, 15, 30] as const).map(mins => (
+              <button
+                key={mins}
+                type="button"
+                aria-pressed={timeMinutes === mins}
+                onClick={() => {
+                  setTimeMinutes(mins)
+                  setTimeCountOverride(null)
+                }}
+                className={`px-3 min-h-[38px] rounded-lg text-[13px] font-semibold tabular-nums cursor-pointer border-0 transition-colors ${
+                  timeMinutes === mins
+                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-[var(--shadow-sm)]'
+                    : 'bg-transparent text-[var(--muted)] hover:text-[var(--ink)]'
+                }`}
+              >
+                {mins}m
+              </button>
+            ))}
+          </div>
+          <label className="inline-flex items-center gap-1.5 text-[13px] text-[var(--muted)] tabular-nums">
+            <input
+              type="number"
+              aria-label="Question count for timed practice"
+              min={2}
+              max={40}
+              value={effectiveTimeCount}
+              onChange={e => {
+                const v = Math.floor(Number(e.target.value))
+                if (v >= 2 && v <= 40) setTimeCountOverride(v)
+              }}
+              className="w-16 min-h-[38px] px-2 rounded-lg border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] font-semibold text-center"
+            />
+            <span>Q</span>
+          </label>
+          <Button
+            size="sm"
+            variant="secondary"
+            loading={busyTask === 'time-set'}
+            disabled={busyTask !== null || !manifest}
+            onClick={() =>
+              startBalancedSession(
+                effectiveTimeCount,
+                `${timeMinutes}-min focused set (${effectiveTimeCount} Q)`,
+                'time-set',
+              )
+            }
+          >
+            Start set
+          </Button>
+        </div>
+      </section>
+
+      {roadmap && (
+        <Dialog
+          open={roadmapOpen}
+          title="Your study roadmap"
+          description={`Adjustable local plan for your exam in ${daysToExam} ${daysToExam === 1 ? 'day' : 'days'} (${profile.examDate}).`}
+          onClose={() => setRoadmapOpen(false)}
+          footer={
+            <>
+              <Link
+                to="/settings"
+                className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--ink)] no-underline"
+              >
+                Adjust date &amp; goal
+              </Link>
+              <Button variant="primary" onClick={() => setRoadmapOpen(false)}>Done</Button>
+            </>
+          }
+        >
+          <div className="space-y-4 text-[14px]">
+            <div className="grid grid-cols-2 gap-3 tabular-nums">
+              <div className="p-3 rounded-xl bg-[var(--surface-alt)]">
+                <div className="text-[12px] text-[var(--muted)]">Topics started</div>
+                <div className="text-lg font-bold text-[var(--ink)]">{roadmap.startedTopics} / {manifest?.topics.length ?? 28}</div>
+              </div>
+              <div className="p-3 rounded-xl bg-[var(--surface-alt)]">
+                <div className="text-[12px] text-[var(--muted)]">New topics / week</div>
+                <div className="text-lg font-bold text-[var(--ink)]">
+                  {roadmap.remainingTopics === 0 ? 'All started' : `~${roadmap.topicsPerWeek} / week`}
+                </div>
+              </div>
+            </div>
+            <ul className="list-disc pl-5 space-y-1.5 text-[var(--muted)] m-0">
+              <li><strong className="text-[var(--ink)]">Daily target:</strong> {settings.dailyGoal} unique questions (~{Math.ceil((settings.dailyGoal * paceEstimate.secPerQ) / 60)} min at your current pace).</li>
+              <li><strong className="text-[var(--ink)]">Revision cadence:</strong> Clear due items first each day before starting new topics.</li>
+              <li><strong className="text-[var(--ink)]">Mock tests:</strong> {roadmap.mockCadence}.</li>
+            </ul>
+            <p className="text-[12px] text-[var(--muted)] m-0">
+              This roadmap is a simple pacing guide calculated on your device — it does not predict or guarantee exam scores.
+            </p>
+          </div>
+        </Dialog>
+      )}
 
       <Dialog
         open={conflictId !== null}

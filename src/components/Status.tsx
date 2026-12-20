@@ -59,14 +59,17 @@ export function EmptyState({
   title,
   description,
   action,
+  headingAs = 'h2',
 }: {
   title: string
   description: string
   action?: React.ReactNode
+  headingAs?: 'h1' | 'h2' | 'h3'
 }) {
+  const Heading = headingAs
   return (
     <div className="surface-card p-8 text-center">
-      <h3 className="text-base font-semibold text-[var(--ink)]">{title}</h3>
+      <Heading className="text-lg font-bold text-[var(--ink)] m-0">{title}</Heading>
       <p className="text-sm text-[var(--muted)] mt-1.5 max-w-md mx-auto">{description}</p>
       {action && <div className="mt-4 flex justify-center gap-2 flex-wrap">{action}</div>}
     </div>

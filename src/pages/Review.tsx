@@ -1,10 +1,12 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowLeft, Bookmark, ChevronLeft, ChevronRight, Flag } from 'lucide-react'
 import { MISTAKE_CATEGORIES, MISTAKE_META, type MistakeCategory } from '../domain/extended.ts'
 import { db } from '../store/db.ts'
+import { DEFAULT_SETTINGS } from '../store/preferences.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
+import { useShortcuts } from '../hooks/useShortcuts.ts'
 import { toggleBookmark } from '../store/repository.ts'
 import { removeMistakeTag, saveMistakeTag } from '../store/profile.ts'
 import { QuestionBody } from '../components/QuestionBody.tsx'
@@ -35,6 +37,7 @@ export default function Review() {
     async () => (sessionId ? db.sessions.get(sessionId) : undefined),
     [sessionId],
   )
+  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
   const attempts = useLiveQuery(
     async () => (sessionId ? db.attempts.where('sessionId').equals(sessionId).sortBy('ordinal') : []),
     [sessionId],
@@ -68,6 +71,25 @@ export default function Review() {
   const item = globalIdx !== undefined ? session?.items[globalIdx] : undefined
   const attempt = globalIdx !== undefined ? attempts[globalIdx] : undefined
 
+  // Persist last review position per session & filter in sessionStorage so returning students can resume
+  const [savedResumePos, setSavedResumePos] = useState<number | null>(null)
+  useEffect(() => {
+    if (!sessionId) return
+    const key = `ccpp:review:${sessionId}:${filter}`
+    try {
+      const prevRaw = sessionStorage.getItem(key)
+      const prevPos = prevRaw ? parseInt(prevRaw, 10) : NaN
+      if (oneBased === 1 && Number.isFinite(prevPos) && prevPos > 1 && prevPos <= filteredIndices.length) {
+        setSavedResumePos(prevPos)
+      } else {
+        setSavedResumePos(null)
+      }
+      sessionStorage.setItem(key, String(pos + 1))
+    } catch {
+      setSavedResumePos(null)
+    }
+  }, [sessionId, filter, pos, oneBased, filteredIndices.length])
+
   const snapshot = useLiveQuery(
     async () => (item ? db.snapshots.get([item.ref.id, item.ref.sha256]) : undefined),
     [item?.ref.id, item?.ref.sha256],
@@ -81,6 +103,30 @@ export default function Review() {
     async () => (item ? db.mistakeTags.get(item.ref.id) : undefined),
     [item?.ref.id],
   )
+
+  useShortcuts({
+    enabled: Boolean(settings?.shortcuts) && !noteOpen && filteredIndices.length > 0,
+    isEditable: false,
+    allowBookmark: Boolean(item && snapshot),
+    allowExplanation: true,
+    onNext: () => {
+      if (pos < filteredIndices.length - 1 && session) {
+        navigate(`/review/${session.id}/${pos + 2}?filter=${filter}`)
+      }
+    },
+    onPrev: () => {
+      if (pos > 0 && session) {
+        navigate(`/review/${session.id}/${pos}?filter=${filter}`)
+      }
+    },
+    onToggleBookmark: () => {
+      if (item && snapshot) toggleBookmark(item.ref, snapshot).catch(() => {})
+    },
+    onToggleExplanation: () => setExplanationOpen(o => !o),
+    onEscape: () => {
+      if (noteOpen) setNoteOpen(false)
+    },
+  })
 
   const handleTag = async (cat: MistakeCategory) => {
     if (!item) return
@@ -139,6 +185,23 @@ export default function Review() {
           {filteredIndices.length === 0 ? '0 items' : `${pos + 1} of ${filteredIndices.length} (Q${(globalIdx ?? 0) + 1})`}
         </span>
       </div>
+
+      {savedResumePos !== null && savedResumePos > 1 && (
+        <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-[var(--action-soft)] text-[13px] text-[var(--ink)]">
+          <span>You last viewed item {savedResumePos} in this filter.</span>
+          <button
+            type="button"
+            onClick={() => {
+              const target = savedResumePos
+              setSavedResumePos(null)
+              navigate(`/review/${session.id}/${target}?filter=${filter}`)
+            }}
+            className="font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 p-0"
+          >
+            Jump to #{savedResumePos}
+          </button>
+        </div>
+      )}
 
       {filteredIndices.length === 0 ? (
         <EmptyState

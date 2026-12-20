@@ -16,17 +16,48 @@ export default function Settings() {
   const { manifest } = useCatalog()
   const { push } = useToast()
   const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
-  const profile = useLiveQuery(() => db.profile.get('profile'), [])
+  const profile = useLiveQuery(async () => (await db.profile.get('profile')) ?? null, [])
   const [storageInfo, setStorageInfo] = useState<string>('Checking…')
   const [nameDraft, setNameDraft] = useState('')
   const [nameSynced, setNameSynced] = useState(false)
+  const [dailyDraft, setDailyDraft] = useState<string>(String(DEFAULT_SETTINGS.dailyGoal))
+  const [weeklyDraft, setWeeklyDraft] = useState<string>(String(DEFAULT_PROFILE.weeklyGoal))
+  const [targetDrafts, setTargetDrafts] = useState<Record<'easy' | 'medium' | 'hard', string>>({
+    easy: String(DEFAULT_SETTINGS.targetsSec.easy),
+    medium: String(DEFAULT_SETTINGS.targetsSec.medium),
+    hard: String(DEFAULT_SETTINGS.targetsSec.hard),
+  })
+  const [goalError, setGoalError] = useState<string | null>(null)
 
   useEffect(() => {
     if (profile !== undefined && !nameSynced) {
       setNameDraft(profile?.name ?? '')
+      setWeeklyDraft(String((profile ?? DEFAULT_PROFILE).weeklyGoal))
       setNameSynced(true)
     }
   }, [profile, nameSynced])
+
+  useEffect(() => {
+    if (settings) {
+      setDailyDraft(String(settings.dailyGoal))
+    }
+  }, [settings?.dailyGoal])
+
+  useEffect(() => {
+    if (settings) {
+      setTargetDrafts({
+        easy: String(settings.targetsSec.easy),
+        medium: String(settings.targetsSec.medium),
+        hard: String(settings.targetsSec.hard),
+      })
+    }
+  }, [settings?.targetsSec.easy, settings?.targetsSec.medium, settings?.targetsSec.hard])
+
+  useEffect(() => {
+    if (profile) {
+      setWeeklyDraft(String(profile.weeklyGoal))
+    }
+  }, [profile?.weeklyGoal])
 
   useEffect(() => {
     if (navigator.storage?.estimate) {
@@ -51,6 +82,27 @@ export default function Settings() {
   const cur = settings ?? DEFAULT_SETTINGS
   const prof = profile ?? DEFAULT_PROFILE
   const backupStale = !prof.lastBackupAt || Date.now() - prof.lastBackupAt > 14 * 86_400_000
+
+  const commitIntDraft = async (
+    raw: string,
+    min: number,
+    max: number,
+    currentVal: number,
+    reset: (val: string) => void,
+    label: string,
+    onValid: (val: number) => Promise<void>,
+  ) => {
+    const trimmed = raw.trim()
+    const num = Math.floor(Number(trimmed))
+    if (!trimmed || !Number.isFinite(num) || num < min || num > max) {
+      setGoalError(`${label} must be between ${min} and ${max}.`)
+      reset(String(currentVal))
+      return
+    }
+    setGoalError(null)
+    reset(String(num))
+    if (num !== currentVal) await onValid(num)
+  }
 
   return (
     <div className="space-y-6 max-w-3xl">
@@ -205,10 +257,13 @@ export default function Settings() {
               type="number"
               min={1}
               max={200}
-              value={cur.dailyGoal}
-              onChange={e => {
-                const v = Math.floor(Number(e.target.value))
-                if (v >= 1 && v <= 200) update({ dailyGoal: v })
+              value={dailyDraft}
+              onChange={e => setDailyDraft(e.target.value)}
+              onBlur={() =>
+                commitIntDraft(dailyDraft, 1, 200, cur.dailyGoal, setDailyDraft, 'Daily goal', v => update({ dailyGoal: v }))
+              }
+              onKeyDown={e => {
+                if (e.key === 'Enter') (e.currentTarget as HTMLInputElement).blur()
               }}
               className="w-32 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
             />
@@ -220,36 +275,59 @@ export default function Settings() {
               type="number"
               min={5}
               max={1000}
-              value={prof.weeklyGoal}
-              onChange={e => {
-                const v = Math.floor(Number(e.target.value))
-                if (v >= 5 && v <= 1000) updateProfile({ weeklyGoal: v })
+              value={weeklyDraft}
+              onChange={e => setWeeklyDraft(e.target.value)}
+              onBlur={() =>
+                commitIntDraft(weeklyDraft, 5, 1000, prof.weeklyGoal, setWeeklyDraft, 'Weekly goal', v => updateProfile({ weeklyGoal: v }))
+              }
+              onKeyDown={e => {
+                if (e.key === 'Enter') (e.currentTarget as HTMLInputElement).blur()
               }}
               className="w-32 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
             />
           </div>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          {(['easy', 'medium', 'hard'] as const).map(lv => (
+          {([
+            ['easy', 'Easy target (seconds)'],
+            ['medium', 'Medium target (seconds)'],
+            ['hard', 'Hard target (seconds)'],
+          ] as const).map(([lv, label]) => (
             <div key={lv} className="space-y-1">
-              <label htmlFor={`target-${lv}`} className="block text-xs font-medium text-[var(--muted)] capitalize">
-                {lv} target (seconds)
+              <label htmlFor={`target-${lv}`} className="block text-xs font-medium text-[var(--muted)]">
+                {label}
               </label>
               <input
                 id={`target-${lv}`}
                 type="number"
                 min={5}
                 max={600}
-                value={cur.targetsSec[lv]}
-                onChange={e => {
-                  const v = Math.floor(Number(e.target.value))
-                  if (v >= 5 && v <= 600) update({ targetsSec: { ...cur.targetsSec, [lv]: v } })
+                value={targetDrafts[lv]}
+                onChange={e => setTargetDrafts(prev => ({ ...prev, [lv]: e.target.value }))}
+                onBlur={() =>
+                  commitIntDraft(
+                    targetDrafts[lv],
+                    5,
+                    600,
+                    cur.targetsSec[lv],
+                    val => setTargetDrafts(prev => ({ ...prev, [lv]: val })),
+                    label,
+                    v => update({ targetsSec: { ...cur.targetsSec, [lv]: v } }),
+                  )
+                }
+                onKeyDown={e => {
+                  if (e.key === 'Enter') (e.currentTarget as HTMLInputElement).blur()
                 }}
                 className="w-full min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
               />
             </div>
           ))}
         </div>
+        {goalError && (
+          <p role="alert" className="text-xs font-medium text-[var(--danger)] m-0">
+            {goalError}
+          </p>
+        )}
         <p className="text-xs text-[var(--muted)] m-0">
           Target changes apply only to future sessions so historical speed flags stay accurate.
         </p>
@@ -297,8 +375,8 @@ export default function Settings() {
         {backupStale && (
           <Banner tone="info">
             {prof.lastBackupAt
-              ? `Last backup exported on ${formatShortDate(prof.lastBackupAt)}. Export a fresh copy to keep your profile, notes, mistake tags, and daily plan safe.`
-              : 'All progress is saved on this device only. Export a backup periodically to protect your profile, notes, mistake tags, and history.'}
+              ? `Last backup exported on ${formatShortDate(prof.lastBackupAt)}. Export a fresh copy to keep your profile, notes, mistake tags, daily plan, and saved test presets safe.`
+              : 'All progress is saved on this device only. Export a backup periodically to protect your profile, notes, mistake tags, daily plan, saved test presets, and history.'}
           </Banner>
         )}
         <BackupPanel manifest={manifest} />

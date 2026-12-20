@@ -1,10 +1,10 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Play } from 'lucide-react'
 import type { Difficulty, Manifest, Snapshot, TopicEntry } from '../../domain/models.ts'
 import { db } from '../../store/db.ts'
-import { getMergedSubtopics } from '../../data/catalog.ts'
+import { getMergedSubtopics, loadFilesBounded } from '../../data/catalog.ts'
 import {
   buildPoolCandidates,
   DIFFICULTY_ORDER,
@@ -33,6 +33,7 @@ export function Launcher({
   initialSubtopics?: string[]
 }) {
   const navigate = useNavigate()
+  const busyRef = useRef(false)
   const [levels, setLevels] = useState<Difficulty[]>(
     initialLevels && initialLevels.length > 0 ? initialLevels : ['easy'],
   )
@@ -45,6 +46,7 @@ export function Launcher({
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [conflictId, setConflictId] = useState<string | null>(null)
+  const [exactUnattempted, setExactUnattempted] = useState<number | null>(null)
 
   const attempts = useLiveQuery(
     () => db.attempts.where('ref.topicKey').equals(topic.key).toArray(),
@@ -71,6 +73,11 @@ export function Launcher({
   )
 
   const subtopics = useMemo(() => getMergedSubtopics(topic, levels), [topic, levels])
+  const visibleSubtopics = useMemo(
+    () => subtopics.filter(s => s.count > 0 || selectedSubs.includes(s.label)),
+    [subtopics, selectedSubs],
+  )
+
   const baseAvailable = useMemo(() => {
     const candidates = buildPoolCandidates(
       manifest,
@@ -81,26 +88,66 @@ export function Launcher({
     return candidates.reduce((sum, c) => sum + c.capacity, 0)
   }, [manifest, topic.key, levels, selectedSubs])
 
-  const available = useMemo(() => {
-    if (poolMode === 'all') return baseAvailable
-    if (poolMode === 'incorrect') return incorrectIds.size
-    if (poolMode === 'bookmarked') return topicBookmarkIds.size
-    // Unattempted estimate capped cleanly when subtopic filter is empty
+  // Compute EXACT unattempted count when unattempted mode is active & subtopics are selected
+  useEffect(() => {
+    if (poolMode !== 'unattempted' || levels.length === 0 || baseAvailable === 0) {
+      setExactUnattempted(null)
+      return
+    }
     if (selectedSubs.length === 0) {
       const attInLevels = new Set(
         attempts.filter(a => a.correct !== null && levels.includes(a.ref.difficulty)).map(a => a.ref.id),
       ).size
-      return Math.max(0, baseAvailable - attInLevels)
+      setExactUnattempted(Math.max(0, baseAvailable - attInLevels))
+      return
     }
-    return baseAvailable
-  }, [poolMode, baseAvailable, incorrectIds.size, topicBookmarkIds.size, attempts, levels, selectedSubs.length])
+    let cancelled = false
+    const subSet = new Set(selectedSubs)
+    loadFilesBounded(
+      manifest,
+      levels.map(lv => ({ topic, difficulty: lv })),
+      3,
+    )
+      .then(loaded => {
+        if (cancelled) return
+        const seen = new Set<string>()
+        for (const lv of levels) {
+          const rows = loaded.get(`${topic.key}:${lv}`) ?? []
+          for (const r of rows) {
+            if (subSet.has(r.subtopic) && !attemptedIds.has(r.id)) seen.add(r.id)
+          }
+        }
+        setExactUnattempted(seen.size)
+      })
+      .catch(() => {
+        if (!cancelled) setExactUnattempted(null)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [poolMode, levels, selectedSubs, baseAvailable, attempts, attemptedIds, manifest, topic])
 
+  const available = useMemo(() => {
+    if (poolMode === 'all') return baseAvailable
+    if (poolMode === 'incorrect') return incorrectIds.size
+    if (poolMode === 'bookmarked') return topicBookmarkIds.size
+    return exactUnattempted ?? Math.max(0, baseAvailable)
+  }, [poolMode, baseAvailable, incorrectIds.size, topicBookmarkIds.size, exactUnattempted])
+
+  // Auto-clamp count cleanly whenever available shrinks (e.g. Hard-only subtopic with 4 Qs opens with count=4!)
+  useEffect(() => {
+    if (available > 0 && count > Math.min(200, available)) {
+      setCount(Math.min(200, available))
+    }
+  }, [available, count])
+
+  const maxAllowed = Math.min(200, available)
   const effectiveValid =
     levels.length > 0 &&
     available > 0 &&
     Number.isSafeInteger(count) &&
     count >= 1 &&
-    count <= Math.min(200, available) &&
+    count <= maxAllowed &&
     (!timed || (Number.isSafeInteger(minutes) && minutes >= 1 && minutes <= 240))
 
   const toggleLevel = (lv: Difficulty) => {
@@ -115,14 +162,14 @@ export function Launcher({
   }
 
   const launch = async (replaceExistingOpen: boolean) => {
-    if (!effectiveValid) return
+    if (!effectiveValid || busyRef.current) return
+    busyRef.current = true
     setError(null)
     setBusy(true)
     try {
       const open = await getOpenSession()
       if (open && !replaceExistingOpen) {
         setConflictId(open.id)
-        setBusy(false)
         return
       }
 
@@ -139,6 +186,39 @@ export function Launcher({
         }
         snapshots = (shuffle ? shuffleCopy(valid) : valid).slice(0, count)
         labelSuffix = poolMode === 'incorrect' ? 'Incorrect Retry' : 'Bookmarked'
+      } else if (poolMode === 'unattempted') {
+        // Filter FIRST across ALL eligible unattempted rows in selected levels/subtopics,
+        // deduplicate by ID, THEN shuffle and slice exact requested count!
+        const loaded = await loadFilesBounded(
+          manifest,
+          levels.map(lv => ({ topic, difficulty: lv })),
+          3,
+        )
+        const subSet = selectedSubs.length > 0 ? new Set(selectedSubs) : null
+        const seen = new Set<string>()
+        const eligible: Snapshot[] = []
+        for (const lv of levels) {
+          const file = topic.files.find(f => f.difficulty === lv)
+          if (!file) continue
+          const rows = loaded.get(`${topic.key}:${lv}`) ?? []
+          for (const row of rows) {
+            if (seen.has(row.id) || attemptedIds.has(row.id)) continue
+            if (subSet && !subSet.has(row.subtopic)) continue
+            seen.add(row.id)
+            eligible.push({
+              ref: { id: row.id, topicKey: topic.key, difficulty: lv, sha256: file.sha256 },
+              row: { ...row, options: [row.options[0], row.options[1], row.options[2], row.options[3]] },
+            })
+          }
+        }
+        if (eligible.length === 0) {
+          throw new Error('All questions in this selection have already been attempted.')
+        }
+        if (eligible.length < count) {
+          throw new Error(`Only ${eligible.length} unattempted questions are available in this selection.`)
+        }
+        snapshots = (shuffle ? shuffleCopy(eligible) : eligible).slice(0, count)
+        labelSuffix += ' · Unattempted'
       } else {
         const candidates = buildPoolCandidates(
           manifest,
@@ -148,23 +228,7 @@ export function Launcher({
         )
         const ordered = orderPoolsForAllocation(candidates, 0)
         pools = resolvePools(ordered, Math.min(count, candidates.reduce((s, c) => s + c.capacity, 0)))
-        const sampled = await sampleSnapshotsFromPools(manifest, pools, shuffle, false)
-        if (poolMode === 'unattempted') {
-          const fresh = sampled.filter(s => !attemptedIds.has(s.ref.id))
-          if (fresh.length === 0) {
-            // Pull all from selected levels if sampling overlapped attempted items
-            const fullPools = resolvePools(ordered, Math.min(200, candidates.reduce((s, c) => s + c.capacity, 0)))
-            const allRows = await sampleSnapshotsFromPools(manifest, fullPools, shuffle, false)
-            const freshAll = allRows.filter(s => !attemptedIds.has(s.ref.id)).slice(0, count)
-            if (freshAll.length === 0) throw new Error('You have already attempted every question in this selection!')
-            snapshots = freshAll
-          } else {
-            snapshots = fresh.slice(0, count)
-          }
-          labelSuffix += ' · Unattempted'
-        } else {
-          snapshots = sampled
-        }
+        snapshots = await sampleSnapshotsFromPools(manifest, pools, shuffle, false)
       }
 
       const sess = await createSession({
@@ -184,6 +248,7 @@ export function Launcher({
       setError(err instanceof Error ? err.message : 'Unable to start session.')
     } finally {
       setBusy(false)
+      busyRef.current = false
     }
   }
 
@@ -193,40 +258,38 @@ export function Launcher({
     hard: { desc: 'Multi-step & tricky twists', activeCls: 'border-[var(--violet)] bg-[var(--review-bg)] text-[var(--review)]' },
   }
 
+  const poolTabs = ([
+    { val: 'all' as const, text: `All (${baseAvailable})`, show: true },
+    { val: 'unattempted' as const, text: 'Unattempted', show: true },
+    { val: 'incorrect' as const, text: `Incorrect (${incorrectIds.size})`, show: incorrectIds.size > 0 },
+    { val: 'bookmarked' as const, text: `Bookmarked (${topicBookmarkIds.size})`, show: topicBookmarkIds.size > 0 },
+  ]).filter(t => t.show)
+
   return (
     <div className="surface-card p-5 sm:p-7 space-y-6">
       {/* Pool Filter Tabs */}
       <div className="space-y-2.5">
         <h2 className="text-sm font-bold text-[var(--ink)] m-0">1. Choose question set</h2>
         <div className="flex flex-wrap gap-2" role="group" aria-label="Question pool filter">
-          {([
-            ['all', `All (${baseAvailable})`],
-            ['unattempted', 'Unattempted'],
-            ['incorrect', `Incorrect (${incorrectIds.size})`],
-            ['bookmarked', `Bookmarked (${topicBookmarkIds.size})`],
-          ] as const).map(([val, text]) => {
-            const disabled = (val === 'incorrect' && incorrectIds.size === 0) || (val === 'bookmarked' && topicBookmarkIds.size === 0)
-            return (
-              <button
-                key={val}
-                type="button"
-                aria-pressed={poolMode === val}
-                disabled={disabled}
-                onClick={() => {
-                  setPoolMode(val)
-                  if (val === 'incorrect' && incorrectIds.size > 0) setCount(Math.min(count, incorrectIds.size))
-                  if (val === 'bookmarked' && topicBookmarkIds.size > 0) setCount(Math.min(count, topicBookmarkIds.size))
-                }}
-                className={`btn-touch px-3.5 rounded-xl border text-xs font-semibold cursor-pointer transition-colors disabled:opacity-40 disabled:cursor-not-allowed ${
-                  poolMode === val
-                    ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
-                    : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)] hover:bg-[var(--surface-alt)]'
-                }`}
-              >
-                {text}
-              </button>
-            )
-          })}
+          {poolTabs.map(t => (
+            <button
+              key={t.val}
+              type="button"
+              aria-pressed={poolMode === t.val}
+              onClick={() => {
+                setPoolMode(t.val)
+                if (t.val === 'incorrect' && incorrectIds.size > 0) setCount(Math.min(count, incorrectIds.size))
+                if (t.val === 'bookmarked' && topicBookmarkIds.size > 0) setCount(Math.min(count, topicBookmarkIds.size))
+              }}
+              className={`btn-touch px-3.5 rounded-xl border text-[13px] font-semibold cursor-pointer transition-colors ${
+                poolMode === t.val
+                  ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
+                  : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)] hover:bg-[var(--surface-alt)]'
+              }`}
+            >
+              {t.text}
+            </button>
+          ))}
         </div>
       </div>
 
@@ -247,7 +310,7 @@ export function Launcher({
                     type="button"
                     aria-pressed={active}
                     onClick={() => toggleLevel(lv)}
-                    className={`p-4 rounded-xl border-2 text-left transition-all cursor-pointer ${
+                    className={`p-4 rounded-xl border-2 text-left transition-colors cursor-pointer ${
                       active
                         ? meta.activeCls
                         : 'border-[var(--line)] bg-[var(--surface)] hover:border-[var(--line-strong)] text-[var(--ink)]'
@@ -255,30 +318,30 @@ export function Launcher({
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span className="text-sm font-bold">{label}</span>
-                      <span className="text-xs font-semibold tabular-nums opacity-85">{lvCount} Qs</span>
+                      <span className="text-[13px] font-semibold tabular-nums opacity-85">{lvCount} Qs</span>
                     </div>
-                    <p className="text-xs mt-1 m-0 opacity-85">{meta.desc}</p>
+                    <p className="text-[13px] mt-1 m-0 opacity-85">{meta.desc}</p>
                   </button>
                 )
               })}
             </div>
             {levels.length === 0 && (
-              <p className="text-xs text-[var(--danger)] font-medium m-0">Choose at least one difficulty level.</p>
+              <p className="text-[13px] text-[var(--danger)] font-medium m-0">Choose at least one difficulty level.</p>
             )}
           </div>
 
-          {/* Subtopics */}
+          {/* Subtopics (FilterChips provides its own built-in search & All button) */}
           <div className="space-y-2.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="text-sm font-bold text-[var(--ink)] m-0">
                 3. Filter subtopics <span className="font-normal text-[var(--muted)]">(optional)</span>
               </h2>
-              <span className="text-xs font-medium text-[var(--muted)] tabular-nums">
-                {subtopics.length} subtopics
+              <span className="text-[13px] font-medium text-[var(--muted)] tabular-nums">
+                {visibleSubtopics.length} available
               </span>
             </div>
             <FilterChips
-              items={subtopics.map(s => ({ label: s.label, count: s.count }))}
+              items={visibleSubtopics.map(s => ({ label: s.label, count: s.count }))}
               selected={selectedSubs}
               onToggle={toggleSub}
               onClear={() => setSelectedSubs([])}
@@ -294,7 +357,7 @@ export function Launcher({
             <label htmlFor="launcher-count" className="text-sm font-bold text-[var(--ink)]">
               Session length
             </label>
-            <span className="text-xs font-medium text-[var(--muted)] tabular-nums">
+            <span className="text-[13px] font-medium text-[var(--muted)] tabular-nums">
               Available: <strong className="text-[var(--ink)]">{available}</strong>
             </span>
           </div>
@@ -303,44 +366,36 @@ export function Launcher({
               { n: 5, label: 'Quick 5' },
               { n: 10, label: 'Focused 10' },
               { n: 20, label: 'Practice 20' },
-            ].map(p => (
-              <button
-                key={p.n}
-                type="button"
-                disabled={p.n > available}
-                onClick={() => setCount(p.n)}
-                className={`btn-touch px-3 rounded-xl border text-xs font-semibold tabular-nums cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
-                  count === p.n
-                    ? 'bg-[var(--action-soft)] border-[var(--action)] text-[var(--action)]'
-                    : 'bg-[var(--surface)] border-[var(--line)] text-[var(--ink)] hover:bg-[var(--surface-alt)]'
-                }`}
-              >
-                {p.label}
-              </button>
-            ))}
+              ...(maxAllowed > 0 && maxAllowed !== 5 && maxAllowed !== 10 && maxAllowed !== 20
+                ? [{ n: maxAllowed, label: `All (${maxAllowed})` }]
+                : []),
+            ]
+              .filter(p => p.n <= maxAllowed)
+              .map(p => (
+                <button
+                  key={p.label}
+                  type="button"
+                  onClick={() => setCount(p.n)}
+                  className={`btn-touch px-3 rounded-xl border text-[13px] font-semibold tabular-nums cursor-pointer ${
+                    count === p.n
+                      ? 'bg-[var(--action-soft)] border-[var(--action)] text-[var(--action)]'
+                      : 'bg-[var(--surface)] border-[var(--line)] text-[var(--ink)] hover:bg-[var(--surface-alt)]'
+                  }`}
+                >
+                  {p.label}
+                </button>
+              ))}
             <input
               id="launcher-count"
               type="number"
               min={1}
-              max={Math.max(1, Math.min(200, available))}
+              max={Math.max(1, maxAllowed)}
               value={count}
               onChange={e => setCount(Math.floor(Number(e.target.value)))}
               aria-label="Custom question count"
               className="w-24 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums text-[var(--ink)]"
             />
           </div>
-          {available > 0 && count > available && (
-            <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--danger)]">
-              <span>Only {available} questions match your selection.</span>
-              <button
-                type="button"
-                onClick={() => setCount(Math.min(200, available))}
-                className="font-semibold underline text-[var(--action)] cursor-pointer bg-transparent border-0 p-0"
-              >
-                Use {Math.min(200, available)}
-              </button>
-            </div>
-          )}
           <label className="inline-flex items-center gap-2 text-sm text-[var(--ink)] pt-1 cursor-pointer">
             <input
               type="checkbox"
@@ -402,7 +457,7 @@ export function Launcher({
       {error && <Banner tone="danger" title="Could not start session">{error}</Banner>}
 
       <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[var(--line)]">
-        <p className="text-xs text-[var(--muted)] m-0">
+        <p className="text-[13px] text-[var(--muted)] m-0">
           Progress saves automatically on this device after every action.
         </p>
         <Button
@@ -413,7 +468,7 @@ export function Launcher({
           loading={busy}
           onClick={() => launch(false)}
         >
-          <Play size={17} fill="currentColor" aria-hidden="true" />
+          <Play size={16} fill="currentColor" aria-hidden="true" />
           <span>Start {effectiveValid ? count : 0} {count === 1 ? 'question' : 'questions'}</span>
         </Button>
       </div>
@@ -430,7 +485,7 @@ export function Launcher({
               Resume existing
             </Button>
             <Button variant="danger" loading={busy} onClick={() => launch(true)}>
-              End & start new
+              End &amp; start new
             </Button>
           </>
         }

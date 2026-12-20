@@ -53,7 +53,7 @@ export function Palette({
             type="button"
             aria-pressed={filter === f}
             onClick={() => setFilter(f)}
-            className={`px-2.5 py-1 rounded-lg border cursor-pointer ${
+            className={`px-3 min-h-[40px] rounded-lg border cursor-pointer ${
               filter === f
                 ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent font-semibold'
                 : 'bg-[var(--surface)] text-[var(--muted)] border-[var(--line)]'
@@ -93,7 +93,7 @@ export function Palette({
               onClick={() => onJump(idx)}
               aria-current={isCurrent ? 'step' : undefined}
               aria-label={`Question ${idx + 1}, ${state}${isCurrent ? ', current' : ''}`}
-              className={`relative min-h-[42px] rounded-lg border flex flex-col items-center justify-center text-xs font-semibold tabular-nums cursor-pointer transition-transform ${cls} ${
+              className={`relative min-h-[44px] rounded-lg border flex flex-col items-center justify-center text-xs font-semibold tabular-nums cursor-pointer transition-transform ${cls} ${
                 isCurrent ? 'ring-2 ring-[var(--action)] ring-offset-2 ring-offset-[var(--surface)]' : ''
               }`}
             >

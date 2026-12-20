@@ -1,21 +1,70 @@
+import React from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import type { Difficulty, TopicEntry, TopicProgress } from '../../domain/models.ts'
 import { getTopicVisual } from '../../utils/topicIcons.ts'
-import { formatScore } from '../../utils/format.ts'
+import { diffLabel, formatScore } from '../../utils/format.ts'
+
+export interface MatchedSubtopicInfo {
+  label: string
+  totalCount: number
+  byDifficulty: Partial<Record<Difficulty, number>>
+}
+
+function highlightMatch(text: string, query: string): React.ReactNode {
+  const q = query.trim()
+  if (!q) return text
+  const idx = text.toLowerCase().indexOf(q.toLowerCase())
+  if (idx === -1) return text
+  return (
+    <>
+      {text.slice(0, idx)}
+      <mark className="bg-[var(--action-soft)] text-[var(--action)] rounded px-0.5 font-semibold">
+        {text.slice(idx, idx + q.length)}
+      </mark>
+      {text.slice(idx + q.length)}
+    </>
+  )
+}
+
+function buildTopicHref(
+  topicKey: string,
+  levelFilter: Difficulty | 'all',
+  sub?: MatchedSubtopicInfo | null,
+): string {
+  const sp = new URLSearchParams()
+  if (sub) {
+    // Prefer levelFilter if it actually has questions for this subtopic; otherwise auto-pick first available level!
+    const availLevels = (['easy', 'medium', 'hard'] as Difficulty[]).filter(
+      lv => (sub.byDifficulty[lv] ?? 0) > 0,
+    )
+    if (levelFilter !== 'all' && availLevels.includes(levelFilter)) {
+      sp.set('level', levelFilter)
+    } else if (availLevels.length > 0) {
+      sp.set('level', availLevels[0]!)
+    }
+    sp.set('subtopic', sub.label)
+  } else if (levelFilter !== 'all') {
+    sp.set('level', levelFilter)
+  }
+  const qs = sp.toString()
+  return `/topics/${topicKey}${qs ? `?${qs}` : ''}`
+}
 
 export function TopicCard({
   topic,
   progress,
   levelFilter,
-  matchedSubtopic = null,
+  searchQuery = '',
+  matchedSubtopics = [],
   view = 'grid',
   onOpen,
 }: {
   topic: TopicEntry
   progress: TopicProgress | undefined
   levelFilter: Difficulty | 'all'
-  matchedSubtopic?: string | null
+  searchQuery?: string
+  matchedSubtopics?: MatchedSubtopicInfo[]
   view?: 'grid' | 'list'
   onOpen?: () => void
 }) {
@@ -53,10 +102,50 @@ export function TopicCard({
     levelFilter === 'all' ? ['easy', 'medium', 'hard'] : [levelFilter]
 
   const compPct = totalQuestions > 0 ? Math.min(100, (totalAnswered / totalQuestions) * 100) : 0
+  const topicHref = buildTopicHref(topic.key, levelFilter, null)
+
+  const renderSubtopicMatches = () => {
+    if (matchedSubtopics.length === 0) return null
+    return (
+      <div className="space-y-1.5 pt-1">
+        {matchedSubtopics.slice(0, 3).map(sub => {
+          const availLevels = (['easy', 'medium', 'hard'] as Difficulty[]).filter(
+            lv => (sub.byDifficulty[lv] ?? 0) > 0,
+          )
+          const levelSummary = availLevels
+            .map(lv => `${diffLabel(lv)} ${sub.byDifficulty[lv]}`)
+            .join(' · ')
+          const missingChosen = levelFilter !== 'all' && !availLevels.includes(levelFilter)
+          return (
+            <Link
+              key={sub.label}
+              to={buildTopicHref(topic.key, levelFilter, sub)}
+              onClick={onOpen}
+              className="flex items-start justify-between gap-2 px-2.5 py-2 rounded-lg bg-[var(--surface-alt)] hover:bg-[var(--action-soft)] text-[13px] text-[var(--ink)] hover:text-[var(--action)] no-underline transition-colors"
+            >
+              <span className="min-w-0 leading-snug">
+                <span className="font-semibold block">{highlightMatch(sub.label, searchQuery)}</span>
+                <span className="text-[12px] text-[var(--muted)] tabular-nums">
+                  {sub.totalCount} Qs ({levelSummary})
+                  {missingChosen ? ` · opens ${diffLabel(availLevels[0]!)}` : ''}
+                </span>
+              </span>
+              <ArrowRight size={14} className="shrink-0 mt-1 text-[var(--muted)]" aria-hidden="true" />
+            </Link>
+          )
+        })}
+        {matchedSubtopics.length > 3 && (
+          <div className="text-[12px] text-[var(--muted)] pl-1">
+            +{matchedSubtopics.length - 3} more matching subtopics inside
+          </div>
+        )}
+      </div>
+    )
+  }
 
   if (view === 'list') {
     return (
-      <article className="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <article className="py-3.5 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
         <div className="flex items-start gap-3.5 min-w-0 flex-1">
           <div
             className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 mt-0.5"
@@ -64,14 +153,14 @@ export function TopicCard({
           >
             <Icon size={18} aria-hidden="true" />
           </div>
-          <div className="min-w-0 flex-1 space-y-0.5">
+          <div className="min-w-0 flex-1 space-y-1">
             <h3 className="text-[15px] font-bold text-[var(--ink)] m-0 leading-snug">
               <Link
-                to={`/topics/${topic.key}`}
+                to={topicHref}
                 onClick={onOpen}
                 className="no-underline text-[var(--ink)] hover:text-[var(--action)]"
               >
-                {topic.topic}
+                {highlightMatch(topic.topic, searchQuery)}
               </Link>
             </h3>
             <div className="text-[13px] text-[var(--muted)] tabular-nums flex flex-wrap items-center gap-x-2">
@@ -80,26 +169,16 @@ export function TopicCard({
               {accuracy !== null && <span>· {accuracy}% acc.</span>}
               <span className={`font-semibold ${statusColor}`}>· {statusText}</span>
             </div>
-            {matchedSubtopic && (
-              <div className="pt-1">
-                <Link
-                  to={`/topics/${topic.key}?subtopic=${encodeURIComponent(matchedSubtopic)}`}
-                  onClick={onOpen}
-                  className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--action)] hover:underline no-underline"
-                >
-                  Open subtopic: {matchedSubtopic} <ArrowRight size={13} aria-hidden="true" />
-                </Link>
-              </div>
-            )}
+            {renderSubtopicMatches()}
           </div>
         </div>
 
         <Link
-          to={`/topics/${topic.key}`}
+          to={topicHref}
           onClick={onOpen}
           className="btn-touch inline-flex items-center justify-center gap-1.5 px-4 rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] hover:border-[var(--action)] hover:text-[var(--action)] text-[13px] font-semibold text-[var(--ink)] transition-colors no-underline shrink-0"
         >
-          <span>{totalAnswered === 0 ? 'Start' : 'Continue'}</span>
+          <span>{levelFilter !== 'all' ? `${diffLabel(levelFilter)}` : totalAnswered === 0 ? 'Start' : 'Continue'}</span>
           <ArrowRight size={14} aria-hidden="true" />
         </Link>
       </article>
@@ -125,11 +204,11 @@ export function TopicCard({
         <div className="space-y-1">
           <h3 className="text-[16px] font-bold text-[var(--ink)] leading-snug m-0">
             <Link
-              to={`/topics/${topic.key}`}
+              to={topicHref}
               onClick={onOpen}
               className="hover:text-[var(--action)] transition-colors no-underline text-[var(--ink)]"
             >
-              {topic.topic}
+              {highlightMatch(topic.topic, searchQuery)}
             </Link>
           </h3>
           <p className="text-[13px] text-[var(--muted)] tabular-nums m-0">
@@ -138,16 +217,7 @@ export function TopicCard({
           </p>
         </div>
 
-        {matchedSubtopic && (
-          <Link
-            to={`/topics/${topic.key}?subtopic=${encodeURIComponent(matchedSubtopic)}`}
-            onClick={onOpen}
-            className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--action)] hover:underline no-underline"
-          >
-            <span>Subtopic: {matchedSubtopic}</span>
-            <ArrowRight size={13} aria-hidden="true" />
-          </Link>
-        )}
+        {renderSubtopicMatches()}
       </div>
 
       <div className="space-y-2.5 pt-3 border-t border-[var(--line)]">
@@ -158,20 +228,30 @@ export function TopicCard({
           {levelsToShow.map(lv => {
             const b = bands[lv]
             const short = lv === 'easy' ? 'Easy' : lv === 'medium' ? 'Med' : 'Hard'
+            const cap = topic.files.find(f => f.difficulty === lv)?.count ?? 0
             return (
               <span key={lv}>
-                {short}: <strong className="text-[var(--ink)] font-semibold">{b.n === 0 ? '—' : `${b.c}/${b.n}`}</strong>
+                {short}:{' '}
+                <strong className="text-[var(--ink)] font-semibold">
+                  {b.n === 0 ? `0/${cap}` : `${b.c}/${b.n}`}
+                </strong>
               </span>
             )
           })}
         </div>
 
         <Link
-          to={`/topics/${topic.key}`}
+          to={topicHref}
           onClick={onOpen}
           className="btn-touch inline-flex items-center justify-between w-full px-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] hover:border-[var(--action)] hover:text-[var(--action)] text-[14px] font-semibold text-[var(--ink)] transition-colors no-underline"
         >
-          <span>{totalAnswered === 0 ? 'Start practicing' : `Continue · ${formatScore(masteryVal, 0)}%`}</span>
+          <span>
+            {levelFilter !== 'all'
+              ? `Practice ${diffLabel(levelFilter)}`
+              : totalAnswered === 0
+                ? 'Start practicing'
+                : `Continue · ${formatScore(masteryVal, 0)}%`}
+          </span>
           <ArrowRight size={15} aria-hidden="true" />
         </Link>
       </div>

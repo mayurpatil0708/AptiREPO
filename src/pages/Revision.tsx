@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Bookmark, BookOpenCheck, Flag, Play, Search, Trash2 } from 'lucide-react'
+import { Bookmark, BookOpenCheck, CheckCircle2, Flag, Play, Search, Trash2 } from 'lucide-react'
 import type { WrongQueueItem } from '../domain/models.ts'
 import { MISTAKE_CATEGORIES, MISTAKE_META, type MistakeCategory } from '../domain/extended.ts'
 import { db } from '../store/db.ts'
@@ -22,8 +22,17 @@ import { diffLabel } from '../utils/format.ts'
 
 type RevTab = 'due' | 'notebook' | 'bookmarks' | 'notes' | 'search'
 
-function explainNextReview(dueAt: number): string {
-  const diffMs = Math.max(0, dueAt - Date.now())
+function previewQuestionText(raw: string): string {
+  return raw
+    .replace(/\|[\s:-]+\|/g, ' ')
+    .replace(/\s*\|\|\s*/g, ' · ')
+    .replace(/\s*\|\s*/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .trim()
+}
+
+function explainNextReview(dueAt: number, nowMs: number): string {
+  const diffMs = Math.max(0, dueAt - nowMs)
   const mins = Math.round(diffMs / 60_000)
   if (mins < 60) return `Scheduled in ${Math.max(1, mins)} min for a quick check while it is still fresh.`
   const hours = Math.round(mins / 60)
@@ -45,8 +54,10 @@ export default function Revision() {
 
   const [searchQ, setSearchQ] = useState('')
   const [catFilter, setCatFilter] = useState<MistakeCategory | 'all' | 'untagged'>(validInitialCat)
+  const [batchSize, setBatchSize] = useState<number>(20)
   const [busy, setBusy] = useState(false)
   const [undoItem, setUndoItem] = useState<WrongQueueItem | null>(null)
+  const [nowTick, setNowTick] = useState(() => Date.now())
 
   const queue = useLiveQuery(() => db.queue.toArray(), [], [])
   const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
@@ -54,6 +65,33 @@ export default function Revision() {
   const notes = useLiveQuery(() => db.notes.orderBy('updatedAt').reverse().toArray(), [], [])
   const mistakeTags = useLiveQuery(() => db.mistakeTags.toArray(), [], [])
   const allSnapshots = useLiveQuery(() => db.snapshots.toArray(), [], [])
+
+  // Smart boundary refresh (#7): fire exactly at next upcoming dueAt, midnight, focus, and visibilitychange — no busy polling!
+  useEffect(() => {
+    const syncNow = () => setNowTick(Date.now())
+    const onVis = () => {
+      if (!document.hidden) syncNow()
+    }
+    window.addEventListener('focus', syncNow)
+    document.addEventListener('visibilitychange', onVis)
+
+    // Schedule next exact due boundary
+    const nextDue = queue
+      .map(q => q.dueAt)
+      .filter(t => t > nowTick)
+      .sort((a, b) => a - b)[0]
+    const nowDate = new Date(nowTick)
+    const nextMidnight = new Date(nowDate.getFullYear(), nowDate.getMonth(), nowDate.getDate() + 1, 0, 0, 1).getTime()
+    const wakeAt = nextDue ? Math.min(nextDue + 250, nextMidnight) : nextMidnight
+    const delay = Math.max(500, Math.min(wakeAt - Date.now(), 2_147_483_000))
+    const timer = window.setTimeout(syncNow, delay)
+
+    return () => {
+      window.removeEventListener('focus', syncNow)
+      document.removeEventListener('visibilitychange', onVis)
+      window.clearTimeout(timer)
+    }
+  }, [queue, nowTick])
 
   const snapMap = useMemo(() => {
     const m = new Map<string, (typeof allSnapshots)[number]>()
@@ -68,29 +106,44 @@ export default function Revision() {
   }, [mistakeTags])
 
   const partitioned = useMemo(
-    () => partitionQueue(queue, snapMap, manifest),
-    [queue, snapMap, manifest],
+    () => partitionQueue(queue, snapMap, manifest, nowTick),
+    [queue, snapMap, manifest, nowTick],
   )
 
   const overdueItems = useMemo(() => {
-    const threshold = Date.now() - 86_400_000
+    const threshold = nowTick - 86_400_000
     return partitioned.due.filter(x => x.item.dueAt < threshold)
-  }, [partitioned.due])
+  }, [partitioned.due, nowTick])
 
-  const notebookItems = useMemo(() => {
+  const playableDue = useMemo(
+    () => partitioned.due.filter(x => Boolean(x.snapshot)),
+    [partitioned.due],
+  )
+
+  // Track both unresolved mistakes AND mistakes successfully corrected later!
+  const { notebookItems, correctedCount } = useMemo(() => {
     const sorted = attempts.filter(a => a.correct !== null).sort((a, b) => a.gradedAt - b.gradedAt)
+    const everMissed = new Set<string>()
     const latestWrong = new Map<string, (typeof attempts)[number]>()
     for (const a of sorted) {
-      if (a.correct === false) latestWrong.set(a.ref.id, a)
-      else latestWrong.delete(a.ref.id)
+      if (a.correct === false) {
+        everMissed.add(a.ref.id)
+        latestWrong.set(a.ref.id, a)
+      } else {
+        latestWrong.delete(a.ref.id)
+      }
     }
-    return Array.from(latestWrong.values())
+    const items = Array.from(latestWrong.values())
       .sort((a, b) => b.gradedAt - a.gradedAt)
       .map(a => ({
         attempt: a,
         snapshot: snapMap.get(`${a.ref.id}:${a.ref.sha256}`),
         category: tagMap.get(a.ref.id) ?? null,
       }))
+    return {
+      notebookItems: items,
+      correctedCount: Math.max(0, everMissed.size - latestWrong.size),
+    }
   }, [attempts, snapMap, tagMap])
 
   const categoryCounts = useMemo(() => {
@@ -115,6 +168,15 @@ export default function Revision() {
     return notebookItems.filter(x => x.category === catFilter)
   }, [notebookItems, catFilter])
 
+  const playableNotebook = useMemo(
+    () => filteredNotebook.filter(x => Boolean(x.snapshot)),
+    [filteredNotebook],
+  )
+  const playableBookmarks = useMemo(
+    () => bookmarks.filter(b => snapMap.has(`${b.ref.id}:${b.ref.sha256}`)),
+    [bookmarks, snapMap],
+  )
+
   const setTab = (next: RevTab) => {
     const p = new URLSearchParams(params)
     p.set('tab', next)
@@ -130,18 +192,20 @@ export default function Revision() {
     setParams(p, { replace: true })
   }
 
+  const dueLaunchCount = batchSize === 0 ? playableDue.length : Math.min(batchSize, playableDue.length)
+  const notebookLaunchCount = batchSize === 0 ? playableNotebook.length : Math.min(batchSize, playableNotebook.length)
+  const bookmarkLaunchCount = batchSize === 0 ? playableBookmarks.length : Math.min(batchSize, playableBookmarks.length)
+
   const startDueDrill = async () => {
-    if (partitioned.due.length === 0 || busy) return
+    if (dueLaunchCount === 0 || busy) return
     setBusy(true)
     try {
-      const snaps = partitioned.due
-        .map(x => x.snapshot)
-        .filter((s): s is NonNullable<typeof s> => Boolean(s))
-        .slice(0, 50)
-      if (snaps.length === 0) return
+      const snaps = playableDue
+        .map(x => x.snapshot!)
+        .slice(0, dueLaunchCount)
       const sess = await createSession({
         mode: 'revision',
-        label: `Due revision (${snaps.length} ${snaps.length === 1 ? 'question' : 'questions'})`,
+        label: `Due revision (${snaps.length} of ${playableDue.length} due)`,
         version: manifest?.version ?? '0'.repeat(64),
         pools: [],
         shuffled: false,
@@ -155,53 +219,50 @@ export default function Revision() {
     }
   }
 
-  const startNotebookDrill = async (overrideCat?: MistakeCategory | 'all' | 'untagged') => {
-    const activeCat = overrideCat ?? catFilter
-    const items =
-      activeCat === 'all'
-        ? notebookItems
-        : activeCat === 'untagged'
-          ? notebookItems.filter(x => x.category === null)
-          : notebookItems.filter(x => x.category === activeCat)
-    const snaps = items
-      .map(x => x.snapshot)
-      .filter((s): s is NonNullable<typeof s> => Boolean(s))
-      .slice(0, 30)
-    if (snaps.length === 0) return
-    const label =
-      activeCat === 'all'
-        ? 'Mistake Notebook drill'
-        : `${activeCat === 'untagged' ? 'Untagged' : MISTAKE_META[activeCat].label} drill`
-    const sess = await createSession({
-      mode: 'practice',
-      label: `${label} (${snaps.length})`,
-      version: manifest?.version ?? '0'.repeat(64),
-      pools: [],
-      shuffled: true,
-      snapshots: snaps,
-      durationMinutes: null,
-      penaltyHundredths: 0,
-    })
-    navigate(`/practice/${sess.id}`)
+  const startNotebookDrill = async () => {
+    if (notebookLaunchCount === 0 || busy) return
+    setBusy(true)
+    try {
+      const snaps = playableNotebook.map(x => x.snapshot!).slice(0, notebookLaunchCount)
+      const label =
+        catFilter === 'all'
+          ? 'Mistake Notebook drill'
+          : `${catFilter === 'untagged' ? 'Untagged' : MISTAKE_META[catFilter].label} drill`
+      const sess = await createSession({
+        mode: 'practice',
+        label: `${label} (${snaps.length})`,
+        version: manifest?.version ?? '0'.repeat(64),
+        pools: [],
+        shuffled: true,
+        snapshots: snaps,
+        durationMinutes: null,
+        penaltyHundredths: 0,
+      })
+      navigate(`/practice/${sess.id}`)
+    } finally {
+      setBusy(false)
+    }
   }
 
   const startBookmarkDrill = async () => {
-    const snaps = bookmarks
-      .map(b => snapMap.get(`${b.ref.id}:${b.ref.sha256}`))
-      .filter((s): s is NonNullable<typeof s> => Boolean(s))
-      .slice(0, 50)
-    if (snaps.length === 0) return
-    const sess = await createSession({
-      mode: 'practice',
-      label: `Bookmarked drill (${snaps.length})`,
-      version: manifest?.version ?? '0'.repeat(64),
-      pools: [],
-      shuffled: true,
-      snapshots: snaps,
-      durationMinutes: null,
-      penaltyHundredths: 0,
-    })
-    navigate(`/practice/${sess.id}`)
+    if (bookmarkLaunchCount === 0 || busy) return
+    setBusy(true)
+    try {
+      const snaps = playableBookmarks.map(b => snapMap.get(`${b.ref.id}:${b.ref.sha256}`)!).slice(0, bookmarkLaunchCount)
+      const sess = await createSession({
+        mode: 'practice',
+        label: `Bookmarked drill (${snaps.length})`,
+        version: manifest?.version ?? '0'.repeat(64),
+        pools: [],
+        shuffled: true,
+        snapshots: snaps,
+        durationMinutes: null,
+        penaltyHundredths: 0,
+      })
+      navigate(`/practice/${sess.id}`)
+    } finally {
+      setBusy(false)
+    }
   }
 
   const searchMatches = useMemo(() => {
@@ -226,24 +287,42 @@ export default function Revision() {
             Revision
           </h1>
           <p className="text-[14px] text-[var(--muted)] mt-1 m-0">
-            Missed questions return at 10m, 1 day, 3 days, and 7 days until you recall them reliably.
+            Missed questions return at 10m, 1 day, 3 days, and 7 days until recall is consistent.
           </p>
         </div>
-        {tab === 'due' && partitioned.due.length > 0 && (
-          <Button variant="primary" className="brand-button border-0 min-h-[46px]" loading={busy} onClick={startDueDrill}>
-            <Play size={15} fill="currentColor" aria-hidden="true" /> Start due review ({partitioned.due.length})
-          </Button>
-        )}
-        {tab === 'notebook' && filteredNotebook.length > 0 && (
-          <Button variant="primary" className="brand-button border-0 min-h-[46px]" onClick={() => startNotebookDrill()}>
-            <Play size={15} fill="currentColor" aria-hidden="true" /> Drill{' '}
-            {catFilter === 'all' ? 'all mistakes' : catFilter === 'untagged' ? 'untagged' : MISTAKE_META[catFilter].short.toLowerCase()} ({filteredNotebook.length})
-          </Button>
-        )}
+
+        <div className="flex flex-wrap items-center gap-2">
+          {(tab === 'due' || tab === 'notebook' || tab === 'bookmarks') && (
+            <select
+              aria-label="Revision batch size"
+              value={batchSize}
+              onChange={e => setBatchSize(Number(e.target.value))}
+              className="min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[13px] font-semibold text-[var(--ink)]"
+            >
+              <option value={10}>Batch: 10</option>
+              <option value={20}>Batch: 20</option>
+              <option value={30}>Batch: 30</option>
+              <option value={50}>Batch: 50</option>
+              <option value={0}>Batch: All</option>
+            </select>
+          )}
+          {tab === 'due' && dueLaunchCount > 0 && (
+            <Button variant="primary" className="brand-button border-0 min-h-[46px]" loading={busy} onClick={startDueDrill}>
+              <Play size={15} fill="currentColor" aria-hidden="true" />{' '}
+              Review {dueLaunchCount < playableDue.length ? `${dueLaunchCount} of ${playableDue.length}` : dueLaunchCount} due
+            </Button>
+          )}
+          {tab === 'notebook' && notebookLaunchCount > 0 && (
+            <Button variant="primary" className="brand-button border-0 min-h-[46px]" loading={busy} onClick={startNotebookDrill}>
+              <Play size={15} fill="currentColor" aria-hidden="true" />{' '}
+              Drill {notebookLaunchCount < playableNotebook.length ? `${notebookLaunchCount} of ${playableNotebook.length}` : notebookLaunchCount} mistakes
+            </Button>
+          )}
+        </div>
       </div>
 
-      {/* Clear Due vs Optional Summary Strip */}
-      <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pb-4 border-b border-[var(--line)] text-[14px] tabular-nums">
+      {/* Summary Strip */}
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 border-b border-[var(--line)] text-[14px] tabular-nums">
         <span>
           <strong className={partitioned.due.length > 0 ? 'text-[var(--danger)]' : 'text-[var(--success)]'}>
             {partitioned.due.length} due now
@@ -251,14 +330,18 @@ export default function Revision() {
           {overdueItems.length > 0 && <span className="text-[var(--muted)]"> ({overdueItems.length} overdue)</span>}
         </span>
         <span className="text-[var(--muted)]">·</span>
+        <span className="inline-flex items-center gap-1.5 text-[var(--success)] font-medium">
+          <CheckCircle2 size={15} aria-hidden="true" /> {correctedCount} corrected
+        </span>
+        <span className="text-[var(--muted)]">·</span>
         <span className="text-[var(--muted)]">
-          Optional review: <strong className="text-[var(--ink)]">{notebookItems.length}</strong> unresolved mistakes ·{' '}
+          Optional: <strong className="text-[var(--ink)]">{notebookItems.length}</strong> unresolved ·{' '}
           <strong className="text-[var(--ink)]">{bookmarks.length}</strong> bookmarked ·{' '}
           <strong className="text-[var(--ink)]">{notes.length}</strong> notes
         </span>
       </div>
 
-      {/* Tabs: Due work clearly separated from optional review */}
+      {/* Tabs */}
       <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Revision views">
         <button
           type="button"
@@ -323,20 +406,45 @@ export default function Revision() {
           {partitioned.due.length === 0 && partitioned.upcoming.length === 0 ? (
             <EmptyState
               title="Nothing due right now"
-              description="Questions you miss during practice or timed tests automatically join this schedule."
+              description={
+                notebookItems.length > 0
+                  ? `You have no scheduled spaced-repetition items due right now, though ${notebookItems.length} unresolved ${notebookItems.length === 1 ? 'mistake is' : 'mistakes are'} waiting in your Mistake Notebook.`
+                  : 'Questions you miss during practice or timed tests automatically join this schedule.'
+              }
+              action={
+                notebookItems.length > 0 ? (
+                  <Button variant="primary" onClick={() => setTab('notebook')}>
+                    Open Mistake Notebook ({notebookItems.length})
+                  </Button>
+                ) : undefined
+              }
             />
           ) : (
             <>
               {partitioned.due.length === 0 ? (
-                <p className="text-[14px] text-[var(--success)] font-medium m-0">
-                  All due reviews are caught up. Upcoming scheduled items are listed below as optional preview.
-                </p>
+                <div className="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-[var(--success-bg)] border border-[var(--success)]/35">
+                  <p className="text-[14px] text-[var(--success)] font-medium m-0">
+                    All due reviews are caught up. Upcoming scheduled items are listed below.
+                  </p>
+                  {notebookItems.length > 0 && (
+                    <Button size="sm" variant="secondary" onClick={() => setTab('notebook')}>
+                      Open Mistake Notebook ({notebookItems.length})
+                    </Button>
+                  )}
+                </div>
               ) : (
                 <section className="space-y-2">
-                  <h2 className="text-[15px] font-bold text-[var(--ink)] m-0">Due work</h2>
+                  <div className="flex items-center justify-between gap-2">
+                    <h2 className="text-[15px] font-bold text-[var(--ink)] m-0">Due work</h2>
+                    {playableDue.length > dueLaunchCount && (
+                      <span className="text-[13px] text-[var(--muted)] tabular-nums">
+                        {playableDue.length - dueLaunchCount} remaining after this batch
+                      </span>
+                    )}
+                  </div>
                   <div className="surface-card divide-y divide-[var(--line)] px-4 sm:px-5">
-                    {partitioned.due.map(({ item, snapshot }) => {
-                      const isOverdue = item.dueAt < Date.now() - 86_400_000
+                    {partitioned.due.map(({ item, snapshot, isHistorical }) => {
+                      const isOverdue = item.dueAt < nowTick - 86_400_000
                       const tag = tagMap.get(item.ref.id)
                       return (
                         <article key={item.ref.id} className="py-3.5 flex items-start justify-between gap-3">
@@ -357,9 +465,10 @@ export default function Revision() {
                                 </button>
                               )}
                               <span className="text-[var(--muted)] tabular-nums">· Step {item.streak + 1} of 4</span>
+                              {isHistorical && <span className="text-[var(--muted)]">· Saved snapshot</span>}
                             </div>
                             <p className="text-[14px] text-[var(--ink)] m-0 leading-snug">
-                              {snapshot?.row.question ?? item.ref.id}
+                              {snapshot ? previewQuestionText(snapshot.row.question) : item.ref.id}
                             </p>
                           </div>
                           <Button
@@ -394,10 +503,10 @@ export default function Revision() {
                           <span className="text-[var(--muted)] tabular-nums">· Step {item.streak}/4</span>
                         </div>
                         <p className="text-[13px] text-[var(--action)] font-medium m-0">
-                          {explainNextReview(item.dueAt)}
+                          {explainNextReview(item.dueAt, nowTick)}
                         </p>
                         <p className="text-[14px] text-[var(--muted)] m-0 leading-snug line-clamp-2">
-                          {snapshot?.row.question ?? item.ref.id}
+                          {snapshot ? previewQuestionText(snapshot.row.question) : item.ref.id}
                         </p>
                       </article>
                     ))}
@@ -418,7 +527,6 @@ export default function Revision() {
             />
           ) : (
             <>
-              {/* Interactive Mistake Category Filter Row */}
               <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by mistake category">
                 <button
                   type="button"
@@ -483,7 +591,7 @@ export default function Revision() {
                             onClick={() =>
                               category === c ? removeMistakeTag(attempt.ref.id) : saveMistakeTag(attempt.ref.id, c)
                             }
-                            className={`px-3 min-h-[36px] rounded-lg border text-[13px] font-medium cursor-pointer ${
+                            className={`px-3 min-h-[38px] rounded-lg border text-[13px] font-medium cursor-pointer ${
                               category === c
                                 ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
                                 : 'bg-[var(--surface-alt)] text-[var(--ink)] border-[var(--line)]'
@@ -504,10 +612,11 @@ export default function Revision() {
 
       {tab === 'bookmarks' && (
         <div className="space-y-4">
-          {bookmarks.length > 0 && (
+          {bookmarkLaunchCount > 0 && (
             <div className="flex justify-end">
-              <Button variant="secondary" onClick={startBookmarkDrill}>
-                <Play size={15} aria-hidden="true" /> Practice bookmarked ({bookmarks.length})
+              <Button variant="secondary" loading={busy} onClick={startBookmarkDrill}>
+                <Play size={15} aria-hidden="true" /> Practice{' '}
+                {bookmarkLaunchCount < playableBookmarks.length ? `${bookmarkLaunchCount} of ${playableBookmarks.length}` : bookmarkLaunchCount} bookmarked
               </Button>
             </div>
           )}

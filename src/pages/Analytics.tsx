@@ -2,6 +2,7 @@ import { lazy, Suspense, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
+  AlertCircle,
   ArrowRight,
   Award,
   Compass,
@@ -11,6 +12,7 @@ import {
   PenTool,
   Printer,
   RotateCcw,
+  Search,
   Target,
   Trophy,
 } from 'lucide-react'
@@ -27,7 +29,7 @@ import {
 } from '../features/analytics/aggregate.ts'
 import { evaluateAchievements, type Achievement } from '../features/achievements/achievements.ts'
 import { ActivityHeatmap } from '../features/dashboard/DailyPlan.tsx'
-import { formatDateTime } from '../utils/dates.ts'
+import { addDaysLocal, computeStreak, formatDateTime, formatElapsed, localDay } from '../utils/dates.ts'
 import { formatMarks, formatPct, formatScore, modeLabel } from '../utils/format.ts'
 import { EmptyState, SkeletonCard } from '../components/Status.tsx'
 
@@ -152,6 +154,9 @@ export default function Analytics() {
   const [section, setSection] = useState<Section | 'all'>('all')
   const [mode, setMode] = useState<Mode | 'all'>('all')
   const [radarSection, setRadarSection] = useState<Section>('Quantitative Aptitude')
+  const [historyQuery, setHistoryQuery] = useState('')
+  const [historyMode, setHistoryMode] = useState<Mode | 'all'>('all')
+  const [historyWindow, setHistoryWindow] = useState<number | 'all'>('all')
 
   const filtered = useMemo(
     () => (manifest ? filterAttempts(attempts, manifest, { windowDays, section, topicKey: 'all', mode }) : []),
@@ -248,17 +253,160 @@ export default function Analytics() {
     return list
   }, [subjectSplit, stats, mistakeTags, allTime])
 
+  // Sort practiced topics first so radar/bar never drops a student's active topics past index 8
   const radarItems = useMemo(() => {
     if (!manifest || !allTime) return []
     return manifest.topics
       .filter(t => t.section === radarSection)
-      .map(t => ({
-        label: shortRadarLabel(t.topic),
-        score: Number((allTime.byTopic.get(t.key)?.mastery ?? 0).toFixed(1)),
-      }))
+      .map(t => {
+        const tp = allTime.byTopic.get(t.key)
+        const solved = tp ? tp.byDifficulty.easy.n + tp.byDifficulty.medium.n + tp.byDifficulty.hard.n : 0
+        return {
+          label: shortRadarLabel(t.topic),
+          score: Number((tp?.mastery ?? 0).toFixed(1)),
+          solved,
+        }
+      })
+      .sort((a, b) => b.score - a.score || b.solved - a.solved)
       .slice(0, 8)
+      .map(({ label, score }) => ({ label, score }))
   }, [manifest, allTime, radarSection])
   const hasRadarData = radarItems.some(item => item.score > 0)
+
+  // Phase 5B: Intelligent Weakness Analysis (distinguishes low accuracy, slow solving, repeated mistakes, difficulty gap)
+  const weaknessItems = useMemo(() => {
+    if (!manifest) return []
+    const items: { title: string; kind: 'accuracy' | 'speed' | 'repeat' | 'difficulty'; detail: string; to: string; cta: string }[] = []
+    const topicNames = new Map(manifest.topics.map(t => [t.key, t.topic]))
+
+    const byTopic = new Map<string, { c: number; n: number; activeMs: number; targetMs: number }>()
+    const repeatedWrong = new Map<string, { topicKey: string; count: number }>()
+    for (const a of filtered) {
+      if (a.correct === null) continue
+      const g = byTopic.get(a.ref.topicKey) ?? { c: 0, n: 0, activeMs: 0, targetMs: 0 }
+      g.n++
+      if (a.correct) g.c++
+      else {
+        const r = repeatedWrong.get(a.ref.id) ?? { topicKey: a.ref.topicKey, count: 0 }
+        r.count++
+        repeatedWrong.set(a.ref.id, r)
+      }
+      g.activeMs += a.activeMs
+      g.targetMs += a.targetMs
+      byTopic.set(a.ref.topicKey, g)
+    }
+
+    const lowAcc = Array.from(byTopic.entries())
+      .filter(([, v]) => v.n >= 3 && (100 * v.c) / v.n < 60)
+      .sort((a, b) => a[1].c / a[1].n - b[1].c / b[1].n)[0]
+    if (lowAcc) {
+      items.push({
+        title: `Low accuracy · ${topicNames.get(lowAcc[0]) ?? lowAcc[0]}`,
+        kind: 'accuracy',
+        detail: `${Math.round((100 * lowAcc[1].c) / lowAcc[1].n)}% right across ${lowAcc[1].n} graded answers in this window.`,
+        to: `/topics/${lowAcc[0]}`,
+        cta: 'Practice topic',
+      })
+    }
+
+    const slowTopic = Array.from(byTopic.entries())
+      .filter(([, v]) => v.n >= 3 && v.activeMs > v.targetMs * 1.2)
+      .sort((a, b) => b[1].activeMs / b[1].targetMs - a[1].activeMs / a[1].targetMs)[0]
+    if (slowTopic) {
+      const avgS = Math.round(slowTopic[1].activeMs / slowTopic[1].n / 1000)
+      const tgtS = Math.round(slowTopic[1].targetMs / slowTopic[1].n / 1000)
+      items.push({
+        title: `Slow solving · ${topicNames.get(slowTopic[0]) ?? slowTopic[0]}`,
+        kind: 'speed',
+        detail: `Average ${avgS} s per question vs ${tgtS} s target (${slowTopic[1].n} answers).`,
+        to: `/topics/${slowTopic[0]}`,
+        cta: 'Build speed',
+      })
+    }
+
+    const repeatCount = Array.from(repeatedWrong.values()).filter(r => r.count >= 2).length
+    if (repeatCount > 0) {
+      items.push({
+        title: `Repeated mistakes · ${repeatCount} ${repeatCount === 1 ? 'question' : 'questions'}`,
+        kind: 'repeat',
+        detail: `Answered incorrectly more than once in this window — focus on the step-by-step concept.`,
+        to: '/revision?tab=notebook',
+        cta: 'Open Mistake Notebook',
+      })
+    }
+
+    const hardData = stats.byDiff.hard
+    const easyData = stats.byDiff.easy
+    const hardN = hardData.c + hardData.w
+    const easyN = easyData.c + easyData.w
+    if (hardN >= 3 && easyN >= 3) {
+      const hAcc = (100 * hardData.c) / hardN
+      const eAcc = (100 * easyData.c) / easyN
+      if (eAcc - hAcc >= 20) {
+        items.push({
+          title: 'Difficulty gap · Hard questions',
+          kind: 'difficulty',
+          detail: `Easy accuracy is ${Math.round(eAcc)}% vs Hard at ${Math.round(hAcc)}% (${hardN} hard answers).`,
+          to: '/topics?level=hard',
+          cta: 'Browse Hard topics',
+        })
+      }
+    }
+    return items
+  }, [manifest, filtered, stats.byDiff])
+
+  // Phase 5E: Genuine Personal Bests (only calculated when real data exists)
+  const personalBests = useMemo(() => {
+    const mocks = sessions.filter(s => s.mode === 'mock' || s.mode === 'custom')
+    let bestMock: { label: string; acc: number; total: number } | null = null
+    for (const s of mocks) {
+      const sAtt = attempts.filter(a => a.sessionId === s.id && a.correct !== null)
+      if (sAtt.length === 0) continue
+      const acc = Math.round((100 * sAtt.filter(a => a.correct).length) / sAtt.length)
+      if (!bestMock || acc > bestMock.acc || (acc === bestMock.acc && sAtt.length > bestMock.total)) {
+        bestMock = { label: s.label, acc, total: sAtt.length }
+      }
+    }
+
+    // Longest streak across all historical active days
+    const activeDaysSorted = Array.from(daily.countsByDay.entries())
+      .filter(([, c]) => c > 0)
+      .map(([d]) => d)
+      .sort()
+    let longestStreak = 0
+    let run = 0
+    let prevDay = ''
+    for (const d of activeDaysSorted) {
+      if (prevDay && addDaysLocal(prevDay, 1) === d) run++
+      else run = 1
+      if (run > longestStreak) longestStreak = run
+      prevDay = d
+    }
+
+    // Most productive day
+    let bestDay: { day: string; count: number } | null = null
+    for (const [day, count] of daily.countsByDay.entries()) {
+      if (count > 0 && (!bestDay || count > bestDay.count)) bestDay = { day, count }
+    }
+
+    // Check current streak too (using computeStreak import)
+    const activeSet = new Set(activeDaysSorted)
+    const currentStreak = computeStreak(activeSet, localDay())
+
+    return { bestMock, longestStreak, currentStreak, bestDay }
+  }, [sessions, attempts, daily.countsByDay])
+
+  // Phase 5D: Filterable session history
+  const filteredSessions = useMemo(() => {
+    const q = historyQuery.trim().toLowerCase()
+    const minDay = historyWindow === 'all' ? null : addDaysLocal(localDay(), -(historyWindow - 1))
+    return sessions.filter(s => {
+      if (historyMode !== 'all' && s.mode !== historyMode) return false
+      if (minDay !== null && s.submittedAt && localDay(s.submittedAt) < minDay) return false
+      if (q && !s.label.toLowerCase().includes(q) && !modeLabel(s.mode).toLowerCase().includes(q)) return false
+      return true
+    })
+  }, [sessions, historyQuery, historyMode, historyWindow])
 
   const totalCatalog = manifest?.total ?? 0
   const coveragePct = totalCatalog > 0 ? Math.round((100 * (allTime?.totalDistinct ?? 0)) / totalCatalog) : 0
@@ -479,6 +627,74 @@ export default function Analytics() {
         </div>
       </div>
 
+      {/* Phase 5B: Intelligent Weakness Analysis */}
+      {weaknessItems.length > 0 && (
+        <section className="surface-card p-5 sm:p-6 space-y-3">
+          <div className="flex items-center gap-2">
+            <AlertCircle size={18} className="text-[var(--warning)]" aria-hidden="true" />
+            <div>
+              <h2 className="text-base font-bold text-[var(--ink)] m-0">Weakness diagnosis</h2>
+              <p className="text-[13px] text-[var(--muted)] m-0">Selected window · requires 3+ answers per category</p>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {weaknessItems.map((item, idx) => (
+              <div key={idx} className="p-3.5 rounded-xl bg-[var(--surface-alt)] border border-[var(--line)] flex flex-col justify-between gap-2">
+                <div className="space-y-1">
+                  <div className="text-[14px] font-bold text-[var(--ink)]">{item.title}</div>
+                  <p className="text-[13px] text-[var(--muted)] m-0">{item.detail}</p>
+                </div>
+                <Link to={item.to} className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--action)] hover:underline no-underline w-fit">
+                  <span>{item.cta}</span>
+                  <ArrowRight size={13} aria-hidden="true" />
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Phase 5E: Personal Bests */}
+      {(personalBests.bestMock || personalBests.longestStreak > 0 || personalBests.bestDay) && (
+        <section className="space-y-3">
+          <div>
+            <h2 className="text-base font-bold text-[var(--ink)] m-0">Personal bests</h2>
+            <p className="text-[13px] text-[var(--muted)] m-0">All time · calculated strictly from recorded sessions</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 tabular-nums">
+            <div className="surface-card p-4 space-y-1">
+              <div className="text-[12px] font-semibold text-[var(--muted)]">Best test accuracy</div>
+              {personalBests.bestMock ? (
+                <>
+                  <div className="text-xl font-bold text-[var(--ink)]">{personalBests.bestMock.acc}%</div>
+                  <div className="text-[12px] text-[var(--muted)] truncate">{personalBests.bestMock.label} ({personalBests.bestMock.total} Q)</div>
+                </>
+              ) : (
+                <div className="text-sm text-[var(--muted)]">Complete a mock or custom test</div>
+              )}
+            </div>
+            <div className="surface-card p-4 space-y-1">
+              <div className="text-[12px] font-semibold text-[var(--muted)]">Longest streak</div>
+              <div className="text-xl font-bold text-[var(--ink)]">{personalBests.longestStreak} {personalBests.longestStreak === 1 ? 'day' : 'days'}</div>
+              <div className="text-[12px] text-[var(--muted)]">Current: {personalBests.currentStreak} {personalBests.currentStreak === 1 ? 'day' : 'days'}</div>
+            </div>
+            <div className="surface-card p-4 space-y-1">
+              <div className="text-[12px] font-semibold text-[var(--muted)]">Most productive day</div>
+              {personalBests.bestDay ? (
+                <>
+                  <div className="text-xl font-bold text-[var(--ink)]">
+                    {personalBests.bestDay.count} {personalBests.bestDay.count === 1 ? 'question' : 'questions'}
+                  </div>
+                  <div className="text-[12px] text-[var(--muted)]">{personalBests.bestDay.day}</div>
+                </>
+              ) : (
+                <div className="text-sm text-[var(--muted)]">—</div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Activity Heatmap (All time 12 weeks) */}
       <ActivityHeatmap countsByDay={daily.countsByDay} />
 
@@ -500,7 +716,7 @@ export default function Analytics() {
               className={`p-4 rounded-xl border flex items-start gap-3 ${
                 a.unlocked
                   ? 'bg-[var(--action-soft)]/50 border-[var(--action)]/40'
-                  : 'bg-[var(--surface-alt)]/45 border-[var(--line)] opacity-80'
+                  : 'bg-[var(--surface)] border-[var(--line)]'
               }`}
             >
               <span
@@ -582,11 +798,58 @@ export default function Analytics() {
         </section>
       )}
 
-      {/* Session History */}
+      {/* Phase 5D: Filterable Personal Study History */}
       <section className="space-y-3">
-        <h2 className="text-base font-bold text-[var(--ink)] m-0">Completed sessions</h2>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-base font-bold text-[var(--ink)] m-0">Completed sessions</h2>
+          <span className="text-[13px] text-[var(--muted)] tabular-nums">
+            {filteredSessions.length} of {sessions.length}
+          </span>
+        </div>
+
+        {sessions.length > 0 && (
+          <div className="flex flex-wrap items-center gap-2 text-[13px]">
+            <div className="relative flex-1 min-w-[200px]">
+              <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted)] pointer-events-none" aria-hidden="true" />
+              <input
+                type="search"
+                aria-label="Search sessions"
+                placeholder="Search session history…"
+                value={historyQuery}
+                onChange={e => setHistoryQuery(e.target.value)}
+                className="w-full min-h-[40px] pl-9 pr-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)]"
+              />
+            </div>
+            <select
+              aria-label="History mode filter"
+              value={historyMode}
+              onChange={e => setHistoryMode(e.target.value as Mode | 'all')}
+              className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+            >
+              <option value="all">All types</option>
+              <option value="practice">Practice</option>
+              <option value="revision">Revision</option>
+              <option value="mock">Mock Tests</option>
+              <option value="custom">Custom Tests</option>
+            </select>
+            <select
+              aria-label="History date filter"
+              value={String(historyWindow)}
+              onChange={e => setHistoryWindow(e.target.value === 'all' ? 'all' : Number(e.target.value))}
+              className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+            >
+              <option value="all">All dates</option>
+              <option value="7">Last 7 days</option>
+              <option value="30">Last 30 days</option>
+              <option value="90">Last 90 days</option>
+            </select>
+          </div>
+        )}
+
         {sessions.length === 0 ? (
           <p className="text-[14px] text-[var(--muted)] m-0">No completed sessions yet.</p>
+        ) : filteredSessions.length === 0 ? (
+          <p className="text-[14px] text-[var(--muted)] m-0">No sessions match your current filters.</p>
         ) : (
           <div className="overflow-x-auto border-t border-b border-[var(--line)]">
             <table className="w-full text-[14px] border-collapse tabular-nums">
@@ -595,28 +858,40 @@ export default function Analytics() {
                   <th scope="col" className="text-left py-2.5 pr-3 font-semibold">Session</th>
                   <th scope="col" className="text-left py-2.5 px-2 font-semibold">Mode</th>
                   <th scope="col" className="text-left py-2.5 px-2 font-semibold">Submitted</th>
+                  <th scope="col" className="text-right py-2.5 px-2 font-semibold">Accuracy</th>
+                  <th scope="col" className="text-right py-2.5 px-2 font-semibold">Time</th>
                   <th scope="col" className="text-right py-2.5 px-2 font-semibold">Marks</th>
-                  <th scope="col" className="text-right py-2.5 pl-2 font-semibold">Action</th>
+                  <th scope="col" className="text-right py-2.5 pl-2 font-semibold">Actions</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[var(--line)]">
-                {sessions.map(s => {
+                {filteredSessions.map(s => {
                   const sAttempts = attempts.filter(a => a.sessionId === s.id)
                   const marksH = sAttempts.reduce((sum, a) => sum + a.marksHundredths, 0)
+                  const graded = sAttempts.filter(a => a.correct !== null)
+                  const right = graded.filter(a => a.correct).length
+                  const totalMs = sAttempts.reduce((sum, a) => sum + a.activeMs, 0)
                   return (
                     <tr key={s.id}>
                       <td className="py-2.5 pr-3 font-medium">{s.label}</td>
                       <td className="py-2.5 px-2">{modeLabel(s.mode)}</td>
-                      <td className="py-2.5 px-2 text-[var(--muted)]">
+                      <td className="py-2.5 px-2 text-[var(--muted)] whitespace-nowrap">
                         {s.submittedAt ? formatDateTime(s.submittedAt) : '—'}
                       </td>
-                      <td className="py-2.5 px-2 text-right font-semibold">
+                      <td className="py-2.5 px-2 text-right">{formatPct(right, graded.length)}</td>
+                      <td className="py-2.5 px-2 text-right text-[var(--muted)] whitespace-nowrap">{formatElapsed(totalMs)}</td>
+                      <td className="py-2.5 px-2 text-right font-semibold whitespace-nowrap">
                         {formatMarks(marksH)} / {s.items.length}
                       </td>
-                      <td className="py-2.5 pl-2 text-right">
+                      <td className="py-2.5 pl-2 text-right whitespace-nowrap space-x-3">
                         <Link to={`/results/${s.id}`} className="text-[var(--action)] font-semibold hover:underline no-underline">
                           Results
                         </Link>
+                        {(s.mode === 'mock' || s.mode === 'custom' || s.pools.length > 0) && (
+                          <Link to={`/builder?from=${s.id}`} className="text-[var(--muted)] font-medium hover:text-[var(--ink)] hover:underline no-underline">
+                            Repeat
+                          </Link>
+                        )}
                       </td>
                     </tr>
                   )

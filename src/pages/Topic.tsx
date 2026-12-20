@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowLeft, BarChart3, Clock, Target } from 'lucide-react'
 import type { Difficulty } from '../domain/models.ts'
 import { db } from '../store/db.ts'
+import { DEFAULT_PROFILE } from '../store/profile.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
 import { getTopicByKey } from '../data/catalog.ts'
 import { computeAllTimeProgress } from '../features/analytics/aggregate.ts'
@@ -19,6 +20,7 @@ export default function Topic() {
   const [params] = useSearchParams()
   const { manifest, loading, error } = useCatalog()
   const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
+  const profile = useLiveQuery(() => db.profile.get('profile'), [], DEFAULT_PROFILE)
   const sessions = useLiveQuery(() => db.sessions.where('status').equals('submitted').reverse().sortBy('submittedAt'), [], [])
 
   const topic = useMemo(
@@ -45,16 +47,30 @@ export default function Topic() {
       .slice(0, 4)
   }, [sessions, topic])
 
-  const initialLevels = useMemo(() => {
-    const lv = params.get('level')
-    if (lv === 'easy' || lv === 'medium' || lv === 'hard') return [lv] as Difficulty[]
-    return undefined
-  }, [params])
-
   const initialSubtopics = useMemo(() => {
     const sub = params.get('subtopic')
     return sub ? [sub] : undefined
   }, [params])
+
+  // Smart difficulty resolution: honor ?level= when it has matching questions,
+  // otherwise auto-select a difficulty that actually contains the requested subtopic (e.g. Hard-only subtopics!)
+  const initialLevels = useMemo(() => {
+    const lvParam = params.get('level')
+    const reqLevel =
+      lvParam === 'easy' || lvParam === 'medium' || lvParam === 'hard' ? (lvParam as Difficulty) : null
+    if (!topic) return reqLevel ? [reqLevel] : undefined
+    if (initialSubtopics && initialSubtopics.length > 0) {
+      const subSet = new Set(initialSubtopics)
+      const avail = (['easy', 'medium', 'hard'] as Difficulty[]).filter(lv => {
+        const f = topic.files.find(file => file.difficulty === lv)
+        return f ? f.subtopics.some(([label, cnt]) => subSet.has(label) && cnt > 0) : false
+      })
+      if (reqLevel && avail.includes(reqLevel)) return [reqLevel]
+      if (avail.length > 0) return [avail[0]!]
+    }
+    if (reqLevel) return [reqLevel]
+    return [profile?.preferredDifficulty ?? 'easy']
+  }, [params, topic, initialSubtopics, profile?.preferredDifficulty])
 
   if (loading && !manifest) {
     return (
@@ -145,6 +161,7 @@ export default function Topic() {
 
       {/* Practice Launcher */}
       <Launcher
+        key={`${topic.key}:${(initialLevels ?? []).join(',')}:${(initialSubtopics ?? []).join(',')}`}
         manifest={manifest}
         topic={topic}
         initialLevels={initialLevels}

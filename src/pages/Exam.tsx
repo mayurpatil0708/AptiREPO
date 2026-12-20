@@ -10,6 +10,7 @@ import {
   PenTool,
   ShieldAlert,
   Star,
+  X,
 } from 'lucide-react'
 import type { Option, Section } from '../domain/models.ts'
 import { db } from '../store/db.ts'
@@ -49,6 +50,8 @@ export default function Exam() {
   const [textMap, setTextMap] = useState<Record<string, string>>({})
   const lastSecIdxRef = useRef<Partial<Record<Section, number>>>({})
   const headingRef = useRef<HTMLHeadingElement>(null)
+  const paletteTriggerRef = useRef<HTMLButtonElement>(null)
+  const mobilePalettePanelRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     setSession(loadedSession)
@@ -246,8 +249,49 @@ export default function Exam() {
     }
   }
 
+  // Accessible focus trap, background scroll lock, Escape, and focus restoration for mobile exam palette (#10)
+  useEffect(() => {
+    if (!mobilePaletteOpen) return
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    const panel = mobilePalettePanelRef.current
+    panel?.focus()
+    setAnnounce('Question palette opened.')
+
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault()
+        e.stopPropagation()
+        setMobilePaletteOpen(false)
+        setAnnounce('Question palette closed.')
+        return
+      }
+      if (e.key === 'Tab' && panel) {
+        const focusables = panel.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        )
+        if (focusables.length === 0) return
+        const first = focusables[0]!
+        const last = focusables[focusables.length - 1]!
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault()
+          last.focus()
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault()
+          first.focus()
+        }
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.body.style.overflow = prevOverflow
+      document.removeEventListener('keydown', onKey)
+      paletteTriggerRef.current?.focus?.()
+    }
+  }, [mobilePaletteOpen])
+
   useShortcuts({
-    enabled: Boolean(settings?.shortcuts && session && !submitOpen),
+    enabled: Boolean(settings?.shortcuts && session && !submitOpen && !mobilePaletteOpen && !scratchOpen),
     isEditable: hasLease,
     allowBookmark: false,
     allowExplanation: false,
@@ -290,7 +334,19 @@ export default function Exam() {
   const visibleIndices = activeSection === 'Quantitative Aptitude' ? quantIndices : reasonIndices
   const qAnswered = quantIndices.filter(i => session.items[i]?.choice !== null).length
   const rAnswered = reasonIndices.filter(i => session.items[i]?.choice !== null).length
+  const totalAnswered = qAnswered + rAnswered
   const urgentClock = deadline.remainingMs > 0 && deadline.remainingMs <= 300_000
+  const plannedTotalMs = session.deadlineAt !== null ? Math.max(60_000, session.deadlineAt - session.startedAt) : 0
+  const elapsedExamMs = session.deadlineAt !== null ? Math.max(0, plannedTotalMs - deadline.remainingMs) : 0
+  const expectedDone = plannedTotalMs > 0 ? (elapsedExamMs / plannedTotalMs) * session.items.length : 0
+  const paceLabel =
+    session.deadlineAt === null || elapsedExamMs < 30_000
+      ? null
+      : totalAnswered >= expectedDone + 1
+        ? 'Ahead of pace'
+        : totalAnswered <= expectedDone - 1.5
+          ? 'Behind pace'
+          : 'On pace'
 
   return (
     <RunnerShell
@@ -310,9 +366,22 @@ export default function Exam() {
             }`}
           >
             <Clock size={15} aria-hidden="true" />
-            {formatClock(deadline.remainingMs)} left
+            <span>{formatClock(deadline.remainingMs)}<span className="hidden sm:inline"> left</span></span>
           </span>
-          <Button size="sm" variant="secondary" className="xl:hidden" onClick={() => setMobilePaletteOpen(o => !o)}>
+          {paceLabel && (
+            <span className="hidden md:inline text-[12px] font-semibold text-[var(--muted)] px-2">
+              {paceLabel}
+            </span>
+          )}
+          <Button
+            ref={paletteTriggerRef}
+            size="sm"
+            variant="secondary"
+            className="xl:hidden"
+            aria-expanded={mobilePaletteOpen}
+            aria-controls="mobile-exam-palette"
+            onClick={() => setMobilePaletteOpen(o => !o)}
+          >
             <Grid2x2 size={15} aria-hidden="true" /> Palette
           </Button>
           <Button size="sm" variant="primary" onClick={() => setSubmitOpen(true)}>
@@ -476,10 +545,34 @@ export default function Exam() {
         </div>
       </div>
 
-      {/* Mobile Palette Overlay */}
+      {/* Accessible Mobile Palette Dialog (#10) */}
       {mobilePaletteOpen && (
-        <div className="xl:hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-[2px] flex items-end" onClick={() => setMobilePaletteOpen(false)}>
-          <div className="sheet-enter w-full max-h-[82dvh] overflow-y-auto p-4 pb-8 bg-[var(--canvas)] rounded-t-3xl shadow-[var(--shadow-md)]" onClick={e => e.stopPropagation()}>
+        <div
+          className="xl:hidden fixed inset-0 z-40 bg-black/55 backdrop-blur-[2px] flex items-end"
+          onMouseDown={e => {
+            if (e.target === e.currentTarget) setMobilePaletteOpen(false)
+          }}
+        >
+          <div
+            id="mobile-exam-palette"
+            ref={mobilePalettePanelRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Question palette"
+            tabIndex={-1}
+            className="sheet-enter w-full max-h-[82dvh] overflow-y-auto p-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] bg-[var(--canvas)] rounded-t-3xl shadow-[var(--shadow-md)] space-y-3"
+          >
+            <div className="flex items-center justify-between gap-2 pb-1">
+              <span className="text-sm font-bold text-[var(--ink)]">Question navigator</span>
+              <button
+                type="button"
+                aria-label="Close question palette"
+                onClick={() => setMobilePaletteOpen(false)}
+                className="btn-touch inline-flex items-center justify-center rounded-xl hover:bg-[var(--surface-alt)] text-[var(--ink)] cursor-pointer"
+              >
+                <X size={20} aria-hidden="true" />
+              </button>
+            </div>
             <Palette
               items={session.items}
               cursor={cursor}

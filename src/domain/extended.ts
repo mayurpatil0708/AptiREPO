@@ -114,9 +114,33 @@ export interface BackupV2 extends Omit<BackupV1, 'schema'> {
   mistakeTags?: MistakeTag[]
 }
 
+export interface SavedTestPreset {
+  id: string
+  name: string
+  quantKeys: string[]
+  reasonKeys: string[]
+  quantCount: number
+  reasonCount: number
+  levels: Difficulty[]
+  durationMinutes: number
+  penaltyText: string
+  shuffle: boolean
+  preferUnattempted: boolean
+  createdAt: EpochMs
+  updatedAt: EpochMs
+}
+
 export interface BackupV3 extends Omit<BackupV1, 'schema'> {
   schema: 3
   profile?: StudentProfile
   mistakeTags?: MistakeTag[]
   dailyPlans?: StoredDailyPlan[]
+}
+
+export interface BackupV4 extends Omit<BackupV1, 'schema'> {
+  schema: 4
+  profile?: StudentProfile
+  mistakeTags?: MistakeTag[]
+  dailyPlans?: StoredDailyPlan[]
+  customPresets?: SavedTestPreset[]
 }

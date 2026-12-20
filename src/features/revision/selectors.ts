@@ -42,9 +42,11 @@ export function partitionQueue(
     const snap = snapshots.get(`${item.ref.id}:${item.ref.sha256}`)
     const curSha = digests.get(`${item.ref.topicKey}:${item.ref.difficulty}`)
     const isHistorical = Boolean(curSha && curSha !== item.ref.sha256)
-    const isDue = !isHistorical && now >= item.dueAt
+    // Keep queue items with a saved snapshot active in due/upcoming even if explanations updated the source file sha256
+    const hasPlayableSnapshot = Boolean(snap)
+    const isDue = (hasPlayableSnapshot || !isHistorical) && now >= item.dueAt
     const enriched: EnrichedQueueItem = { item, snapshot: snap, isDue, isHistorical }
-    if (isHistorical) historical.push(enriched)
+    if (isHistorical && !hasPlayableSnapshot) historical.push(enriched)
     else if (isDue) due.push(enriched)
     else upcoming.push(enriched)
   }

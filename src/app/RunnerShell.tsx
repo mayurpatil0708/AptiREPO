@@ -50,7 +50,7 @@ export function RunnerShell({
                       }`}
                       aria-hidden="true"
                     />
-                    <span className="hidden sm:inline">
+                    <span className="sr-only sm:not-sr-only">
                       {saveStatus === 'saving' ? 'Saving…' : saveStatus === 'error' ? 'Save error' : 'Saved'}
                     </span>
                   </span>

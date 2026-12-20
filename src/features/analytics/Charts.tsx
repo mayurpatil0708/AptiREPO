@@ -128,24 +128,30 @@ export function MasteryRadarChart({
 }: {
   items: { label: string; score: number }[]
 }) {
-  if (items.length < 3) {
+  const activeCount = items.filter(i => i.score > 0).length
+  if (items.length < 3 || activeCount < 3) {
     return (
-      <div className="w-full h-60">
-        <ResponsiveContainer width="100%" height="100%">
-          <BarChart data={items} margin={{ top: 10, right: 16, left: -12, bottom: 0 }}>
-            <CartesianGrid strokeDasharray="3 3" stroke="var(--line)" />
-            <XAxis dataKey="label" stroke="var(--muted)" fontSize={11} />
-            <YAxis domain={[0, 100]} stroke="var(--muted)" fontSize={12} />
-            <Tooltip contentStyle={TOOLTIP_STYLE} />
-            <Bar dataKey="score" fill="var(--action)" radius={[8, 8, 0, 0]} isAnimationActive={false} />
-          </BarChart>
-        </ResponsiveContainer>
+      <div className="space-y-2">
+        <div className="w-full h-64 min-h-[240px]">
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart data={items} margin={{ top: 10, right: 16, left: -12, bottom: 20 }}>
+              <CartesianGrid strokeDasharray="3 3" stroke="var(--line)" />
+              <XAxis dataKey="label" stroke="var(--muted)" fontSize={11} interval={0} angle={-15} textAnchor="end" />
+              <YAxis domain={[0, 100]} stroke="var(--muted)" fontSize={12} />
+              <Tooltip contentStyle={TOOLTIP_STYLE} formatter={(val) => [`${val}`, 'Mastery']} />
+              <Bar dataKey="score" fill="var(--action)" radius={[8, 8, 0, 0]} maxBarSize={52} isAnimationActive={false} />
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+        <p className="text-[12px] text-[var(--muted)] m-0">
+          Bar view shown until 3 or more topics in this section have recorded mastery.
+        </p>
       </div>
     )
   }
 
   return (
-    <div className="w-full h-80">
+    <div className="w-full h-80 min-h-[300px]">
       <ResponsiveContainer width="100%" height="100%">
         <RadarChart data={items} outerRadius="58%" margin={{ top: 22, right: 44, bottom: 22, left: 44 }}>
           <PolarGrid stroke="var(--line)" />

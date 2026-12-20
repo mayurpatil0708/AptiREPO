@@ -326,6 +326,7 @@ select::-ms-expand {
   font-variant-numeric: tabular-nums;
 }
 
+@layer components {
 .surface-card {
   background-color: var(--surface);
   border: 1px solid var(--line);
@@ -345,7 +346,6 @@ select::-ms-expand {
   border-radius: 1rem;
 }
 
-@layer components {
 .brand-button {
   background-color: var(--action);
   color: var(--on-action) !important;

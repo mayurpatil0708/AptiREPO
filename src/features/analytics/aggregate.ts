@@ -9,7 +9,6 @@ import type {
 } from '../../domain/models.ts'
 import { mastery, readiness } from '../../domain/rules.ts'
 import { addDaysLocal, computeStreak, localDay } from '../../utils/dates.ts'
-import { getDigestMapByTopic } from '../revision/selectors.ts'
 
 export interface AnalyticsFilter {
   windowDays: number | 'all'
@@ -146,7 +145,7 @@ export function computeAllTimeProgress(
   totalDistinct: number
   weakTopics: { topicKey: string; topicName: string; mastery: number; n: number }[]
 } {
-  const digestMeta = getDigestMapByTopic(manifest)
+  const validTopics = new Set(manifest.topics.map(t => t.key))
   const sorted = attempts
     .filter(a => a.correct !== null)
     .sort((a, b) => {
@@ -155,10 +154,11 @@ export function computeAllTimeProgress(
       return a.ordinal - b.ordinal
     })
 
+  // Keep latest graded attempt per unique question ID in valid catalog topics
+  // (never drop earned student progress when explanation text updates a file sha256)
   const latestById = new Map<string, AttemptRecord>()
   for (const a of sorted) {
-    const meta = digestMeta.get(a.ref.topicKey)
-    if (!meta || meta.digests[a.ref.difficulty] !== a.ref.sha256) continue
+    if (!validTopics.has(a.ref.topicKey)) continue
     latestById.set(a.ref.id, a)
   }
 

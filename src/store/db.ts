@@ -11,7 +11,7 @@ import type {
   UserSettings,
   WrongQueueItem,
 } from '../domain/models.ts'
-import type { MistakeTag, StoredDailyPlan, StudentProfile } from '../domain/extended.ts'
+import type { MistakeTag, SavedTestPreset, StoredDailyPlan, StudentProfile } from '../domain/extended.ts'
 
 export interface MetaControlRow {
   key: 'control'
@@ -57,6 +57,7 @@ export class CcppDatabase extends Dexie {
   profile!: EntityTable<StudentProfile, 'id'>
   mistakeTags!: EntityTable<MistakeTag, 'questionId'>
   dailyPlans!: EntityTable<StoredDailyPlan, 'day'>
+  customPresets!: EntityTable<SavedTestPreset, 'id'>
 
   constructor(name: string = getAppScope()) {
     super(name)
@@ -105,6 +106,24 @@ export class CcppDatabase extends Dexie {
       profile: 'id',
       mistakeTags: 'questionId, category, updatedAt',
       dailyPlans: 'day, catalogVersion',
+    })
+    // Safe additive v4 migration adding user-saved custom test presets
+    this.version(4).stores({
+      settings: 'id',
+      meta: 'key',
+      catalogs: 'version',
+      openedFiles: '[version+topicKey+difficulty], lastOpenedAt',
+      sessions: 'id, status, mode, submittedAt, [mode+submittedAt]',
+      snapshots: '[ref.id+ref.sha256], ref.id',
+      attempts: '[sessionId+ordinal], sessionId, ref.id, day, gradedAt, [ref.topicKey+gradedAt]',
+      bookmarks: 'ref.id, createdAt',
+      notes: 'ref.id, updatedAt',
+      queue: 'ref.id, dueAt',
+      progress: 'topicKey, mastery, lastAnsweredAt',
+      profile: 'id',
+      mistakeTags: 'questionId, category, updatedAt',
+      dailyPlans: 'day, catalogVersion',
+      customPresets: 'id, updatedAt',
     })
   }
 }

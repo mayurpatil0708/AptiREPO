@@ -1,6 +1,6 @@
 # CCPP Aptitude Studio
 
-CDAC CCPP Campus Placement Aptitude Preparation Platform built with **8,400 MCQs** across 28 topics (84 JSON files) — zero backend, local progress storage in IndexedDB, and ready for static hosting on Vercel.
+CDAC CCPP Campus Placement Aptitude Preparation Platform built with **8,400 MCQs** across 28 topics (84 JSON files) — local progress storage in IndexedDB with Vercel server-side authentication and per-user isolated workspaces (see [VERCEL_AUTH_SETUP.md](VERCEL_AUTH_SETUP.md)).
 
 ## Tech Stack
 - React 19 + Vite + TypeScript (strict)
@@ -36,5 +36,5 @@ This repository includes the validated `public/data/` bundle and `vercel.json`, 
 
 During local development alongside `../APTI WEBSITE/`, `scripts/ensure-data.mjs` automatically rebuilds `public/data/` via `scripts/build-data.mjs`. On Vercel or CI (without the sibling folder), it uses the committed `public/data/manifest.json` bundle directly.
 
-## GitHub Pages
-See `.github/workflows/pages.yml` (`VITE_BASE_PATH=/REPO_NAME/`).
+## CI
+Every push and pull request to `main` runs tests and a production build via `.github/workflows/ci.yml`. Production deployment is handled by Vercel (which also serves the `/api/*` auth endpoints).

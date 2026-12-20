@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "percentage-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "A company in Indore has 1,675 employees, and 8% work in cloud engineering. How many employees work in cloud engineering?",
+    "options": [
+      "109",
+      "134",
+      "142",
+      "159"
+    ],
+    "answer": "134",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 8% of 1,675 = (8/100) × 1,675 = 134.\n• Mental-math split: 1% of 1,675 = 16.75, so 8% = 8 × 16.75 = 134.\nStep 3: Check & Final Answer\nCorrect choice: Option B (134). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "100 is what percentage of 400?",
+    "options": [
+      "25%",
+      "30%",
+      "75%",
+      "20%"
+    ],
+    "answer": "25%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (100 / 400) × 100 = 25%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (25%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 3,700 is decreased by 35%. What is the new value?",
+    "options": [
+      "2405",
+      "4995",
+      "2440",
+      "1295"
+    ],
+    "answer": "2405",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 35% of 3,700 = 1,295.\n• New value = 3,700 − 1,295 = 2,405.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2405). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Nisha's score is 20% less than Pallavi's score. By what percentage is Pallavi's score more than Nisha's?",
+    "options": [
+      "16.67%",
+      "25%",
+      "20%",
+      "30%"
+    ],
+    "answer": "25%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 − x)] × 100 = (20 / 80) × 100 = 25%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (25%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Ishaan scored 122 marks in a test and failed by 53 marks. If the passing percentage is 35%, find the maximum marks.",
+    "options": [
+      "600",
+      "550",
+      "450",
+      "500"
+    ],
+    "answer": "500",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 122 + 53 = 175.\n• Since 35% of total = 175, total = (175 × 100) ÷ 35 = 500.\nStep 3: Check & Final Answer\nCorrect choice: Option D (500). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "Divya earns ₹56,000 per month at LTIMindtree. After a 22% appraisal hike, what is Divya's new monthly salary?",
+    "options": [
+      "₹69,320",
+      "₹68,320",
+      "₹12,320",
+      "₹67,320"
+    ],
+    "answer": "₹68,320",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New salary = ₹56,000 × (1 + 22/100) = ₹68,320.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹68,320). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "The population of Coimbatore is 41,550. If it increases by 4% in a year, what will be the population after 1 year?",
+    "options": [
+      "1662",
+      "39888",
+      "43212",
+      "43712"
+    ],
+    "answer": "43212",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New population = 41,550 × (104/100) = 43,212.\nStep 3: Check & Final Answer\nCorrect choice: Option C (43212). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 4 : 4 : 8. What percentage of the total is the second part?",
+    "options": [
+      "50%",
+      "25%",
+      "30%",
+      "20%"
+    ],
+    "answer": "25%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 4 + 4 + 8 = 16.\n• Second part = (4/16) × 100 = 25%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (25%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Pooja multiplied a positive number by 3/10 instead of 10/3. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "91%",
+      "1011.11%",
+      "81%",
+      "101%"
+    ],
+    "answer": "91%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 10/3, wrong factor = 3/10. % Error = |(3/10 − 10/3)| ÷ (10/3) × 100 = 91.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (91%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 27% of a number exceeds 9% of the same number by 441, find 10% of the number.",
+    "options": [
+      "245",
+      "686",
+      "2450",
+      "1"
+    ],
+    "answer": "245",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (27% − 9%) = 18% of the number = 441.\n• Number = (441 × 100) / 18 = 2450.\n• Therefore 10% of 2450 = 245.\n• Mental-math split: 10% of 2450 = 245, so 10% = 1 × 245 = 245.\nStep 3: Check & Final Answer\nCorrect choice: Option A (245). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "Evaluate: 72% of 1,600.",
+    "options": [
+      "1177",
+      "1224",
+      "1152",
+      "1127"
+    ],
+    "answer": "1152",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 72% of 1,600 = (72/100) × 1,600 = 1,152.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1152). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "70 is what percentage more than 40?",
+    "options": [
+      "25%",
+      "70%",
+      "80%",
+      "75%"
+    ],
+    "answer": "75%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Difference = 30.\n• Percentage more = (30 / 40) × 100 = 75%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (75%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 1,120 is decreased by 20%. What is the new value?",
+    "options": [
+      "916",
+      "1344",
+      "896",
+      "224"
+    ],
+    "answer": "896",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 20% of 1,120 = 224.\n• New value = 1,120 − 224 = 896.\n• Mental-math split: 10% of 1,120 = 112, so 20% = 2 × 112 = 224.\nStep 3: Check & Final Answer\nCorrect choice: Option C (896). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Aishwarya's salary is 75% more than Mansi's salary. By what percentage is Mansi's salary less than Aishwarya's (rounded to 2 decimal places)?",
+    "options": [
+      "42.86%",
+      "47.86%",
+      "37.86%",
+      "75%"
+    ],
+    "answer": "42.86%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 + x)] × 100 = (75 / 175) × 100 = 42.86%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (42.86%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Aditi scored 142 marks in a test and failed by 38 marks. If the passing percentage is 36%, find the maximum marks.",
+    "options": [
+      "550",
+      "500",
+      "450",
+      "600"
+    ],
+    "answer": "500",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 142 + 38 = 180.\n• Since 36% of total = 180, total = (180 × 100) ÷ 36 = 500.\nStep 3: Check & Final Answer\nCorrect choice: Option B (500). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "Mohit earns ₹56,000 per month at Bosch. After a 14% appraisal hike, what is Mohit's new monthly salary?",
+    "options": [
+      "₹64,840",
+      "₹62,840",
+      "₹7,840",
+      "₹63,840"
+    ],
+    "answer": "₹63,840",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New salary = ₹56,000 × (1 + 14/100) = ₹63,840.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹63,840). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "After increasing by 5% over a year, the population of Jaipur is 11,298. What was it a year ago?",
+    "options": [
+      "10733",
+      "10260",
+      "10760",
+      "11260"
+    ],
+    "answer": "10760",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Original × (105/100) = 11,298 ⇒ Original = 11,298 × 100 / 105 = 10,760.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10760). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Convert the fraction 4/20 into a percentage.",
+    "options": [
+      "17.5%",
+      "25%",
+      "22.5%",
+      "20%"
+    ],
+    "answer": "20%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• (4/20) × 100 = 20%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Pooja multiplied a positive number by 1/5 instead of 5/1. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "86%",
+      "96%",
+      "2400%",
+      "106%"
+    ],
+    "answer": "96%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 5/1, wrong factor = 1/5. % Error = |(1/5 − 5/1)| ÷ (5/1) × 100 = 96.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (96%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 32% of a number exceeds 22% of the same number by 47, find 60% of the number.",
+    "options": [
+      "470",
+      "235",
+      "282",
+      "329"
+    ],
+    "answer": "282",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (32% − 22%) = 10% of the number = 47.\n• Number = (47 × 100) / 10 = 470.\n• Therefore 60% of 470 = 282.\n• Mental-math split: 10% of 470 = 47, so 60% = 6 × 47 = 282.\nStep 3: Check & Final Answer\nCorrect choice: Option C (282). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "In a campus test with 875 total marks, Sonal scored 24%. How many marks did Sonal score?",
+    "options": [
+      "235",
+      "210",
+      "185",
+      "234"
+    ],
+    "answer": "210",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 24% of 875 = (24/100) × 875 = 210.\nStep 3: Check & Final Answer\nCorrect choice: Option B (210). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "150 is what percentage of 400?",
+    "options": [
+      "37.5%",
+      "62.5%",
+      "32.5%",
+      "42.5%"
+    ],
+    "answer": "37.5%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (150 / 400) × 100 = 37.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (37.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 440 is increased by 20%. What is the new value?",
+    "options": [
+      "88",
+      "352",
+      "528",
+      "548"
+    ],
+    "answer": "528",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 20% of 440 = 88.\n• New value = 440 + 88 = 528.\n• Mental-math split: 10% of 440 = 44, so 20% = 2 × 44 = 88.\nStep 3: Check & Final Answer\nCorrect choice: Option C (528). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Omkar's salary is 25% more than Nikhil's salary. By what percentage is Nikhil's salary less than Omkar's?",
+    "options": [
+      "20%",
+      "25%",
+      "18.75%",
+      "15%"
+    ],
+    "answer": "20%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 + x)] × 100 = (25 / 125) × 100 = 20%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (20%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Ankit scored 56 marks in a test and failed by 34 marks. If the passing percentage is 36%, find the maximum marks.",
+    "options": [
+      "200",
+      "300",
+      "350",
+      "250"
+    ],
+    "answer": "250",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 56 + 34 = 90.\n• Since 36% of total = 90, total = (90 × 100) ÷ 36 = 250.\nStep 3: Check & Final Answer\nCorrect choice: Option D (250). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "Dhruv earns ₹66,000 per month at Infosys. After a 15% appraisal hike, what is Dhruv's new monthly salary?",
+    "options": [
+      "₹76,900",
+      "₹74,900",
+      "₹9,900",
+      "₹75,900"
+    ],
+    "answer": "₹75,900",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New salary = ₹66,000 × (1 + 15/100) = ₹75,900.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹75,900). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "The population of Delhi is 3,984. If it decreases by 25% in a year, what will be the population after 1 year?",
+    "options": [
+      "3488",
+      "996",
+      "4980",
+      "2988"
+    ],
+    "answer": "2988",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New population = 3,984 × (75/100) = 2,988.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2988). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 4 : 7 : 9. What percentage of the total is the second part?",
+    "options": [
+      "35%",
+      "45%",
+      "20%",
+      "40%"
+    ],
+    "answer": "35%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 4 + 7 + 9 = 20.\n• Second part = (7/20) × 100 = 35%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Harsh multiplied a positive number by 2/5 instead of 5/2. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "94%",
+      "525%",
+      "84%",
+      "74%"
+    ],
+    "answer": "84%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 5/2, wrong factor = 2/5. % Error = |(2/5 − 5/2)| ÷ (5/2) × 100 = 84.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (84%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 62% of a number exceeds 45% of the same number by 136, find 20% of the number.",
+    "options": [
+      "24",
+      "160",
+      "296",
+      "800"
+    ],
+    "answer": "160",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (62% − 45%) = 17% of the number = 136.\n• Number = (136 × 100) / 17 = 800.\n• Therefore 20% of 800 = 160.\n• Mental-math split: 10% of 800 = 80, so 20% = 2 × 80 = 160.\nStep 3: Check & Final Answer\nCorrect choice: Option B (160). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "Evaluate: 32% of 1,850.",
+    "options": [
+      "567",
+      "617",
+      "624",
+      "592"
+    ],
+    "answer": "592",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 32% of 1,850 = (32/100) × 1,850 = 592.\nStep 3: Check & Final Answer\nCorrect choice: Option D (592). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "425 is what percentage of 500?",
+    "options": [
+      "80%",
+      "90%",
+      "85%",
+      "15%"
+    ],
+    "answer": "85%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (425 / 500) × 100 = 85%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (85%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 880 is decreased by 30%. What is the new value?",
+    "options": [
+      "616",
+      "1144",
+      "646",
+      "264"
+    ],
+    "answer": "616",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 30% of 880 = 264.\n• New value = 880 − 264 = 616.\n• Mental-math split: 10% of 880 = 88, so 30% = 3 × 88 = 264.\nStep 3: Check & Final Answer\nCorrect choice: Option A (616). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Pranav's salary is 25% more than Kriti's salary. By what percentage is Kriti's salary less than Pranav's?",
+    "options": [
+      "15%",
+      "25%",
+      "18.75%",
+      "20%"
+    ],
+    "answer": "20%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 + x)] × 100 = (25 / 125) × 100 = 20%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Aditya scored 147 marks in a test and failed by 51 marks. If the passing percentage is 33%, find the maximum marks.",
+    "options": [
+      "550",
+      "700",
+      "650",
+      "600"
+    ],
+    "answer": "600",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 147 + 51 = 198.\n• Since 33% of total = 198, total = (198 × 100) ÷ 33 = 600.\nStep 3: Check & Final Answer\nCorrect choice: Option D (600). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "A camera priced at ₹3,400 is offered at a flat 18% discount. How much does Vikram pay?",
+    "options": [
+      "₹2,888",
+      "₹2,788",
+      "₹4,012",
+      "₹612"
+    ],
+    "answer": "₹2,788",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Discount = 18% of ₹3,400 = ₹612.\n• Sale price = ₹2,788.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹2,788). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "After increasing by 4% over a year, the population of Mumbai is 38,532. What was it a year ago?",
+    "options": [
+      "37050",
+      "36990",
+      "36550",
+      "37550"
+    ],
+    "answer": "37050",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Original × (104/100) = 38,532 ⇒ Original = 38,532 × 100 / 104 = 37,050.\nStep 3: Check & Final Answer\nCorrect choice: Option A (37050). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 1 : 4 : 5. What percentage of the total is the second part?",
+    "options": [
+      "10%",
+      "50%",
+      "40%",
+      "45%"
+    ],
+    "answer": "40%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 1 + 4 + 5 = 10.\n• Second part = (4/10) × 100 = 40%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (40%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Swati multiplied a positive number by 3/4 instead of 3/8. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "110%",
+      "50%",
+      "100%",
+      "90%"
+    ],
+    "answer": "100%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 3/8, wrong factor = 3/4. % Error = |(3/4 − 3/8)| ÷ (3/8) × 100 = 100.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (100%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 67% of a number exceeds 7% of the same number by 141, find the number.",
+    "options": [
+      "376",
+      "470",
+      "94",
+      "235"
+    ],
+    "answer": "235",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (67% − 7%) = 60% of the number = 141.\n• Number = (141 × 100) / 60 = 235.\n• Therefore 100% of 235 = 235.\n• Mental-math split: 10% of 235 = 23.5, so 100% = 10 × 23.5 = 235.\nStep 3: Check & Final Answer\nCorrect choice: Option D (235). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "Evaluate: 65% of 240.",
+    "options": [
+      "176",
+      "156",
+      "221",
+      "136"
+    ],
+    "answer": "156",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 65% of 240 = (65/100) × 240 = 156.\nStep 3: Check & Final Answer\nCorrect choice: Option B (156). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "140 is what percentage of 400?",
+    "options": [
+      "40%",
+      "30%",
+      "35%",
+      "65%"
+    ],
+    "answer": "35%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (140 / 400) × 100 = 35%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (35%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 4,460 is increased by 5%. What is the new value?",
+    "options": [
+      "4683",
+      "4237",
+      "223",
+      "4688"
+    ],
+    "answer": "4683",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 5% of 4,460 = 223.\n• New value = 4,460 + 223 = 4,683.\n• Mental-math split: 1% of 4,460 = 44.6, so 5% = 5 × 44.6 = 223.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4683). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Manish's salary is 100% more than Pankaj's salary. By what percentage is Pankaj's salary less than Manish's?",
+    "options": [
+      "50%",
+      "45%",
+      "55%",
+      "100%"
+    ],
+    "answer": "50%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 + x)] × 100 = (100 / 200) × 100 = 50%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (50%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Sonal scored 91 marks in a test and failed by 59 marks. If the passing percentage is 50%, find the maximum marks.",
+    "options": [
+      "350",
+      "400",
+      "300",
+      "250"
+    ],
+    "answer": "300",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 91 + 59 = 150.\n• Since 50% of total = 150, total = (150 × 100) ÷ 50 = 300.\nStep 3: Check & Final Answer\nCorrect choice: Option C (300). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "A router priced at ₹13,000 is offered at a flat 10% discount. How much does Kriti pay?",
+    "options": [
+      "₹11,700",
+      "₹14,300",
+      "₹11,800",
+      "₹1,300"
+    ],
+    "answer": "₹11,700",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Discount = 10% of ₹13,000 = ₹1,300.\n• Sale price = ₹11,700.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹11,700). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "The population of Ahmedabad is 30,600. If it increases by 15% in a year, what will be the population after 1 year?",
+    "options": [
+      "4590",
+      "35190",
+      "26010",
+      "35690"
+    ],
+    "answer": "35190",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New population = 30,600 × (115/100) = 35,190.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35190). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 1 : 3 : 4. What percentage of the total is the second part?",
+    "options": [
+      "12.5%",
+      "37.5%",
+      "50%",
+      "42.5%"
+    ],
+    "answer": "37.5%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 1 + 3 + 4 = 8.\n• Second part = (3/8) × 100 = 37.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (37.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Shreya multiplied a positive number by 2/5 instead of 4/5. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "60%",
+      "40%",
+      "100%",
+      "50%"
+    ],
+    "answer": "50%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 4/5, wrong factor = 2/5. % Error = |(2/5 − 4/5)| ÷ (4/5) × 100 = 50.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 60% of a number exceeds 21% of the same number by 1209, find 25% of the number.",
+    "options": [
+      "3100",
+      "1984",
+      "775",
+      "1"
+    ],
+    "answer": "775",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (60% − 21%) = 39% of the number = 1209.\n• Number = (1209 × 100) / 39 = 3100.\n• Therefore 25% of 3100 = 775.\nStep 3: Check & Final Answer\nCorrect choice: Option C (775). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "In a campus test with 130 total marks, Omkar scored 60%. How many marks did Omkar score?",
+    "options": [
+      "83",
+      "73",
+      "138",
+      "78"
+    ],
+    "answer": "78",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 60% of 130 = (60/100) × 130 = 78.\n• Mental-math split: 10% of 130 = 13, so 60% = 6 × 13 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option D (78). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "15 is what percentage of 120?",
+    "options": [
+      "87.5%",
+      "7.5%",
+      "17.5%",
+      "12.5%"
+    ],
+    "answer": "12.5%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (15 / 120) × 100 = 12.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 1,440 is decreased by 15%. What is the new value?",
+    "options": [
+      "1239",
+      "1656",
+      "216",
+      "1224"
+    ],
+    "answer": "1224",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 15% of 1,440 = 216.\n• New value = 1,440 − 216 = 1,224.\n• Mental-math split: 1% of 1,440 = 14.4, so 15% = 15 × 14.4 = 216.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1224). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Manish's salary is 30% more than Rahul's salary. By what percentage is Rahul's salary less than Manish's (rounded to 2 decimal places)?",
+    "options": [
+      "28.08%",
+      "23.08%",
+      "18.08%",
+      "30%"
+    ],
+    "answer": "23.08%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 + x)] × 100 = (30 / 130) × 100 = 23.08%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (23.08%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Radhika scored 275 marks in a test and failed by 40 marks. If the passing percentage is 42%, find the maximum marks.",
+    "options": [
+      "750",
+      "700",
+      "850",
+      "800"
+    ],
+    "answer": "750",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 275 + 40 = 315.\n• Since 42% of total = 315, total = (315 × 100) ÷ 42 = 750.\nStep 3: Check & Final Answer\nCorrect choice: Option A (750). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "Anjali earns ₹90,000 per month at HSBC. After a 12% appraisal hike, what is Anjali's new monthly salary?",
+    "options": [
+      "₹101,800",
+      "₹10,800",
+      "₹100,800",
+      "₹99,800"
+    ],
+    "answer": "₹100,800",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New salary = ₹90,000 × (1 + 12/100) = ₹100,800.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹100,800). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "The population of Mysuru is 3,500. If it increases by 25% in a year, what will be the population after 1 year?",
+    "options": [
+      "875",
+      "4375",
+      "4875",
+      "2625"
+    ],
+    "answer": "4375",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New population = 3,500 × (125/100) = 4,375.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4375). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 7 : 6 : 3. What percentage of the total is the second part?",
+    "options": [
+      "42.5%",
+      "43.75%",
+      "18.75%",
+      "37.5%"
+    ],
+    "answer": "37.5%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 7 + 6 + 3 = 16.\n• Second part = (6/16) × 100 = 37.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (37.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Tarun multiplied a positive number by 2/5 instead of 5/2. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "84%",
+      "94%",
+      "525%",
+      "74%"
+    ],
+    "answer": "84%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 5/2, wrong factor = 2/5. % Error = |(2/5 − 5/2)| ÷ (5/2) × 100 = 84.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (84%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 46% of a number exceeds 14% of the same number by 80, find 20% of the number.",
+    "options": [
+      "1",
+      "130",
+      "250",
+      "50"
+    ],
+    "answer": "50",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (46% − 14%) = 32% of the number = 80.\n• Number = (80 × 100) / 32 = 250.\n• Therefore 20% of 250 = 50.\n• Mental-math split: 10% of 250 = 25, so 20% = 2 × 25 = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "A company in Mumbai has 740 employees, and 15% work in cloud engineering. How many employees work in cloud engineering?",
+    "options": [
+      "111",
+      "91",
+      "131",
+      "126"
+    ],
+    "answer": "111",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 15% of 740 = (15/100) × 740 = 111.\n• Mental-math split: 1% of 740 = 7.4, so 15% = 15 × 7.4 = 111.\nStep 3: Check & Final Answer\nCorrect choice: Option A (111). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "35 is what percentage of 200?",
+    "options": [
+      "82.5%",
+      "22.5%",
+      "17.5%",
+      "12.5%"
+    ],
+    "answer": "17.5%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (35 / 200) × 100 = 17.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (17.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 1,280 is increased by 15%. What is the new value?",
+    "options": [
+      "1487",
+      "1472",
+      "192",
+      "1088"
+    ],
+    "answer": "1472",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 15% of 1,280 = 192.\n• New value = 1,280 + 192 = 1,472.\n• Mental-math split: 1% of 1,280 = 12.8, so 15% = 15 × 12.8 = 192.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1472). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Tanya's score is 40% less than Rahul's score. By what percentage is Rahul's score more than Tanya's (rounded to 2 decimal places)?",
+    "options": [
+      "40%",
+      "66.67%",
+      "71.67%",
+      "61.67%"
+    ],
+    "answer": "66.67%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 − x)] × 100 = (40 / 60) × 100 = 66.67%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (66.67%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Ankit scored 179 marks in a test and failed by 46 marks. If the passing percentage is 30%, find the maximum marks.",
+    "options": [
+      "700",
+      "850",
+      "800",
+      "750"
+    ],
+    "answer": "750",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 179 + 46 = 225.\n• Since 30% of total = 225, total = (225 × 100) ÷ 30 = 750.\nStep 3: Check & Final Answer\nCorrect choice: Option D (750). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "A tablet priced at ₹10,800 is offered at a flat 35% discount. How much does Isha pay?",
+    "options": [
+      "₹7,120",
+      "₹7,020",
+      "₹3,780",
+      "₹14,580"
+    ],
+    "answer": "₹7,020",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Discount = 35% of ₹10,800 = ₹3,780.\n• Sale price = ₹7,020.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹7,020). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "After increasing by 25% over a year, the population of Bengaluru is 5,250. What was it a year ago?",
+    "options": [
+      "3937",
+      "4700",
+      "4200",
+      "3700"
+    ],
+    "answer": "4200",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Original × (125/100) = 5,250 ⇒ Original = 5,250 × 100 / 125 = 4,200.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4200). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 7 : 7 : 6. What percentage of the total is the first part?",
+    "options": [
+      "36%",
+      "30%",
+      "35%",
+      "40%"
+    ],
+    "answer": "35%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 7 + 7 + 6 = 20.\n• First part = (7/20) × 100 = 35%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (35%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Rohan multiplied a positive number by 1/5 instead of 1/2. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "150%",
+      "50%",
+      "60%",
+      "70%"
+    ],
+    "answer": "60%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 1/2, wrong factor = 1/5. % Error = |(1/5 − 1/2)| ÷ (1/2) × 100 = 60.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 49% of a number exceeds 24% of the same number by 55, find 25% of the number.",
+    "options": [
+      "110",
+      "1",
+      "55",
+      "220"
+    ],
+    "answer": "55",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (49% − 24%) = 25% of the number = 55.\n• Number = (55 × 100) / 25 = 220.\n• Therefore 25% of 220 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option C (55). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "A company in Indore has 920 employees, and 30% work in cloud engineering. How many employees work in cloud engineering?",
+    "options": [
+      "286",
+      "266",
+      "306",
+      "276"
+    ],
+    "answer": "276",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 30% of 920 = (30/100) × 920 = 276.\n• Mental-math split: 10% of 920 = 92, so 30% = 3 × 92 = 276.\nStep 3: Check & Final Answer\nCorrect choice: Option D (276). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "90 is what percentage of 240?",
+    "options": [
+      "32.5%",
+      "62.5%",
+      "42.5%",
+      "37.5%"
+    ],
+    "answer": "37.5%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (90 / 240) × 100 = 37.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (37.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 2,300 is increased by 15%. What is the new value?",
+    "options": [
+      "1955",
+      "2645",
+      "345",
+      "2660"
+    ],
+    "answer": "2645",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 15% of 2,300 = 345.\n• New value = 2,300 + 345 = 2,645.\n• Mental-math split: 1% of 2,300 = 23, so 15% = 15 × 23 = 345.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2645). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Vivek's score is 75% less than Rajesh's score. By what percentage is Rajesh's score more than Vivek's?",
+    "options": [
+      "305%",
+      "300%",
+      "75%",
+      "295%"
+    ],
+    "answer": "300%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 − x)] × 100 = (75 / 25) × 100 = 300%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (300%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Prachi scored 260 marks in a test and failed by 10 marks. If the passing percentage is 36%, find the maximum marks.",
+    "options": [
+      "800",
+      "850",
+      "750",
+      "700"
+    ],
+    "answer": "750",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 260 + 10 = 270.\n• Since 36% of total = 270, total = (270 × 100) ÷ 36 = 750.\nStep 3: Check & Final Answer\nCorrect choice: Option C (750). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "A power bank priced at ₹16,000 is offered at a flat 18% discount. How much does Pranav pay?",
+    "options": [
+      "₹13,120",
+      "₹13,220",
+      "₹2,880",
+      "₹18,880"
+    ],
+    "answer": "₹13,120",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Discount = 18% of ₹16,000 = ₹2,880.\n• Sale price = ₹13,120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹13,120). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "The population of Mumbai is 44,800. If it increases by 4% in a year, what will be the population after 1 year?",
+    "options": [
+      "1792",
+      "46592",
+      "47092",
+      "43008"
+    ],
+    "answer": "46592",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New population = 44,800 × (104/100) = 46,592.\nStep 3: Check & Final Answer\nCorrect choice: Option B (46592). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Convert the fraction 13/40 into a percentage.",
+    "options": [
+      "30%",
+      "37.5%",
+      "35%",
+      "32.5%"
+    ],
+    "answer": "32.5%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• (13/40) × 100 = 32.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (32.5%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Vikram multiplied a positive number by 3/5 instead of 5/3. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "74%",
+      "54%",
+      "64%",
+      "177.78%"
+    ],
+    "answer": "64%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 5/3, wrong factor = 3/5. % Error = |(3/5 − 5/3)| ÷ (5/3) × 100 = 64.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (64%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 35% of a number exceeds 16% of the same number by 988, find 75% of the number.",
+    "options": [
+      "2912",
+      "4888",
+      "5200",
+      "3900"
+    ],
+    "answer": "3900",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (35% − 16%) = 19% of the number = 988.\n• Number = (988 × 100) / 19 = 5200.\n• Therefore 75% of 5200 = 3900.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3900). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "In a campus test with 700 total marks, Tejas scored 15%. How many marks did Tejas score?",
+    "options": [
+      "105",
+      "85",
+      "120",
+      "125"
+    ],
+    "answer": "105",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 15% of 700 = (15/100) × 700 = 105.\n• Mental-math split: 1% of 700 = 7, so 15% = 15 × 7 = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option A (105). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Comparison",
+    "question": "18 is what percentage of 120?",
+    "options": [
+      "15%",
+      "10%",
+      "85%",
+      "20%"
+    ],
+    "answer": "15%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• (18 / 120) × 100 = 15%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 1,340 is increased by 15%. What is the new value?",
+    "options": [
+      "1139",
+      "1556",
+      "201",
+      "1541"
+    ],
+    "answer": "1541",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 15% of 1,340 = 201.\n• New value = 1,340 + 201 = 1,541.\n• Mental-math split: 1% of 1,340 = 13.4, so 15% = 15 × 13.4 = 201.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1541). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Abhishek's salary is 20% more than Riya's salary. By what percentage is Riya's salary less than Abhishek's (rounded to 2 decimal places)?",
+    "options": [
+      "16.67%",
+      "11.67%",
+      "20%",
+      "21.67%"
+    ],
+    "answer": "16.67%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 + x)] × 100 = (20 / 120) × 100 = 16.67%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16.67%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Shreya scored 177 marks in a test and failed by 39 marks. If the passing percentage is 36%, find the maximum marks.",
+    "options": [
+      "600",
+      "550",
+      "650",
+      "700"
+    ],
+    "answer": "600",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 177 + 39 = 216.\n• Since 36% of total = 216, total = (216 × 100) ÷ 36 = 600.\nStep 3: Check & Final Answer\nCorrect choice: Option A (600). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "Manish earns ₹68,000 per month at Bosch. After a 10% appraisal hike, what is Manish's new monthly salary?",
+    "options": [
+      "₹74,800",
+      "₹73,800",
+      "₹6,800",
+      "₹75,800"
+    ],
+    "answer": "₹74,800",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New salary = ₹68,000 × (1 + 10/100) = ₹74,800.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹74,800). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "The population of Lucknow is 41,600. If it increases by 15% in a year, what will be the population after 1 year?",
+    "options": [
+      "6240",
+      "47840",
+      "35360",
+      "48340"
+    ],
+    "answer": "47840",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New population = 41,600 × (115/100) = 47,840.\nStep 3: Check & Final Answer\nCorrect choice: Option B (47840). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Three parts are in the ratio 5 : 1 : 10. What percentage of the total is the first part?",
+    "options": [
+      "31.25%",
+      "6.25%",
+      "62.5%",
+      "36.25%"
+    ],
+    "answer": "31.25%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sum of ratio parts = 5 + 1 + 10 = 16.\n• First part = (5/16) × 100 = 31.25%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (31.25%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Nisha multiplied a positive number by 3/10 instead of 10/3. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "1011.11%",
+      "91%",
+      "101%",
+      "81%"
+    ],
+    "answer": "91%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 10/3, wrong factor = 3/10. % Error = |(3/10 − 10/3)| ÷ (10/3) × 100 = 91.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (91%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 62% of a number exceeds 24% of the same number by 1501, find 50% of the number.",
+    "options": [
+      "474",
+      "3476",
+      "1975",
+      "3950"
+    ],
+    "answer": "1975",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (62% − 24%) = 38% of the number = 1501.\n• Number = (1501 × 100) / 38 = 3950.\n• Therefore 50% of 3950 = 1975.\n• Mental-math split: 10% of 3950 = 395, so 50% = 5 × 395 = 1975.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1975). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "Evaluate: 36% of 1,375.",
+    "options": [
+      "470",
+      "531",
+      "520",
+      "495"
+    ],
+    "answer": "495",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 36% of 1,375 = (36/100) × 1,375 = 495.\nStep 3: Check & Final Answer\nCorrect choice: Option D (495). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Increase/Decrease",
+    "question": "A number 2,760 is increased by 15%. What is the new value?",
+    "options": [
+      "414",
+      "3174",
+      "3189",
+      "2346"
+    ],
+    "answer": "3174",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Increase/Decrease (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Change = 15% of 2,760 = 414.\n• New value = 2,760 + 414 = 3,174.\n• Mental-math split: 1% of 2,760 = 27.6, so 15% = 15 × 27.6 = 414.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3174). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Reverse Percentage Comparison",
+    "question": "Pranav's score is 35% less than Arjun's score. By what percentage is Arjun's score more than Pranav's (rounded to 2 decimal places)?",
+    "options": [
+      "53.85%",
+      "35%",
+      "58.85%",
+      "48.85%"
+    ],
+    "answer": "53.85%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Reverse Percentage Comparison (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Formula: [x / (100 − x)] × 100 = (35 / 65) × 100 = 53.85%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (53.85%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Exam Pass/Fail Marks",
+    "question": "Dhruv scored 208 marks in a test and failed by 17 marks. If the passing percentage is 45%, find the maximum marks.",
+    "options": [
+      "550",
+      "450",
+      "500",
+      "600"
+    ],
+    "answer": "500",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Exam Pass/Fail Marks (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Passing marks = 208 + 17 = 225.\n• Since 45% of total = 225, total = (225 × 100) ÷ 45 = 500.\nStep 3: Check & Final Answer\nCorrect choice: Option C (500). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Salary Hike / Simple Discount",
+    "question": "Tarun earns ₹80,000 per month at TCS. After an 18% appraisal hike, what is Tarun's new monthly salary?",
+    "options": [
+      "₹94,400",
+      "₹95,400",
+      "₹93,400",
+      "₹14,400"
+    ],
+    "answer": "₹94,400",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Salary Hike / Simple Discount (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• New salary = ₹80,000 × (1 + 18/100) = ₹94,400.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹94,400). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "1-Year Population Change",
+    "question": "After decreasing by 4% over a year, the population of Nagpur is 22,032. What was it a year ago?",
+    "options": [
+      "22950",
+      "23450",
+      "22450",
+      "22913"
+    ],
+    "answer": "22950",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — 1-Year Population Change (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• Original × (96/100) = 22,032 ⇒ Original = 22,032 × 100 / 96 = 22,950.\nStep 3: Check & Final Answer\nCorrect choice: Option A (22950). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  },
+  {
+    "id": "percentage-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Ratio/Fraction to Percentage",
+    "question": "Convert the fraction 24/40 into a percentage.",
+    "options": [
+      "62.5%",
+      "65%",
+      "60%",
+      "57.5%"
+    ],
+    "answer": "60%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Ratio/Fraction to Percentage (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• (24/40) × 100 = 60%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "percentage-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Error",
+    "question": "Karthik multiplied a positive number by 3/4 instead of 3/8. What is the percentage error in the calculation (rounded to 2 decimal places)?",
+    "options": [
+      "100%",
+      "50%",
+      "110%",
+      "90%"
+    ],
+    "answer": "100%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Error (Easy). Use Error % = (|Correct Value − Wrong Value| ÷ Correct Value) × 100 — always divide by the intended (correct) value, never the wrong one.\nStep 2: Step-by-Step Solution\n• Correct factor = 3/8, wrong factor = 3/4. % Error = |(3/4 − 3/8)| ÷ (3/8) × 100 = 100.00%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (100%). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nFactor out the unknown number (take x = 1 or LCM of denominators) so fractions become simple integers. Pitfall: putting the wrong value in the denominator."
+  },
+  {
+    "id": "percentage-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Percentage Difference Equation",
+    "question": "If 47% of a number exceeds 15% of the same number by 528, find the number.",
+    "options": [
+      "1650",
+      "3300",
+      "1122",
+      "2178"
+    ],
+    "answer": "1650",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Percentage Difference Equation (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• (47% − 15%) = 32% of the number = 528.\n• Number = (528 × 100) / 32 = 1650.\n• Therefore 100% of 1650 = 1650.\n• Mental-math split: 10% of 1650 = 165, so 100% = 10 × 165 = 1650.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1650). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "percentage-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "easy",
+    "subtopic": "Basic Percentage Calculation",
+    "question": "Evaluate: 20% of 145.",
+    "options": [
+      "49",
+      "29",
+      "24",
+      "34"
+    ],
+    "answer": "29",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Percentage — Basic Percentage Calculation (Easy). Anchor the correct 100% base value first, then convert percentages into clean fractions or decimal multipliers.\nStep 2: Step-by-Step Solution\n• 20% of 145 = (20/100) × 145 = 29.\n• Mental-math split: 10% of 145 = 14.5, so 20% = 2 × 14.5 = 29.\nStep 3: Check & Final Answer\nCorrect choice: Option B (29). Check direction and scale: values above 100% grow the base, and successive changes multiply rather than add.\nStep 4: Shortcut & Common Mistake\nUse fraction shortcuts (12.5%=1/8, 16.67%=1/6, 20%=1/5, 25%=1/4) and chain multipliers. Pitfall: dividing by the NEW value instead of the original base."
+  }
+]

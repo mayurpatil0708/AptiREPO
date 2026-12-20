@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "di-ds-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: YoY % Growth",
+    "question": "Revenue and expenditure of Capgemini (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 418 | 380 |\n| 2021 | 576 | 480 |\n| 2022 | 525 | 420 |\n| 2023 | 729 | 540 |\n| 2024 | 700 | 500 |\n\nWhat is the approximate percentage decrease in revenue from 2023 to 2024 (to 2 decimal places)?",
+    "options": [
+      "6.98%",
+      "10.98%",
+      "3.98%",
+      "0.98%"
+    ],
+    "answer": "3.98%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: YoY % Growth (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |700 - 729| / 729 × 100 = 3.98% decrease.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3.98%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Combined Ratio",
+    "question": "CDAC placements by center:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 320 | 201 | 316 | 259 |\n| Noida | 290 | 101 | 200 | 299 |\n| Bengaluru | 253 | 237 | 153 | 277 |\n| Mumbai | 275 | 183 | 184 | 216 |\n| Hyderabad | 160 | 162 | 316 | 114 |\n\nFind the ratio of combined placements of (Hyderabad + Bengaluru) to (Mumbai + Noida) across the years 2024 and 2023.",
+    "options": [
+      "860 : 900",
+      "861 : 899",
+      "860 : 899",
+      "899 : 860"
+    ],
+    "answer": "860 : 899",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Combined Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Hyderabad+Bengaluru = 860; Mumbai+Noida = 899.\n• Ratio = 860:899 = 860 : 899.\nStep 3: Check & Final Answer\nCorrect choice: Option C (860 : 899). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: % More / Less",
+    "question": "CDAC placements across 4 years:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 195 | 123 | 113 | 217 |\n| Noida | 199 | 197 | 301 | 264 |\n| Bengaluru | 103 | 195 | 101 | 287 |\n| Mumbai | 167 | 237 | 291 | 132 |\n| Hyderabad | 98 | 278 | 288 | 275 |\n\nBy what percentage is the 4-year total of Noida more than that of Hyderabad (to 2 decimal places)?",
+    "options": [
+      "2.29%",
+      "6.34%",
+      "0.5%",
+      "2.34%"
+    ],
+    "answer": "2.34%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: % More / Less (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total(Noida) = 961, Total(Hyderabad) = 939.\n• |961-939|/939 × 100 = 2.34%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2.34%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Profit Percentage",
+    "question": "Annual Revenue and Expenditure (₹ crore) of an IT firm (Profit% = (Rev − Exp)/Exp × 100):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 924 | 660 |\n| 2021 | 486 | 360 |\n| 2022 | 616 | 560 |\n| 2023 | 816 | 680 |\n| 2024 | 220 | 200 |\n\nWhat is the Profit % in 2021?",
+    "options": [
+      "40%",
+      "35%",
+      "25.93%",
+      "30%"
+    ],
+    "answer": "35%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Profit Percentage (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Profit = 486 - 360 = 126.\n• Profit% = (126 / 360) × 100 = 35%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart Comparison",
+    "question": "Budget distribution out of ₹480,000:\n\n| Category | Share (%) |\n| --- | ---: |\n| Salaries | 5% |\n| R&D | 40% |\n| Marketing | 40% |\n| Infra | 10% |\n| Operations | 5% |\n\nWhat is the absolute difference between the combined budget of (Infra + R&D) and Salaries?",
+    "options": [
+      "₹192,000",
+      "₹24,000",
+      "₹240,000",
+      "₹216,000"
+    ],
+    "answer": "₹216,000",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart Comparison (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |(10% + 40%) - 5%| = 45% of ₹480,000 = ₹216,000.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹216,000). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Overlapping Averages",
+    "question": "IT firm financial data (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 260 | 200 |\n| 2021 | 364 | 280 |\n| 2022 | 391 | 340 |\n| 2023 | 770 | 700 |\n| 2024 | 552 | 460 |\n\nFind the absolute difference between the average revenue of the first 3 years (2020–2022) and the last 3 years (2022–2024).",
+    "options": [
+      "₹349",
+      "₹222.67",
+      "₹242.67",
+      "₹232.67"
+    ],
+    "answer": "₹232.67",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Overlapping Averages (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• First 3 avg = 1015/3 = 338.33; Last 3 avg = 1713/3 = 571.\n• Difference = ₹232.67 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹232.67). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Peak Growth Year",
+    "question": "Total CDAC placements over 5 years are shown below:\n\n| Year | Placements |\n| --- | ---: |\n| 2020 | 280 |\n| 2021 | 360 |\n| 2022 | 340 |\n| 2023 | 400 |\n| 2024 | 380 |\n\nIn which year was the percentage growth over the previous year the HIGHEST?",
+    "options": [
+      "2024",
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "answer": "2021",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Peak Growth Year (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• YoY growth: 2021=28.57%, 2022=-5.56%, 2023=17.65%, 2024=-5%.\n• Highest is 2021.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2021). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Aggregate Ratio %",
+    "question": "Annual production and exports (in thousand tonnes):\n\n| Year | Production | Export |\n| --- | ---: | ---: |\n| 2020 | 250 | 165 |\n| 2021 | 325 | 120 |\n| 2022 | 375 | 210 |\n| 2023 | 675 | 570 |\n| 2024 | 325 | 135 |\n\nWhat percentage of the total 5-year production was exported (correct to 2 decimal places)?",
+    "options": [
+      "58.54%",
+      "56.98%",
+      "64.54%",
+      "61.54%"
+    ],
+    "answer": "61.54%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Aggregate Ratio % (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Export = 1200, Total Production = 1950.\n• Export% = (1200/1950) × 100 = 61.54%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (61.54%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Two-Column Ratio",
+    "question": "Gender-wise employee count across departments:\n\n| Department | Male | Female |\n| --- | ---: | ---: |\n| Engineering | 80 | 60 |\n| QA | 75 | 100 |\n| HR | 75 | 105 |\n| Finance | 65 | 50 |\n| Sales | 115 | 125 |\n\nWhat is the overall ratio of total Male employees to total Female employees?",
+    "options": [
+      "42 : 44",
+      "41 : 45",
+      "41 : 44",
+      "44 : 41"
+    ],
+    "answer": "41 : 44",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Two-Column Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Male = 410, Total Female = 440.\n• Ratio = 410:440 = 41 : 44.\nStep 3: Check & Final Answer\nCorrect choice: Option C (41 : 44). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Weighted % Marks",
+    "question": "Marks scored with maximum marks indicated in brackets:\n\n| Student | DSA (/100) | DBMS (/150) | OS (/200) | CN (/100) | Java (/150) |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Abhishek | 93 | 83 | 161 | 65 | 136 |\n| Ankit | 55 | 90 | 162 | 65 | 141 |\n| Riya | 64 | 141 | 133 | 64 | 104 |\n| Dhruv | 63 | 73 | 168 | 48 | 130 |\n\nWhat is the overall percentage scored by Abhishek (correct to 2 decimal places)?",
+    "options": [
+      "80.86%",
+      "74.86%",
+      "76.86%",
+      "78.86%"
+    ],
+    "answer": "76.86%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Weighted % Marks (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total scored = 538 out of 700.\n• Overall % = (538/700) × 100 = 76.86%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (76.86%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Revenue from Profit%",
+    "question": "Expenditure and Profit% (Profit% = (Rev − Exp)/Exp × 100) for a company:\n\n| Year | Expenditure (₹ cr) | Profit % |\n| --- | ---: | ---: |\n| 2021 | 220 | 20% |\n| 2022 | 240 | 10% |\n| 2023 | 540 | 40% |\n| 2024 | 460 | 10% |\n\nWhat is the combined Revenue for 2021 and 2022 (in ₹ crore)?",
+    "options": [
+      "₹460",
+      "₹528",
+      "₹568",
+      "₹488"
+    ],
+    "answer": "₹528",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Revenue from Profit% (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Rev(2021) = 220×(1+20/100) = 264; Rev(2022) = 264.\n• Sum = ₹528 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹528). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Quadratic & Sign",
+    "question": "Data Sufficiency: What is the unique value of real number x?\n\nStatement I: x² = 64.\nStatement II: x > 0.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Quadratic & Sign (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives x = 8 or -8 (two values).\n• II alone is insufficient.\n• Together, x = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: System of Equations",
+    "question": "Data Sufficiency: What is the value of x?\n\nStatement I: 5x + 3y = 61.\nStatement II: 6x + 2y = 62.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: System of Equations (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Determinant = -8 ≠ 0, so both independent equations uniquely yield x = 8, y = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Ratios & Counts",
+    "question": "Data Sufficiency: How many boys are in the CDAC batch?\n\nStatement I: The ratio of boys to girls is 5 : 8.\nStatement II: There are 36 more girls than boys.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Ratios & Counts (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• (8-5)k = 36 ⇒ k = 12, so boys = 5×12 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Simple & Compound Interest",
+    "question": "Data Sufficiency: What is the annual rate of simple interest?\n\nStatement I: A sum doubles itself in 12 years at simple interest.\nStatement II: The principal invested is ₹3,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Simple & Compound Interest (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives r = 100 / 12 = 8.33% (independent of P).\n• II alone gives no rate.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Age Ratios",
+    "question": "Data Sufficiency: What is the present age of Simran?\n\nStatement I: The ratio of present ages of Simran and Neha is 3 : 7.\nStatement II: The sum of their ages after 5 years will be 60 years.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Age Ratios (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II gives current sum = 50.\n• Combined with ratio 3:7, Simran = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Trains",
+    "question": "Data Sufficiency: What is the length of the train?\n\nStatement I: The train crosses a signal pole in 16 seconds.\nStatement II: The train travels at 54 km/h.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Trains (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Speed = 54×5/18 = 15 m/s; length = 15×16 = 250 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Divisibility",
+    "question": "Data Sufficiency: Is the positive integer n divisible by 18?\n\nStatement I: n is divisible by 6.\nStatement II: n is divisible by 3.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Divisibility (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Verified over positive integers: I=not sufficient, II=not sufficient, I+II=not sufficient.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Percent vs Value",
+    "question": "Data Sufficiency: By what percentage is Ishaan's salary greater than Vikram's salary?\n\nStatement I: The ratio of Ishaan's salary to Vikram's salary is 3 : 2.\nStatement II: Ishaan's salary is ₹24,000 and Vikram's salary is ₹16,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Either Statement I alone or Statement II alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Percent vs Value (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Ratio alone determines percentage difference ((r1-r2)/r2 × 100), and exact values do too.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Either Statement I alone or Statement II alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: YoY % Growth",
+    "question": "Revenue and expenditure of KPIT (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 702 | 540 |\n| 2021 | 297 | 220 |\n| 2022 | 250 | 200 |\n| 2023 | 260 | 200 |\n| 2024 | 750 | 600 |\n\nWhat is the approximate percentage increase in revenue from 2022 to 2023 (to 2 decimal places)?",
+    "options": [
+      "7%",
+      "11%",
+      "4%",
+      "1%"
+    ],
+    "answer": "4%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: YoY % Growth (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |260 - 250| / 250 × 100 = 4% increase.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Combined Ratio",
+    "question": "CDAC placements by center:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 120 | 188 | 222 | 292 |\n| Noida | 281 | 182 | 317 | 219 |\n| Bengaluru | 304 | 163 | 225 | 167 |\n| Mumbai | 272 | 193 | 135 | 161 |\n| Hyderabad | 102 | 197 | 225 | 231 |\n\nFind the ratio of combined placements of (Mumbai + Hyderabad) to (Pune + Noida) across the years 2021 and 2024.",
+    "options": [
+      "456 : 383",
+      "383 : 456",
+      "384 : 456",
+      "383 : 457"
+    ],
+    "answer": "383 : 456",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Combined Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Mumbai+Hyderabad = 766; Pune+Noida = 912.\n• Ratio = 766:912 = 383 : 456.\nStep 3: Check & Final Answer\nCorrect choice: Option B (383 : 456). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: % More / Less",
+    "question": "CDAC placements across 4 years:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 152 | 277 | 298 | 96 |\n| Noida | 287 | 319 | 119 | 217 |\n| Bengaluru | 310 | 298 | 219 | 256 |\n| Mumbai | 295 | 230 | 171 | 250 |\n| Hyderabad | 215 | 189 | 165 | 290 |\n\nBy what percentage is the 4-year total of Bengaluru more than that of Mumbai (to 2 decimal places)?",
+    "options": [
+      "14.48%",
+      "10.48%",
+      "12.65%",
+      "18.48%"
+    ],
+    "answer": "14.48%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: % More / Less (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total(Bengaluru) = 1083, Total(Mumbai) = 946.\n• |1083-946|/946 × 100 = 14.48%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (14.48%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Profit Percentage",
+    "question": "Annual Revenue and Expenditure (₹ crore) of an IT firm (Profit% = (Rev − Exp)/Exp × 100):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 728 | 520 |\n| 2021 | 338 | 260 |\n| 2022 | 560 | 400 |\n| 2023 | 391 | 340 |\n| 2024 | 990 | 660 |\n\nWhat is the Profit % in 2020?",
+    "options": [
+      "35%",
+      "28.57%",
+      "40%",
+      "45%"
+    ],
+    "answer": "40%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Profit Percentage (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Profit = 728 - 520 = 208.\n• Profit% = (208 / 520) × 100 = 40%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (40%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart Comparison",
+    "question": "Budget distribution out of ₹300,000:\n\n| Category | Share (%) |\n| --- | ---: |\n| Salaries | 5% |\n| R&D | 15% |\n| Marketing | 65% |\n| Infra | 10% |\n| Operations | 5% |\n\nWhat is the absolute difference between the combined budget of (R&D + Salaries) and Operations?",
+    "options": [
+      "₹30,000",
+      "₹60,000",
+      "₹15,000",
+      "₹45,000"
+    ],
+    "answer": "₹45,000",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart Comparison (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |(15% + 5%) - 5%| = 15% of ₹300,000 = ₹45,000.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹45,000). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Overlapping Averages",
+    "question": "IT firm financial data (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 868 | 620 |\n| 2021 | 726 | 660 |\n| 2022 | 930 | 620 |\n| 2023 | 351 | 260 |\n| 2024 | 360 | 300 |\n\nFind the absolute difference between the average revenue of the first 3 years (2020–2022) and the last 3 years (2022–2024).",
+    "options": [
+      "₹284.33",
+      "₹441.5",
+      "₹304.33",
+      "₹294.33"
+    ],
+    "answer": "₹294.33",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Overlapping Averages (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• First 3 avg = 2524/3 = 841.33; Last 3 avg = 1641/3 = 547.\n• Difference = ₹294.33 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹294.33). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Peak Growth Year",
+    "question": "Total CDAC placements over 5 years are shown below:\n\n| Year | Placements |\n| --- | ---: |\n| 2020 | 160 |\n| 2021 | 180 |\n| 2022 | 220 |\n| 2023 | 240 |\n| 2024 | 260 |\n\nIn which year was the percentage growth over the previous year the HIGHEST?",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "2021"
+    ],
+    "answer": "2022",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Peak Growth Year (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• YoY growth: 2021=12.5%, 2022=22.22%, 2023=9.09%, 2024=8.33%.\n• Highest is 2022.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2022). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Aggregate Ratio %",
+    "question": "Annual production and exports (in thousand tonnes):\n\n| Year | Production | Export |\n| --- | ---: | ---: |\n| 2020 | 675 | 465 |\n| 2021 | 275 | 180 |\n| 2022 | 600 | 135 |\n| 2023 | 475 | 120 |\n| 2024 | 550 | 435 |\n\nWhat percentage of the total 5-year production was exported (correct to 2 decimal places)?",
+    "options": [
+      "52.24%",
+      "54.84%",
+      "51.84%",
+      "48.84%"
+    ],
+    "answer": "51.84%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Aggregate Ratio % (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Export = 1335, Total Production = 2575.\n• Export% = (1335/2575) × 100 = 51.84%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (51.84%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Two-Column Ratio",
+    "question": "Gender-wise employee count across departments:\n\n| Department | Male | Female |\n| --- | ---: | ---: |\n| Engineering | 145 | 135 |\n| QA | 145 | 105 |\n| HR | 105 | 75 |\n| Finance | 80 | 80 |\n| Sales | 110 | 125 |\n\nWhat is the overall ratio of total Male employees to total Female employees?",
+    "options": [
+      "10 : 8",
+      "9 : 9",
+      "9 : 8",
+      "8 : 9"
+    ],
+    "answer": "9 : 8",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Two-Column Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Male = 585, Total Female = 520.\n• Ratio = 585:520 = 9 : 8.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 : 8). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Weighted % Marks",
+    "question": "Marks scored with maximum marks indicated in brackets:\n\n| Student | DSA (/100) | DBMS (/150) | OS (/200) | CN (/100) | Java (/150) |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Tanya | 71 | 128 | 115 | 85 | 77 |\n| Aditi | 94 | 132 | 128 | 54 | 109 |\n| Sneha | 79 | 101 | 97 | 50 | 128 |\n| Dhruv | 87 | 92 | 114 | 80 | 78 |\n\nWhat is the overall percentage scored by Sneha (correct to 2 decimal places)?",
+    "options": [
+      "65%",
+      "67%",
+      "66.03%",
+      "63%"
+    ],
+    "answer": "65%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Weighted % Marks (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total scored = 455 out of 700.\n• Overall % = (455/700) × 100 = 65%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (65%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Revenue from Profit%",
+    "question": "Expenditure and Profit% (Profit% = (Rev − Exp)/Exp × 100) for a company:\n\n| Year | Expenditure (₹ cr) | Profit % |\n| --- | ---: | ---: |\n| 2021 | 460 | 40% |\n| 2022 | 440 | 10% |\n| 2023 | 340 | 20% |\n| 2024 | 380 | 10% |\n\nWhat is the combined Revenue for 2022 and 2024 (in ₹ crore)?",
+    "options": [
+      "₹862",
+      "₹902",
+      "₹820",
+      "₹942"
+    ],
+    "answer": "₹902",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Revenue from Profit% (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Rev(2022) = 440×(1+10/100) = 484; Rev(2024) = 418.\n• Sum = ₹902 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹902). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart + Ratio",
+    "question": "Total employees = 2,000. Percentage distribution by department:\n\n| Department | Share (%) |\n| --- | ---: |\n| Engineering | 35% |\n| QA | 10% |\n| HR | 20% |\n| Finance | 20% |\n| Sales | 15% |\n\nIf the Male : Female ratio inside the Finance department is 5 : 3, how many males work in Finance?",
+    "options": [
+      "230",
+      "150",
+      "270",
+      "250"
+    ],
+    "answer": "250",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart + Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Finance count = 20% of 2000 = 400.\n• Males = 400 × 5/(5+3) = 250.\n• Mental-math split: 10% of 2000 = 200, so 20% = 2 × 200 = 400.\nStep 3: Check & Final Answer\nCorrect choice: Option D (250). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Quadratic & Sign",
+    "question": "Data Sufficiency: What is the unique value of real number x?\n\nStatement I: x² = 4.\nStatement II: x > 0.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Quadratic & Sign (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives x = 2 or -2 (two values).\n• II alone is insufficient.\n• Together, x = 2.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Dependent Equations",
+    "question": "Data Sufficiency: What is the value of x?\n\nStatement I: 5x + 4y = 77.\nStatement II: 15x + 12y = 231.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Dependent Equations (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Determinant = 5×12 - 4×15 = 0 (proportional equations). x is not unique.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Ratios & Counts",
+    "question": "Data Sufficiency: How many boys are in the CDAC batch?\n\nStatement I: The ratio of boys to girls is 5 : 7.\nStatement II: Boys constitute 41 2/3% of the batch.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Ratios & Counts (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Both statements express the exact same ratio 5:7 with no absolute count.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Simple & Compound Interest",
+    "question": "Data Sufficiency: What is the annual rate of simple interest?\n\nStatement I: The investment lasts for 2 years.\nStatement II: The sum of ₹5,000 yields ₹2,000 as SI in 2 years.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Simple & Compound Interest (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II gives P, SI, and t → r = 20%.\n• I only gives t.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Statement II alone is sufficient, while Statement I alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Age Ratios",
+    "question": "Data Sufficiency: What is the present age of Aishwarya?\n\nStatement I: The ratio of present ages of Aishwarya and Yash is 2 : 5.\nStatement II: The sum of their ages after 5 years will be 52 years.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Age Ratios (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II gives current sum = 42.\n• Combined with ratio 2:5, Aishwarya = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Trains",
+    "question": "Data Sufficiency: What is the length of the train?\n\nStatement I: The train crosses a 300 m platform in 36 seconds.\nStatement II: A second train is twice as long.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Trains (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• One equation with two unknowns (train length and speed) cannot be solved.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Divisibility",
+    "question": "Data Sufficiency: Is the positive integer n divisible by 12?\n\nStatement I: n is divisible by 6.\nStatement II: n is divisible by 2.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Divisibility (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Verified over positive integers: I=not sufficient, II=not sufficient, I+II=not sufficient.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Percent vs Value",
+    "question": "Data Sufficiency: By what percentage is Vaishali's salary greater than Ritesh's salary?\n\nStatement I: The ratio of Vaishali's salary to Ritesh's salary is 4 : 2.\nStatement II: Vaishali's salary is ₹32,000 and Ritesh's salary is ₹16,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Either Statement I alone or Statement II alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Percent vs Value (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Ratio alone determines percentage difference ((r1-r2)/r2 × 100), and exact values do too.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Either Statement I alone or Statement II alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: YoY % Growth",
+    "question": "Revenue and expenditure of Barclays (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 616 | 560 |\n| 2021 | 442 | 340 |\n| 2022 | 754 | 580 |\n| 2023 | 875 | 700 |\n| 2024 | 440 | 400 |\n\nWhat is the approximate percentage increase in revenue from 2021 to 2022 (to 2 decimal places)?",
+    "options": [
+      "67.59%",
+      "73.59%",
+      "70.59%",
+      "77.59%"
+    ],
+    "answer": "70.59%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: YoY % Growth (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |754 - 442| / 442 × 100 = 70.59% increase.\nStep 3: Check & Final Answer\nCorrect choice: Option C (70.59%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Combined Ratio",
+    "question": "CDAC placements by center:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 135 | 156 | 170 | 235 |\n| Noida | 103 | 175 | 171 | 110 |\n| Bengaluru | 315 | 223 | 292 | 167 |\n| Mumbai | 261 | 305 | 292 | 146 |\n| Hyderabad | 230 | 211 | 247 | 153 |\n\nFind the ratio of combined placements of (Noida + Pune) to (Hyderabad + Mumbai) across the years 2021 and 2023.",
+    "options": [
+      "579 : 1031",
+      "580 : 1030",
+      "579 : 1030",
+      "1030 : 579"
+    ],
+    "answer": "579 : 1030",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Combined Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Noida+Pune = 579; Hyderabad+Mumbai = 1030.\n• Ratio = 579:1030 = 579 : 1030.\nStep 3: Check & Final Answer\nCorrect choice: Option C (579 : 1030). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: % More / Less",
+    "question": "CDAC placements across 4 years:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 102 | 258 | 312 | 201 |\n| Noida | 85 | 245 | 259 | 311 |\n| Bengaluru | 144 | 93 | 111 | 153 |\n| Mumbai | 129 | 156 | 126 | 204 |\n| Hyderabad | 96 | 93 | 282 | 89 |\n\nBy what percentage is the 4-year total of Pune more than that of Bengaluru (to 2 decimal places)?",
+    "options": [
+      "70.25%",
+      "74.25%",
+      "78.25%",
+      "42.61%"
+    ],
+    "answer": "74.25%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: % More / Less (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total(Pune) = 873, Total(Bengaluru) = 501.\n• |873-501|/501 × 100 = 74.25%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (74.25%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Profit Percentage",
+    "question": "Annual Revenue and Expenditure (₹ crore) of an IT firm (Profit% = (Rev − Exp)/Exp × 100):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 560 | 400 |\n| 2021 | 884 | 680 |\n| 2022 | 648 | 540 |\n| 2023 | 432 | 360 |\n| 2024 | 250 | 200 |\n\nWhat is the Profit % in 2021?",
+    "options": [
+      "23.08%",
+      "35%",
+      "25%",
+      "30%"
+    ],
+    "answer": "30%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Profit Percentage (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Profit = 884 - 680 = 204.\n• Profit% = (204 / 680) × 100 = 30%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (30%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart Comparison",
+    "question": "Budget distribution out of ₹120,000:\n\n| Category | Share (%) |\n| --- | ---: |\n| Salaries | 10% |\n| R&D | 30% |\n| Marketing | 10% |\n| Infra | 10% |\n| Operations | 40% |\n\nWhat is the absolute difference between the combined budget of (Operations + Marketing) and Infra?",
+    "options": [
+      "₹54,000",
+      "₹48,000",
+      "₹12,000",
+      "₹42,000"
+    ],
+    "answer": "₹48,000",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart Comparison (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |(40% + 10%) - 10%| = 40% of ₹120,000 = ₹48,000.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹48,000). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Overlapping Averages",
+    "question": "IT firm financial data (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 676 | 520 |\n| 2021 | 378 | 280 |\n| 2022 | 510 | 340 |\n| 2023 | 300 | 240 |\n| 2024 | 450 | 300 |\n\nFind the absolute difference between the average revenue of the first 3 years (2020–2022) and the last 3 years (2022–2024).",
+    "options": [
+      "₹152",
+      "₹101.33",
+      "₹111.33",
+      "₹91.33"
+    ],
+    "answer": "₹101.33",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Overlapping Averages (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• First 3 avg = 1564/3 = 521.33; Last 3 avg = 1260/3 = 420.\n• Difference = ₹101.33 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹101.33). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Peak Growth Year",
+    "question": "Total CDAC placements over 5 years are shown below:\n\n| Year | Placements |\n| --- | ---: |\n| 2020 | 250 |\n| 2021 | 290 |\n| 2022 | 390 |\n| 2023 | 450 |\n| 2024 | 510 |\n\nIn which year was the percentage growth over the previous year the HIGHEST?",
+    "options": [
+      "2024",
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "answer": "2022",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Peak Growth Year (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• YoY growth: 2021=16%, 2022=34.48%, 2023=15.38%, 2024=13.33%.\n• Highest is 2022.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2022). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Aggregate Ratio %",
+    "question": "Annual production and exports (in thousand tonnes):\n\n| Year | Production | Export |\n| --- | ---: | ---: |\n| 2020 | 525 | 90 |\n| 2021 | 225 | 90 |\n| 2022 | 375 | 135 |\n| 2023 | 225 | 60 |\n| 2024 | 550 | 90 |\n\nWhat percentage of the total 5-year production was exported (correct to 2 decimal places)?",
+    "options": [
+      "27.23%",
+      "21.47%",
+      "24.47%",
+      "27.47%"
+    ],
+    "answer": "24.47%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Aggregate Ratio % (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Export = 465, Total Production = 1900.\n• Export% = (465/1900) × 100 = 24.47%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24.47%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Two-Column Ratio",
+    "question": "Gender-wise employee count across departments:\n\n| Department | Male | Female |\n| --- | ---: | ---: |\n| Engineering | 135 | 120 |\n| QA | 85 | 110 |\n| HR | 130 | 50 |\n| Finance | 105 | 25 |\n| Sales | 70 | 85 |\n\nWhat is the overall ratio of total Male employees to total Female employees?",
+    "options": [
+      "35 : 26",
+      "35 : 27",
+      "36 : 26",
+      "26 : 35"
+    ],
+    "answer": "35 : 26",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Two-Column Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Male = 525, Total Female = 390.\n• Ratio = 525:390 = 35 : 26.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35 : 26). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Weighted % Marks",
+    "question": "Marks scored with maximum marks indicated in brackets:\n\n| Student | DSA (/100) | DBMS (/150) | OS (/200) | CN (/100) | Java (/150) |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Tushar | 64 | 92 | 138 | 51 | 74 |\n| Riya | 56 | 81 | 126 | 50 | 119 |\n| Pranav | 51 | 118 | 186 | 74 | 107 |\n| Kriti | 76 | 85 | 115 | 92 | 83 |\n\nWhat is the overall percentage scored by Tushar (correct to 2 decimal places)?",
+    "options": [
+      "57.86%",
+      "61.86%",
+      "58.93%",
+      "59.86%"
+    ],
+    "answer": "59.86%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Weighted % Marks (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total scored = 419 out of 700.\n• Overall % = (419/700) × 100 = 59.86%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (59.86%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Revenue from Profit%",
+    "question": "Expenditure and Profit% (Profit% = (Rev − Exp)/Exp × 100) for a company:\n\n| Year | Expenditure (₹ cr) | Profit % |\n| --- | ---: | ---: |\n| 2021 | 480 | 25% |\n| 2022 | 560 | 30% |\n| 2023 | 480 | 10% |\n| 2024 | 260 | 25% |\n\nWhat is the combined Revenue for 2021 and 2024 (in ₹ crore)?",
+    "options": [
+      "₹925",
+      "₹885",
+      "₹740",
+      "₹965"
+    ],
+    "answer": "₹925",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Revenue from Profit% (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Rev(2021) = 480×(1+25/100) = 600; Rev(2024) = 325.\n• Sum = ₹925 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹925). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart + Ratio",
+    "question": "Total employees = 2,000. Percentage distribution by department:\n\n| Department | Share (%) |\n| --- | ---: |\n| Engineering | 30% |\n| QA | 15% |\n| HR | 10% |\n| Finance | 10% |\n| Sales | 35% |\n\nIf the Male : Female ratio inside the Engineering department is 1 : 4, how many females work in Engineering?",
+    "options": [
+      "120",
+      "480",
+      "500",
+      "460"
+    ],
+    "answer": "480",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart + Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Engineering count = 30% of 2000 = 600.\n• Females = 600 × 4/(1+4) = 480.\n• Mental-math split: 10% of 2000 = 200, so 30% = 3 × 200 = 600.\nStep 3: Check & Final Answer\nCorrect choice: Option B (480). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Quadratic & Sign",
+    "question": "Data Sufficiency: What is the value of x?\n\nStatement I: x² - 2x - 24 = 0.\nStatement II: x < 8.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Quadratic & Sign (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Roots are -4 and 6; both satisfy x < 8, so x is not unique.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Linear Combinations",
+    "question": "Data Sufficiency: What is the value of 5x + 5y?\n\nStatement I: x + 2y = 21.\nStatement II: 15x + 15y = 180.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Linear Combinations (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Dividing Statement II by 3 directly gives 5x + 5y = 60.\n• I alone leaves it undetermined.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Statement II alone is sufficient, while Statement I alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Ratios & Counts",
+    "question": "Data Sufficiency: How many boys are in the CDAC batch?\n\nStatement I: The ratio of boys to girls is 2 : 6.\nStatement II: Boys constitute 25% of the batch.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Ratios & Counts (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Both statements express the exact same ratio 2:6 with no absolute count.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Simple & Compound Interest",
+    "question": "Data Sufficiency: What is the annual rate of simple interest?\n\nStatement I: The investment lasts for 3 years.\nStatement II: The sum of ₹6,000 yields ₹3,600 as SI in 3 years.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Simple & Compound Interest (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II gives P, SI, and t → r = 20%.\n• I only gives t.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Statement II alone is sufficient, while Statement I alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Age Ratios",
+    "question": "Data Sufficiency: What is the present age of Priya?\n\nStatement I: The ratio of present ages of Priya and Tejas is 3 : 5.\nStatement II: Priya is younger than Tejas.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Age Ratios (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II adds no numerical scale beyond 3 < 5, so actual ages cannot be found.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Trains",
+    "question": "Data Sufficiency: What is the length of the train?\n\nStatement I: The train crosses a signal pole in 5 seconds.\nStatement II: The train travels at 108 km/h.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Trains (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Speed = 108×5/18 = 30 m/s; length = 30×5 = 150 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Percent vs Value",
+    "question": "Data Sufficiency: By what percentage is Bhavna's salary greater than Nitin's salary?\n\nStatement I: Bhavna's salary is 5/4 times Nitin's salary.\nStatement II: Their combined salary is ₹90,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Percent vs Value (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I fixes the exact ratio (hence exact % difference).\n• Combined sum alone gives no split.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: YoY % Growth",
+    "question": "Revenue and expenditure of KPIT (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 450 | 300 |\n| 2021 | 744 | 620 |\n| 2022 | 442 | 340 |\n| 2023 | 754 | 580 |\n| 2024 | 324 | 240 |\n\nWhat is the approximate percentage decrease in revenue from 2023 to 2024 (to 2 decimal places)?",
+    "options": [
+      "54.03%",
+      "64.03%",
+      "57.03%",
+      "60.03%"
+    ],
+    "answer": "57.03%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: YoY % Growth (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |324 - 754| / 754 × 100 = 57.03% decrease.\nStep 3: Check & Final Answer\nCorrect choice: Option C (57.03%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Combined Ratio",
+    "question": "CDAC placements by center:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 258 | 199 | 208 | 234 |\n| Noida | 310 | 88 | 316 | 117 |\n| Bengaluru | 293 | 213 | 244 | 219 |\n| Mumbai | 182 | 209 | 288 | 314 |\n| Hyderabad | 279 | 289 | 207 | 286 |\n\nFind the ratio of combined placements of (Hyderabad + Mumbai) to (Bengaluru + Noida) across the years 2024 and 2021.",
+    "options": [
+      "1061 : 940",
+      "939 : 1061",
+      "1062 : 939",
+      "1061 : 939"
+    ],
+    "answer": "1061 : 939",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Combined Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Hyderabad+Mumbai = 1061; Bengaluru+Noida = 939.\n• Ratio = 1061:939 = 1061 : 939.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1061 : 939). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: % More / Less",
+    "question": "CDAC placements across 4 years:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 243 | 196 | 90 | 107 |\n| Noida | 251 | 212 | 123 | 112 |\n| Bengaluru | 246 | 216 | 299 | 119 |\n| Mumbai | 298 | 296 | 268 | 286 |\n| Hyderabad | 259 | 310 | 213 | 169 |\n\nBy what percentage is the 4-year total of Bengaluru less than that of Hyderabad (to 2 decimal places)?",
+    "options": [
+      "3.47%",
+      "7.47%",
+      "8.07%",
+      "11.47%"
+    ],
+    "answer": "7.47%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: % More / Less (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total(Bengaluru) = 880, Total(Hyderabad) = 951.\n• |880-951|/951 × 100 = 7.47%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7.47%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Profit Percentage",
+    "question": "Annual Revenue and Expenditure (₹ crore) of an IT firm (Profit% = (Rev − Exp)/Exp × 100):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 437 | 380 |\n| 2021 | 351 | 260 |\n| 2022 | 660 | 600 |\n| 2023 | 875 | 700 |\n| 2024 | 616 | 560 |\n\nWhat is the Profit % in 2023?",
+    "options": [
+      "20%",
+      "35%",
+      "30%",
+      "25%"
+    ],
+    "answer": "25%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Profit Percentage (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Profit = 875 - 700 = 175.\n• Profit% = (175 / 700) × 100 = 25%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart Comparison",
+    "question": "Budget distribution out of ₹240,000:\n\n| Category | Share (%) |\n| --- | ---: |\n| Salaries | 30% |\n| R&D | 25% |\n| Marketing | 5% |\n| Infra | 10% |\n| Operations | 30% |\n\nWhat is the absolute difference between the combined budget of (Infra + Operations) and Salaries?",
+    "options": [
+      "₹24,000",
+      "₹36,000",
+      "₹12,000",
+      "₹72,000"
+    ],
+    "answer": "₹24,000",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart Comparison (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |(10% + 30%) - 30%| = 10% of ₹240,000 = ₹24,000.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹24,000). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Overlapping Averages",
+    "question": "IT firm financial data (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 532 | 380 |\n| 2021 | 748 | 680 |\n| 2022 | 837 | 620 |\n| 2023 | 675 | 540 |\n| 2024 | 510 | 340 |\n\nFind the absolute difference between the average revenue of the first 3 years (2020–2022) and the last 3 years (2022–2024).",
+    "options": [
+      "₹31.67",
+      "₹41.67",
+      "₹21.67",
+      "₹47.5"
+    ],
+    "answer": "₹31.67",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Overlapping Averages (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• First 3 avg = 2117/3 = 705.67; Last 3 avg = 2022/3 = 674.\n• Difference = ₹31.67 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹31.67). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Peak Growth Year",
+    "question": "Total CDAC placements over 5 years are shown below:\n\n| Year | Placements |\n| --- | ---: |\n| 2020 | 190 |\n| 2021 | 170 |\n| 2022 | 190 |\n| 2023 | 200 |\n| 2024 | 280 |\n\nIn which year was the percentage growth over the previous year the HIGHEST?",
+    "options": [
+      "2023",
+      "2021",
+      "2024",
+      "2022"
+    ],
+    "answer": "2024",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Peak Growth Year (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• YoY growth: 2021=-10.53%, 2022=11.76%, 2023=5.26%, 2024=40%.\n• Highest is 2024.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2024). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Aggregate Ratio %",
+    "question": "Annual production and exports (in thousand tonnes):\n\n| Year | Production | Export |\n| --- | ---: | ---: |\n| 2020 | 500 | 240 |\n| 2021 | 225 | 120 |\n| 2022 | 625 | 300 |\n| 2023 | 425 | 360 |\n| 2024 | 525 | 360 |\n\nWhat percentage of the total 5-year production was exported (correct to 2 decimal places)?",
+    "options": [
+      "60.52%",
+      "60%",
+      "63%",
+      "57%"
+    ],
+    "answer": "60%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Aggregate Ratio % (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Export = 1380, Total Production = 2300.\n• Export% = (1380/2300) × 100 = 60%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (60%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Two-Column Ratio",
+    "question": "Gender-wise employee count across departments:\n\n| Department | Male | Female |\n| --- | ---: | ---: |\n| Engineering | 100 | 75 |\n| QA | 60 | 35 |\n| HR | 145 | 80 |\n| Finance | 145 | 30 |\n| Sales | 105 | 85 |\n\nWhat is the overall ratio of total Male employees to total Female employees?",
+    "options": [
+      "112 : 61",
+      "111 : 61",
+      "61 : 111",
+      "111 : 62"
+    ],
+    "answer": "111 : 61",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Two-Column Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Male = 555, Total Female = 305.\n• Ratio = 555:305 = 111 : 61.\nStep 3: Check & Final Answer\nCorrect choice: Option B (111 : 61). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Weighted % Marks",
+    "question": "Marks scored with maximum marks indicated in brackets:\n\n| Student | DSA (/100) | DBMS (/150) | OS (/200) | CN (/100) | Java (/150) |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Mohit | 69 | 71 | 101 | 93 | 105 |\n| Vivek | 84 | 80 | 97 | 66 | 93 |\n| Ritesh | 63 | 73 | 96 | 89 | 111 |\n| Kriti | 46 | 73 | 189 | 74 | 86 |\n\nWhat is the overall percentage scored by Vivek (correct to 2 decimal places)?",
+    "options": [
+      "60%",
+      "62.77%",
+      "58%",
+      "62%"
+    ],
+    "answer": "60%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Weighted % Marks (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total scored = 420 out of 700.\n• Overall % = (420/700) × 100 = 60%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (60%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Revenue from Profit%",
+    "question": "Expenditure and Profit% (Profit% = (Rev − Exp)/Exp × 100) for a company:\n\n| Year | Expenditure (₹ cr) | Profit % |\n| --- | ---: | ---: |\n| 2021 | 380 | 30% |\n| 2022 | 380 | 40% |\n| 2023 | 440 | 15% |\n| 2024 | 560 | 20% |\n\nWhat is the combined Revenue for 2023 and 2021 (in ₹ crore)?",
+    "options": [
+      "₹1,000",
+      "₹960",
+      "₹1,040",
+      "₹820"
+    ],
+    "answer": "₹1,000",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Revenue from Profit% (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Rev(2023) = 440×(1+15/100) = 506; Rev(2021) = 494.\n• Sum = ₹1000 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹1,000). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Quadratic & Sign",
+    "question": "Data Sufficiency: What is the unique value of real number x?\n\nStatement I: x² = 4.\nStatement II: x < 3.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Quadratic & Sign (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives x = ±2; BOTH satisfy x < 3, so x is still not unique.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: System of Equations",
+    "question": "Data Sufficiency: What is the value of x?\n\nStatement I: 2x + 3y = 45.\nStatement II: 3x + 2y = 45.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: System of Equations (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Determinant = -5 ≠ 0, so both independent equations uniquely yield x = 9, y = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Ratios & Counts",
+    "question": "Data Sufficiency: How many boys are in the CDAC batch?\n\nStatement I: The ratio of boys to girls is 3 : 5.\nStatement II: There are 28 more girls than boys.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Ratios & Counts (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• (5-3)k = 28 ⇒ k = 14, so boys = 3×14 = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Simple & Compound Interest",
+    "question": "Data Sufficiency: What is the annual rate of simple interest?\n\nStatement I: A sum doubles itself in 10 years at simple interest.\nStatement II: The principal invested is ₹3,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Simple & Compound Interest (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives r = 100 / 10 = 10% (independent of P).\n• II alone gives no rate.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Age Ratios",
+    "question": "Data Sufficiency: What is the present age of Kriti?\n\nStatement I: The ratio of present ages of Kriti and Shruti is 3 : 6.\nStatement II: The sum of their ages after 5 years will be 46 years.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Age Ratios (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II gives current sum = 36.\n• Combined with ratio 3:6, Kriti = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Trains",
+    "question": "Data Sufficiency: What is the length of the train?\n\nStatement I: The train crosses a signal pole in 6 seconds.\nStatement II: The train travels at 90 km/h.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Trains (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Speed = 90×5/18 = 25 m/s; length = 25×6 = 150 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Divisibility",
+    "question": "Data Sufficiency: Is the positive integer n divisible by 6?\n\nStatement I: n is divisible by 12.\nStatement II: n is divisible by 2.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Divisibility (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Verified over positive integers: I=sufficient, II=not sufficient, I+II=sufficient.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Percent vs Value",
+    "question": "Data Sufficiency: By what percentage is Aditya's salary greater than Manish's salary?\n\nStatement I: The ratio of Aditya's salary to Manish's salary is 5 : 3.\nStatement II: Aditya's salary is ₹50,000 and Manish's salary is ₹30,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Either Statement I alone or Statement II alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Percent vs Value (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Ratio alone determines percentage difference ((r1-r2)/r2 × 100), and exact values do too.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Either Statement I alone or Statement II alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: YoY % Growth",
+    "question": "Revenue and expenditure of Wipro (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 425 | 340 |\n| 2021 | 570 | 380 |\n| 2022 | 420 | 280 |\n| 2023 | 540 | 400 |\n| 2024 | 621 | 460 |\n\nWhat is the approximate percentage increase in revenue from 2020 to 2021 (to 2 decimal places)?",
+    "options": [
+      "41.12%",
+      "31.12%",
+      "34.12%",
+      "37.12%"
+    ],
+    "answer": "34.12%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: YoY % Growth (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |570 - 425| / 425 × 100 = 34.12% increase.\nStep 3: Check & Final Answer\nCorrect choice: Option C (34.12%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Combined Ratio",
+    "question": "CDAC placements by center:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 120 | 110 | 298 | 244 |\n| Noida | 219 | 98 | 151 | 124 |\n| Bengaluru | 292 | 316 | 202 | 299 |\n| Mumbai | 229 | 305 | 120 | 291 |\n| Hyderabad | 235 | 93 | 153 | 116 |\n\nFind the ratio of combined placements of (Hyderabad + Pune) to (Mumbai + Bengaluru) across the years 2024 and 2023.",
+    "options": [
+      "912 : 811",
+      "811 : 912",
+      "811 : 913",
+      "812 : 912"
+    ],
+    "answer": "811 : 912",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Combined Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Hyderabad+Pune = 811; Mumbai+Bengaluru = 912.\n• Ratio = 811:912 = 811 : 912.\nStep 3: Check & Final Answer\nCorrect choice: Option B (811 : 912). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: % More / Less",
+    "question": "CDAC placements across 4 years:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 157 | 106 | 203 | 151 |\n| Noida | 251 | 283 | 163 | 262 |\n| Bengaluru | 300 | 103 | 120 | 266 |\n| Mumbai | 216 | 202 | 85 | 132 |\n| Hyderabad | 217 | 265 | 278 | 283 |\n\nBy what percentage is the 4-year total of Mumbai less than that of Noida (to 2 decimal places)?",
+    "options": [
+      "29.79%",
+      "51.02%",
+      "33.79%",
+      "37.79%"
+    ],
+    "answer": "33.79%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: % More / Less (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total(Mumbai) = 635, Total(Noida) = 959.\n• |635-959|/959 × 100 = 33.79%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (33.79%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Profit Percentage",
+    "question": "Annual Revenue and Expenditure (₹ crore) of an IT firm (Profit% = (Rev − Exp)/Exp × 100):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 598 | 520 |\n| 2021 | 360 | 300 |\n| 2022 | 864 | 640 |\n| 2023 | 364 | 280 |\n| 2024 | 375 | 300 |\n\nWhat is the Profit % in 2021?",
+    "options": [
+      "25%",
+      "16.67%",
+      "15%",
+      "20%"
+    ],
+    "answer": "20%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Profit Percentage (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Profit = 360 - 300 = 60.\n• Profit% = (60 / 300) × 100 = 20%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart Comparison",
+    "question": "Budget distribution out of ₹480,000:\n\n| Category | Share (%) |\n| --- | ---: |\n| Salaries | 25% |\n| R&D | 20% |\n| Marketing | 35% |\n| Infra | 15% |\n| Operations | 5% |\n\nWhat is the absolute difference between the combined budget of (Salaries + Marketing) and R&D?",
+    "options": [
+      "₹96,000",
+      "₹192,000",
+      "₹168,000",
+      "₹216,000"
+    ],
+    "answer": "₹192,000",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart Comparison (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |(25% + 35%) - 20%| = 40% of ₹480,000 = ₹192,000.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹192,000). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Overlapping Averages",
+    "question": "IT firm financial data (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 675 | 540 |\n| 2021 | 480 | 400 |\n| 2022 | 918 | 680 |\n| 2023 | 459 | 340 |\n| 2024 | 378 | 280 |\n\nFind the absolute difference between the average revenue of the first 3 years (2020–2022) and the last 3 years (2022–2024).",
+    "options": [
+      "₹159",
+      "₹106",
+      "₹96",
+      "₹116"
+    ],
+    "answer": "₹106",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Overlapping Averages (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• First 3 avg = 2073/3 = 691; Last 3 avg = 1755/3 = 585.\n• Difference = ₹106 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹106). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Peak Growth Year",
+    "question": "Total CDAC placements over 5 years are shown below:\n\n| Year | Placements |\n| --- | ---: |\n| 2020 | 170 |\n| 2021 | 150 |\n| 2022 | 230 |\n| 2023 | 210 |\n| 2024 | 240 |\n\nIn which year was the percentage growth over the previous year the HIGHEST?",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "2021"
+    ],
+    "answer": "2022",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Peak Growth Year (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• YoY growth: 2021=-11.76%, 2022=53.33%, 2023=-8.7%, 2024=14.29%.\n• Highest is 2022.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2022). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Aggregate Ratio %",
+    "question": "Annual production and exports (in thousand tonnes):\n\n| Year | Production | Export |\n| --- | ---: | ---: |\n| 2020 | 500 | 360 |\n| 2021 | 575 | 90 |\n| 2022 | 425 | 360 |\n| 2023 | 475 | 105 |\n| 2024 | 400 | 255 |\n\nWhat percentage of the total 5-year production was exported (correct to 2 decimal places)?",
+    "options": [
+      "46.26%",
+      "51.64%",
+      "49.26%",
+      "52.26%"
+    ],
+    "answer": "49.26%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Aggregate Ratio % (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Export = 1170, Total Production = 2375.\n• Export% = (1170/2375) × 100 = 49.26%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (49.26%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Two-Column Ratio",
+    "question": "Gender-wise employee count across departments:\n\n| Department | Male | Female |\n| --- | ---: | ---: |\n| Engineering | 150 | 105 |\n| QA | 75 | 40 |\n| HR | 30 | 125 |\n| Finance | 55 | 100 |\n| Sales | 35 | 55 |\n\nWhat is the overall ratio of total Male employees to total Female employees?",
+    "options": [
+      "70 : 85",
+      "69 : 85",
+      "69 : 86",
+      "85 : 69"
+    ],
+    "answer": "69 : 85",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Two-Column Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total Male = 345, Total Female = 425.\n• Ratio = 345:425 = 69 : 85.\nStep 3: Check & Final Answer\nCorrect choice: Option B (69 : 85). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Weighted % Marks",
+    "question": "Marks scored with maximum marks indicated in brackets:\n\n| Student | DSA (/100) | DBMS (/150) | OS (/200) | CN (/100) | Java (/150) |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Bhavna | 50 | 131 | 129 | 59 | 77 |\n| Pankaj | 85 | 77 | 150 | 81 | 136 |\n| Sonal | 89 | 72 | 129 | 49 | 80 |\n| Ritu | 70 | 125 | 149 | 93 | 117 |\n\nWhat is the overall percentage scored by Sonal (correct to 2 decimal places)?",
+    "options": [
+      "60.77%",
+      "59.86%",
+      "61.86%",
+      "57.86%"
+    ],
+    "answer": "59.86%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Weighted % Marks (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total scored = 419 out of 700.\n• Overall % = (419/700) × 100 = 59.86%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (59.86%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Revenue from Profit%",
+    "question": "Expenditure and Profit% (Profit% = (Rev − Exp)/Exp × 100) for a company:\n\n| Year | Expenditure (₹ cr) | Profit % |\n| --- | ---: | ---: |\n| 2021 | 240 | 40% |\n| 2022 | 560 | 15% |\n| 2023 | 480 | 40% |\n| 2024 | 500 | 15% |\n\nWhat is the combined Revenue for 2024 and 2023 (in ₹ crore)?",
+    "options": [
+      "₹1,207",
+      "₹980",
+      "₹1,247",
+      "₹1,287"
+    ],
+    "answer": "₹1,247",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Revenue from Profit% (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Rev(2024) = 500×(1+15/100) = 575; Rev(2023) = 672.\n• Sum = ₹1247 crore.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹1,247). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Pie Chart + Ratio",
+    "question": "Total employees = 6,000. Percentage distribution by department:\n\n| Department | Share (%) |\n| --- | ---: |\n| Engineering | 20% |\n| QA | 20% |\n| HR | 10% |\n| Finance | 5% |\n| Sales | 45% |\n\nIf the Male : Female ratio inside the QA department is 1 : 1, how many females work in QA?",
+    "options": [
+      "1200",
+      "600",
+      "620",
+      "580"
+    ],
+    "answer": "600",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Pie Chart + Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• QA count = 20% of 6000 = 1200.\n• Females = 1200 × 1/(1+1) = 600.\n• Mental-math split: 10% of 6000 = 600, so 20% = 2 × 600 = 1200.\nStep 3: Check & Final Answer\nCorrect choice: Option B (600). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Quadratic & Sign",
+    "question": "Data Sufficiency: What is the value of x?\n\nStatement I: x² - 8x + 15 = 0.\nStatement II: x > 3.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Quadratic & Sign (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives x ∈ {3, 5}.\n• Together with x > 3, x = 5 uniquely.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Linear Combinations",
+    "question": "Data Sufficiency: What is the value of 2x + 3y?\n\nStatement I: 6x + 9y = 78.\nStatement II: x - y = -2.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Linear Combinations (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Dividing Statement I by 3 directly gives 2x + 3y = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Ratios & Counts",
+    "question": "Data Sufficiency: How many boys are in the CDAC batch?\n\nStatement I: The ratio of boys to girls is 2 : 5.\nStatement II: There are 18 more girls than boys.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Ratios & Counts (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• (5-2)k = 18 ⇒ k = 6, so boys = 2×6 = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Simple & Compound Interest",
+    "question": "Data Sufficiency: What is the annual rate of simple interest?\n\nStatement I: A sum doubles itself in 8 years at simple interest.\nStatement II: The principal invested is ₹8,000.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Simple & Compound Interest (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• I gives r = 100 / 8 = 12.5% (independent of P).\n• II alone gives no rate.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Age Ratios",
+    "question": "Data Sufficiency: What is the present age of Pooja?\n\nStatement I: The ratio of present ages of Pooja and Komal is 3 : 7.\nStatement II: The sum of their ages after 5 years will be 50 years.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Age Ratios (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• II gives current sum = 40.\n• Combined with ratio 3:7, Pooja = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both Statements I and II together are sufficient, but neither alone is sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Trains",
+    "question": "Data Sufficiency: What is the length of the train?\n\nStatement I: The train crosses a 200 m platform in 16 seconds.\nStatement II: A second train is twice as long.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Trains (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• One equation with two unknowns (train length and speed) cannot be solved.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Divisibility",
+    "question": "Data Sufficiency: Is the positive integer n divisible by 15?\n\nStatement I: n is divisible by 30.\nStatement II: n is divisible by 5.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Either Statement I alone or Statement II alone is sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient."
+    ],
+    "answer": "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Divisibility (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Verified over positive integers: I=sufficient, II=not sufficient, I+II=sufficient.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Statement I alone is sufficient, while Statement II alone is not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DS: Percent vs Value",
+    "question": "Data Sufficiency: By how many rupees does Kunal's salary exceed Amit's salary?\n\nStatement I: The ratio of Kunal's salary to Amit's salary is 3 : 2.\nStatement II: Kunal's salary is 50% higher than Amit's.",
+    "options": [
+      "Statement I alone is sufficient, while Statement II alone is not sufficient.",
+      "Statement II alone is sufficient, while Statement I alone is not sufficient.",
+      "Both Statements I and II together are sufficient, but neither alone is sufficient.",
+      "Even both Statements I and II together are not sufficient."
+    ],
+    "answer": "Even both Statements I and II together are not sufficient.",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DS: Percent vs Value (Medium). Test Statement I alone first, then Statement II alone (forgetting Statement I completely). Combine both ONLY if neither works alone.\nStep 2: Step-by-Step Solution\n• Neither statement provides an absolute rupee figure, so rupee difference cannot be found.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Even both Statements I and II together are not sufficient.). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nRemember you only need to decide whether a UNIQUE answer is possible — don't waste time finishing full arithmetic once uniqueness is guaranteed. Pitfall: leaking facts from Statement I while evaluating Statement II."
+  },
+  {
+    "id": "di-ds-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: YoY % Growth",
+    "question": "Revenue and expenditure of Mphasis (₹ crore):\n\n| Year | Revenue (₹ cr) | Expenditure (₹ cr) |\n| --- | ---: | ---: |\n| 2020 | 832 | 640 |\n| 2021 | 600 | 400 |\n| 2022 | 924 | 660 |\n| 2023 | 598 | 520 |\n| 2024 | 616 | 560 |\n\nWhat is the approximate percentage increase in revenue from 2023 to 2024 (to 2 decimal places)?",
+    "options": [
+      "10.01%",
+      "0.5%",
+      "6.01%",
+      "3.01%"
+    ],
+    "answer": "3.01%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: YoY % Growth (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• |616 - 598| / 598 × 100 = 3.01% increase.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3.01%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: Combined Ratio",
+    "question": "CDAC placements by center:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 179 | 314 | 176 | 254 |\n| Noida | 235 | 265 | 116 | 206 |\n| Bengaluru | 275 | 173 | 119 | 156 |\n| Mumbai | 196 | 215 | 313 | 255 |\n| Hyderabad | 226 | 86 | 210 | 219 |\n\nFind the ratio of combined placements of (Pune + Bengaluru) to (Noida + Hyderabad) across the years 2022 and 2023.",
+    "options": [
+      "677 : 782",
+      "783 : 677",
+      "782 : 678",
+      "782 : 677"
+    ],
+    "answer": "782 : 677",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: Combined Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Pune+Bengaluru = 782; Noida+Hyderabad = 677.\n• Ratio = 782:677 = 782 : 677.\nStep 3: Check & Final Answer\nCorrect choice: Option D (782 : 677). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "di-ds-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation & Data Sufficiency",
+    "difficulty": "medium",
+    "subtopic": "DI: % More / Less",
+    "question": "CDAC placements across 4 years:\n\n| Center | 2021 | 2022 | 2023 | 2024 |\n| --- | ---: | ---: | ---: | ---: |\n| Pune | 148 | 180 | 200 | 278 |\n| Noida | 163 | 300 | 248 | 163 |\n| Bengaluru | 265 | 168 | 311 | 174 |\n| Mumbai | 186 | 302 | 271 | 155 |\n| Hyderabad | 194 | 234 | 289 | 160 |\n\nBy what percentage is the 4-year total of Mumbai more than that of Pune (to 2 decimal places)?",
+    "options": [
+      "17.4%",
+      "9.4%",
+      "13.4%",
+      "11.82%"
+    ],
+    "answer": "13.4%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Data Interpretation & Data Sufficiency — DI: % More / Less (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total(Mumbai) = 914, Total(Pune) = 806.\n• |914-806|/806 × 100 = 13.4%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13.4%). Re-read each copied cell from the table once and confirm arithmetic sign/scale against the options.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  }
+]

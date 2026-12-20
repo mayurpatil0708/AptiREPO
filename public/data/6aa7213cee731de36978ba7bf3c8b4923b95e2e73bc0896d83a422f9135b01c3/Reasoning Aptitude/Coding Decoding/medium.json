@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "coding-decoding-medium-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'JOINT' is written as 'LRMSZ' and 'SAFETY' is written as 'UDJJZF'. How is 'THREAD' written in that code?",
+    "options": [
+      "RENZUW",
+      "WLWKHL",
+      "VKVJGK",
+      "VJTGCF"
+    ],
+    "answer": "VKVJGK",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +2 with step +1.\n• For 'THREAD' (+2, +3, +4, +5, +6, +7): T(+2)→V, H(+3)→K, R(+4)→V, E(+5)→J, A(+6)→G, D(+7)→K → 'VKVJGK'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (VKVJGK). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'WINDOW' is written as 'YEPZQS' and 'RHYTHM' is written as 'TDAPJI'. How is 'FIGURE' written in that code?",
+    "options": [
+      "DMEYPI",
+      "HKIWTG",
+      "JGKSVC",
+      "HEIQTA"
+    ],
+    "answer": "HEIQTA",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +2 at 1st, 3rd, 5th...\n• letters and −4 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'WINDOW' → 'YEPZQS', 'RHYTHM' → 'TDAPJI'.\n• For 'FIGURE': F(+2)→H, I(-4)→E, G(+2)→I, U(-4)→Q, R(+2)→T, E(-4)→A → 'HEIQTA'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (HEIQTA). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'REMOTE' is written as 'QFLPSF' and 'PACKET' is written as 'OBBJFS'. How is 'BEAUTY' written in that code?",
+    "options": [
+      "ADZTSX",
+      "AFBVSX",
+      "CDZTUZ",
+      "CFBVUZ"
+    ],
+    "answer": "AFBVSX",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +1 and every consonant is shifted by -1 (cyclic A–Z).\n• Verify on 'REMOTE' → 'QFLPSF' and 'PACKET' → 'OBBJFS'.\n• Applying to 'BEAUTY': B(C)→A, E(V)→F, A(V)→B, U(V)→V, T(C)→S, Y(C)→X → 'AFBVSX'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (AFBVSX). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'HORSE' is coded as 'CQPMF' and 'JUDGE' is coded as 'CEBSH'. How is 'SIMPLE' coded in the same language?",
+    "options": [
+      "DKOLHR",
+      "GNROKU",
+      "CJNKGQ",
+      "QGKNJC"
+    ],
+    "answer": "CJNKGQ",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by -2 cyclically.\n• Check: 'HORSE' → 'ESROH' → 'CQPMF'.\n• For 'SIMPLE': reverse → 'ELPMIS', then shift -2 → 'CJNKGQ'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (CJNKGQ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'POETRY' is coded as 63 and 'WHEEL' is coded as 82. What is the code for 'MOUSE'?",
+    "options": [
+      "62",
+      "73",
+      "67",
+      "57"
+    ],
+    "answer": "62",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: POETRY = 11+12+22+7+9+2 = 63; WHEEL = 4+19+22+22+15 = 82.\n• So MOUSE = M(14) + O(12) + U(6) + S(8) + E(22) = 62.\nStep 3: Check & Final Answer\nCorrect choice: Option A (62). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'smart night rain' is coded as 'pa nu tu'\n• 'smart bug free' is coded as 'pa ka he'\n• 'night soft red' is coded as 'mo tu ce'\n• 'bug red rain soft' is coded as 'nu ce ka mo'\nWhat is the code for 'night'?",
+    "options": [
+      "nu",
+      "he",
+      "tu",
+      "mo"
+    ],
+    "answer": "tu",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'night' appears in sentence(s) [1, 3] and no other sentences.\n• Eliminating codes present in sentences without 'night' leaves only 'tu' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option C (tu). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'MONKEY' is written as '#&=?^+' and 'SAMPLE' is written as '*$#@~^'. How is 'LAMP' written in that code?",
+    "options": [
+      "#$~@",
+      "@$#~",
+      "~$#@",
+      "~@#@"
+    ],
+    "answer": "~$#@",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-symbol substitution (every shared letter maps identically: E=^, M=#).\n• Mapping 'LAMP': L→~, A→$, M→#, P→@, giving '~$#@'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (~$#@). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'NEARBY' is written as 'OYVKBX' and 'TICKET' is written as 'HBQQFZ'. How is 'TARGET' written in that code?",
+    "options": [
+      "DBQQXO",
+      "QBDOXQ",
+      "QXODBQ",
+      "GETTAR"
+    ],
+    "answer": "DBQQXO",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by -3 (cyclic A–Z).\n• Check: 'NEARBY' → 'RBYNEA' → 'OYVKBX'.\n• For 'TARGET': swap halves → 'GETTAR', shift -3 → 'DBQQXO'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (DBQQXO). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'VIRUS' is written as 'UGOQN' and 'TUNNEL' is written as 'SSKJZF'. How is 'WHILE' written in that code?",
+    "options": [
+      "VFFHZ",
+      "VGHKD",
+      "XJLPJ",
+      "UEEGY"
+    ],
+    "answer": "VFFHZ",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at -1 with step -1.\n• For 'WHILE' (-1, -2, -3, -4, -5): W(-1)→V, H(-2)→F, I(-3)→F, L(-4)→H, E(-5)→Z → 'VFFHZ'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (VFFHZ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'STUDY' is written as 'USWCA' and 'MARKET' is written as 'OZTJGS'. How is 'TRIAL' written in that code?",
+    "options": [
+      "RSGBJ",
+      "VTKCN",
+      "VQKZN",
+      "UPJYM"
+    ],
+    "answer": "VQKZN",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +2 at 1st, 3rd, 5th...\n• letters and −1 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'STUDY' → 'USWCA', 'MARKET' → 'OZTJGS'.\n• For 'TRIAL': T(+2)→V, R(-1)→Q, I(+2)→K, A(-1)→Z, L(+2)→N → 'VQKZN'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (VQKZN). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'FINISH' is written as 'EGMGRG' and 'STORAGE' is written as 'RSMQYFC'. How is 'HANDLE' written in that code?",
+    "options": [
+      "FZLBJD",
+      "FYLBJC",
+      "GZMCKD",
+      "GYMCKC"
+    ],
+    "answer": "GYMCKC",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by -2 and every consonant is shifted by -1 (cyclic A–Z).\n• Verify on 'FINISH' → 'EGMGRG' and 'STORAGE' → 'RSMQYFC'.\n• Applying to 'HANDLE': H(C)→G, A(V)→Y, N(C)→M, D(C)→C, L(C)→K, E(V)→C → 'GYMCKC'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (GYMCKC). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'ROBOT' is coded as 'YTGTW' and 'QUERY' is coded as 'DWJZV'. How is 'OUTPUT' coded in the same language?",
+    "options": [
+      "TZYUZY",
+      "ZAVZAU",
+      "YZUYZT",
+      "OPKOPJ"
+    ],
+    "answer": "YZUYZT",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +5 cyclically.\n• Check: 'ROBOT' → 'TOBOR' → 'YTGTW'.\n• For 'OUTPUT': reverse → 'TUPTUO', then shift +5 → 'YZUYZT'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (YZUYZT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'OFFSET' is coded as 91 and 'SPACE' is coded as 91. What is the code for 'SERVER'?",
+    "options": [
+      "87",
+      "69",
+      "75",
+      "81"
+    ],
+    "answer": "75",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: OFFSET = 12+21+21+8+22+7 = 91; SPACE = 8+11+26+24+22 = 91.\n• So SERVER = S(8) + E(22) + R(9) + V(5) + E(22) + R(9) = 75.\nStep 3: Check & Final Answer\nCorrect choice: Option C (75). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'build fast deep morning' is coded as 'ka ne lu nu'\n• 'loud morning soft' is coded as 'ra tu ka'\n• 'soft tree morning fast' is coded as 'ro ne ra ka'\n• 'soft morning loud deep' is coded as 'lu ka ra tu'\nWhat is the code for 'tree'?",
+    "options": [
+      "ro",
+      "ne",
+      "lu",
+      "tu"
+    ],
+    "answer": "ro",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'tree' appears in sentence(s) [3] and no other sentences.\n• Eliminating codes present in sentences without 'tree' leaves only 'ro' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option A (ro). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'COMMAND' is written as '~%&&=!*' and 'REPORT' is written as '$@#%$^'. How is 'CRANE' written in that code?",
+    "options": [
+      "~$!=@",
+      "@$=!~",
+      "~$=!@",
+      "$~=!@"
+    ],
+    "answer": "~$=!@",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-symbol substitution (every shared letter maps identically: O=%).\n• Mapping 'CRANE': C→~, R→$, A→=, N→!, E→@, giving '~$=!@'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (~$=!@). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'BRANCH' is written as 'QFKEUD' and 'VENDOR' is written as 'GRUYHQ'. How is 'PORTAL' written in that code?",
+    "options": [
+      "ODWURS",
+      "SRUWDO",
+      "WDOSRU",
+      "TALPOR"
+    ],
+    "answer": "WDOSRU",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +3 (cyclic A–Z).\n• Check: 'BRANCH' → 'NCHBRA' → 'QFKEUD'.\n• For 'PORTAL': swap halves → 'TALPOR', shift +3 → 'WDOSRU'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (WDOSRU). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'METER' is written as 'NGWIW' and 'COFFEE' is written as 'DQIJJK'. How is 'TRUTH' written in that code?",
+    "options": [
+      "SPRPC",
+      "VUYYN",
+      "UTXXM",
+      "USVUI"
+    ],
+    "answer": "UTXXM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +1 with step +1.\n• For 'TRUTH' (+1, +2, +3, +4, +5): T(+1)→U, R(+2)→T, U(+3)→X, T(+4)→X, H(+5)→M → 'UTXXM'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (UTXXM). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'DREAM' is written as 'EQFZN' and 'SHELF' is written as 'TGFKG'. How is 'POETRY' written in that code?",
+    "options": [
+      "OPDUQZ",
+      "QPFUSZ",
+      "ONDSQX",
+      "QNFSSX"
+    ],
+    "answer": "QNFSSX",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +1 at 1st, 3rd, 5th...\n• letters and −1 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'DREAM' → 'EQFZN', 'SHELF' → 'TGFKG'.\n• For 'POETRY': P(+1)→Q, O(-1)→N, E(+1)→F, T(-1)→S, R(+1)→S, Y(-1)→X → 'QNFSSX'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (QNFSSX). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'OUTPUT' is written as 'QWRNWR' and 'FABRIC' is written as 'DCZPKA'. How is 'STATUS' written in that code?",
+    "options": [
+      "QRYRSQ",
+      "QRCRWQ",
+      "UVCVWU",
+      "UVYVSU"
+    ],
+    "answer": "QRCRWQ",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +2 and every consonant is shifted by -2 (cyclic A–Z).\n• Verify on 'OUTPUT' → 'QWRNWR' and 'FABRIC' → 'DCZPKA'.\n• Applying to 'STATUS': S(C)→Q, T(C)→R, A(V)→C, T(C)→R, U(V)→W, S(C)→Q → 'QRCRWQ'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (QRCRWQ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'STAMP' is coded as 'TQEXW' and 'READER' is coded as 'VIHEIV'. How is 'MOTHER' coded in the same language?",
+    "options": [
+      "NADPKI",
+      "QSXLIV",
+      "VILXSQ",
+      "WJMYTR"
+    ],
+    "answer": "VILXSQ",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +4 cyclically.\n• Check: 'STAMP' → 'PMATS' → 'TQEXW'.\n• For 'MOTHER': reverse → 'REHTOM', then shift +4 → 'VILXSQ'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (VILXSQ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'CHAIR' is coded as 96 and 'EQUITY' is coded as 65. What is the code for 'TOWER'?",
+    "options": [
+      "54",
+      "59",
+      "81",
+      "49"
+    ],
+    "answer": "54",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: CHAIR = 24+19+26+18+9 = 96; EQUITY = 22+10+6+18+7+2 = 65.\n• So TOWER = T(7) + O(12) + W(4) + E(22) + R(9) = 54.\nStep 3: Check & Final Answer\nCorrect choice: Option A (54). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'test red loud song' is coded as 'wu fu ja lu'\n• 'song tree night' is coded as 'lu ka ra'\n• 'red code tree' is coded as 'ra fu ne'\n• 'rain song loud' is coded as 'wu ba lu'\nWhat is the code for 'test'?",
+    "options": [
+      "ka",
+      "ja",
+      "ra",
+      "lu"
+    ],
+    "answer": "ja",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'test' appears in sentence(s) [1] and no other sentences.\n• Eliminating codes present in sentences without 'test' leaves only 'ja' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option B (ja). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'VERTEX' is written as '682087' and 'SPIRIT' is written as '419290'. How is 'PRESS' written in that code?",
+    "options": [
+      "12844",
+      "42841",
+      "82144",
+      "12864"
+    ],
+    "answer": "12844",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: R=2, T=0).\n• Mapping 'PRESS': P→1, R→2, E→8, S→4, S→4, giving '12844'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12844). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'BINARY' is written as 'ZQXAHM' and 'PRINCE' is written as 'MBDOQH'. How is 'LEGACY' written in that code?",
+    "options": [
+      "ACYLEG",
+      "KDFZBX",
+      "XBZFDK",
+      "ZBXKDF"
+    ],
+    "answer": "ZBXKDF",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by -1 (cyclic A–Z).\n• Check: 'BINARY' → 'ARYBIN' → 'ZQXAHM'.\n• For 'LEGACY': swap halves → 'ACYLEG', shift -1 → 'ZBXKDF'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (ZBXKDF). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'BRIDGE' is written as 'APFZBY' and 'SPIRIT' is written as 'RNFNDN'. How is 'CARBON' written in that code?",
+    "options": [
+      "DCUFTT",
+      "AXNWIG",
+      "BZQANM",
+      "BYOXJH"
+    ],
+    "answer": "BYOXJH",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at -1 with step -1.\n• For 'CARBON' (-1, -2, -3, -4, -5, -6): C(-1)→B, A(-2)→Y, R(-3)→O, B(-4)→X, O(-5)→J, N(-6)→H → 'BYOXJH'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (BYOXJH). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'EVENT' is written as 'GTGLV' and 'GRAPH' is written as 'IPCNJ'. How is 'INCOME' written in that code?",
+    "options": [
+      "GPAQKG",
+      "KLEMOC",
+      "GLAMKC",
+      "KPEQOG"
+    ],
+    "answer": "KLEMOC",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +2 at 1st, 3rd, 5th...\n• letters and −2 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'EVENT' → 'GTGLV', 'GRAPH' → 'IPCNJ'.\n• For 'INCOME': I(+2)→K, N(-2)→L, C(+2)→E, O(-2)→M, M(+2)→O, E(-2)→C → 'KLEMOC'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (KLEMOC). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'SELECT' is written as 'QDJDAR' and 'FOLDER' is written as 'DNJBDP'. How is 'MOTHER' written in that code?",
+    "options": [
+      "KNRFDP",
+      "LMSGCQ",
+      "LNSGDQ",
+      "KMRFCP"
+    ],
+    "answer": "KNRFDP",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by -1 and every consonant is shifted by -2 (cyclic A–Z).\n• Verify on 'SELECT' → 'QDJDAR' and 'FOLDER' → 'DNJBDP'.\n• Applying to 'MOTHER': M(C)→K, O(V)→N, T(C)→R, H(C)→F, E(V)→D, R(C)→P → 'KNRFDP'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (KNRFDP). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'UNIQUE' is coded as 'GWSKPW' and 'ERRORS' is coded as 'UTQTTG'. How is 'LINEAR' coded in the same language?",
+    "options": [
+      "NKPGCT",
+      "TCGPKN",
+      "PYCLGJ",
+      "UDHQLO"
+    ],
+    "answer": "TCGPKN",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +2 cyclically.\n• Check: 'UNIQUE' → 'EUQINU' → 'GWSKPW'.\n• For 'LINEAR': reverse → 'RAENIL', then shift +2 → 'TCGPKN'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (TCGPKN). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'SPARK' is coded as 70 and 'FACTOR' is coded as 99. What is the code for 'HEIGHT'?",
+    "options": [
+      "57",
+      "99",
+      "111",
+      "105"
+    ],
+    "answer": "105",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: SPARK = 8+11+26+9+16 = 70; FACTOR = 21+26+24+7+12+9 = 99.\n• So HEIGHT = H(19) + E(22) + I(18) + G(20) + H(19) + T(7) = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option D (105). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'song river bright water' is coded as 'ce ka mi la'\n• 'river rain good' is coded as 'mi ko ki'\n• 'rain red water bright' is coded as 'la ce ki lu'\n• 'bright red deep' is coded as 'lu pa la'\nWhat is the code for 'rain'?",
+    "options": [
+      "lu",
+      "ce",
+      "mi",
+      "ki"
+    ],
+    "answer": "ki",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'rain' appears in sentence(s) [2, 3] and no other sentences.\n• Eliminating codes present in sentences without 'rain' leaves only 'ki' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option D (ki). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'COMPLEX' is written as '=^@#~%*' and 'SPHERE' is written as '+#&%?%'. How is 'COLOR' written in that code?",
+    "options": [
+      "=^~^?",
+      "=^^~?",
+      "=^~^@",
+      "^^~=?"
+    ],
+    "answer": "=^~^?",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-symbol substitution (every shared letter maps identically: E=%, P=#).\n• Mapping 'COLOR': C→=, O→^, L→~, O→^, R→?, giving '=^~^?'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (=^~^?). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'LIQUID' is written as 'WKFNKS' and 'DRIVER' is written as 'XGTFTK'. How is 'VERTEX' written in that code?",
+    "options": [
+      "VGZXGT",
+      "ZGVTGX",
+      "XGTVGZ",
+      "TEXVER"
+    ],
+    "answer": "VGZXGT",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +2 (cyclic A–Z).\n• Check: 'LIQUID' → 'UIDLIQ' → 'WKFNKS'.\n• For 'VERTEX': swap halves → 'TEXVER', shift +2 → 'VGZXGT'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (VGZXGT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'POETRY' is written as 'NLAOLR' and 'DEPTH' is written as 'BBLOB'. How is 'SIMPLE' written in that code?",
+    "options": [
+      "ULQURL",
+      "PEHJEW",
+      "QFIKFX",
+      "QGKNJC"
+    ],
+    "answer": "QFIKFX",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at -2 with step -1.\n• For 'SIMPLE' (-2, -3, -4, -5, -6, -7): S(-2)→Q, I(-3)→F, M(-4)→I, P(-5)→K, L(-6)→F, E(-7)→X → 'QFIKFX'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (QFIKFX). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'CHAIR' is written as 'DEBFS' and 'SLIDE' is written as 'TIJAF'. How is 'JUNGLE' written in that code?",
+    "options": [
+      "IXMJKH",
+      "KVOHMF",
+      "KRODMB",
+      "MTQFOD"
+    ],
+    "answer": "KRODMB",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +1 at 1st, 3rd, 5th...\n• letters and −3 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'CHAIR' → 'DEBFS', 'SLIDE' → 'TIJAF'.\n• For 'JUNGLE': J(+1)→K, U(-3)→R, N(+1)→O, G(-3)→D, L(+1)→M, E(-3)→B → 'KRODMB'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (KRODMB). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'METRIC' is written as 'NGUSKD' and 'EFFECT' is written as 'GGGGDU'. How is 'SELECT' written in that code?",
+    "options": [
+      "UFNFEV",
+      "TGMGDU",
+      "UGNGEV",
+      "TFMFDU"
+    ],
+    "answer": "TGMGDU",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +2 and every consonant is shifted by +1 (cyclic A–Z).\n• Verify on 'METRIC' → 'NGUSKD' and 'EFFECT' → 'GGGGDU'.\n• Applying to 'SELECT': S(C)→T, E(V)→G, L(C)→M, E(V)→G, C(C)→D, T(C)→U → 'TGMGDU'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (TGMGDU). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'STATE' is coded as 'DSZSR' and 'SMALL' is coded as 'KKZLR'. How is 'UPLOAD' coded in the same language?",
+    "options": [
+      "EBPMQV",
+      "CZNKOT",
+      "TOKNZC",
+      "DAOLPU"
+    ],
+    "answer": "CZNKOT",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by -1 cyclically.\n• Check: 'STATE' → 'ETATS' → 'DSZSR'.\n• For 'UPLOAD': reverse → 'DAOLPU', then shift -1 → 'CZNKOT'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (CZNKOT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'INDEX' is coded as 79 and 'CURSOR' is coded as 68. What is the code for 'SPORT'?",
+    "options": [
+      "47",
+      "52",
+      "88",
+      "42"
+    ],
+    "answer": "47",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: INDEX = 18+13+23+22+3 = 79; CURSOR = 24+6+9+8+12+9 = 68.\n• So SPORT = S(8) + P(11) + O(12) + R(9) + T(7) = 47.\nStep 3: Check & Final Answer\nCorrect choice: Option A (47). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'deep dark green code' is coded as 'ga go ki xi'\n• 'code green loud' is coded as 'ki go ba'\n• 'blue bug green deep' is coded as 'xi ne ki nu'\nWhat is the code for 'dark'?",
+    "options": [
+      "ga",
+      "ki",
+      "go",
+      "xi"
+    ],
+    "answer": "ga",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'dark' appears in sentence(s) [1] and no other sentences.\n• Eliminating codes present in sentences without 'dark' leaves only 'ga' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option A (ga). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'BUTTON' is written as '829971' and 'REQUEST' is written as '6042059'. How is 'SORT' written in that code?",
+    "options": [
+      "5709",
+      "5765",
+      "5967",
+      "5769"
+    ],
+    "answer": "5769",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: T=9, U=2).\n• Mapping 'SORT': S→5, O→7, R→6, T→9, giving '5769'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5769). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'ORANGE' is written as 'OHFPSB' and 'GROWTH' is written as 'XUIHSP'. How is 'SAMPLE' written in that code?",
+    "options": [
+      "QMFTBN",
+      "FMQNBT",
+      "PLESAM",
+      "TBNQMF"
+    ],
+    "answer": "QMFTBN",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +1 (cyclic A–Z).\n• Check: 'ORANGE' → 'NGEORA' → 'OHFPSB'.\n• For 'SAMPLE': swap halves → 'PLESAM', shift +1 → 'QMFTBN'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (QMFTBN). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'MONTH' is written as 'ORRYN' and 'PEOPLE' is written as 'RHSURL'. How is 'DRIVE' written in that code?",
+    "options": [
+      "GVNBL",
+      "BOEQY",
+      "FUMAK",
+      "FTKXG"
+    ],
+    "answer": "FUMAK",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +2 with step +1.\n• For 'DRIVE' (+2, +3, +4, +5, +6): D(+2)→F, R(+3)→U, I(+4)→M, V(+5)→A, E(+6)→K → 'FUMAK'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (FUMAK). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'DINNER' is written as 'EHOMFQ' and 'TABLET' is written as 'UZCKFS'. How is 'SECRET' written in that code?",
+    "options": [
+      "RDBQDS",
+      "TFDSFU",
+      "TDDQFS",
+      "RFBSDU"
+    ],
+    "answer": "TDDQFS",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +1 at 1st, 3rd, 5th...\n• letters and −1 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'DINNER' → 'EHOMFQ', 'TABLET' → 'UZCKFS'.\n• For 'SECRET': S(+1)→T, E(-1)→D, C(+1)→D, R(-1)→Q, E(+1)→F, T(-1)→S → 'TDDQFS'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (TDDQFS). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'CURSOR' is written as 'FWUVQU' and 'BEAUTY' is written as 'EGCWWB'. How is 'FILTER' written in that code?",
+    "options": [
+      "HKNVGT",
+      "ILOWHU",
+      "IKOWGU",
+      "HLNVHT"
+    ],
+    "answer": "IKOWGU",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +2 and every consonant is shifted by +3 (cyclic A–Z).\n• Verify on 'CURSOR' → 'FWUVQU' and 'BEAUTY' → 'EGCWWB'.\n• Applying to 'FILTER': F(C)→I, I(V)→K, L(C)→O, T(C)→W, E(V)→G, R(C)→U → 'IKOWGU'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (IKOWGU). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'LIMIT' is coded as 'XMQMP' and 'FLOOR' is coded as 'VSSPJ'. How is 'NATURE' coded in the same language?",
+    "options": [
+      "JWZYFS",
+      "IVYXER",
+      "ANQPWJ",
+      "REXYVI"
+    ],
+    "answer": "IVYXER",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +4 cyclically.\n• Check: 'LIMIT' → 'TIMIL' → 'XMQMP'.\n• For 'NATURE': reverse → 'ERUTAN', then shift +4 → 'IVYXER'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (IVYXER). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'THINK' is coded as 73 and 'SKILL' is coded as 72. What is the code for 'PULSE'?",
+    "options": [
+      "67",
+      "62",
+      "57",
+      "73"
+    ],
+    "answer": "62",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: THINK = 7+19+18+13+16 = 73; SKILL = 8+16+18+15+15 = 72.\n• So PULSE = P(11) + U(6) + L(15) + S(8) + E(22) = 62.\nStep 3: Check & Final Answer\nCorrect choice: Option B (62). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'cloud green free test' is coded as 'pa mi si le'\n• 'green sky loud deep' is coded as 'nu le se wu'\n• 'build sky test smart' is coded as 'se fa he si'\nWhat is the code for 'sky'?",
+    "options": [
+      "le",
+      "se",
+      "fa",
+      "nu"
+    ],
+    "answer": "se",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'sky' appears in sentence(s) [2, 3] and no other sentences.\n• Eliminating codes present in sentences without 'sky' leaves only 'se' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option B (se). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'TENNIS' is written as '042253' and 'MAGNET' is written as '918240'. How is 'STATE' written in that code?",
+    "options": [
+      "30104",
+      "30401",
+      "35104",
+      "30134"
+    ],
+    "answer": "30104",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: E=4, N=2, T=0).\n• Mapping 'STATE': S→3, T→0, A→1, T→0, E→4, giving '30104'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (30104). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'DINNER' is written as 'LCPBGL' and 'ADVICE' is written as 'GACYBT'. How is 'SUBSET' written in that code?",
+    "options": [
+      "RCQZSQ",
+      "QCRQSZ",
+      "QSZQCR",
+      "SETSUB"
+    ],
+    "answer": "QCRQSZ",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by -2 (cyclic A–Z).\n• Check: 'DINNER' → 'NERDIN' → 'LCPBGL'.\n• For 'SUBSET': swap halves → 'SETSUB', shift -2 → 'QCRQSZ'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (QCRQSZ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'REMOTE' is written as 'THQTZL' and 'MIRROR' is written as 'OLVWUY'. How is 'MARKET' written in that code?",
+    "options": [
+      "OCTMGV",
+      "ODVPKA",
+      "KXNFYM",
+      "PEWQLB"
+    ],
+    "answer": "ODVPKA",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +2 with step +1.\n• For 'MARKET' (+2, +3, +4, +5, +6, +7): M(+2)→O, A(+3)→D, R(+4)→V, K(+5)→P, E(+6)→K, T(+7)→A → 'ODVPKA'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (ODVPKA). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'MANUAL' is written as 'QZRTEK' and 'PARSER' is written as 'TZVRIQ'. How is 'POLICY' written in that code?",
+    "options": [
+      "TNPHGX",
+      "LPHJYZ",
+      "TSPMGC",
+      "QKMEDU"
+    ],
+    "answer": "TNPHGX",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +4 at 1st, 3rd, 5th...\n• letters and −1 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'MANUAL' → 'QZRTEK', 'PARSER' → 'TZVRIQ'.\n• For 'POLICY': P(+4)→T, O(-1)→N, L(+4)→P, I(-1)→H, C(+4)→G, Y(-1)→X → 'TNPHGX'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (TNPHGX). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'VALLEY' is written as 'WYMMCZ' and 'LETTER' is written as 'MCUUCS'. How is 'GLOBAL' written in that code?",
+    "options": [
+      "HMMCYM",
+      "EJPZBJ",
+      "EJMZYJ",
+      "HMPCBM"
+    ],
+    "answer": "HMMCYM",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by -2 and every consonant is shifted by +1 (cyclic A–Z).\n• Verify on 'VALLEY' → 'WYMMCZ' and 'LETTER' → 'MCUUCS'.\n• Applying to 'GLOBAL': G(C)→H, L(C)→M, O(V)→M, B(C)→C, A(V)→Y, L(C)→M → 'HMMCYM'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (HMMCYM). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'SPARE' is coded as 'IVETW' and 'SMART' is coded as 'XVEQW'. How is 'LAUNCH' coded in the same language?",
+    "options": [
+      "PEYRGL",
+      "LGRYEP",
+      "MHSZFQ",
+      "DYJQWH"
+    ],
+    "answer": "LGRYEP",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +4 cyclically.\n• Check: 'SPARE' → 'ERAPS' → 'IVETW'.\n• For 'LAUNCH': reverse → 'HCNUAL', then shift +4 → 'LGRYEP'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (LGRYEP). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'ROUTE' is coded as 56 and 'TARGET' is coded as 91. What is the code for 'ROYAL'?",
+    "options": [
+      "69",
+      "64",
+      "59",
+      "71"
+    ],
+    "answer": "64",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: ROUTE = 9+12+6+7+22 = 56; TARGET = 7+26+9+20+22+7 = 91.\n• So ROYAL = R(9) + O(12) + Y(2) + A(26) + L(15) = 64.\nStep 3: Check & Final Answer\nCorrect choice: Option B (64). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'river blue sky train' is coded as 'do fu go ya'\n• 'cloud rose sky good' is coded as 'xi lu do ra'\n• 'train deep rose music' is coded as 'la pe xi fu'\nWhat is the code for 'train'?",
+    "options": [
+      "do",
+      "fu",
+      "pe",
+      "go"
+    ],
+    "answer": "fu",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'train' appears in sentence(s) [1, 3] and no other sentences.\n• Eliminating codes present in sentences without 'train' leaves only 'fu' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option B (fu). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'SEARCH' is written as '^&!#@*' and 'TABLET' is written as '%!+$&%'. How is 'SCALE' written in that code?",
+    "options": [
+      "^@^$&",
+      "^@!$&",
+      "^&!$@",
+      "^@&$!"
+    ],
+    "answer": "^@!$&",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-symbol substitution (every shared letter maps identically: A=!, E=&).\n• Mapping 'SCALE': S→^, C→@, A→!, L→$, E→&, giving '^@!$&'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (^@!$&). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'FLIGHT' is written as 'JKWIOL' and 'MASTER' is written as 'WHUPDV'. How is 'VERTEX' written in that code?",
+    "options": [
+      "WHAYHU",
+      "AHWUHY",
+      "TEXVER",
+      "YHUWHA"
+    ],
+    "answer": "WHAYHU",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +3 (cyclic A–Z).\n• Check: 'FLIGHT' → 'GHTFLI' → 'JKWIOL'.\n• For 'VERTEX': swap halves → 'TEXVER', shift +3 → 'WHAYHU'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (WHAYHU). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'PAPER' is written as 'OYMAM' and 'BRICK' is written as 'APFYF'. How is 'CROWN' written in that code?",
+    "options": [
+      "DTRAS",
+      "BPLSI",
+      "BQNVM",
+      "AOKRH"
+    ],
+    "answer": "BPLSI",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at -1 with step -1.\n• For 'CROWN' (-1, -2, -3, -4, -5): C(-1)→B, R(-2)→P, O(-3)→L, W(-4)→S, N(-5)→I → 'BPLSI'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (BPLSI). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'FOCUS' is written as 'JMGSW' and 'SMALL' is written as 'WKEJP'. How is 'METHOD' written in that code?",
+    "options": [
+      "IGPJKF",
+      "QIXLSH",
+      "QCXFSB",
+      "OAVDQZ"
+    ],
+    "answer": "QCXFSB",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +4 at 1st, 3rd, 5th...\n• letters and −2 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'FOCUS' → 'JMGSW', 'SMALL' → 'WKEJP'.\n• For 'METHOD': M(+4)→Q, E(-2)→C, T(+4)→X, H(-2)→F, O(+4)→S, D(-2)→B → 'QCXFSB'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (QCXFSB). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'SIMPLE' is written as 'RJLOKF' and 'PENCIL' is written as 'OFMBJK'. How is 'LINKED' written in that code?",
+    "options": [
+      "MHOLDE",
+      "KJMJFC",
+      "MJOLFE",
+      "KHMJDC"
+    ],
+    "answer": "KJMJFC",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +1 and every consonant is shifted by -1 (cyclic A–Z).\n• Verify on 'SIMPLE' → 'RJLOKF' and 'PENCIL' → 'OFMBJK'.\n• Applying to 'LINKED': L(C)→K, I(V)→J, N(C)→M, K(C)→J, E(V)→F, D(C)→C → 'KJMJFC'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (KJMJFC). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'PLACE' is coded as 'JHFQU' and 'SAMPLE' is coded as 'JQURFX'. How is 'EDITOR' coded in the same language?",
+    "options": [
+      "MJODYZ",
+      "WTYNIJ",
+      "JINYTW",
+      "XUZOJK"
+    ],
+    "answer": "WTYNIJ",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +5 cyclically.\n• Check: 'PLACE' → 'ECALP' → 'JHFQU'.\n• For 'EDITOR': reverse → 'ROTIDE', then shift +5 → 'WTYNIJ'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (WTYNIJ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'LAYER' is coded as 74 and 'RANDOM' is coded as 97. What is the code for 'SENSOR'?",
+    "options": [
+      "78",
+      "90",
+      "66",
+      "72"
+    ],
+    "answer": "72",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: LAYER = 15+26+2+22+9 = 74; RANDOM = 9+26+13+23+12+14 = 97.\n• So SENSOR = S(8) + E(22) + N(13) + S(8) + O(12) + R(9) = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option D (72). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'rain test clean' is coded as 'qu xi mi'\n• 'coder sky rain' is coded as 'fa ga xi'\n• 'book test rose' is coded as 'pe mi mo'\n• 'river sky clean' is coded as 'fa qu do'\nWhat is the code for 'test'?",
+    "options": [
+      "pe",
+      "do",
+      "xi",
+      "mi"
+    ],
+    "answer": "mi",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'test' appears in sentence(s) [1, 3] and no other sentences.\n• Eliminating codes present in sentences without 'test' leaves only 'mi' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option D (mi). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'SPHERE' is written as '013252' and 'REQUEST' is written as '5274208'. How is 'TRUST' written in that code?",
+    "options": [
+      "85408",
+      "85108",
+      "85488",
+      "88408"
+    ],
+    "answer": "85408",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: E=2, R=5, S=0).\n• Mapping 'TRUST': T→8, R→5, U→4, S→0, T→8, giving '85408'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (85408). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'DOCUMENT' is written as 'KCLRBMAS' and 'SOFTWARE' is written as 'UYPCQMDR'. How is 'LANGUAGE' written in that code?",
+    "options": [
+      "JYLESYEC",
+      "SYECJYLE",
+      "UAGELANG",
+      "CEYSELYJ"
+    ],
+    "answer": "SYECJYLE",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by -2 (cyclic A–Z).\n• Check: 'DOCUMENT' → 'MENTDOCU' → 'KCLRBMAS'.\n• For 'LANGUAGE': swap halves → 'UAGELANG', shift -2 → 'SYECJYLE'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (SYECJYLE). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'FORCE' is written as 'EMOYZ' and 'IMPORT' is written as 'HKMKMN'. How is 'VISIT' written in that code?",
+    "options": [
+      "UGPEO",
+      "UHRHS",
+      "TFODN",
+      "WKVMY"
+    ],
+    "answer": "UGPEO",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at -1 with step -1.\n• For 'VISIT' (-1, -2, -3, -4, -5): V(-1)→U, I(-2)→G, S(-3)→P, I(-4)→E, T(-5)→O → 'UGPEO'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (UGPEO). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'FIGURE' is written as 'HGISTC' and 'UPDATE' is written as 'WNFYVC'. How is 'MAJOR' written in that code?",
+    "options": [
+      "OYLMT",
+      "KCHQP",
+      "KYHMP",
+      "OCLQT"
+    ],
+    "answer": "OYLMT",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +2 at 1st, 3rd, 5th...\n• letters and −2 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'FIGURE' → 'HGISTC', 'UPDATE' → 'WNFYVC'.\n• For 'MAJOR': M(+2)→O, A(-2)→Y, J(+2)→L, O(-2)→M, R(+2)→T → 'OYLMT'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (OYLMT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'STATUS' is written as 'QRBRVQ' and 'JUNGLE' is written as 'HVLEJF'. How is 'POSTER' written in that code?",
+    "options": [
+      "NMQRCP",
+      "NPQRFP",
+      "QPTUFS",
+      "QMTUCS"
+    ],
+    "answer": "NPQRFP",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +1 and every consonant is shifted by -2 (cyclic A–Z).\n• Verify on 'STATUS' → 'QRBRVQ' and 'JUNGLE' → 'HVLEJF'.\n• Applying to 'POSTER': P(C)→N, O(V)→P, S(C)→Q, T(C)→R, E(V)→F, R(C)→P → 'NPQRFP'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (NPQRFP). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'HANDLE' is coded as 'HOGQDK' and 'LOGIC' is coded as 'FLJRO'. How is 'DIARY' coded in the same language?",
+    "options": [
+      "BUDLG",
+      "CVEMH",
+      "GLDUB",
+      "VOXFA"
+    ],
+    "answer": "BUDLG",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +3 cyclically.\n• Check: 'HANDLE' → 'ELDNAH' → 'HOGQDK'.\n• For 'DIARY': reverse → 'YRAID', then shift +3 → 'BUDLG'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (BUDLG). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'SYMBOL' is coded as 76 and 'FLOWER' is coded as 83. What is the code for 'MATRIX'?",
+    "options": [
+      "83",
+      "71",
+      "85",
+      "77"
+    ],
+    "answer": "77",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: SYMBOL = 8+2+14+25+12+15 = 76; FLOWER = 21+15+12+4+22+9 = 83.\n• So MATRIX = M(14) + A(26) + T(7) + R(9) + I(18) + X(3) = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option D (77). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'cloud smart dark' is coded as 'ya pi fa'\n• 'bird morning dark smart' is coded as 'ni ba fa ya'\n• 'deep star night test' is coded as 'la mo ko nu'\nWhat is the code for 'cloud'?",
+    "options": [
+      "pi",
+      "ni",
+      "ko",
+      "nu"
+    ],
+    "answer": "pi",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'cloud' appears in sentence(s) [1] and no other sentences.\n• Eliminating codes present in sentences without 'cloud' leaves only 'pi' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option A (pi). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'EDITOR' is written as '690352' and 'COMPILE' is written as '4581076'. How is 'DOOR' written in that code?",
+    "options": [
+      "9525",
+      "9553",
+      "9552",
+      "9582"
+    ],
+    "answer": "9552",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: E=6, I=0, O=5).\n• Mapping 'DOOR': D→9, O→5, O→5, R→2, giving '9552'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9552). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'MODULE' is written as 'WNGOQF' and 'SUBSET' is written as 'UGVUWD'. How is 'MATRIX' written in that code?",
+    "options": [
+      "RIXMAT",
+      "OCVTKZ",
+      "TKZOCV",
+      "ZKTVCO"
+    ],
+    "answer": "TKZOCV",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +2 (cyclic A–Z).\n• Check: 'MODULE' → 'ULEMOD' → 'WNGOQF'.\n• For 'MATRIX': swap halves → 'RIXMAT', shift +2 → 'TKZOCV'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (TKZOCV). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'MENTOR' is written as 'NGQXTX' and 'POETRY' is written as 'QQHXWE'. How is 'FRONT' written in that code?",
+    "options": [
+      "HUSSZ",
+      "GTRRY",
+      "GSPOU",
+      "EPLJO"
+    ],
+    "answer": "GTRRY",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +1 with step +1.\n• For 'FRONT' (+1, +2, +3, +4, +5): F(+1)→G, R(+2)→T, O(+3)→R, N(+4)→R, T(+5)→Y → 'GTRRY'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (GTRRY). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'PERSON' is written as 'QASOPJ' and 'ISSUE' is written as 'JOTQF'. How is 'SERIES' written in that code?",
+    "options": [
+      "TFSJFT",
+      "TASEFO",
+      "RIQMDW",
+      "WDVHIR"
+    ],
+    "answer": "TASEFO",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +1 at 1st, 3rd, 5th...\n• letters and −4 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'PERSON' → 'QASOPJ', 'ISSUE' → 'JOTQF'.\n• For 'SERIES': S(+1)→T, E(-4)→A, R(+1)→S, I(-4)→E, E(+1)→F, S(-4)→O → 'TASEFO'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (TASEFO). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'SECTION' is written as 'VGFWKQQ' and 'COMMAND' is written as 'FQPPCQG'. How is 'ARCHIVE' written in that code?",
+    "options": [
+      "CUFKKYG",
+      "CTEJKXG",
+      "DUFKLYH",
+      "DTEJLXH"
+    ],
+    "answer": "CUFKKYG",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +2 and every consonant is shifted by +3 (cyclic A–Z).\n• Verify on 'SECTION' → 'VGFWKQQ' and 'COMMAND' → 'FQPPCQG'.\n• Applying to 'ARCHIVE': A(V)→C, R(C)→U, C(C)→F, H(C)→K, I(V)→K, V(C)→Y, E(V)→G → 'CUFKKYG'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (CUFKKYG). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'STRING' is coded as 'KRMVXW' and 'DOMAIN' is coded as 'RMEQSH'. How is 'STREAM' coded in the same language?",
+    "options": [
+      "RFJWYX",
+      "WXVIEQ",
+      "QEIVXW",
+      "IWANPO"
+    ],
+    "answer": "QEIVXW",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +4 cyclically.\n• Check: 'STRING' → 'GNIRTS' → 'KRMVXW'.\n• For 'STREAM': reverse → 'MAERTS', then shift +4 → 'QEIVXW'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (QEIVXW). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'LUNCH' is coded as 77 and 'LOGIN' is coded as 78. What is the code for 'RATIO'?",
+    "options": [
+      "67",
+      "63",
+      "77",
+      "72"
+    ],
+    "answer": "72",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: LUNCH = 15+6+13+24+19 = 77; LOGIN = 15+12+20+18+13 = 78.\n• So RATIO = R(9) + A(26) + T(7) + I(18) + O(12) = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option D (72). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'river green morning bug' is coded as 'ba ra go ro'\n• 'bug green coder star' is coded as 'tu mo ro ra'\n• 'ocean bug soft morning' is coded as 'ne ba nu ro'\n• 'bug green soft river' is coded as 'ro go nu ra'\nWhat is the code for 'soft'?",
+    "options": [
+      "ba",
+      "ro",
+      "mo",
+      "nu"
+    ],
+    "answer": "nu",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'soft' appears in sentence(s) [3, 4] and no other sentences.\n• Eliminating codes present in sentences without 'soft' leaves only 'nu' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option D (nu). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'MONKEY' is written as '647352' and 'BORDER' is written as '048958'. How is 'ORDER' written in that code?",
+    "options": [
+      "48948",
+      "48955",
+      "48908",
+      "48958"
+    ],
+    "answer": "48958",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: E=5, O=4).\n• Mapping 'ORDER': O→4, R→8, D→9, E→5, R→8, giving '48958'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (48958). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'CONFIG' is written as 'DGEAML' and 'MEDIUM' is written as 'GSKKCB'. How is 'DOMAIN' written in that code?",
+    "options": [
+      "YGLBMK",
+      "AINDOM",
+      "BMKYGL",
+      "LGYKMB"
+    ],
+    "answer": "YGLBMK",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by -2 (cyclic A–Z).\n• Check: 'CONFIG' → 'FIGCON' → 'DGEAML'.\n• For 'DOMAIN': swap halves → 'AINDOM', shift -2 → 'YGLBMK'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (YGLBMK). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'REPORT' is written as 'SGSSWZ' and 'DAMAGE' is written as 'ECPELK'. How is 'SAMPLE' written in that code?",
+    "options": [
+      "UDQURL",
+      "RYJLGY",
+      "TBNQMF",
+      "TCPTQK"
+    ],
+    "answer": "TCPTQK",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +1 with step +1.\n• For 'SAMPLE' (+1, +2, +3, +4, +5, +6): S(+1)→T, A(+2)→C, M(+3)→P, P(+4)→T, L(+5)→Q, E(+6)→K → 'TCPTQK'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (TCPTQK). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'SMART' is written as 'VJDOW' and 'POCKET' is written as 'SLFHHQ'. How is 'FORMAT' written in that code?",
+    "options": [
+      "IRUPDW",
+      "CLOJXQ",
+      "ILUJDQ",
+      "CROPXW"
+    ],
+    "answer": "ILUJDQ",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +3 at 1st, 3rd, 5th...\n• letters and −3 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'SMART' → 'VJDOW', 'POCKET' → 'SLFHHQ'.\n• For 'FORMAT': F(+3)→I, O(-3)→L, R(+3)→U, M(-3)→J, A(+3)→D, T(-3)→Q → 'ILUJDQ'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (ILUJDQ). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'VALLEY' is written as 'XZNNDA' and 'BROWSER' is written as 'DTNYUDT'. How is 'FARMER' written in that code?",
+    "options": [
+      "HZTODT",
+      "EZQLDQ",
+      "HCTOGT",
+      "ECQLGQ"
+    ],
+    "answer": "HZTODT",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by -1 and every consonant is shifted by +2 (cyclic A–Z).\n• Verify on 'VALLEY' → 'XZNNDA' and 'BROWSER' → 'DTNYUDT'.\n• Applying to 'FARMER': F(C)→H, A(V)→Z, R(C)→T, M(C)→O, E(V)→D, R(C)→T → 'HZTODT'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (HZTODT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'SHIRT' is coded as 'RPGFQ' and 'GRASS' is coded as 'QQYPE'. How is 'ONLINE' coded in the same language?",
+    "options": [
+      "CLGJLM",
+      "MLJGLC",
+      "DMHKMN",
+      "GPKNPQ"
+    ],
+    "answer": "CLGJLM",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by -2 cyclically.\n• Check: 'SHIRT' → 'TRIHS' → 'RPGFQ'.\n• For 'ONLINE': reverse → 'ENILNO', then shift -2 → 'CLGJLM'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (CLGJLM). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'TRIAL' is coded as 75 and 'LOCKED' is coded as 112. What is the code for 'CHART'?",
+    "options": [
+      "50",
+      "80",
+      "85",
+      "90"
+    ],
+    "answer": "85",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: TRIAL = 7+9+18+26+15 = 75; LOCKED = 15+12+24+16+22+23 = 112.\n• So CHART = C(24) + H(19) + A(26) + R(9) + T(7) = 85.\nStep 3: Check & Final Answer\nCorrect choice: Option C (85). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'bug ocean rose' is coded as 'pa ma tu'\n• 'star ocean good' is coded as 'ki he pa'\n• 'star rose bug train' is coded as 'ma ze tu he'\n• 'green good star bug' is coded as 'he ki tu mi'\nWhat is the code for 'good'?",
+    "options": [
+      "tu",
+      "ki",
+      "ze",
+      "he"
+    ],
+    "answer": "ki",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'good' appears in sentence(s) [2, 4] and no other sentences.\n• Eliminating codes present in sentences without 'good' leaves only 'ki' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option B (ki). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'SEARCH' is written as '548027' and 'STUDENT' is written as '5963419'. How is 'SEED' written in that code?",
+    "options": [
+      "4453",
+      "5449",
+      "5443",
+      "5344"
+    ],
+    "answer": "5443",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-digit substitution (every shared letter maps identically: E=4, S=5).\n• Mapping 'SEED': S→5, E→4, E→4, D→3, giving '5443'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5443). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'SUMMIT' is written as 'OKVUWO' and 'CAREER' is written as 'GGTECT'. How is 'CARBON' written in that code?",
+    "options": [
+      "BONCAR",
+      "PQDTCE",
+      "DQPECT",
+      "ECTDQP"
+    ],
+    "answer": "DQPECT",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +2 (cyclic A–Z).\n• Check: 'SUMMIT' → 'MITSUM' → 'OKVUWO'.\n• For 'CARBON': swap halves → 'BONCAR', shift +2 → 'DQPECT'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (DQPECT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'GLOBE' is written as 'HNRFJ' and 'FORCE' is written as 'GQUGJ'. How is 'WORKER' written in that code?",
+    "options": [
+      "XQUOJX",
+      "YRVPKY",
+      "XPSLFS",
+      "VMOGZL"
+    ],
+    "answer": "XQUOJX",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +1 with step +1.\n• For 'WORKER' (+1, +2, +3, +4, +5, +6): W(+1)→X, O(+2)→Q, R(+3)→U, K(+4)→O, E(+5)→J, R(+6)→X → 'XQUOJX'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (XQUOJX). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'STYLE' is written as 'URAJG' and 'TEACH' is written as 'VCCAJ'. How is 'PACKET' written in that code?",
+    "options": [
+      "RYEIGR",
+      "NYAICR",
+      "NCAMCV",
+      "RCEMGV"
+    ],
+    "answer": "RYEIGR",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +2 at 1st, 3rd, 5th...\n• letters and −2 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'STYLE' → 'URAJG', 'TEACH' → 'VCCAJ'.\n• For 'PACKET': P(+2)→R, A(-2)→Y, C(+2)→E, K(-2)→I, E(+2)→G, T(-2)→R → 'RYEIGR'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (RYEIGR). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'ESCAPE' is written as 'CPZYMC' and 'PRINCE' is written as 'MOGKZC'. How is 'PRINTER' written in that code?",
+    "options": [
+      "MOGKQCO",
+      "MOFKQBO",
+      "NPGLRCP",
+      "NPFLRBP"
+    ],
+    "answer": "MOGKQCO",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by -2 and every consonant is shifted by -3 (cyclic A–Z).\n• Verify on 'ESCAPE' → 'CPZYMC' and 'PRINCE' → 'MOGKZC'.\n• Applying to 'PRINTER': P(C)→M, R(C)→O, I(V)→G, N(C)→K, T(C)→Q, E(V)→C, R(C)→O → 'MOGKQCO'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (MOGKQCO). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'CONFIG' is coded as 'HJGOPD' and 'WATER' is coded as 'SFUBX'. How is 'MASTER' coded in the same language?",
+    "options": [
+      "SFUTBN",
+      "QDSRZL",
+      "TGVUCO",
+      "NBTUFS"
+    ],
+    "answer": "SFUTBN",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +1 cyclically.\n• Check: 'CONFIG' → 'GIFNOC' → 'HJGOPD'.\n• For 'MASTER': reverse → 'RETSAM', then shift +1 → 'SFUTBN'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (SFUTBN). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Alphabet Sum",
+    "question": "In a certain code language, 'FABRIC' is coded as 123 and 'OBJECT' is coded as 107. What is the code for 'TEACH'?",
+    "options": [
+      "93",
+      "37",
+      "98",
+      "103"
+    ],
+    "answer": "98",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Alphabet Sum (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter uses its reverse alphabetical value (27 − pos: A=26, B=25, ..., Z=1).\n• Check: FABRIC = 21+26+25+9+18+24 = 123; OBJECT = 12+25+17+22+24+7 = 107.\n• So TEACH = T(7) + E(22) + A(26) + C(24) + H(19) = 98.\nStep 3: Check & Final Answer\nCorrect choice: Option C (98). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Fictitious Language Coding",
+    "question": "In a certain fictitious language:\n• 'test river green rose' is coded as 'mi qu hi nu'\n• 'train green water rain' is coded as 'mi pi si ni'\n• 'rose green page train' is coded as 'tu qu mi si'\n• 'page water rose test' is coded as 'ni tu hi qu'\nWhat is the code for 'rose'?",
+    "options": [
+      "pi",
+      "ni",
+      "mi",
+      "qu"
+    ],
+    "answer": "qu",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Fictitious Language Coding (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• By constraint elimination across sentences (word order does not match code order): 'rose' appears in sentence(s) [1, 3, 4] and no other sentences.\n• Eliminating codes present in sentences without 'rose' leaves only 'qu' as the unique valid mapping across all consistent bijections.\nStep 3: Check & Final Answer\nCorrect choice: Option D (qu). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Direct Symbol Substitution",
+    "question": "In a certain code language, 'SCHEMA' is written as '!#?^*+' and 'DATABASE' is written as '&+=+~+!^'. How is 'MATCH' written in that code?",
+    "options": [
+      "*+=*?",
+      "*+=#+",
+      "*==#?",
+      "*+=#?"
+    ],
+    "answer": "*+=#?",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Direct Symbol Substitution (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• This is direct letter-to-symbol substitution (every shared letter maps identically: A=+, E=^, S=!).\n• Mapping 'MATCH': M→*, A→+, T→=, C→#, H→?, giving '*+=#?'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (*+=#?). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Half-Swap and Shift",
+    "question": "In a certain code language, 'JACKET' is written as 'LFUKBD' and 'RESULT' is written as 'VMUSFT'. How is 'SERIES' written in that code?",
+    "options": [
+      "JFTTFS",
+      "TFJSFT",
+      "TFSJFT",
+      "IESSER"
+    ],
+    "answer": "JFTTFS",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Half-Swap and Shift (Medium). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Split the word into two equal halves, swap the halves, then shift every letter by +1 (cyclic A–Z).\n• Check: 'JACKET' → 'KETJAC' → 'LFUKBD'.\n• For 'SERIES': swap halves → 'IESSER', shift +1 → 'JFTTFS'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (JFTTFS). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "coding-decoding-medium-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Escalating Position Shift",
+    "question": "In a certain code language, 'TENNIS' is written as 'UGQRNY' and 'WORLD' is written as 'XQUPI'. How is 'CHARGE' written in that code?",
+    "options": [
+      "DIBSHF",
+      "DJDVLK",
+      "BFXNBY",
+      "EKEWML"
+    ],
+    "answer": "DJDVLK",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Escalating Position Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Each letter shifts by an escalating offset starting at +1 with step +1.\n• For 'CHARGE' (+1, +2, +3, +4, +5, +6): C(+1)→D, H(+2)→J, A(+3)→D, R(+4)→V, G(+5)→L, E(+6)→K → 'DJDVLK'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (DJDVLK). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Alternating Shift",
+    "question": "In a certain code language, 'RATIO' is written as 'TYVGQ' and 'PYTHON' is written as 'RWVFQL'. How is 'PAPER' written in that code?",
+    "options": [
+      "RCRGT",
+      "RYRCT",
+      "NYNCP",
+      "NCNGP"
+    ],
+    "answer": "RYRCT",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Alternating Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Positions alternate: +2 at 1st, 3rd, 5th...\n• letters and −2 at 2nd, 4th, 6th...\n• letters (cyclic A–Z).\n• Check: 'RATIO' → 'TYVGQ', 'PYTHON' → 'RWVFQL'.\n• For 'PAPER': P(+2)→R, A(-2)→Y, P(+2)→R, E(-2)→C, R(+2)→T → 'RYRCT'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (RYRCT). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  },
+  {
+    "id": "coding-decoding-medium-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Vowel-Consonant Dual Shift",
+    "question": "In a certain code language, 'TOGGLE' is written as 'WPJJOF' and 'HOLDER' is written as 'KPOGFU'. How is 'BUFFER' written in that code?",
+    "options": [
+      "CXGGHS",
+      "EVIIFU",
+      "CVGGFS",
+      "EXIIHU"
+    ],
+    "answer": "EVIIFU",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Vowel-Consonant Dual Shift (Medium). Classify every letter as vowel vs. consonant first, then apply each class's rule. Atbash pairs sum to 27 (A=1↔Z=26, B=2↔Y=25, etc.).\nStep 2: Step-by-Step Solution\n• Every vowel (A, E, I, O, U) is shifted by +1 and every consonant is shifted by +3 (cyclic A–Z).\n• Verify on 'TOGGLE' → 'WPJJOF' and 'HOLDER' → 'KPOGFU'.\n• Applying to 'BUFFER': B(C)→E, U(V)→V, F(C)→I, F(C)→I, E(V)→F, R(C)→U → 'EVIIFU'.\nStep 3: Check & Final Answer\nCorrect choice: Option B (EVIIFU). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nCheck the first character of the target against the example rule to avoid swapped mappings. Pitfall: applying the vowel shift to a consonant."
+  },
+  {
+    "id": "coding-decoding-medium-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "medium",
+    "subtopic": "Reverse Then Shift",
+    "question": "In a certain code language, 'ROBOT' is coded as 'XSFSV' and 'OUTPUT' is coded as 'XYTXYS'. How is 'REWARD' coded in the same language?",
+    "options": [
+      "VIAEVH",
+      "IWFBJW",
+      "ZNWSAN",
+      "HVEAIV"
+    ],
+    "answer": "HVEAIV",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Coding Decoding — Reverse Then Shift (Medium). Align the example word and code vertically using A=1…Z=26 indices to uncover shifts, reversals, Atbash mirrors (sum = 27), or split rules.\nStep 2: Step-by-Step Solution\n• Step 1: Reverse the word.\n• Step 2: Shift every letter by +4 cyclically.\n• Check: 'ROBOT' → 'TOBOR' → 'XSFSV'.\n• For 'REWARD': reverse → 'DRAWER', then shift +4 → 'HVEAIV'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (HVEAIV). Test your rule on EVERY given word–code pair before encoding or decoding the target word.\nStep 4: Shortcut & Common Mistake\nIn phrase coding, intersect two sentences sharing exactly one word to isolate its code. Pitfall: counting shift distance off by 1 during Z → A wrap-around."
+  }
+]

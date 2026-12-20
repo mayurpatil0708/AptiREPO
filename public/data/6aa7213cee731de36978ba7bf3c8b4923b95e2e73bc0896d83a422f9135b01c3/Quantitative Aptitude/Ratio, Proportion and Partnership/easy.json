@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "ratio-partnership-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 8 : 9 and B : C = 7 : 6, find the ratio A : C in simplest form.",
+    "options": [
+      "4 : 3",
+      "28 : 27",
+      "27 : 28",
+      "16 : 21"
+    ],
+    "answer": "28 : 27",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• A / C = (A / B) × (B / C) = (8/9) × (7/6) = 56/54 = 28/27 (dividing by GCD 2).\n• Hence A : C = 28 : 27.\nStep 3: Check & Final Answer\nCorrect choice: Option B (28 : 27). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹18,920 is divided among Kunal, Tushar, and Siddharth in the ratio 7 : 8 : 7. What is Siddharth's share?",
+    "options": [
+      "₹6,880",
+      "₹6,020",
+      "₹5,520",
+      "₹6,306"
+    ],
+    "answer": "₹6,020",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 7 + 8 + 7 = 22.\n• Value of 1 part = ₹18,920 ÷ 22 = ₹860.\n• Siddharth's share = 7 × ₹860 = ₹6,020.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹6,020). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "Find the third proportional to 9 and 12.",
+    "options": [
+      "16",
+      "20",
+      "21",
+      "15"
+    ],
+    "answer": "16",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• If x is the third proportional to a and b, then a : b = b : x ⇒ x = b² ÷ a.\n• x = 12² ÷ 9 = 144 ÷ 9 = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A purse contains 112 coins of ₹1, 50 paise, and 25 paise in the ratio 5 : 4 : 5. What is the total value of the coins?",
+    "options": [
+      "₹98",
+      "₹56",
+      "₹66",
+      "₹112"
+    ],
+    "answer": "₹66",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total ratio parts = 5 + 4 + 5 = 14, so 1 part = 112 ÷ 14 = 8 coins.\n• Counts: ₹1 → 40, 50p → 32, 25p → 40.\n• Total value = 40×1 + 32×0.50 + 40×0.25 = ₹66.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹66). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Vikram, Ishaan, and Tarun start a business in Nashik investing ₹5,000, ₹20,000, and ₹10,000 respectively for 1 year. If the annual profit is ₹64,400, what is Vikram's share?",
+    "options": [
+      "₹9,200",
+      "₹21,466",
+      "₹36,800",
+      "₹18,400"
+    ],
+    "answer": "₹9,200",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 1 : 4 : 2 (sum = 7 parts).\n• Vikram's share = (1/7) × ₹64,400 = ₹9,200.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹9,200). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 6 : 7. If 18 is subtracted from each number, the ratio becomes 3 : 4. Find the smaller number.",
+    "options": [
+      "6",
+      "18",
+      "42",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 6x and 7x.\n• (6x − 18) / (7x − 18) = 3 / 4\n• Cross-multiplying: 4(6x − 18) = 3(7x − 18) ⇒ x = 6.\n• Original numbers: 36 and 42. Hence the smaller number = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option D (36). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "A car covers 128 km using 8 litres of petrol. At the same mileage, how many km will it cover using 14 litres?",
+    "options": [
+      "240",
+      "224",
+      "208",
+      "236"
+    ],
+    "answer": "224",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Distance ∝ Fuel.\n• Mileage = 128 ÷ 8 = 16 km/L.\n• Distance on 14 L = 14 × 16 = 224 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (224). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Simplify the ratio ₹2 : 60 paise.",
+    "options": [
+      "3 : 10",
+      "11 : 3",
+      "2 : 1",
+      "10 : 3"
+    ],
+    "answer": "10 : 3",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• ₹2 = 200 paise.\n• Ratio = 200 : 60 = 10 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 : 3). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "A bonus is divided among Ankit, Tejas, and Dhruv in the ratio 3 : 5 : 6. If Dhruv gets ₹6,120, how much does Ankit get?",
+    "options": [
+      "₹5,100",
+      "₹8,160",
+      "₹4,080",
+      "₹3,060"
+    ],
+    "answer": "₹3,060",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 part = ₹6,120 ÷ 6 = ₹1,020.\n• Ankit's share = 3 × ₹1,020 = ₹3,060.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹3,060). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the sub-duplicate ratio of 16 : 9?",
+    "options": [
+      "8 : 3",
+      "4 : 3",
+      "3 : 4",
+      "4 : 5"
+    ],
+    "answer": "4 : 3",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The sub-duplicate ratio of x : y is √x : √y = √16 : √9 = 4 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4 : 3). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 7 : 9 and B : C = 1 : 2, then what is A : B : C in simplest form?",
+    "options": [
+      "7 : 9 : 2",
+      "7 : 9 : 18",
+      "14 : 9 : 9",
+      "18 : 9 : 7"
+    ],
+    "answer": "7 : 9 : 18",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Make the common term B equal using LCM(9, 1) = 9.\n• A : B = 7 : 9\n• B : C = 1 : 2 = 9 : 18\n• Combining gives A : B : C = 7 : 9 : 18.\n• LCM via GCD: GCD(9, 1) = 1, so LCM(9, 1) = (9 × 1) ÷ 1 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7 : 9 : 18). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹7,140 is divided among Suresh, Pooja, and Amit in the ratio 5 : 6 : 3. What is Suresh's share?",
+    "options": [
+      "₹2,550",
+      "₹1,530",
+      "₹3,060",
+      "₹2,380"
+    ],
+    "answer": "₹2,550",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 5 + 6 + 3 = 14.\n• Value of 1 part = ₹7,140 ÷ 14 = ₹510.\n• Suresh's share = 5 × ₹510 = ₹2,550.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹2,550). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "What is the mean proportional between 216 and 486?",
+    "options": [
+      "324",
+      "270",
+      "351",
+      "330"
+    ],
+    "answer": "324",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Mean proportional between a and b = √(a × b).\n• √(216 × 486) = √(104976) = 324.\nStep 3: Check & Final Answer\nCorrect choice: Option A (324). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A purse contains 240 coins of ₹1, 50 paise, and 25 paise in the ratio 3 : 5 : 4. What is the total value of the coins?",
+    "options": [
+      "₹240",
+      "₹230",
+      "₹110",
+      "₹130"
+    ],
+    "answer": "₹130",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total ratio parts = 3 + 5 + 4 = 12, so 1 part = 240 ÷ 12 = 20 coins.\n• Counts: ₹1 → 60, 50p → 100, 25p → 80.\n• Total value = 60×1 + 100×0.50 + 80×0.25 = ₹130.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹130). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Mohit, Kunal, and Neha start a business in Surat investing ₹6,000, ₹18,000, and ₹15,000 respectively for 1 year. If the annual profit is ₹75,400, what is Neha's share?",
+    "options": [
+      "₹25,133",
+      "₹29,000",
+      "₹11,600",
+      "₹34,800"
+    ],
+    "answer": "₹29,000",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 2 : 6 : 5 (sum = 13 parts).\n• Neha's share = (5/13) × ₹75,400 = ₹29,000.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹29,000). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 3 : 5. If 5 is subtracted from each number, the ratio becomes 4 : 7. Find the larger number.",
+    "options": [
+      "70",
+      "15",
+      "75",
+      "45"
+    ],
+    "answer": "75",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 3x and 5x.\n• (3x − 5) / (5x − 5) = 4 / 7\n• Cross-multiplying: 7(3x − 5) = 4(5x − 5) ⇒ x = 15.\n• Original numbers: 45 and 75. Hence the larger number = 75.\nStep 3: Check & Final Answer\nCorrect choice: Option C (75). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "If 4 notebooks cost ₹280, what is the cost of 21 identical notebooks?",
+    "options": [
+      "₹1,400",
+      "₹1,470",
+      "₹1,491",
+      "₹1,540"
+    ],
+    "answer": "₹1,470",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Cost is directly proportional to quantity.\n• Cost of 1 notebook = ₹280 ÷ 4 = ₹70.\n• Cost of 21 notebooks = 21 × ₹70 = ₹1,470.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹1,470). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Express the ratio of 1 hours to 20 minutes in simplest form.",
+    "options": [
+      "4 : 1",
+      "3 : 1",
+      "1 : 20",
+      "1 : 3"
+    ],
+    "answer": "3 : 1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 hours = 60 minutes.\n• Ratio = 60 : 20 = 3 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3 : 1). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "A bonus is divided among Ritu, Siddharth, and Kavya in the ratio 3 : 8 : 8. If Kavya gets ₹7,360, how much does Siddharth get?",
+    "options": [
+      "₹8,280",
+      "₹7,360",
+      "₹10,120",
+      "₹2,760"
+    ],
+    "answer": "₹7,360",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 part = ₹7,360 ÷ 8 = ₹920.\n• Siddharth's share = 8 × ₹920 = ₹7,360.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹7,360). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the duplicate ratio of 3 : 2?",
+    "options": [
+      "9 : 4",
+      "9 : 2",
+      "3 : 2",
+      "4 : 9"
+    ],
+    "answer": "9 : 4",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The duplicate ratio of a : b is a² : b² = 3² : 2² = 9 : 4.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9 : 4). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 5 : 4 and B : C = 5 : 8, then what is A : B : C in simplest form?",
+    "options": [
+      "32 : 20 : 25",
+      "5 : 4 : 8",
+      "25 : 20 : 8",
+      "25 : 20 : 32"
+    ],
+    "answer": "25 : 20 : 32",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Make the common term B equal using LCM(4, 5) = 20.\n• A : B = 5 : 4 = 25 : 20\n• B : C = 5 : 8 = 20 : 32\n• Combining gives A : B : C = 25 : 20 : 32.\n• LCM via GCD: GCD(4, 5) = 1, so LCM(4, 5) = (4 × 5) ÷ 1 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25 : 20 : 32). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "₹2,240 is distributed among Yash, Suresh, and Gaurav in the ratio 4 : 7 : 3. What is the difference between the largest and smallest shares?",
+    "options": [
+      "₹1,600",
+      "₹640",
+      "₹480",
+      "₹1,120"
+    ],
+    "answer": "₹640",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 14, so 1 part = ₹2,240 ÷ 14 = ₹160.\n• Difference in parts = 7 − 3 = 4.\n• Difference in shares = 4 × ₹160 = ₹640.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹640). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "What is the mean proportional between 20 and 405?",
+    "options": [
+      "385",
+      "92",
+      "95",
+      "90"
+    ],
+    "answer": "90",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Mean proportional between a and b = √(a × b).\n• √(20 × 405) = √(8100) = 90.\nStep 3: Check & Final Answer\nCorrect choice: Option D (90). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A bag contains 275 coins of ₹1, 50 paise, and 25 paise in the ratio 2 : 3 : 6. How many ₹1 coins are there?",
+    "options": [
+      "75",
+      "50",
+      "30",
+      "150"
+    ],
+    "answer": "50",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total parts = 2 + 3 + 6 = 11.\n• Number of ₹1 coins = (2 / 11) × 275 = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option B (50). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Vaishali, Swati, and Dev start a business in Pune investing ₹20,000, ₹24,000, and ₹36,000 respectively for 1 year. If the annual profit is ₹168,000, what is Vaishali's share?",
+    "options": [
+      "₹75,600",
+      "₹56,000",
+      "₹42,000",
+      "₹50,400"
+    ],
+    "answer": "₹42,000",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 5 : 6 : 9 (sum = 20 parts).\n• Vaishali's share = (5/20) × ₹168,000 = ₹42,000.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹42,000). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 3 : 8. If 3 is added to each number, the ratio becomes 2 : 5. Find the smaller number.",
+    "options": [
+      "27",
+      "30",
+      "72",
+      "9"
+    ],
+    "answer": "27",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 3x and 8x.\n• (3x + 3) / (8x + 3) = 2 / 5\n• Cross-multiplying: 5(3x + 3) = 2(8x + 3) ⇒ x = 9.\n• Original numbers: 27 and 72. Hence the smaller number = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "If 14 notebooks cost ₹448, what is the cost of 21 identical notebooks?",
+    "options": [
+      "₹693",
+      "₹640",
+      "₹704",
+      "₹672"
+    ],
+    "answer": "₹672",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Cost is directly proportional to quantity.\n• Cost of 1 notebook = ₹448 ÷ 14 = ₹32.\n• Cost of 21 notebooks = 21 × ₹32 = ₹672.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹672). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "What is the simplest ratio of 1 kg to 200 grams?",
+    "options": [
+      "10 : 1",
+      "5 : 1",
+      "1 : 5",
+      "5 : 2"
+    ],
+    "answer": "5 : 1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 kg = 1000 g.\n• Ratio = 1000 : 200 = 5 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5 : 1). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "Money is shared among Sameer, Siddharth, and Sandeep in the ratio 8 : 3 : 2. If Sameer receives ₹6,000, what is the total sum?",
+    "options": [
+      "₹10,500",
+      "₹18,000",
+      "₹9,750",
+      "₹3,750"
+    ],
+    "answer": "₹9,750",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 8 parts = ₹6,000 ⇒ 1 part = ₹750.\n• Total parts = 8 + 3 + 2 = 13 ⇒ Total = 13 × ₹750 = ₹9,750.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹9,750). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 5 : 6 and B : C = 7 : 8, find the ratio A : C in simplest form.",
+    "options": [
+      "5 : 8",
+      "48 : 35",
+      "20 : 21",
+      "35 : 48"
+    ],
+    "answer": "35 : 48",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• A / C = (A / B) × (B / C) = (5/6) × (7/8) = 35/48.\n• Hence A : C = 35 : 48.\nStep 3: Check & Final Answer\nCorrect choice: Option D (35 : 48). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "₹1,520 is distributed among Dev, Manish, and Tanvi in the ratio 1 : 4 : 3. What is the difference between the largest and smallest shares?",
+    "options": [
+      "₹760",
+      "₹190",
+      "₹950",
+      "₹570"
+    ],
+    "answer": "₹570",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 8, so 1 part = ₹1,520 ÷ 8 = ₹190.\n• Difference in parts = 4 − 1 = 3.\n• Difference in shares = 3 × ₹190 = ₹570.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹570). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "Find the third proportional to 64 and 56.",
+    "options": [
+      "53",
+      "49",
+      "120",
+      "48"
+    ],
+    "answer": "49",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• If x is the third proportional to a and b, then a : b = b : x ⇒ x = b² ÷ a.\n• x = 56² ÷ 64 = 3136 ÷ 64 = 49.\nStep 3: Check & Final Answer\nCorrect choice: Option B (49). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A bag contains 85 coins of ₹1, 50 paise, and 25 paise in the ratio 2 : 2 : 1. How many 50 paise coins are there?",
+    "options": [
+      "22",
+      "34",
+      "24",
+      "17"
+    ],
+    "answer": "34",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total parts = 2 + 2 + 1 = 5.\n• Number of 50 paise coins = (2 / 5) × 85 = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option B (34). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Akshay, Simran, and Tanvi start a business in Nagpur investing ₹36,000, ₹32,000, and ₹16,000 respectively for 1 year. If the annual profit is ₹56,700, what is Akshay's share?",
+    "options": [
+      "₹10,800",
+      "₹18,900",
+      "₹24,300",
+      "₹21,600"
+    ],
+    "answer": "₹24,300",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 9 : 8 : 4 (sum = 21 parts).\n• Akshay's share = (9/21) × ₹56,700 = ₹24,300.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹24,300). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 3 : 5. If 1 is subtracted from each number, the ratio becomes 5 : 9. Find the smaller number.",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 3x and 5x.\n• (3x − 1) / (5x − 1) = 5 / 9\n• Cross-multiplying: 9(3x − 1) = 5(5x − 1) ⇒ x = 2.\n• Original numbers: 6 and 10. Hence the smaller number = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "The weight of a uniform iron rod is directly proportional to its length. If a 4 m rod weighs 52 kg, what is the weight of a 14 m rod?",
+    "options": [
+      "169",
+      "130",
+      "182",
+      "195"
+    ],
+    "answer": "182",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Weight per metre = 52 ÷ 4 = 13 kg/m.\n• Weight of 14 m rod = 14 × 13 = 182 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option C (182). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Convert the fractional ratio 1/3 : 1/5 : 1/2 into a whole-number ratio in simplest form.",
+    "options": [
+      "3 : 5 : 2",
+      "10 : 6 : 15",
+      "10 : 15 : 6",
+      "15 : 6 : 10"
+    ],
+    "answer": "10 : 6 : 15",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Multiply each fraction by LCM(3, 5, 2) = 30:\n• 30/3 : 30/5 : 30/2 = 10 : 6 : 15 → simplest form 10 : 6 : 15.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 : 6 : 15). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "Money is shared among Rahul, Vikram, and Ritu in the ratio 3 : 7 : 4. If Ritu receives ₹1,360, what is the total sum?",
+    "options": [
+      "₹4,080",
+      "₹4,760",
+      "₹5,100",
+      "₹3,400"
+    ],
+    "answer": "₹4,760",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 4 parts = ₹1,360 ⇒ 1 part = ₹340.\n• Total parts = 3 + 7 + 4 = 14 ⇒ Total = 14 × ₹340 = ₹4,760.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹4,760). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the sub-duplicate ratio of 49 : 4?",
+    "options": [
+      "7 : 1",
+      "25 : 1",
+      "7 : 2",
+      "2 : 7"
+    ],
+    "answer": "7 : 2",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The sub-duplicate ratio of x : y is √x : √y = √49 : √4 = 7 : 2.\nStep 3: Check & Final Answer\nCorrect choice: Option C (7 : 2). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 7 : 9 and B : C = 2 : 1, then what is A : B : C in simplest form?",
+    "options": [
+      "14 : 18 : 1",
+      "9 : 18 : 14",
+      "7 : 9 : 1",
+      "14 : 18 : 9"
+    ],
+    "answer": "14 : 18 : 9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Make the common term B equal using LCM(9, 2) = 18.\n• A : B = 7 : 9 = 14 : 18\n• B : C = 2 : 1 = 18 : 9\n• Combining gives A : B : C = 14 : 18 : 9.\n• LCM via GCD: GCD(9, 2) = 1, so LCM(9, 2) = (9 × 2) ÷ 1 = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14 : 18 : 9). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹5,850 is divided among Swati, Arjun, and Abhishek in the ratio 2 : 2 : 1. What is Swati's share?",
+    "options": [
+      "₹1,950",
+      "₹1,170",
+      "₹2,340",
+      "₹3,510"
+    ],
+    "answer": "₹2,340",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 2 + 2 + 1 = 5.\n• Value of 1 part = ₹5,850 ÷ 5 = ₹1,170.\n• Swati's share = 2 × ₹1,170 = ₹2,340.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹2,340). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "Find the third proportional to 9 and 36.",
+    "options": [
+      "45",
+      "63",
+      "144",
+      "148"
+    ],
+    "answer": "144",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• If x is the third proportional to a and b, then a : b = b : x ⇒ x = b² ÷ a.\n• x = 36² ÷ 9 = 1296 ÷ 9 = 144.\nStep 3: Check & Final Answer\nCorrect choice: Option C (144). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A purse contains 45 coins of ₹1, 50 paise, and 25 paise in the ratio 2 : 1 : 2. What is the total value of the coins?",
+    "options": [
+      "₹45",
+      "₹22.5",
+      "₹27",
+      "₹36"
+    ],
+    "answer": "₹27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total ratio parts = 2 + 1 + 2 = 5, so 1 part = 45 ÷ 5 = 9 coins.\n• Counts: ₹1 → 18, 50p → 9, 25p → 18.\n• Total value = 18×1 + 9×0.50 + 18×0.25 = ₹27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹27). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Pallavi, Tanya, and Komal start a business in Lucknow investing ₹28,000, ₹12,000, and ₹20,000 respectively for 1 year. If the annual profit is ₹30,000, what is Pallavi's share?",
+    "options": [
+      "₹10,000",
+      "₹16,000",
+      "₹14,000",
+      "₹6,000"
+    ],
+    "answer": "₹14,000",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 7 : 3 : 5 (sum = 15 parts).\n• Pallavi's share = (7/15) × ₹30,000 = ₹14,000.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹14,000). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 2 : 3. If 40 is subtracted from each number, the ratio becomes 2 : 7. Find the smaller number.",
+    "options": [
+      "10",
+      "25",
+      "75",
+      "50"
+    ],
+    "answer": "50",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 2x and 3x.\n• (2x − 40) / (3x − 40) = 2 / 7\n• Cross-multiplying: 7(2x − 40) = 2(3x − 40) ⇒ x = 25.\n• Original numbers: 50 and 75. Hence the smaller number = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "If 15 notebooks cost ₹960, what is the cost of 19 identical notebooks?",
+    "options": [
+      "₹1,152",
+      "₹1,280",
+      "₹1,216",
+      "₹1,235"
+    ],
+    "answer": "₹1,216",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Cost is directly proportional to quantity.\n• Cost of 1 notebook = ₹960 ÷ 15 = ₹64.\n• Cost of 19 notebooks = 19 × ₹64 = ₹1,216.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹1,216). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Express the ratio of 4 hours to 90 minutes in simplest form.",
+    "options": [
+      "2 : 45",
+      "3 : 8",
+      "8 : 3",
+      "3 : 1"
+    ],
+    "answer": "8 : 3",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 4 hours = 240 minutes.\n• Ratio = 240 : 90 = 8 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8 : 3). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "Money is shared among Vaishali, Swati, and Sandeep in the ratio 8 : 2 : 7. If Sandeep receives ₹4,060, what is the total sum?",
+    "options": [
+      "₹5,800",
+      "₹12,180",
+      "₹10,440",
+      "₹9,860"
+    ],
+    "answer": "₹9,860",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 7 parts = ₹4,060 ⇒ 1 part = ₹580.\n• Total parts = 8 + 2 + 7 = 17 ⇒ Total = 17 × ₹580 = ₹9,860.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹9,860). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the sub-duplicate ratio of 4 : 1?",
+    "options": [
+      "4 : 1",
+      "1 : 1",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The sub-duplicate ratio of x : y is √x : √y = √4 : √1 = 2 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2 : 1). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 1 : 4 and B : C = 2 : 7, then what is A : B : C in simplest form?",
+    "options": [
+      "14 : 4 : 1",
+      "1 : 4 : 14",
+      "1 : 4 : 7",
+      "2 : 8 : 7"
+    ],
+    "answer": "1 : 4 : 14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Make the common term B equal using LCM(4, 2) = 4.\n• A : B = 1 : 4\n• B : C = 2 : 7 = 4 : 14\n• Combining gives A : B : C = 1 : 4 : 14.\n• LCM via GCD: GCD(4, 2) = 2, so LCM(4, 2) = (4 × 2) ÷ 2 = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1 : 4 : 14). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹3,290 is divided among Tanya, Sakshi, and Pallavi in the ratio 3 : 3 : 1. What is Pallavi's share?",
+    "options": [
+      "₹940",
+      "₹470",
+      "₹1,096",
+      "₹1,410"
+    ],
+    "answer": "₹470",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 3 + 3 + 1 = 7.\n• Value of 1 part = ₹3,290 ÷ 7 = ₹470.\n• Pallavi's share = 1 × ₹470 = ₹470.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹470). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "Find the fourth proportional to 14, 17, and 112.",
+    "options": [
+      "144",
+      "139",
+      "129",
+      "136"
+    ],
+    "answer": "136",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Let the fourth proportional be x. Then 14 : 17 = 112 : x.\n• x = (17 × 112) ÷ 14 = 1904 ÷ 14 = 136.\nStep 3: Check & Final Answer\nCorrect choice: Option D (136). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A bag contains 56 coins of ₹1, 50 paise, and 25 paise in the ratio 4 : 1 : 2. How many 50 paise coins are there?",
+    "options": [
+      "32",
+      "8",
+      "9",
+      "16"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total parts = 4 + 1 + 2 = 7.\n• Number of 50 paise coins = (1 / 7) × 56 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Vaishali, Isha, and Tanya start a business in Bhopal investing ₹42,000, ₹24,000, and ₹18,000 respectively for 1 year. If the annual profit is ₹128,800, what is Tanya's share?",
+    "options": [
+      "₹64,400",
+      "₹36,800",
+      "₹27,600",
+      "₹42,933"
+    ],
+    "answer": "₹27,600",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 7 : 4 : 3 (sum = 14 parts).\n• Tanya's share = (3/14) × ₹128,800 = ₹27,600.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹27,600). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 5 : 6. If 9 is subtracted from each number, the ratio becomes 7 : 9. Find the smaller number.",
+    "options": [
+      "30",
+      "6",
+      "36",
+      "21"
+    ],
+    "answer": "30",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 5x and 6x.\n• (5x − 9) / (6x − 9) = 7 / 9\n• Cross-multiplying: 9(5x − 9) = 7(6x − 9) ⇒ x = 6.\n• Original numbers: 30 and 36. Hence the smaller number = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option A (30). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "A car covers 325 km using 13 litres of petrol. At the same mileage, how many km will it cover using 17 litres?",
+    "options": [
+      "400",
+      "437",
+      "425",
+      "450"
+    ],
+    "answer": "425",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Distance ∝ Fuel.\n• Mileage = 325 ÷ 13 = 25 km/L.\n• Distance on 17 L = 17 × 25 = 425 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (425). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Convert the fractional ratio 1/6 : 1/2 : 1/8 into a whole-number ratio in simplest form.",
+    "options": [
+      "4 : 3 : 12",
+      "3 : 1 : 4",
+      "3 : 12 : 4",
+      "4 : 12 : 3"
+    ],
+    "answer": "4 : 12 : 3",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Multiply each fraction by LCM(6, 2, 8) = 24:\n• 24/6 : 24/2 : 24/8 = 4 : 12 : 3 → simplest form 4 : 12 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option D (4 : 12 : 3). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "A bonus is divided among Vivek, Shreya, and Swati in the ratio 4 : 4 : 3. If Vivek gets ₹600, how much does Shreya get?",
+    "options": [
+      "₹750",
+      "₹600",
+      "₹450",
+      "₹1,050"
+    ],
+    "answer": "₹600",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 part = ₹600 ÷ 4 = ₹150.\n• Shreya's share = 4 × ₹150 = ₹600.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹600). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the duplicate ratio of 1 : 2?",
+    "options": [
+      "3 : 4",
+      "1 : 4",
+      "4 : 1",
+      "1 : 2"
+    ],
+    "answer": "1 : 4",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The duplicate ratio of a : b is a² : b² = 1² : 2² = 1 : 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1 : 4). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹6,720 is divided among Pankaj, Tushar, and Vivek in the ratio 3 : 2 : 3. What is Tushar's share?",
+    "options": [
+      "₹1,630",
+      "₹1,680",
+      "₹2,520",
+      "₹2,240"
+    ],
+    "answer": "₹1,680",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 3 + 2 + 3 = 8.\n• Value of 1 part = ₹6,720 ÷ 8 = ₹840.\n• Tushar's share = 2 × ₹840 = ₹1,680.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹1,680). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "What is the mean proportional between 343 and 63?",
+    "options": [
+      "154",
+      "203",
+      "147",
+      "280"
+    ],
+    "answer": "147",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Mean proportional between a and b = √(a × b).\n• √(343 × 63) = √(21609) = 147.\nStep 3: Check & Final Answer\nCorrect choice: Option C (147). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A bag contains 112 coins of ₹1, 50 paise, and 25 paise in the ratio 4 : 1 : 3. How many ₹1 coins are there?",
+    "options": [
+      "33",
+      "14",
+      "56",
+      "42"
+    ],
+    "answer": "56",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total parts = 4 + 1 + 3 = 8.\n• Number of ₹1 coins = (4 / 8) × 112 = 56.\nStep 3: Check & Final Answer\nCorrect choice: Option C (56). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Nisha, Ananya, and Ishaan start a business in Delhi investing ₹12,000, ₹9,000, and ₹9,000 respectively for 1 year. If the annual profit is ₹77,000, what is Ananya's share?",
+    "options": [
+      "₹24,100",
+      "₹25,666",
+      "₹23,100",
+      "₹30,800"
+    ],
+    "answer": "₹23,100",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 4 : 3 : 3 (sum = 10 parts).\n• Ananya's share = (3/10) × ₹77,000 = ₹23,100.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹23,100). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 5 : 8. If 20 is added to each number, the ratio becomes 3 : 4. Find the sum of the two original numbers.",
+    "options": [
+      "40",
+      "260",
+      "105",
+      "65"
+    ],
+    "answer": "65",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 5x and 8x.\n• (5x + 20) / (8x + 20) = 3 / 4\n• Cross-multiplying: 4(5x + 20) = 3(8x + 20) ⇒ x = 5.\n• Original numbers: 25 and 40. Hence the sum of the two original numbers = 65.\nStep 3: Check & Final Answer\nCorrect choice: Option D (65). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "If 6 notebooks cost ₹210, what is the cost of 10 identical notebooks?",
+    "options": [
+      "₹315",
+      "₹126",
+      "₹360",
+      "₹350"
+    ],
+    "answer": "₹350",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Cost is directly proportional to quantity.\n• Cost of 1 notebook = ₹210 ÷ 6 = ₹35.\n• Cost of 10 notebooks = 10 × ₹35 = ₹350.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹350). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Express the ratio of 3 hours to 45 minutes in simplest form.",
+    "options": [
+      "4 : 1",
+      "1 : 4",
+      "1 : 15",
+      "5 : 1"
+    ],
+    "answer": "4 : 1",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 3 hours = 180 minutes.\n• Ratio = 180 : 45 = 4 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4 : 1). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "Money is shared among Amit, Simran, and Nikhil in the ratio 2 : 8 : 7. If Nikhil receives ₹2,730, what is the total sum?",
+    "options": [
+      "₹3,900",
+      "₹6,630",
+      "₹7,020",
+      "₹8,190"
+    ],
+    "answer": "₹6,630",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 7 parts = ₹2,730 ⇒ 1 part = ₹390.\n• Total parts = 2 + 8 + 7 = 17 ⇒ Total = 17 × ₹390 = ₹6,630.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹6,630). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the sub-duplicate ratio of 64 : 25?",
+    "options": [
+      "16 : 13",
+      "8 : 5",
+      "16 : 5",
+      "5 : 8"
+    ],
+    "answer": "8 : 5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The sub-duplicate ratio of x : y is √x : √y = √64 : √25 = 8 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 : 5). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 5 : 2 and B : C = 7 : 5, then what is A : B : C in simplest form?",
+    "options": [
+      "35 : 14 : 5",
+      "5 : 2 : 5",
+      "10 : 14 : 35",
+      "35 : 14 : 10"
+    ],
+    "answer": "35 : 14 : 10",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Make the common term B equal using LCM(2, 7) = 14.\n• A : B = 5 : 2 = 35 : 14\n• B : C = 7 : 5 = 14 : 10\n• Combining gives A : B : C = 35 : 14 : 10.\n• LCM via GCD: GCD(2, 7) = 1, so LCM(2, 7) = (2 × 7) ÷ 1 = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option D (35 : 14 : 10). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "₹8,700 is distributed among Deepak, Amit, and Pooja in the ratio 4 : 4 : 7. What is the difference between the largest and smallest shares?",
+    "options": [
+      "₹4,060",
+      "₹2,320",
+      "₹1,740",
+      "₹6,380"
+    ],
+    "answer": "₹1,740",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 15, so 1 part = ₹8,700 ÷ 15 = ₹580.\n• Difference in parts = 7 − 4 = 3.\n• Difference in shares = 3 × ₹580 = ₹1,740.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹1,740). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "Find the fourth proportional to 10, 4, and 30.",
+    "options": [
+      "12",
+      "15",
+      "34",
+      "8"
+    ],
+    "answer": "12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Let the fourth proportional be x. Then 10 : 4 = 30 : x.\n• x = (4 × 30) ÷ 10 = 120 ÷ 10 = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A bag contains 189 coins of ₹1, 50 paise, and 25 paise in the ratio 4 : 3 : 2. How many 25 paise coins are there?",
+    "options": [
+      "63",
+      "26",
+      "84",
+      "42"
+    ],
+    "answer": "42",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total parts = 4 + 3 + 2 = 9.\n• Number of 25 paise coins = (2 / 9) × 189 = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option D (42). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Suresh, Tushar, and Yash start a business in Kolkata investing ₹20,000, ₹16,000, and ₹12,000 respectively for 1 year. If the annual profit is ₹96,000, what is Yash's share?",
+    "options": [
+      "₹14,000",
+      "₹32,000",
+      "₹40,000",
+      "₹24,000"
+    ],
+    "answer": "₹24,000",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 5 : 4 : 3 (sum = 12 parts).\n• Yash's share = (3/12) × ₹96,000 = ₹24,000.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹24,000). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 2 : 3. If 6 is added to each number, the ratio becomes 5 : 6. Find the larger number.",
+    "options": [
+      "12",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": "6",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 2x and 3x.\n• (2x + 6) / (3x + 6) = 5 / 6\n• Cross-multiplying: 6(2x + 6) = 5(3x + 6) ⇒ x = 2.\n• Original numbers: 4 and 6. Hence the larger number = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "The weight of a uniform iron rod is directly proportional to its length. If a 12 m rod weighs 96 kg, what is the weight of a 17 m rod?",
+    "options": [
+      "136",
+      "144",
+      "40",
+      "128"
+    ],
+    "answer": "136",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Weight per metre = 96 ÷ 12 = 8 kg/m.\n• Weight of 17 m rod = 17 × 8 = 136 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (136). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Convert the fractional ratio 1/6 : 1/4 : 1/2 into a whole-number ratio in simplest form.",
+    "options": [
+      "3 : 2 : 1",
+      "2 : 6 : 3",
+      "6 : 3 : 2",
+      "2 : 3 : 6"
+    ],
+    "answer": "2 : 3 : 6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Multiply each fraction by LCM(6, 4, 2) = 12:\n• 12/6 : 12/4 : 12/2 = 2 : 3 : 6 → simplest form 2 : 3 : 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2 : 3 : 6). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "A bonus is divided among Priya, Shreya, and Sonal in the ratio 3 : 6 : 4. If Sonal gets ₹1,600, how much does Shreya get?",
+    "options": [
+      "₹1,200",
+      "₹2,800",
+      "₹2,400",
+      "₹3,600"
+    ],
+    "answer": "₹2,400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 part = ₹1,600 ÷ 4 = ₹400.\n• Shreya's share = 6 × ₹400 = ₹2,400.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹2,400). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Derived & Linear Ratios",
+    "question": "What is the sub-duplicate ratio of 25 : 64?",
+    "options": [
+      "5 : 8",
+      "5 : 4",
+      "8 : 5",
+      "13 : 16"
+    ],
+    "answer": "5 : 8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Derived & Linear Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• The sub-duplicate ratio of x : y is √x : √y = √25 : √64 = 5 : 8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 : 8). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹22,420 is divided among Vaishali, Simran, and Bhavna in the ratio 4 : 7 : 8. What is Simran's share?",
+    "options": [
+      "₹8,260",
+      "₹9,440",
+      "₹4,720",
+      "₹7,473"
+    ],
+    "answer": "₹8,260",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 4 + 7 + 8 = 19.\n• Value of 1 part = ₹22,420 ÷ 19 = ₹1,180.\n• Simran's share = 7 × ₹1,180 = ₹8,260.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹8,260). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "What is the mean proportional between 72 and 18?",
+    "options": [
+      "45",
+      "42",
+      "36",
+      "54"
+    ],
+    "answer": "36",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Mean proportional between a and b = √(a × b).\n• √(72 × 18) = √(1296) = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option C (36). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A purse contains 207 coins of ₹1, 50 paise, and 25 paise in the ratio 1 : 4 : 4. What is the total value of the coins?",
+    "options": [
+      "₹92",
+      "₹207",
+      "₹69",
+      "₹184"
+    ],
+    "answer": "₹92",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total ratio parts = 1 + 4 + 4 = 9, so 1 part = 207 ÷ 9 = 23 coins.\n• Counts: ₹1 → 23, 50p → 92, 25p → 92.\n• Total value = 23×1 + 92×0.50 + 92×0.25 = ₹92.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹92). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Shreya, Ankit, and Tushar start a business in Lucknow investing ₹18,000, ₹30,000, and ₹12,000 respectively for 1 year. If the annual profit is ₹66,000, what is Ankit's share?",
+    "options": [
+      "₹22,000",
+      "₹13,200",
+      "₹33,000",
+      "₹19,800"
+    ],
+    "answer": "₹33,000",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 3 : 5 : 2 (sum = 10 parts).\n• Ankit's share = (5/10) × ₹66,000 = ₹33,000.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹33,000). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 5 : 7. If 4 is subtracted from each number, the ratio becomes 7 : 10. Find the sum of the two original numbers.",
+    "options": [
+      "48",
+      "144",
+      "84",
+      "136"
+    ],
+    "answer": "144",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 5x and 7x.\n• (5x − 4) / (7x − 4) = 7 / 10\n• Cross-multiplying: 10(5x − 4) = 7(7x − 4) ⇒ x = 12.\n• Original numbers: 60 and 84. Hence the sum of the two original numbers = 144.\nStep 3: Check & Final Answer\nCorrect choice: Option B (144). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "If 5 notebooks cost ₹240, what is the cost of 20 identical notebooks?",
+    "options": [
+      "₹980",
+      "₹960",
+      "₹60",
+      "₹912"
+    ],
+    "answer": "₹960",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Cost is directly proportional to quantity.\n• Cost of 1 notebook = ₹240 ÷ 5 = ₹48.\n• Cost of 20 notebooks = 20 × ₹48 = ₹960.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹960). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Express the ratio of 2 hours to 90 minutes in simplest form.",
+    "options": [
+      "1 : 45",
+      "5 : 3",
+      "3 : 4",
+      "4 : 3"
+    ],
+    "answer": "4 : 3",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 2 hours = 120 minutes.\n• Ratio = 120 : 90 = 4 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option D (4 : 3). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "A bonus is divided among Anjali, Vikram, and Tejas in the ratio 2 : 7 : 6. If Tejas gets ₹5,220, how much does Anjali get?",
+    "options": [
+      "₹2,610",
+      "₹6,090",
+      "₹1,740",
+      "₹7,830"
+    ],
+    "answer": "₹1,740",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 part = ₹5,220 ÷ 6 = ₹870.\n• Anjali's share = 2 × ₹870 = ₹1,740.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹1,740). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "A sum of ₹11,730 is divided among Saurabh, Pranav, and Amit in the ratio 4 : 6 : 7. What is Amit's share?",
+    "options": [
+      "₹4,140",
+      "₹4,830",
+      "₹3,910",
+      "₹2,760"
+    ],
+    "answer": "₹4,830",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 4 + 6 + 7 = 17.\n• Value of 1 part = ₹11,730 ÷ 17 = ₹690.\n• Amit's share = 7 × ₹690 = ₹4,830.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹4,830). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "What is the mean proportional between 72 and 50?",
+    "options": [
+      "61",
+      "66",
+      "22",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Mean proportional between a and b = √(a × b).\n• √(72 × 50) = √(3600) = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option D (60). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A purse contains 132 coins of ₹1, 50 paise, and 25 paise in the ratio 6 : 5 : 1. What is the total value of the coins?",
+    "options": [
+      "₹132",
+      "₹96.25",
+      "₹151.25",
+      "₹93.5"
+    ],
+    "answer": "₹96.25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total ratio parts = 6 + 5 + 1 = 12, so 1 part = 132 ÷ 12 = 11 coins.\n• Counts: ₹1 → 66, 50p → 55, 25p → 11.\n• Total value = 66×1 + 55×0.50 + 11×0.25 = ₹96.25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹96.25). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Simran, Nandini, and Neha start a business in Hyderabad investing ₹6,000, ₹9,000, and ₹15,000 respectively for 1 year. If the annual profit is ₹76,000, what is Simran's share?",
+    "options": [
+      "₹22,800",
+      "₹25,333",
+      "₹15,200",
+      "₹38,000"
+    ],
+    "answer": "₹15,200",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 2 : 3 : 5 (sum = 10 parts).\n• Simran's share = (2/10) × ₹76,000 = ₹15,200.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹15,200). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 3 : 8. If 22 is added to each number, the ratio becomes 4 : 7. Find the smaller number.",
+    "options": [
+      "48",
+      "40",
+      "6",
+      "18"
+    ],
+    "answer": "18",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 3x and 8x.\n• (3x + 22) / (8x + 22) = 4 / 7\n• Cross-multiplying: 7(3x + 22) = 4(8x + 22) ⇒ x = 6.\n• Original numbers: 18 and 48. Hence the smaller number = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option D (18). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Direct Variation",
+    "question": "A car covers 96 km using 4 litres of petrol. At the same mileage, how many km will it cover using 22 litres?",
+    "options": [
+      "504",
+      "528",
+      "552",
+      "540"
+    ],
+    "answer": "528",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Direct Variation (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Distance ∝ Fuel.\n• Mileage = 96 ÷ 4 = 24 km/L.\n• Distance on 22 L = 22 × 24 = 528 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (528). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simplifying Ratios & Units",
+    "question": "Express the ratio of 4 hours to 100 minutes in simplest form.",
+    "options": [
+      "12 : 5",
+      "5 : 12",
+      "1 : 25",
+      "13 : 5"
+    ],
+    "answer": "12 : 5",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simplifying Ratios & Units (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 4 hours = 240 minutes.\n• Ratio = 240 : 100 = 12 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12 : 5). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Finding Total/Share from Ratio",
+    "question": "A bonus is divided among Dhruv, Sakshi, and Aditi in the ratio 7 : 2 : 2. If Dhruv gets ₹4,200, how much does Sakshi get?",
+    "options": [
+      "₹1,190",
+      "₹2,400",
+      "₹1,800",
+      "₹1,200"
+    ],
+    "answer": "₹1,200",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Finding Total/Share from Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• 1 part = ₹4,200 ÷ 7 = ₹600.\n• Sakshi's share = 2 × ₹600 = ₹1,200.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,200). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Combining Ratios",
+    "question": "If A : B = 5 : 8 and B : C = 1 : 2, then what is A : B : C in simplest form?",
+    "options": [
+      "5 : 8 : 2",
+      "16 : 8 : 5",
+      "5 : 8 : 16",
+      "5 : 4 : 4"
+    ],
+    "answer": "5 : 8 : 16",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Combining Ratios (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Make the common term B equal using LCM(8, 1) = 8.\n• A : B = 5 : 8\n• B : C = 1 : 2 = 8 : 16\n• Combining gives A : B : C = 5 : 8 : 16.\n• LCM via GCD: GCD(8, 1) = 1, so LCM(8, 1) = (8 × 1) ÷ 1 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 : 8 : 16). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Dividing Amount in Ratio",
+    "question": "₹10,950 is distributed among Shreya, Aditi, and Anjali in the ratio 8 : 2 : 5. What is the difference between the largest and smallest shares?",
+    "options": [
+      "₹1,460",
+      "₹5,840",
+      "₹4,380",
+      "₹7,300"
+    ],
+    "answer": "₹4,380",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Dividing Amount in Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Total parts = 15, so 1 part = ₹10,950 ÷ 15 = ₹730.\n• Difference in parts = 8 − 2 = 6.\n• Difference in shares = 6 × ₹730 = ₹4,380.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹4,380). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "ratio-partnership-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Mean / Third / Fourth Proportional",
+    "question": "What is the mean proportional between 36 and 144?",
+    "options": [
+      "75",
+      "90",
+      "108",
+      "72"
+    ],
+    "answer": "72",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Mean / Third / Fourth Proportional (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Mean proportional between a and b = √(a × b).\n• √(36 × 144) = √(5184) = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option D (72). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Coins & Denominations",
+    "question": "A purse contains 66 coins of ₹1, 50 paise, and 25 paise in the ratio 1 : 4 : 6. What is the total value of the coins?",
+    "options": [
+      "₹27",
+      "₹66",
+      "₹51",
+      "₹18"
+    ],
+    "answer": "₹27",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Coins & Denominations (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Total ratio parts = 1 + 4 + 6 = 11, so 1 part = 66 ÷ 11 = 6 coins.\n• Counts: ₹1 → 6, 50p → 24, 25p → 36.\n• Total value = 6×1 + 24×0.50 + 36×0.25 = ₹27.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹27). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Simple Partnership",
+    "question": "Mohit, Sandeep, and Vivek start a business in Bhopal investing ₹4,000, ₹16,000, and ₹6,000 respectively for 1 year. If the annual profit is ₹55,900, what is Mohit's share?",
+    "options": [
+      "₹8,600",
+      "₹34,400",
+      "₹12,900",
+      "₹18,633"
+    ],
+    "answer": "₹8,600",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Simple Partnership (Easy). Convert ratios to one shared unit multiplier k (or equalize the linking term via LCM when chaining A:B and B:C).\nStep 2: Step-by-Step Solution\n• Since the duration is equal (1 year), profit is shared in the ratio of investments:\n• 2 : 8 : 3 (sum = 13 parts).\n• Mohit's share = (2/13) × ₹55,900 = ₹8,600.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹8,600). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nIn partnerships, profit splits strictly by Capital × Time. Pitfall: splitting profit by capital alone when investment durations differ."
+  },
+  {
+    "id": "ratio-partnership-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "easy",
+    "subtopic": "Ratio Change by Fixed Addition/Subtraction",
+    "question": "Two numbers are in the ratio 2 : 7. If 6 is subtracted from each number, the ratio becomes 1 : 5. Find the smaller number.",
+    "options": [
+      "8",
+      "56",
+      "16",
+      "10"
+    ],
+    "answer": "16",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Ratio, Proportion and Partnership — Ratio Change by Fixed Addition/Subtraction (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Let the numbers be 2x and 7x.\n• (2x − 6) / (7x − 6) = 1 / 5\n• Cross-multiplying: 5(2x − 6) = 1(7x − 6) ⇒ x = 8.\n• Original numbers: 16 and 56. Hence the smaller number = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option C (16). Verify the simplified parts are coprime (GCD = 1) and sum cleanly to the given total.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "probability-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 3 red, 5 blue, and 2 green balls. Two balls are drawn at random without replacement. What is the probability that neither is blue?",
+    "options": [
+      "2/9",
+      "7/9",
+      "1/9",
+      "11/45"
+    ],
+    "answer": "2/9",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(10, 2) = 45.\n• Favorable pairs = 10.\n• Probability = 10/45 = 2/9.\n• Expanded calculation: C(10, 2) = (10 × 9) ÷ (2 × 1) = 90 ÷ 2 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2/9). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 5 red, 8 blue, and 4 green balls. Two balls are drawn one after another WITH replacement. What is the probability that they are of different colors?",
+    "options": [
+      "184/289",
+      "183/289",
+      "185/289",
+      "105/289"
+    ],
+    "answer": "184/289",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 17² = 289.\n• Favorable = 184.\n• Probability = 184/289.\nStep 3: Check & Final Answer\nCorrect choice: Option A (184/289). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "4 fair coins are tossed simultaneously. What is the probability of getting strictly more heads than tails?",
+    "options": [
+      "1/4",
+      "11/16",
+      "5/16",
+      "3/8"
+    ],
+    "answer": "5/16",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^4 = 16.\n• Favorable outcomes = 5.\n• Probability = 5/16.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5/16). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Dice Properties",
+    "question": "Two unbiased dice are rolled together. What is the probability that the sum is a prime number?",
+    "options": [
+      "5/12",
+      "7/18",
+      "4/9",
+      "7/12"
+    ],
+    "answer": "5/12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Dice Properties (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Out of 36 equally likely pairs, 15 satisfy the condition.\n• Probability = 15/36 = 5/12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5/12). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Cards (No Replacement)",
+    "question": "Two cards are drawn simultaneously from a standard 52-card deck. What is the probability that neither is a face card?",
+    "options": [
+      "5/17",
+      "7/17",
+      "61/102",
+      "10/17"
+    ],
+    "answer": "10/17",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Cards (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(52, 2) = 1326.\n• Favorable = 780.\n• Probability = 780/1326 = 10/17.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10/17). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "Aditya, Tushar, and Pankaj shoot at a target independently with probabilities 1/4, 1/4, and 1/4. What is the probability that at least one of them hits the target?",
+    "options": [
+      "19/32",
+      "27/64",
+      "1/64",
+      "37/64"
+    ],
+    "answer": "37/64",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• 1 - (1-1/4)(1-1/4)(1-1/4) = 37/64.\nStep 3: Check & Final Answer\nCorrect choice: Option D (37/64). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "What is the probability that an ordinary (non-leap) year contains 53 Thursdays OR 53 Fridays?",
+    "options": [
+      "5/7",
+      "2/7",
+      "1/7",
+      "3/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• An ordinary year has 1 odd day, which can be Thursday or Friday → 2/7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 20 microchips, of which 2 are defective. If 3 microchips are chosen at random without replacement, what is the probability that exactly one is defective?",
+    "options": [
+      "1/10",
+      "139/190",
+      "307/1140",
+      "51/190"
+    ],
+    "answer": "51/190",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(20, 3) = 1140.\n• Good items = 18.\n• Favorable = 306.\n• Probability = 306/1140 = 51/190.\n• Expanded calculation: C(20, 3) = (20 × 19 × 18) ÷ (3 × 2 × 1) = 6840 ÷ 6 = 1140.\nStep 3: Check & Final Answer\nCorrect choice: Option D (51/190). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'COOKIE' are arranged at random in a row. What is the probability that both the first and last letters are vowels?",
+    "options": [
+      "1/15",
+      "3/5",
+      "2/5",
+      "2/3"
+    ],
+    "answer": "2/5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 360.\n• Arrangements starting and ending with a vowel = 144.\n• Probability = 144/360 = 2/5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2/5). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 11. What is the probability that their product is even?",
+    "options": [
+      "41/55",
+      "1/2",
+      "3/11",
+      "8/11"
+    ],
+    "answer": "8/11",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(11, 2) = 55.\n• Favorable pairs = 40.\n• Probability = 40/55 = 8/11.\n• Expanded calculation: C(11, 2) = (11 × 10) ÷ (2 × 1) = 110 ÷ 2 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8/11). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 5 red, 5 blue, and 4 green balls. Three balls are drawn together at random. What is the probability that all three are of the same color?",
+    "options": [
+      "19/364",
+      "29/364",
+      "6/91",
+      "85/91"
+    ],
+    "answer": "6/91",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(14, 3) = 364.\n• Favorable = 24.\n• Probability = 24/364 = 6/91.\n• Expanded calculation: C(14, 3) = (14 × 13 × 12) ÷ (3 × 2 × 1) = 2184 ÷ 6 = 364.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6/91). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Neha clearing the interview are 4:3 and the odds against Pooja clearing it are 4:3. What is the probability that both clear it?",
+    "options": [
+      "16/49",
+      "13/49",
+      "12/49",
+      "37/49"
+    ],
+    "answer": "12/49",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Neha) = 4/7, P(Pooja) = 3/7.\n• P(both) = 12/49.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12/49). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 8 red, 4 blue, and 5 green balls. Two balls are drawn at random without replacement. What is the probability that one is red and one is blue?",
+    "options": [
+      "4/17",
+      "33/136",
+      "2/17",
+      "13/17"
+    ],
+    "answer": "4/17",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(17, 2) = 136.\n• Favorable pairs = 32.\n• Probability = 32/136 = 4/17.\n• Expanded calculation: C(17, 2) = (17 × 16) ÷ (2 × 1) = 272 ÷ 2 = 136.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4/17). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 5 red, 4 blue, and 2 green balls. Two balls are drawn one after another WITH replacement. What is the probability that they are of different colors?",
+    "options": [
+      "76/121",
+      "7/11",
+      "45/121",
+      "75/121"
+    ],
+    "answer": "76/121",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 11² = 121.\n• Favorable = 76.\n• Probability = 76/121.\nStep 3: Check & Final Answer\nCorrect choice: Option A (76/121). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Dice Properties",
+    "question": "Two unbiased dice are rolled together. What is the probability that the product of the two numbers is even?",
+    "options": [
+      "7/9",
+      "1/4",
+      "3/4",
+      "13/18"
+    ],
+    "answer": "3/4",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Dice Properties (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Out of 36 equally likely pairs, 27 satisfy the condition.\n• Probability = 27/36 = 3/4.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3/4). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Cards (No Replacement)",
+    "question": "Two cards are drawn simultaneously from a standard 52-card deck. What is the probability that both are black cards numbered 2 to 10?",
+    "options": [
+      "23/26",
+      "3/13",
+      "83/663",
+      "3/26"
+    ],
+    "answer": "3/26",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Cards (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(52, 2) = 1326.\n• Favorable = 153.\n• Probability = 153/1326 = 3/26.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3/26). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "Nikhil, Aditi, and Arjun shoot at a target independently with probabilities 3/4, 1/2, and 1/4. What is the probability that at least one of them hits the target?",
+    "options": [
+      "15/16",
+      "3/32",
+      "29/32",
+      "7/8"
+    ],
+    "answer": "29/32",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• 1 - (1-3/4)(1-1/2)(1-1/4) = 29/32.\nStep 3: Check & Final Answer\nCorrect choice: Option C (29/32). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "A calendar year is chosen at random from 2001 to 2100 (inclusive). What is the probability that it is a leap year?",
+    "options": [
+      "6/25",
+      "19/25",
+      "2/7",
+      "1/7"
+    ],
+    "answer": "6/25",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• Between 2001 and 2100, there are 24 leap years (century year 2100 is NOT a leap year).\n• Probability = 24/100 = 6/25.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6/25). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 17 SSD drives, of which 5 are defective. If 3 SSD drives are chosen at random without replacement, what is the probability that exactly one is defective?",
+    "options": [
+      "35/68",
+      "33/68",
+      "331/680",
+      "5/17"
+    ],
+    "answer": "33/68",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(17, 3) = 680.\n• Good items = 12.\n• Favorable = 330.\n• Probability = 330/680 = 33/68.\n• Expanded calculation: C(17, 3) = (17 × 16 × 15) ÷ (3 × 2 × 1) = 4080 ÷ 6 = 680.\nStep 3: Check & Final Answer\nCorrect choice: Option B (33/68). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'COMMON' are arranged at random in a row. What is the probability that all the vowels appear together?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "1/90"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 180.\n• Treating vowels as one block gives 60.\n• Probability = 60/180 = 1/3.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1/3). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 21. What is the probability that their sum is odd?",
+    "options": [
+      "1/2",
+      "11/21",
+      "37/70",
+      "10/21"
+    ],
+    "answer": "11/21",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(21, 2) = 210.\n• Favorable pairs = 110.\n• Probability = 110/210 = 11/21.\n• Expanded calculation: C(21, 2) = (21 × 20) ÷ (2 × 1) = 420 ÷ 2 = 210.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11/21). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 4 red, 3 blue, and 5 green balls. Three balls are drawn together at random. What is the probability that no ball is green?",
+    "options": [
+      "8/55",
+      "39/220",
+      "37/44",
+      "7/44"
+    ],
+    "answer": "7/44",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(12, 3) = 220.\n• Favorable = 35.\n• Probability = 35/220 = 7/44.\n• Expanded calculation: C(12, 3) = (12 × 11 × 10) ÷ (3 × 2 × 1) = 1320 ÷ 6 = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7/44). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Rohan getting placed are 3:3 and the odds against Manish getting placed are 1:4. Assuming independence, what is the probability that at least one of them gets placed?",
+    "options": [
+      "1/10",
+      "7/10",
+      "4/5",
+      "9/10"
+    ],
+    "answer": "9/10",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Rohan) = 1/2, P(Manish) = 4/5.\n• P(at least one) = 1 - (1-1/2)(1-4/5) = 9/10.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9/10). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 6 red, 4 blue, and 4 green balls. Two balls are drawn at random without replacement. What is the probability that at least one is green?",
+    "options": [
+      "46/91",
+      "23/91",
+      "47/91",
+      "45/91"
+    ],
+    "answer": "46/91",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(14, 2) = 91.\n• Favorable pairs = 46.\n• Probability = 46/91.\n• Expanded calculation: C(14, 2) = (14 × 13) ÷ (2 × 1) = 182 ÷ 2 = 91.\nStep 3: Check & Final Answer\nCorrect choice: Option A (46/91). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 4 red, 4 blue, and 3 green balls. Two balls are drawn one after another WITH replacement. What is the probability that the first is red and the second is blue?",
+    "options": [
+      "16/121",
+      "16/55",
+      "105/121",
+      "17/121"
+    ],
+    "answer": "16/121",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 11² = 121.\n• Favorable = 16.\n• Probability = 16/121.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16/121). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "5 fair coins are tossed simultaneously. What is the probability of getting at least 2 heads?",
+    "options": [
+      "25/32",
+      "13/16",
+      "3/16",
+      "27/32"
+    ],
+    "answer": "13/16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^5 = 32.\n• Favorable outcomes = 26.\n• Probability = 26/32 = 13/16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13/16). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Dice Properties",
+    "question": "Two unbiased dice are rolled together. What is the probability that at least one die shows 6?",
+    "options": [
+      "1/3",
+      "25/36",
+      "5/18",
+      "11/36"
+    ],
+    "answer": "11/36",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Dice Properties (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Out of 36 equally likely pairs, 11 satisfy the condition.\n• Probability = 11/36.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11/36). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Cards (No Replacement)",
+    "question": "Two cards are drawn simultaneously from a standard 52-card deck. What is the probability that one is a red card and one is a black card?",
+    "options": [
+      "25/51",
+      "13/51",
+      "53/102",
+      "26/51"
+    ],
+    "answer": "26/51",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Cards (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(52, 2) = 1326.\n• Favorable = 676.\n• Probability = 676/1326 = 26/51.\nStep 3: Check & Final Answer\nCorrect choice: Option D (26/51). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "Rajesh, Aditya, and Priya shoot at a target independently with probabilities 1/2, 2/5, and 2/5. What is the probability that at least one of them hits the target?",
+    "options": [
+      "9/50",
+      "41/50",
+      "2/25",
+      "21/25"
+    ],
+    "answer": "41/50",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• 1 - (1-1/2)(1-2/5)(1-2/5) = 41/50.\nStep 3: Check & Final Answer\nCorrect choice: Option B (41/50). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "A calendar year is chosen at random from 1701 to 1800 (inclusive). What is the probability that it is a leap year?",
+    "options": [
+      "19/25",
+      "6/25",
+      "2/7",
+      "1/7"
+    ],
+    "answer": "6/25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• Between 1701 and 1800, there are 24 leap years (century year 1800 is NOT a leap year).\n• Probability = 24/100 = 6/25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6/25). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 17 SSD drives, of which 5 are defective. If 3 SSD drives are chosen at random without replacement, what is the probability that none of them is defective?",
+    "options": [
+      "13/40",
+      "11/34",
+      "5/17",
+      "23/34"
+    ],
+    "answer": "11/34",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(17, 3) = 680.\n• Good items = 12.\n• Favorable = 220.\n• Probability = 220/680 = 11/34.\n• Expanded calculation: C(17, 3) = (17 × 16 × 15) ÷ (3 × 2 × 1) = 4080 ÷ 6 = 680.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11/34). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'MORNING' are arranged at random in a row. What is the probability that both the first and last letters are vowels?",
+    "options": [
+      "1/21",
+      "2/7",
+      "1/1260",
+      "20/21"
+    ],
+    "answer": "1/21",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 2520.\n• Arrangements starting and ending with a vowel = 120.\n• Probability = 120/2520 = 1/21.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1/21). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 18. What is the probability that their sum is divisible by 3?",
+    "options": [
+      "2/3",
+      "1/2",
+      "52/153",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(18, 2) = 153.\n• Favorable pairs = 51.\n• Probability = 51/153 = 1/3.\n• Expanded calculation: C(18, 2) = (18 × 17) ÷ (2 × 1) = 306 ÷ 2 = 153.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1/3). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 3 red, 4 blue, and 3 green balls. Three balls are drawn together at random. What is the probability that one ball of each color is drawn?",
+    "options": [
+      "3/10",
+      "13/40",
+      "7/10",
+      "4/15"
+    ],
+    "answer": "3/10",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(10, 3) = 120.\n• Favorable = 36.\n• Probability = 36/120 = 3/10.\n• Expanded calculation: C(10, 3) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 720 ÷ 6 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3/10). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Ritesh clearing the interview are 1:3 and the odds against Ankit clearing it are 4:2. What is the probability that both clear it?",
+    "options": [
+      "11/12",
+      "1/4",
+      "1/12",
+      "1/6"
+    ],
+    "answer": "1/12",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Ritesh) = 1/4, P(Ankit) = 1/3.\n• P(both) = 1/12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1/12). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 4 red, 7 blue, and 4 green balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+    "options": [
+      "2/35",
+      "33/35",
+      "16/225",
+      "1/35"
+    ],
+    "answer": "2/35",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(15, 2) = 105.\n• Favorable pairs = 6.\n• Probability = 6/105 = 2/35.\n• Expanded calculation: C(15, 2) = (15 × 14) ÷ (2 × 1) = 210 ÷ 2 = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2/35). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 4 red, 7 blue, and 2 green balls. Two balls are drawn one after another WITH replacement. What is the probability that the first is red and the second is blue?",
+    "options": [
+      "29/169",
+      "141/169",
+      "28/169",
+      "14/39"
+    ],
+    "answer": "28/169",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 13² = 169.\n• Favorable = 28.\n• Probability = 28/169.\nStep 3: Check & Final Answer\nCorrect choice: Option C (28/169). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "6 fair coins are tossed simultaneously. What is the probability of getting strictly more heads than tails?",
+    "options": [
+      "11/32",
+      "23/64",
+      "21/64",
+      "21/32"
+    ],
+    "answer": "11/32",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^6 = 64.\n• Favorable outcomes = 22.\n• Probability = 22/64 = 11/32.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11/32). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Dice Properties",
+    "question": "Two unbiased dice are rolled together. What is the probability that the product is divisible by 6?",
+    "options": [
+      "7/12",
+      "5/12",
+      "4/9",
+      "7/18"
+    ],
+    "answer": "5/12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Dice Properties (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Out of 36 equally likely pairs, 15 satisfy the condition.\n• Probability = 15/36 = 5/12.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5/12). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "Ritu, Nikhil, and Suresh shoot at a target independently with probabilities 3/4, 1/6, and 1/4. What is the probability that at least one of them hits the target?",
+    "options": [
+      "5/32",
+      "7/8",
+      "27/32",
+      "1/32"
+    ],
+    "answer": "27/32",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• 1 - (1-3/4)(1-1/6)(1-1/4) = 27/32.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27/32). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "What is the probability that a randomly chosen leap year contains both 53 Tuesdays AND 53 Wednesdays?",
+    "options": [
+      "2/7",
+      "6/7",
+      "1/7",
+      "3/7"
+    ],
+    "answer": "1/7",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• Only the pair (Tuesday, Wednesday) works out of 7 consecutive pairs → 1/7.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 12 routers, of which 4 are defective. If 3 routers are chosen at random without replacement, what is the probability that exactly one is defective?",
+    "options": [
+      "113/220",
+      "1/3",
+      "27/55",
+      "28/55"
+    ],
+    "answer": "28/55",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(12, 3) = 220.\n• Good items = 8.\n• Favorable = 112.\n• Probability = 112/220 = 28/55.\n• Expanded calculation: C(12, 3) = (12 × 11 × 10) ÷ (3 × 2 × 1) = 1320 ÷ 6 = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option D (28/55). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'STORAGE' are arranged at random in a row. What is the probability that both the first and last letters are vowels?",
+    "options": [
+      "1/840",
+      "3/7",
+      "6/7",
+      "1/7"
+    ],
+    "answer": "1/7",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 5040.\n• Arrangements starting and ending with a vowel = 720.\n• Probability = 720/5040 = 1/7.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 17. What is the probability that their sum is divisible by 5?",
+    "options": [
+      "109/136",
+      "7/34",
+      "27/136",
+      "1/2"
+    ],
+    "answer": "27/136",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(17, 2) = 136.\n• Favorable pairs = 27.\n• Probability = 27/136.\n• Expanded calculation: C(17, 2) = (17 × 16) ÷ (2 × 1) = 272 ÷ 2 = 136.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27/136). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 4 red, 3 blue, and 3 green balls. Three balls are drawn together at random. What is the probability that no ball is green?",
+    "options": [
+      "13/40",
+      "7/24",
+      "4/15",
+      "17/24"
+    ],
+    "answer": "7/24",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(10, 3) = 120.\n• Favorable = 35.\n• Probability = 35/120 = 7/24.\n• Expanded calculation: C(10, 3) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 720 ÷ 6 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7/24). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Prachi clearing the interview are 3:3 and the odds against Neha clearing it are 3:4. What is the probability that both clear it?",
+    "options": [
+      "3/14",
+      "3/7",
+      "5/7",
+      "2/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Prachi) = 1/2, P(Neha) = 4/7.\n• P(both) = 2/7.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 8 red, 6 blue, and 4 green balls. Two balls are drawn at random without replacement. What is the probability that at least one is green?",
+    "options": [
+      "91/153",
+      "62/153",
+      "31/153",
+      "7/17"
+    ],
+    "answer": "62/153",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(18, 2) = 153.\n• Favorable pairs = 62.\n• Probability = 62/153.\n• Expanded calculation: C(18, 2) = (18 × 17) ÷ (2 × 1) = 306 ÷ 2 = 153.\nStep 3: Check & Final Answer\nCorrect choice: Option B (62/153). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 3 red, 5 blue, and 5 green balls. Two balls are drawn one after another WITH replacement. What is the probability that one is red and one is blue (in either order)?",
+    "options": [
+      "5/13",
+      "139/169",
+      "31/169",
+      "30/169"
+    ],
+    "answer": "30/169",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 13² = 169.\n• Favorable = 30.\n• Probability = 30/169.\nStep 3: Check & Final Answer\nCorrect choice: Option D (30/169). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "6 fair coins are tossed simultaneously. What is the probability of getting at least 4 heads?",
+    "options": [
+      "11/32",
+      "21/32",
+      "21/64",
+      "23/64"
+    ],
+    "answer": "11/32",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^6 = 64.\n• Favorable outcomes = 22.\n• Probability = 22/64 = 11/32.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11/32). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Cards (No Replacement)",
+    "question": "Two cards are drawn simultaneously from a standard 52-card deck. What is the probability that both are of the same color?",
+    "options": [
+      "1/2",
+      "50/51",
+      "25/51",
+      "26/51"
+    ],
+    "answer": "25/51",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Cards (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(52, 2) = 1326.\n• Favorable = 650.\n• Probability = 650/1326 = 25/51.\nStep 3: Check & Final Answer\nCorrect choice: Option C (25/51). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "The probabilities that Arjun and Rahul solve a coding problem independently are 1/6 and 3/4, respectively. What is the probability that at least one of them solves it?",
+    "options": [
+      "5/24",
+      "2/3",
+      "19/24",
+      "1/8"
+    ],
+    "answer": "19/24",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(at least one) = 1 - (1 - 1/6)(1 - 3/4) = 1 - 5/24 = 19/24.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19/24). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "What is the probability that a randomly selected leap year has 53 Fridays OR 53 Saturdays?",
+    "options": [
+      "3/7",
+      "1/7",
+      "4/7",
+      "2/7"
+    ],
+    "answer": "3/7",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• Pairs of extra days containing Friday or Saturday: (Thursday,Friday), (Friday,Saturday), (Saturday,Sunday) → 3/7.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 18 SSD drives, of which 4 are defective. If 2 SSD drives are chosen at random without replacement, what is the probability that at least one is defective?",
+    "options": [
+      "91/153",
+      "62/153",
+      "2/9",
+      "7/17"
+    ],
+    "answer": "62/153",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(18, 2) = 153.\n• Good items = 14.\n• Favorable = 62.\n• Probability = 62/153.\n• Expanded calculation: C(18, 2) = (18 × 17) ÷ (2 × 1) = 306 ÷ 2 = 153.\nStep 3: Check & Final Answer\nCorrect choice: Option B (62/153). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'ARRAY' are arranged at random in a row. What is the probability that all the vowels appear together?",
+    "options": [
+      "3/5",
+      "1/5",
+      "1/15",
+      "2/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 30.\n• Treating vowels as one block gives 12.\n• Probability = 12/30 = 2/5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2/5). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 24. What is the probability that their sum is divisible by 3?",
+    "options": [
+      "1/2",
+      "1/3",
+      "31/92",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(24, 2) = 276.\n• Favorable pairs = 92.\n• Probability = 92/276 = 1/3.\n• Expanded calculation: C(24, 2) = (24 × 23) ÷ (2 × 1) = 552 ÷ 2 = 276.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1/3). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 6 red, 5 blue, and 4 green balls. Three balls are drawn together at random. What is the probability that exactly two are red?",
+    "options": [
+      "27/91",
+      "2/7",
+      "64/91",
+      "141/455"
+    ],
+    "answer": "27/91",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(15, 3) = 455.\n• Favorable = 135.\n• Probability = 135/455 = 27/91.\n• Expanded calculation: C(15, 3) = (15 × 14 × 13) ÷ (3 × 2 × 1) = 2730 ÷ 6 = 455.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27/91). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Bhavna clearing the interview are 3:4 and the odds against Divya clearing it are 4:4. What is the probability that both clear it?",
+    "options": [
+      "11/14",
+      "1/7",
+      "2/7",
+      "3/14"
+    ],
+    "answer": "3/14",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Bhavna) = 3/7, P(Divya) = 1/2.\n• P(both) = 3/14.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3/14). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 6 red, 7 blue, and 3 green balls. Two balls are drawn at random without replacement. What is the probability that one is red and one is blue?",
+    "options": [
+      "7/20",
+      "7/40",
+      "13/20",
+      "43/120"
+    ],
+    "answer": "7/20",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(16, 2) = 120.\n• Favorable pairs = 42.\n• Probability = 42/120 = 7/20.\n• Expanded calculation: C(16, 2) = (16 × 15) ÷ (2 × 1) = 240 ÷ 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7/20). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 4 red, 5 blue, and 3 green balls. Two balls are drawn one after another WITH replacement. What is the probability that both are of the same color?",
+    "options": [
+      "25/72",
+      "19/66",
+      "47/72",
+      "25/33"
+    ],
+    "answer": "25/72",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 12² = 144.\n• Favorable = 50.\n• Probability = 50/144 = 25/72.\nStep 3: Check & Final Answer\nCorrect choice: Option A (25/72). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "5 fair coins are tossed simultaneously. What is the probability of getting at most 2 heads?",
+    "options": [
+      "15/32",
+      "5/16",
+      "17/32",
+      "1/2"
+    ],
+    "answer": "1/2",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^5 = 32.\n• Favorable outcomes = 16.\n• Probability = 16/32 = 1/2.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1/2). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "Rajesh, Dhruv, and Kavya shoot at a target independently with probabilities 1/6, 1/6, and 1/2. What is the probability that exactly one of them hits the target?",
+    "options": [
+      "1/72",
+      "35/72",
+      "25/72",
+      "37/72"
+    ],
+    "answer": "35/72",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Sum of P(A only) + P(B only) + P(C only) = 35/72.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35/72). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "What is the probability that a randomly chosen leap year contains both 53 Sundays AND 53 Mondays?",
+    "options": [
+      "6/7",
+      "1/7",
+      "2/7",
+      "3/7"
+    ],
+    "answer": "1/7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• Only the pair (Sunday, Monday) works out of 7 consecutive pairs → 1/7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 11 chargers, of which 3 are defective. If 2 chargers are chosen at random without replacement, what is the probability that exactly one is defective?",
+    "options": [
+      "5/11",
+      "3/11",
+      "24/55",
+      "31/55"
+    ],
+    "answer": "24/55",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(11, 2) = 55.\n• Good items = 8.\n• Favorable = 24.\n• Probability = 24/55.\n• Expanded calculation: C(11, 2) = (11 × 10) ÷ (2 × 1) = 110 ÷ 2 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24/55). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'PROFILE' are arranged at random in a row. What is the probability that both the first and last letters are vowels?",
+    "options": [
+      "1/7",
+      "3/7",
+      "6/7",
+      "1/840"
+    ],
+    "answer": "1/7",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 5040.\n• Arrangements starting and ending with a vowel = 720.\n• Probability = 720/5040 = 1/7.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 16. What is the probability that their sum is divisible by 5?",
+    "options": [
+      "5/24",
+      "1/5",
+      "4/5",
+      "1/2"
+    ],
+    "answer": "1/5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(16, 2) = 120.\n• Favorable pairs = 24.\n• Probability = 24/120 = 1/5.\n• Expanded calculation: C(16, 2) = (16 × 15) ÷ (2 × 1) = 240 ÷ 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1/5). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 3 red, 5 blue, and 4 green balls. Three balls are drawn together at random. What is the probability that exactly two are red?",
+    "options": [
+      "1/10",
+      "3/22",
+      "193/220",
+      "27/220"
+    ],
+    "answer": "27/220",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(12, 3) = 220.\n• Favorable = 27.\n• Probability = 27/220.\n• Expanded calculation: C(12, 3) = (12 × 11 × 10) ÷ (3 × 2 × 1) = 1320 ÷ 6 = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option D (27/220). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Kunal clearing the interview are 1:2 and the odds against Isha clearing it are 2:2. What is the probability that both clear it?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/2",
+      "5/6"
+    ],
+    "answer": "1/6",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Kunal) = 1/3, P(Isha) = 1/2.\n• P(both) = 1/6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1/6). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 3 red, 4 blue, and 6 green balls. Two balls are drawn at random without replacement. What is the probability that both are of different colors?",
+    "options": [
+      "9/26",
+      "9/13",
+      "55/78",
+      "4/13"
+    ],
+    "answer": "9/13",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(13, 2) = 78.\n• Favorable pairs = 54.\n• Probability = 54/78 = 9/13.\n• Expanded calculation: C(13, 2) = (13 × 12) ÷ (2 × 1) = 156 ÷ 2 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9/13). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 7 red, 4 blue, and 2 green balls. Two balls are drawn one after another WITH replacement. What is the probability that they are of different colors?",
+    "options": [
+      "69/169",
+      "101/169",
+      "100/169",
+      "99/169"
+    ],
+    "answer": "100/169",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 13² = 169.\n• Favorable = 100.\n• Probability = 100/169.\nStep 3: Check & Final Answer\nCorrect choice: Option C (100/169). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "4 fair coins are tossed simultaneously. What is the probability of getting exactly 3 heads?",
+    "options": [
+      "5/16",
+      "3/16",
+      "3/4",
+      "1/4"
+    ],
+    "answer": "1/4",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^4 = 16.\n• Favorable outcomes = 4.\n• Probability = 4/16 = 1/4.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1/4). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Cards (No Replacement)",
+    "question": "Two cards are drawn simultaneously from a standard 52-card deck. What is the probability that both are kings?",
+    "options": [
+      "2/221",
+      "220/221",
+      "1/221",
+      "19/1326"
+    ],
+    "answer": "1/221",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Cards (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(52, 2) = 1326.\n• Favorable = 6.\n• Probability = 6/1326 = 1/221.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1/221). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "The probabilities that Vivek and Tushar solve a coding problem independently are 1/5 and 1/2, respectively. What is the probability that neither of them solves it?",
+    "options": [
+      "3/5",
+      "1/2",
+      "1/10",
+      "2/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(none) = (1 - 1/5)(1 - 1/2) = 2/5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2/5). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "53 Weekdays / Leap Years",
+    "question": "What is the probability that an ordinary (non-leap) year contains 53 Fridays OR 53 Saturdays?",
+    "options": [
+      "2/7",
+      "1/7",
+      "5/7",
+      "3/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 53 Weekdays / Leap Years (Medium). Non-century years are leap years if divisible by 4; century years (ending in 00) must be divisible by 400.\nStep 2: Step-by-Step Solution\n• An ordinary year has 1 odd day, which can be Friday or Saturday → 2/7.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nRemember: 1900 is NOT a leap year, while 2000 IS. Pitfall: checking ÷4 blindly on century years."
+  },
+  {
+    "id": "probability-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 11 LED bulbs, of which 2 are defective. If 3 LED bulbs are chosen at random without replacement, what is the probability that exactly one is defective?",
+    "options": [
+      "31/55",
+      "2/11",
+      "24/55",
+      "73/165"
+    ],
+    "answer": "24/55",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(11, 3) = 165.\n• Good items = 9.\n• Favorable = 72.\n• Probability = 72/165 = 24/55.\n• Expanded calculation: C(11, 3) = (11 × 10 × 9) ÷ (3 × 2 × 1) = 990 ÷ 6 = 165.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24/55). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'GREEN' are arranged at random in a row. What is the probability that all the vowels appear together?",
+    "options": [
+      "3/5",
+      "1/30",
+      "1/5",
+      "2/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 60.\n• Treating vowels as one block gives 24.\n• Probability = 24/60 = 2/5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2/5). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 15. What is the probability that their product is even?",
+    "options": [
+      "1/2",
+      "26/35",
+      "11/15",
+      "4/15"
+    ],
+    "answer": "11/15",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(15, 2) = 105.\n• Favorable pairs = 77.\n• Probability = 77/105 = 11/15.\n• Expanded calculation: C(15, 2) = (15 × 14) ÷ (2 × 1) = 210 ÷ 2 = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option C (11/15). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 3 red, 3 blue, and 3 green balls. Three balls are drawn together at random. What is the probability that exactly two are red?",
+    "options": [
+      "5/28",
+      "3/14",
+      "1/4",
+      "11/14"
+    ],
+    "answer": "3/14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(9, 3) = 84.\n• Favorable = 18.\n• Probability = 18/84 = 3/14.\n• Expanded calculation: C(9, 3) = (9 × 8 × 7) ÷ (3 × 2 × 1) = 504 ÷ 6 = 84.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3/14). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Rohan getting placed are 1:3 and the odds against Karthik getting placed are 1:4. Assuming independence, what is the probability that at least one of them gets placed?",
+    "options": [
+      "9/10",
+      "17/20",
+      "1/20",
+      "3/20"
+    ],
+    "answer": "17/20",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Rohan) = 1/4, P(Karthik) = 4/5.\n• P(at least one) = 1 - (1-1/4)(1-4/5) = 17/20.\nStep 3: Check & Final Answer\nCorrect choice: Option B (17/20). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 8 red, 5 blue, and 3 green balls. Two balls are drawn at random without replacement. What is the probability that one is red and one is blue?",
+    "options": [
+      "1/3",
+      "1/6",
+      "41/120",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(16, 2) = 120.\n• Favorable pairs = 40.\n• Probability = 40/120 = 1/3.\n• Expanded calculation: C(16, 2) = (16 × 15) ÷ (2 × 1) = 240 ÷ 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1/3). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 8 red, 5 blue, and 2 green balls. Two balls are drawn one after another WITH replacement. What is the probability that at least one is green?",
+    "options": [
+      "8/15",
+      "56/225",
+      "19/75",
+      "169/225"
+    ],
+    "answer": "56/225",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 15² = 225.\n• Favorable = 56.\n• Probability = 56/225.\nStep 3: Check & Final Answer\nCorrect choice: Option B (56/225). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "4 fair coins are tossed simultaneously. What is the probability of getting at least 3 heads?",
+    "options": [
+      "3/8",
+      "11/16",
+      "1/4",
+      "5/16"
+    ],
+    "answer": "5/16",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^4 = 16.\n• Favorable outcomes = 5.\n• Probability = 5/16.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5/16). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Dice Properties",
+    "question": "Two unbiased dice are rolled together. What is the probability that the minimum of the two numbers is 3?",
+    "options": [
+      "29/36",
+      "1/6",
+      "7/36",
+      "2/9"
+    ],
+    "answer": "7/36",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Dice Properties (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Out of 36 equally likely pairs, 7 satisfy the condition.\n• Probability = 7/36.\nStep 3: Check & Final Answer\nCorrect choice: Option C (7/36). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Cards (No Replacement)",
+    "question": "Two cards are drawn simultaneously from a standard 52-card deck. What is the probability that one is a king and one is a queen?",
+    "options": [
+      "16/663",
+      "655/663",
+      "8/663",
+      "29/1326"
+    ],
+    "answer": "8/663",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Cards (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(52, 2) = 1326.\n• Favorable = 16.\n• Probability = 16/1326 = 8/663.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8/663). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "Akshay, Ishaan, and Aishwarya shoot at a target independently with probabilities 1/2, 1/3, and 1/2. What is the probability that exactly one of them hits the target?",
+    "options": [
+      "5/12",
+      "1/6",
+      "1/12",
+      "7/12"
+    ],
+    "answer": "5/12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Sum of P(A only) + P(B only) + P(C only) = 5/12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5/12). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 14 SSD drives, of which 2 are defective. If 2 SSD drives are chosen at random without replacement, what is the probability that all of them are defective?",
+    "options": [
+      "90/91",
+      "1/91",
+      "1/7",
+      "2/91"
+    ],
+    "answer": "1/91",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(14, 2) = 91.\n• Good items = 12.\n• Favorable = 1.\n• Probability = 1/91.\n• Expanded calculation: C(14, 2) = (14 × 13) ÷ (2 × 1) = 182 ÷ 2 = 91.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1/91). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'MORNING' are arranged at random in a row. What is the probability that all the vowels appear together?",
+    "options": [
+      "1/1260",
+      "5/7",
+      "2/7",
+      "3/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 2520.\n• Treating vowels as one block gives 720.\n• Probability = 720/2520 = 2/7.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2/7). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 19. What is the probability that their sum is divisible by 5?",
+    "options": [
+      "35/171",
+      "4/19",
+      "1/2",
+      "136/171"
+    ],
+    "answer": "35/171",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(19, 2) = 171.\n• Favorable pairs = 35.\n• Probability = 35/171.\n• Expanded calculation: C(19, 2) = (19 × 18) ÷ (2 × 1) = 342 ÷ 2 = 171.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35/171). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 6 red, 3 blue, and 3 green balls. Three balls are drawn together at random. What is the probability that no ball is green?",
+    "options": [
+      "21/55",
+      "34/55",
+      "9/22",
+      "81/220"
+    ],
+    "answer": "21/55",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(12, 3) = 220.\n• Favorable = 84.\n• Probability = 84/220 = 21/55.\n• Expanded calculation: C(12, 3) = (12 × 11 × 10) ÷ (3 × 2 × 1) = 1320 ÷ 6 = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option A (21/55). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Dhruv clearing the interview are 1:5 and the odds against Karthik clearing it are 1:2. What is the probability that both clear it?",
+    "options": [
+      "2/9",
+      "1/18",
+      "8/9",
+      "1/9"
+    ],
+    "answer": "1/9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Dhruv) = 1/6, P(Karthik) = 2/3.\n• P(both) = 1/9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1/9). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 7 red, 7 blue, and 4 green balls. Two balls are drawn at random without replacement. What is the probability that neither is blue?",
+    "options": [
+      "56/153",
+      "55/153",
+      "55/306",
+      "98/153"
+    ],
+    "answer": "55/153",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(18, 2) = 153.\n• Favorable pairs = 55.\n• Probability = 55/153.\n• Expanded calculation: C(18, 2) = (18 × 17) ÷ (2 × 1) = 306 ÷ 2 = 153.\nStep 3: Check & Final Answer\nCorrect choice: Option B (55/153). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (With Replacement)",
+    "question": "An urn holds 3 red, 4 blue, and 5 green balls. Two balls are drawn one after another WITH replacement. What is the probability that the first is red and the second is blue?",
+    "options": [
+      "11/12",
+      "13/144",
+      "1/12",
+      "2/11"
+    ],
+    "answer": "1/12",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (With Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ordered outcomes = 12² = 144.\n• Favorable = 12.\n• Probability = 12/144 = 1/12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1/12). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Multiple Coin Tosses",
+    "question": "4 fair coins are tossed simultaneously. What is the probability of getting at most 1 heads?",
+    "options": [
+      "11/16",
+      "3/8",
+      "1/4",
+      "5/16"
+    ],
+    "answer": "5/16",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Multiple Coin Tosses (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total outcomes = 2^4 = 16.\n• Favorable outcomes = 5.\n• Probability = 5/16.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5/16). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Two Dice Properties",
+    "question": "Two unbiased dice are rolled together. What is the probability that the absolute difference is at least 3?",
+    "options": [
+      "2/3",
+      "13/36",
+      "11/36",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Two Dice Properties (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Out of 36 equally likely pairs, 12 satisfy the condition.\n• Probability = 12/36 = 1/3.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1/3). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Independent Events",
+    "question": "The probabilities that Rohan and Varun solve a coding problem independently are 3/4 and 1/2, respectively. What is the probability that at least one of them solves it?",
+    "options": [
+      "7/8",
+      "1/2",
+      "3/8",
+      "1/8"
+    ],
+    "answer": "7/8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Independent Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(at least one) = 1 - (1 - 3/4)(1 - 1/2) = 1 - 1/8 = 7/8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7/8). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Quality Control Sampling",
+    "question": "A lot contains 11 routers, of which 3 are defective. If 3 routers are chosen at random without replacement, what is the probability that exactly one is defective?",
+    "options": [
+      "27/55",
+      "28/55",
+      "3/11",
+      "17/33"
+    ],
+    "answer": "28/55",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Quality Control Sampling (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total samples = C(11, 3) = 165.\n• Good items = 8.\n• Favorable = 84.\n• Probability = 84/165 = 28/55.\n• Expanded calculation: C(11, 3) = (11 × 10 × 9) ÷ (3 × 2 × 1) = 990 ÷ 6 = 165.\nStep 3: Check & Final Answer\nCorrect choice: Option B (28/55). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Word Arrangement",
+    "question": "The letters of the word 'WINDOW' are arranged at random in a row. What is the probability that both the first and last letters are vowels?",
+    "options": [
+      "1/180",
+      "14/15",
+      "1/15",
+      "1/3"
+    ],
+    "answer": "1/15",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Word Arrangement (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total arrangements = 360.\n• Arrangements starting and ending with a vowel = 24.\n• Probability = 24/360 = 1/15.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1/15). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Random Number Pair",
+    "question": "Two distinct integers are chosen at random from 1 to 17. What is the probability that their sum is odd?",
+    "options": [
+      "8/17",
+      "73/136",
+      "9/17",
+      "1/2"
+    ],
+    "answer": "9/17",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Random Number Pair (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(17, 2) = 136.\n• Favorable pairs = 72.\n• Probability = 72/136 = 9/17.\n• Expanded calculation: C(17, 2) = (17 × 16) ÷ (2 × 1) = 272 ÷ 2 = 136.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9/17). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "3 Balls Drawn",
+    "question": "A box contains 6 red, 6 blue, and 4 green balls. Three balls are drawn together at random. What is the probability that at least two are blue?",
+    "options": [
+      "17/56",
+      "11/35",
+      "41/140",
+      "39/56"
+    ],
+    "answer": "17/56",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 3 Balls Drawn (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total ways = C(16, 3) = 560.\n• Favorable = 170.\n• Probability = 170/560 = 17/56.\n• Expanded calculation: C(16, 3) = (16 × 15 × 14) ÷ (3 × 2 × 1) = 3360 ÷ 6 = 560.\nStep 3: Check & Final Answer\nCorrect choice: Option A (17/56). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "Odds & Combined Events",
+    "question": "The odds in favor of Sameer clearing the interview are 4:4 and the odds against Sonal clearing it are 4:3. What is the probability that both clear it?",
+    "options": [
+      "11/14",
+      "3/14",
+      "2/7",
+      "1/7"
+    ],
+    "answer": "3/14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — Odds & Combined Events (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• P(Sameer) = 1/2, P(Sonal) = 3/7.\n• P(both) = 3/14.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3/14). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  },
+  {
+    "id": "probability-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "subtopic": "2 Balls (No Replacement)",
+    "question": "A bag contains 3 red, 5 blue, and 2 green balls. Two balls are drawn at random without replacement. What is the probability that both are of the same color?",
+    "options": [
+      "31/45",
+      "1/3",
+      "7/45",
+      "14/45"
+    ],
+    "answer": "14/45",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Probability — 2 Balls (No Replacement) (Medium). Define the exact sample space S, count equally likely favorable outcomes E, and compute P(E) = |E|/|S| (or 1 − P(complement) for 'at least one').\nStep 2: Step-by-Step Solution\n• Total pairs = C(10, 2) = 45.\n• Favorable pairs = 14.\n• Probability = 14/45.\n• Expanded calculation: C(10, 2) = (10 × 9) ÷ (2 × 1) = 90 ÷ 2 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14/45). Verify 0 ≤ P ≤ 1 and that the fraction is in lowest terms.\nStep 4: Shortcut & Common Mistake\nWithout replacement updates the denominator on every draw. Pitfall: treating dependent draws as independent."
+  }
+]

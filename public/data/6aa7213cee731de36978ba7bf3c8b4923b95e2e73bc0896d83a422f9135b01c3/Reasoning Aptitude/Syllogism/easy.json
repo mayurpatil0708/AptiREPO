@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "syllogism-easy-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All macros are scripts.\n2. All macros are modules.\nConclusions:\nI. Some scripts are modules.\nII. All scripts are modules.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some scripts are modules'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All scripts are modules'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some coils are wires.\n2. All coils are cables.\nConclusions:\nI. No wires are cables.\nII. Some wires are cables.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No wires are cables'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some wires are cables'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All Y are X.\n2. No X are W.\nConclusions:\nI. No W are Y.\nII. Some X are Y.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No W are Y'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some X are Y'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All tests are exams.\n2. No tests are quizzes.\nConclusions:\nI. All quizzes are exams.\nII. No exams are quizzes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All quizzes are exams'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No exams are quizzes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All beetles are moths.\n2. No moths are ants.\nConclusions:\nI. No ants are beetles.\nII. Some beetles are ants.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No ants are beetles'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some beetles are ants'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All trays are folders.\n2. All trays are boxes.\nConclusions:\nI. All boxes are folders.\nII. Some boxes are folders.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All boxes are folders'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some boxes are folders'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No debuggers are parsers.\n2. All linkers are parsers.\nConclusions:\nI. No linkers are debuggers.\nII. Some parsers are linkers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No linkers are debuggers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some parsers are linkers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some K are M.\n2. All M are L.\nConclusions:\nI. No K are L.\nII. All K are M.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No K are L'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All K are M'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All halls are rooms.\n2. All halls are cabins.\nConclusions:\nI. Some rooms are cabins.\nII. No rooms are halls.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some rooms are cabins'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No rooms are halls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All ferries are trams.\n2. Some metros are trams.\nConclusions:\nI. All ferries are metros.\nII. Some ferries are trams.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All ferries are metros'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some ferries are trams'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All parsers are compilers.\n2. All compilers are debuggers.\nConclusions:\nI. All parsers are debuggers.\nII. Some compilers are parsers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All parsers are debuggers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some compilers are parsers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All cables are fuses.\n2. No wires are cables.\nConclusions:\nI. No fuses are wires.\nII. All wires are fuses.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No fuses are wires'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All wires are fuses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some moths are ants.\n2. All ants are bees.\nConclusions:\nI. Some bees are moths.\nII. All moths are bees.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some bees are moths'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All moths are bees'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All A are B.\n2. All D are A.\nConclusions:\nI. No D are B.\nII. Some A are D.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No D are B'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some A are D'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All routers are servers.\n2. All servers are switches.\nConclusions:\nI. Some routers are switches.\nII. All routers are switches.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some routers are switches'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All routers are switches'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No D are B.\n2. No B are C.\nConclusions:\nI. All D are C.\nII. Some B are D.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All D are C'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some B are D'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All chains are medals.\n2. Some rings are chains.\nConclusions:\nI. Some medals are rings.\nII. All rings are chains.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some medals are rings'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All rings are chains'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some buses are trucks.\n2. All cars are trucks.\nConclusions:\nI. All cars are buses.\nII. Some cars are trucks.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All cars are buses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some cars are trucks'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No folders are trays.\n2. All boxes are trays.\nConclusions:\nI. No folders are boxes.\nII. Some boxes are trays.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No folders are boxes'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some boxes are trays'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some weavers are bakers.\n2. No bakers are tailors.\nConclusions:\nI. All weavers are tailors.\nII. All bakers are weavers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All weavers are tailors'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All bakers are weavers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All trays are boxes.\n2. All bags are trays.\nConclusions:\nI. Some boxes are bags.\nII. All boxes are trays.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some boxes are bags'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All boxes are trays'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some Z are W.\n2. All X are Z.\nConclusions:\nI. No X are W.\nII. Some Z are X.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No X are W'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some Z are X'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All beams are stones.\n2. Some bricks are beams.\nConclusions:\nI. Some stones are bricks.\nII. Some beams are stones.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some stones are bricks'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some beams are stones'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All coils are fuses.\n2. All cables are fuses.\nConclusions:\nI. All cables are coils.\nII. No coils are fuses.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All cables are coils'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No coils are fuses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No cyclists are runners.\n2. All swimmers are runners.\nConclusions:\nI. No cyclists are swimmers.\nII. All cyclists are runners.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No cyclists are swimmers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All cyclists are runners'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some J are F.\n2. All G are F.\nConclusions:\nI. No J are G.\nII. Some F are G.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No J are G'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some F are G'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All lions are dogs.\n2. All dogs are tigers.\nConclusions:\nI. All lions are tigers.\nII. Some dogs are lions.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All lions are tigers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some dogs are lions'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No mangoes are apples.\n2. Some mangoes are berries.\nConclusions:\nI. No apples are berries.\nII. Some mangoes are apples.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No apples are berries'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some mangoes are apples'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All potters are painters.\n2. Some potters are carvers.\nConclusions:\nI. Some carvers are painters.\nII. No potters are carvers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some carvers are painters'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No potters are carvers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All rivers are lakes.\n2. All ponds are lakes.\nConclusions:\nI. No rivers are ponds.\nII. Some rivers are lakes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No rivers are ponds'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some rivers are lakes'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All pies are tarts.\n2. Some pies are cakes.\nConclusions:\nI. Some cakes are tarts.\nII. Some pies are tarts.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some cakes are tarts'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some pies are tarts'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No tigers are cats.\n2. No tigers are dogs.\nConclusions:\nI. All cats are dogs.\nII. Some dogs are cats.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All cats are dogs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some dogs are cats'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All whales are sharks.\n2. Some whales are seals.\nConclusions:\nI. Some sharks are seals.\nII. All whales are seals.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some sharks are seals'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All whales are seals'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All ants are beetles.\n2. All bees are ants.\nConclusions:\nI. All beetles are bees.\nII. Some bees are beetles.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All beetles are bees'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some bees are beetles'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All coders are analysts.\n2. No analysts are architects.\nConclusions:\nI. No architects are coders.\nII. Some coders are analysts.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No architects are coders'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some coders are analysts'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All bowls are plates.\n2. All plates are mugs.\nConclusions:\nI. All mugs are bowls.\nII. No mugs are plates.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All mugs are bowls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No mugs are plates'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some runners are rowers.\n2. All rowers are swimmers.\nConclusions:\nI. Some swimmers are runners.\nII. No swimmers are rowers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some swimmers are runners'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No swimmers are rowers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No trees are arrays.\n2. All stacks are arrays.\nConclusions:\nI. All trees are stacks.\nII. No stacks are trees.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All trees are stacks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No stacks are trees'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some halls are labs.\n2. All labs are cabins.\nConclusions:\nI. Some cabins are halls.\nII. Some labs are cabins.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some cabins are halls'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some labs are cabins'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All cats are tigers.\n2. No tigers are dogs.\nConclusions:\nI. Some cats are dogs.\nII. All cats are dogs.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some cats are dogs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All cats are dogs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All diaries are books.\n2. Some novels are diaries.\nConclusions:\nI. Some novels are books.\nII. No novels are books.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some novels are books'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No novels are books'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All swimmers are cyclists.\n2. No cyclists are rowers.\nConclusions:\nI. Some swimmers are rowers.\nII. No swimmers are rowers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some swimmers are rowers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No swimmers are rowers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All M are N.\n2. All O are M.\nConclusions:\nI. Some O are N.\nII. Some N are M.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some O are N'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some N are M'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No K are L.\n2. No N are L.\nConclusions:\nI. No K are N.\nII. All L are K.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No K are N'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All L are K'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All queues are indexes.\n2. No indexes are databases.\nConclusions:\nI. No databases are queues.\nII. All indexes are databases.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No databases are queues'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All indexes are databases'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All switches are routers.\n2. All routers are firewalls.\nConclusions:\nI. All firewalls are switches.\nII. Some switches are firewalls.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All firewalls are switches'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some switches are firewalls'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All beetles are ants.\n2. Some moths are beetles.\nConclusions:\nI. Some moths are ants.\nII. Some beetles are ants.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some moths are ants'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some beetles are ants'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some benches are tables.\n2. All benches are chairs.\nConclusions:\nI. No tables are chairs.\nII. No benches are chairs.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No tables are chairs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No benches are chairs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No pies are cakes.\n2. All buns are cakes.\nConclusions:\nI. No pies are buns.\nII. Some cakes are pies.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No pies are buns'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some cakes are pies'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All architects are analysts.\n2. All architects are coders.\nConclusions:\nI. No coders are analysts.\nII. Some coders are analysts.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No coders are analysts'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some coders are analysts'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No otters are seals.\n2. All whales are otters.\nConclusions:\nI. No seals are whales.\nII. Some whales are otters.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No seals are whales'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some whales are otters'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some parsers are debuggers.\n2. No compilers are debuggers.\nConclusions:\nI. Some parsers are compilers.\nII. Some compilers are debuggers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some parsers are compilers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some compilers are debuggers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No apples are plums.\n2. All berries are apples.\nConclusions:\nI. No plums are berries.\nII. Some apples are plums.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No plums are berries'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some apples are plums'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All runners are cyclists.\n2. Some swimmers are runners.\nConclusions:\nI. No swimmers are cyclists.\nII. Some swimmers are cyclists.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No swimmers are cyclists'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some swimmers are cyclists'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All valleys are plains.\n2. All hills are valleys.\nConclusions:\nI. All hills are plains.\nII. Some hills are valleys.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All hills are plains'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some hills are valleys'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All P are Q.\n2. Some Q are S.\nConclusions:\nI. No S are P.\nII. All S are P.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No S are P'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All S are P'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No diaries are novels.\n2. All books are novels.\nConclusions:\nI. No books are diaries.\nII. All books are diaries.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No books are diaries'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All books are diaries'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some beetles are moths.\n2. All ants are beetles.\nConclusions:\nI. Some moths are ants.\nII. Some ants are beetles.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some moths are ants'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some ants are beetles'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No painters are potters.\n2. All sculptors are potters.\nConclusions:\nI. No sculptors are painters.\nII. Some potters are sculptors.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No sculptors are painters'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some potters are sculptors'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No ponds are oceans.\n2. All ponds are lakes.\nConclusions:\nI. Some oceans are lakes.\nII. Some oceans are ponds.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some oceans are lakes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some oceans are ponds'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All sockets are threads.\n2. All threads are kernels.\nConclusions:\nI. Some sockets are kernels.\nII. All kernels are threads.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some sockets are kernels'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All kernels are threads'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All fans are clocks.\n2. No lamps are fans.\nConclusions:\nI. Some clocks are lamps.\nII. Some fans are clocks.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some clocks are lamps'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some fans are clocks'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All potters are painters.\n2. All painters are sculptors.\nConclusions:\nI. All potters are sculptors.\nII. Some painters are potters.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All potters are sculptors'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some painters are potters'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some banyans are maples.\n2. All pines are banyans.\nConclusions:\nI. All maples are pines.\nII. No maples are pines.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All maples are pines'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No maples are pines'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some tigers are cats.\n2. All tigers are lions.\nConclusions:\nI. Some cats are lions.\nII. No tigers are lions.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some cats are lions'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No tigers are lions'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All pens are erasers.\n2. All erasers are pencils.\nConclusions:\nI. No pens are pencils.\nII. Some pencils are pens.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No pens are pencils'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some pencils are pens'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All exams are quizzes.\n2. All tests are exams.\nConclusions:\nI. Some quizzes are tests.\nII. All tests are quizzes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some quizzes are tests'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All tests are quizzes'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All dancers are singers.\n2. All dancers are poets.\nConclusions:\nI. No singers are poets.\nII. All singers are dancers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No singers are poets'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All singers are dancers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All threads are processes.\n2. All processes are sockets.\nConclusions:\nI. Some sockets are threads.\nII. No processes are sockets.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some sockets are threads'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No processes are sockets'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All W are Z.\n2. Some W are Y.\nConclusions:\nI. No Z are Y.\nII. Some Z are W.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No Z are Y'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some Z are W'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All manuals are novels.\n2. Some books are manuals.\nConclusions:\nI. Some books are novels.\nII. Some manuals are novels.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some books are novels'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some manuals are novels'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All farmers are bakers.\n2. No weavers are bakers.\nConclusions:\nI. All farmers are weavers.\nII. No farmers are bakers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All farmers are weavers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No farmers are bakers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All fans are lamps.\n2. All fans are radios.\nConclusions:\nI. Some radios are lamps.\nII. No fans are lamps.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some radios are lamps'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No fans are lamps'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some stacks are lists.\n2. All arrays are stacks.\nConclusions:\nI. All lists are arrays.\nII. Some arrays are stacks.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All lists are arrays'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some arrays are stacks'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All deer are wolves.\n2. All foxes are deer.\nConclusions:\nI. All foxes are wolves.\nII. Some deer are foxes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All foxes are wolves'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some deer are foxes'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some halls are labs.\n2. Some labs are cabins.\nConclusions:\nI. Some cabins are halls.\nII. No halls are labs.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some cabins are halls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No halls are labs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some clusters are brokers.\n2. All clusters are shards.\nConclusions:\nI. Some brokers are shards.\nII. No shards are clusters.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some brokers are shards'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('No shards are clusters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All tigers are dogs.\n2. No dogs are lions.\nConclusions:\nI. All tigers are lions.\nII. Some dogs are tigers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All tigers are lions'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some dogs are tigers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some carvers are potters.\n2. All carvers are painters.\nConclusions:\nI. Some potters are painters.\nII. Some painters are carvers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some potters are painters'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some painters are carvers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All swimmers are cyclists.\n2. All rowers are swimmers.\nConclusions:\nI. No cyclists are rowers.\nII. All cyclists are rowers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No cyclists are rowers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All cyclists are rowers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All V are W.\n2. No U are W.\nConclusions:\nI. No U are V.\nII. All V are U.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No U are V'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All V are U'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No clocks are lamps.\n2. All radios are lamps.\nConclusions:\nI. Some radios are clocks.\nII. Some lamps are radios.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some radios are clocks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some lamps are radios'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All packets are frames.\n2. Some signals are packets.\nConclusions:\nI. Some frames are signals.\nII. Some frames are packets.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some frames are signals'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some frames are packets'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No N are O.\n2. No O are T.\nConclusions:\nI. No N are T.\nII. All T are N.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No N are T'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All T are N'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All bears are deer.\n2. Some bears are wolves.\nConclusions:\nI. Some wolves are deer.\nII. All deer are wolves.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some wolves are deer'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All deer are wolves'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All novels are books.\n2. Some novels are diaries.\nConclusions:\nI. All diaries are books.\nII. Some diaries are books.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All diaries are books'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some diaries are books'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No coders are testers.\n2. All architects are testers.\nConclusions:\nI. No architects are coders.\nII. Some architects are testers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No architects are coders'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some architects are testers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All firewalls are switches.\n2. No servers are switches.\nConclusions:\nI. All servers are firewalls.\nII. No switches are firewalls.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All servers are firewalls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No switches are firewalls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All banyans are maples.\n2. No pines are maples.\nConclusions:\nI. No pines are banyans.\nII. All banyans are pines.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No pines are banyans'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All banyans are pines'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All banyans are maples.\n2. All pines are maples.\nConclusions:\nI. All banyans are pines.\nII. Some maples are banyans.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All banyans are pines'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some maples are banyans'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some peaks are valleys.\n2. All valleys are hills.\nConclusions:\nI. Some hills are peaks.\nII. Some hills are valleys.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some hills are peaks'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some hills are valleys'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All sculptors are painters.\n2. All sculptors are potters.\nConclusions:\nI. All potters are painters.\nII. All potters are sculptors.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All potters are painters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All potters are sculptors'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All modules are scripts.\n2. No scripts are plugins.\nConclusions:\nI. No modules are plugins.\nII. Some scripts are plugins.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No modules are plugins'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some scripts are plugins'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All debuggers are parsers.\n2. No parsers are linkers.\nConclusions:\nI. All debuggers are linkers.\nII. No linkers are debuggers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All debuggers are linkers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('No linkers are debuggers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All cabins are rooms.\n2. All labs are cabins.\nConclusions:\nI. All labs are rooms.\nII. Some rooms are cabins.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All labs are rooms'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some rooms are cabins'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. No indexes are caches.\n2. All caches are databases.\nConclusions:\nI. Some indexes are databases.\nII. All indexes are caches.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some indexes are databases'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All indexes are caches'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. Some cabins are rooms.\n2. All rooms are labs.\nConclusions:\nI. Some cabins are labs.\nII. All cabins are labs.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('Some cabins are labs'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('All cabins are labs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Only conclusion I follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All beetles are moths.\n2. All ants are beetles.\nConclusions:\nI. No moths are ants.\nII. Some beetles are moths.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No moths are ants'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('Some beetles are moths'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Only conclusion II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All coaches are tutors.\n2. No tutors are mentors.\nConclusions:\nI. No mentors are coaches.\nII. Some coaches are tutors.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('No mentors are coaches'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\n• Conclusion II ('Some coaches are tutors'): FOLLOWS — holds in every valid Venn diagram satisfying the premises.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Both conclusions I and II follow). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  },
+  {
+    "id": "syllogism-easy-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "easy",
+    "subtopic": "2-Statement Definite Syllogism",
+    "question": "Statements:\n1. All rowers are swimmers.\n2. No swimmers are cyclists.\nConclusions:\nI. All rowers are cyclists.\nII. All swimmers are cyclists.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Syllogism — 2-Statement Definite Syllogism (Easy). Draw the minimal Venn diagram treating every premise as strictly true regardless of real-world facts.\nStep 2: Step-by-Step Solution\n• Conclusion I ('All rowers are cyclists'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\n• Conclusion II ('All swimmers are cyclists'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Neither conclusion I nor II follows). A DEFINITE conclusion follows only if it holds in ALL valid diagrams; a POSSIBILITY follows if ANY single valid diagram allows it.\nStep 4: Shortcut & Common Mistake\nCheck 'Only a few A are B' carefully: it enforces BOTH 'Some A are B' AND 'Some A are not B'. Pitfall: assuming 'All A are B' implies 'All B are A'."
+  }
+]

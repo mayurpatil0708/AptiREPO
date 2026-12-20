@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "venn-diagram-medium-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 55% of employees like tea, 60% like coffee, and 35% like both. If 80 employees like ONLY tea, what is the total number of employees?",
+    "options": [
+      "450",
+      "400",
+      "350",
+      "220"
+    ],
+    "answer": "400",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only tea = 55% − 35% = 20%.\n• So 20% of total = 80 ⇒ total = 80 × 100 / 20 = 400.\nStep 3: Check & Final Answer\nCorrect choice: Option B (400). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of students: 41 know C++, 55 know Java, 41 know Python; 26 know both C++ and Java, 17 both Java and Python, 22 both Python and C++; and 12 know all three. How many know EXACTLY ONE?",
+    "options": [
+      "55",
+      "29",
+      "84",
+      "43"
+    ],
+    "answer": "43",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=14, BC=5, CA=10.\n• Only C++=5, Only Java=24, Only Python=14.\n• Exactly one = 5 + 24 + 14 = 43.\nStep 3: Check & Final Answer\nCorrect choice: Option D (43). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 117 developers, 63 use SQL, 44 use JavaScript, 50 use Java; 27 use SQL & JavaScript, 17 use JavaScript & Java, 19 use Java & SQL; and 11 use all three. How many use AT LEAST two?",
+    "options": [
+      "41",
+      "52",
+      "30",
+      "63"
+    ],
+    "answer": "41",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• exactly two (30) + all three (11) = 41.\nStep 3: Check & Final Answer\nCorrect choice: Option A (41). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 94 respondents, 43 enjoy Reading, 27 enjoy Music, 38 enjoy Travel; 7 enjoy Reading & Music, 10 enjoy Music & Travel, 15 enjoy Travel & Reading; and 16 enjoy none of the three. How many enjoy ALL three?",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "0"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 94 − 16 = 78.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 78 − (43+27+38) + (7+10+15) = 2.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 50 applicants passed Math, 47 passed Physics, 51 passed Chemistry; 11 passed Math & Physics, 15 passed Physics & Chemistry, 23 passed Chemistry & Math; and 7 passed all three. How many passed ONLY Math?",
+    "options": [
+      "16",
+      "23",
+      "39",
+      "30"
+    ],
+    "answer": "23",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Math = n(Math) − 11 − 23 + 7 = 50 − 11 − 23 + 7 = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option B (23). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "Out of 107 applicants, 44 passed Math, 41 passed Physics, 45 passed Chemistry; 16 passed Math & Physics, 12 passed Physics & Chemistry, 12 passed Chemistry & Math; and 3 passed all three. How many passed NONE of these?",
+    "options": [
+      "17",
+      "14",
+      "18",
+      "10"
+    ],
+    "answer": "14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 44+41+45 − (16+12+12) + 3 = 93.\n• None = 107 − 93 = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Roses', 'Flowers', and 'Red things'?",
+    "options": [
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "A middle circle overlapping two outer circles that do not overlap each other",
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "One circle inside a second circle, with the third circle partially overlapping both"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• All roses are flowers; red things includes some roses, some other flowers, and non-flowers.\n• Hence: One circle inside a second circle, with the third circle partially overlapping both.\nStep 3: Check & Final Answer\nCorrect choice: Option D (One circle inside a second circle, with the third circle partially overlapping both). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Prime numbers, Numbers ending in 7, Composite numbers'?",
+    "options": [
+      "Men, Doctors, Women",
+      "Doctors, Researchers, Marathon runners",
+      "Mothers, Women, Doctors",
+      "Uncles, Nephews, Males"
+    ],
+    "answer": "Men, Doctors, Women",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Prime numbers, Numbers ending in 7, Composite numbers' follows the pattern: A middle circle overlapping two outer circles that do not overlap each other.\n• 'Men, Doctors, Women' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Men, Doctors, Women). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for households in Newspaper A, Newspaper B, and Newspaper C shows: Only Newspaper A=10, Only Newspaper B=10, Only Newspaper C=6, Newspaper A∩Newspaper B only=14, Newspaper B∩Newspaper C only=11, Newspaper C∩Newspaper A only=12, All three=5. How many households are in both Newspaper A and Newspaper B, but NOT in Newspaper C?",
+    "options": [
+      "25",
+      "19",
+      "14",
+      "37"
+    ],
+    "answer": "14",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Newspaper A∩Newspaper B only = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option C (14). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 88 employees (Hindi, English, Marathi) has 14 outside all circles and regions: Only Hindi=x, Only English=15, Only Marathi=12, Hindi∩English only=4, English∩Marathi only=13, Marathi∩Hindi only=10, All three=11. Find the value of x.",
+    "options": [
+      "9",
+      "23",
+      "6",
+      "12"
+    ],
+    "answer": "9",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 88 − 14 = 74.\n• Sum of known regions = 65, so x = 74 − 65 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 75% of club members practice swimming, 50% practice cycling, and 35% practice both. If 80 club members practice ONLY swimming, how many practice NEITHER?",
+    "options": [
+      "10",
+      "70",
+      "20",
+      "30"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only swimming = 75% − 35% = 40% = 80, so total = 200.\n• Neither = 100% − (75% + 50% − 35%) = 10%, giving 10% of 200 = 20.\n• Mental-math split: 10% of 200 = 20, so 10% = 1 × 20 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of employees: 56 like Tea, 55 like Coffee, 42 like Juice; 23 like both Tea and Coffee, 14 both Coffee and Juice, 24 both Juice and Tea; and 10 like all three. How many like EXACTLY ONE?",
+    "options": [
+      "102",
+      "71",
+      "31",
+      "61"
+    ],
+    "answer": "61",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=13, BC=4, CA=14.\n• Only Tea=19, Only Coffee=28, Only Juice=14.\n• Exactly one = 19 + 28 + 14 = 61.\nStep 3: Check & Final Answer\nCorrect choice: Option D (61). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 98 developers, 33 use SQL, 36 use JavaScript, 51 use Java; 11 use SQL & JavaScript, 9 use JavaScript & Java, 23 use Java & SQL; and 6 use all three. How many use EXACTLY two?",
+    "options": [
+      "25",
+      "31",
+      "30",
+      "43"
+    ],
+    "answer": "25",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• (11−6) + (9−6) + (23−6) = 5+3+17 = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option A (25). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 93 students, 41 know C++, 46 know Java, 31 know Python; 19 know C++ & Java, 7 know Java & Python, 9 know Python & C++; and 6 know none of the three. How many know ALL three?",
+    "options": [
+      "8",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": "4",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 93 − 6 = 87.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 87 − (41+46+31) + (19+7+9) = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option D (4). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 63 students know C++, 50 know Java, 56 know Python; 23 know C++ & Java, 19 know Java & Python, 28 know Python & C++; and 12 know all three. How many know ONLY Java?",
+    "options": [
+      "20",
+      "32",
+      "8",
+      "27"
+    ],
+    "answer": "20",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Java = n(Java) − 23 − 19 + 12 = 50 − 23 − 19 + 12 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option A (20). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "In a survey, 41 employees like Tea, 36 like Coffee, 39 like Juice; 10 like Tea & Coffee, 24 like Coffee & Juice, 13 like Juice & Tea; 6 like all three, and 15 like none. What is the total number of employees?",
+    "options": [
+      "84",
+      "90",
+      "75",
+      "96"
+    ],
+    "answer": "90",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 41+36+39 − (10+24+13) + 6 = 75.\n• Total = 75 + 15 = 90.\nStep 3: Check & Final Answer\nCorrect choice: Option B (90). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Graduates', 'Entrepreneurs', and 'Athletes'?",
+    "options": [
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Three completely separate (mutually disjoint) circles",
+      "Two overlapping circles, with the third circle completely separate",
+      "Three mutually overlapping circles (every pair overlaps, with a central common region)"
+    ],
+    "answer": "Three mutually overlapping circles (every pair overlaps, with a central common region)",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Every pair and the central triple can be non-empty.\n• Hence: Three mutually overlapping circles (every pair overlaps, with a central common region).\nStep 3: Check & Final Answer\nCorrect choice: Option D (Three mutually overlapping circles (every pair overlaps, with a central common region)). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Hindi-only speakers, Teachers, English-only speakers'?",
+    "options": [
+      "Graduates, Entrepreneurs, Athletes",
+      "Professors, Writers, Humans",
+      "Prime numbers, Numbers ending in 7, Composite numbers",
+      "Sisters, Females, Coders"
+    ],
+    "answer": "Prime numbers, Numbers ending in 7, Composite numbers",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Hindi-only speakers, Teachers, English-only speakers' follows the pattern: A middle circle overlapping two outer circles that do not overlap each other.\n• 'Prime numbers, Numbers ending in 7, Composite numbers' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Prime numbers, Numbers ending in 7, Composite numbers). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for employees in Tea, Coffee, and Juice shows: Only Tea=16, Only Coffee=19, Only Juice=6, Tea∩Coffee only=16, Coffee∩Juice only=8, Juice∩Tea only=18, All three=11. How many employees are in Coffee and also in at least one of Tea or Juice?",
+    "options": [
+      "35",
+      "46",
+      "27",
+      "43"
+    ],
+    "answer": "35",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Tea∩Coffee only (16) + Coffee∩Juice only (8) + All three (11) = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 97 CDAC trainees (Linux, Docker, Git) has 5 outside all circles and regions: Only Linux=17, Only Docker=17, Only Git=6, Linux∩Docker only=x, Docker∩Git only=11, Git∩Linux only=14, All three=11. Find the value of x.",
+    "options": [
+      "21",
+      "13",
+      "19",
+      "16"
+    ],
+    "answer": "16",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 97 − 5 = 92.\n• Sum of known regions = 76, so x = 92 − 76 = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option D (16). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 60% of readers read The Hindu, 60% read Indian Express, and 35% read both. If 200 readers read ONLY The Hindu, how many read NEITHER?",
+    "options": [
+      "110",
+      "280",
+      "130",
+      "120"
+    ],
+    "answer": "120",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only The Hindu = 60% − 35% = 25% = 200, so total = 800.\n• Neither = 100% − (60% + 60% − 35%) = 15%, giving 15% of 800 = 120.\n• Mental-math split: 1% of 800 = 8, so 15% = 15 × 8 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option D (120). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of students: 47 know C++, 48 know Java, 49 know Python; 15 know both C++ and Java, 21 both Java and Python, 18 both Python and C++; and 12 know all three. How many know EXACTLY ONE?",
+    "options": [
+      "18",
+      "72",
+      "102",
+      "84"
+    ],
+    "answer": "72",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=3, BC=9, CA=6.\n• Only C++=26, Only Java=24, Only Python=22.\n• Exactly one = 26 + 24 + 22 = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option B (72). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 102 households, 40 read Newspaper A, 47 read Newspaper B, 57 read Newspaper C; 20 read Newspaper A & Newspaper B, 21 read Newspaper B & Newspaper C, 17 read Newspaper C & Newspaper A; and 9 read all three. How many read EXACTLY two?",
+    "options": [
+      "31",
+      "58",
+      "40",
+      "35"
+    ],
+    "answer": "31",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• (20−9) + (21−9) + (17−9) = 11+12+8 = 31.\nStep 3: Check & Final Answer\nCorrect choice: Option A (31). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 106 households, 50 read Newspaper A, 41 read Newspaper B, 38 read Newspaper C; 22 read Newspaper A & Newspaper B, 8 read Newspaper B & Newspaper C, 13 read Newspaper C & Newspaper A; and 15 read none of the three. How many read ALL three?",
+    "options": [
+      "3",
+      "7",
+      "9",
+      "5"
+    ],
+    "answer": "5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 106 − 15 = 91.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 91 − (50+41+38) + (22+8+13) = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 44 players play Cricket, 40 play Football, 51 play Badminton; 13 play Cricket & Football, 27 play Football & Badminton, 28 play Badminton & Cricket; and 10 play all three. How many play ONLY Football?",
+    "options": [
+      "13",
+      "10",
+      "27",
+      "20"
+    ],
+    "answer": "10",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Football = n(Football) − 13 − 27 + 10 = 40 − 13 − 27 + 10 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "In a survey, 36 students know C++, 50 know Java, 46 know Python; 20 know C++ & Java, 15 know Java & Python, 18 know Python & C++; 12 know all three, and 14 know none. What is the total number of students?",
+    "options": [
+      "117",
+      "105",
+      "91",
+      "93"
+    ],
+    "answer": "105",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 36+50+46 − (20+15+18) + 12 = 91.\n• Total = 91 + 14 = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option B (105). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Males', 'Graduates', and 'Females'?",
+    "options": [
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "A middle circle overlapping two outer circles that do not overlap each other",
+      "Two completely separate circles both lying inside a third larger circle"
+    ],
+    "answer": "A middle circle overlapping two outer circles that do not overlap each other",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Males and females are disjoint; graduates overlaps both.\n• Hence: A middle circle overlapping two outer circles that do not overlap each other.\nStep 3: Check & Final Answer\nCorrect choice: Option C (A middle circle overlapping two outer circles that do not overlap each other). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Uncles, Nephews, Males'?",
+    "options": [
+      "Apples, Fruits, Green things",
+      "Boys, Students, Girls",
+      "Programmers, Swimmers, Musicians",
+      "Professors, Writers, Humans"
+    ],
+    "answer": "Professors, Writers, Humans",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Uncles, Nephews, Males' follows the pattern: Two overlapping circles both lying completely inside a third larger circle.\n• 'Professors, Writers, Humans' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Professors, Writers, Humans). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for employees in Hindi, English, and Marathi shows: Only Hindi=19, Only English=14, Only Marathi=10, Hindi∩English only=18, English∩Marathi only=7, Marathi∩Hindi only=6, All three=9. How many employees are in Hindi but in neither English nor Marathi?",
+    "options": [
+      "26",
+      "28",
+      "19",
+      "27"
+    ],
+    "answer": "19",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Only Hindi = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 89 residents (Chess, Carrom, Table Tennis) has 20 outside all circles and regions: Only Chess=x, Only Carrom=16, Only Table Tennis=10, Chess∩Carrom only=14, Carrom∩Table Tennis only=6, Table Tennis∩Chess only=6, All three=9. Find the value of x.",
+    "options": [
+      "5",
+      "28",
+      "8",
+      "11"
+    ],
+    "answer": "8",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 89 − 20 = 69.\n• Sum of known regions = 61, so x = 69 − 61 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 60% of candidates passed Mathematics, 50% passed Physics, and 20% passed both. If 240 candidates passed ONLY Mathematics, how many passed NEITHER?",
+    "options": [
+      "70",
+      "50",
+      "120",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Mathematics = 60% − 20% = 40% = 240, so total = 600.\n• Neither = 100% − (60% + 50% − 20%) = 10%, giving 10% of 600 = 60.\n• Mental-math split: 10% of 600 = 60, so 10% = 1 × 60 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option D (60). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of students: 52 know C++, 45 know Java, 36 know Python; 14 know both C++ and Java, 14 both Java and Python, 16 both Python and C++; and 6 know all three. How many know EXACTLY ONE?",
+    "options": [
+      "26",
+      "63",
+      "95",
+      "69"
+    ],
+    "answer": "63",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=8, BC=8, CA=10.\n• Only C++=28, Only Java=23, Only Python=12.\n• Exactly one = 28 + 23 + 12 = 63.\nStep 3: Check & Final Answer\nCorrect choice: Option B (63). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 121 players, 45 play Cricket, 58 play Football, 51 play Badminton; 17 play Cricket & Football, 22 play Football & Badminton, 18 play Badminton & Cricket; and 6 play all three. How many play AT LEAST two?",
+    "options": [
+      "45",
+      "39",
+      "57",
+      "51"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• exactly two (39) + all three (6) = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option A (45). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 95 households, 42 read Newspaper A, 57 read Newspaper B, 42 read Newspaper C; 24 read Newspaper A & Newspaper B, 25 read Newspaper B & Newspaper C, 14 read Newspaper C & Newspaper A; and 7 read none of the three. How many read ALL three?",
+    "options": [
+      "14",
+      "8",
+      "12",
+      "10"
+    ],
+    "answer": "10",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 95 − 7 = 88.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 88 − (42+57+42) + (24+25+14) = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 33 residents play Chess, 47 play Carrom, 45 play Table Tennis; 16 play Chess & Carrom, 12 play Carrom & Table Tennis, 15 play Table Tennis & Chess; and 7 play all three. How many play ONLY Chess?",
+    "options": [
+      "17",
+      "16",
+      "2",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Chess = n(Chess) − 16 − 15 + 7 = 33 − 16 − 15 + 7 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "Out of 97 applicants, 33 passed Math, 54 passed Physics, 37 passed Chemistry; 24 passed Math & Physics, 15 passed Physics & Chemistry, 16 passed Chemistry & Math; and 12 passed all three. How many passed NONE of these?",
+    "options": [
+      "12",
+      "16",
+      "28",
+      "20"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 33+54+37 − (24+15+16) + 12 = 81.\n• None = 97 − 81 = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Mothers', 'Women', and 'Doctors'?",
+    "options": [
+      "One circle inside a second circle, with the third circle partially overlapping both",
+      "A middle circle overlapping two outer circles that do not overlap each other",
+      "Three mutually overlapping circles (every pair overlaps, with a central common region)",
+      "Two overlapping circles, with the third circle completely separate"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• All mothers are women; doctors partially overlaps both mothers and other women (and includes men).\n• Hence: One circle inside a second circle, with the third circle partially overlapping both.\nStep 3: Check & Final Answer\nCorrect choice: Option A (One circle inside a second circle, with the third circle partially overlapping both). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Apples, Fruits, Green things'?",
+    "options": [
+      "Graduates, Entrepreneurs, Athletes",
+      "Boys, Students, Girls",
+      "Professors, Writers, Humans",
+      "Pencils, Stationery, Wooden items"
+    ],
+    "answer": "Pencils, Stationery, Wooden items",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Apples, Fruits, Green things' follows the pattern: One circle inside a second circle, with the third circle partially overlapping both.\n• 'Pencils, Stationery, Wooden items' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Pencils, Stationery, Wooden items). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for employees in Hindi, English, and Marathi shows: Only Hindi=19, Only English=5, Only Marathi=16, Hindi∩English only=11, English∩Marathi only=15, Marathi∩Hindi only=8, All three=10. How many employees are in both Hindi and English, but NOT in Marathi?",
+    "options": [
+      "21",
+      "26",
+      "34",
+      "11"
+    ],
+    "answer": "11",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Hindi∩English only = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 108 developers (SQL, JavaScript, Java) has 17 outside all circles and regions: Only SQL=13, Only JavaScript=14, Only Java=15, SQL∩JavaScript only=x, JavaScript∩Java only=16, Java∩SQL only=3, All three=12. Find the value of x.",
+    "options": [
+      "35",
+      "21",
+      "18",
+      "15"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 108 − 17 = 91.\n• Sum of known regions = 73, so x = 91 − 73 = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 50% of athletes play cricket, 60% play football, and 25% play both. If 200 athletes play ONLY cricket, what is the total number of athletes?",
+    "options": [
+      "800",
+      "850",
+      "400",
+      "750"
+    ],
+    "answer": "800",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only cricket = 50% − 25% = 25%.\n• So 25% of total = 200 ⇒ total = 200 × 100 / 25 = 800.\nStep 3: Check & Final Answer\nCorrect choice: Option A (800). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of employees: 56 like Tea, 59 like Coffee, 44 like Juice; 16 like both Tea and Coffee, 20 both Coffee and Juice, 16 both Juice and Tea; and 2 like all three. How many like EXACTLY ONE?",
+    "options": [
+      "46",
+      "109",
+      "61",
+      "63"
+    ],
+    "answer": "61",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=14, BC=18, CA=14.\n• Only Tea=26, Only Coffee=25, Only Juice=10.\n• Exactly one = 26 + 25 + 10 = 61.\nStep 3: Check & Final Answer\nCorrect choice: Option C (61). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 111 players, 63 play Cricket, 49 play Football, 52 play Badminton; 20 play Cricket & Football, 23 play Football & Badminton, 25 play Badminton & Cricket; and 8 play all three. How many play EXACTLY two?",
+    "options": [
+      "45",
+      "52",
+      "44",
+      "68"
+    ],
+    "answer": "44",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• (20−8) + (23−8) + (25−8) = 12+15+17 = 44.\nStep 3: Check & Final Answer\nCorrect choice: Option C (44). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 134 players, 56 play Cricket, 52 play Football, 57 play Badminton; 17 play Cricket & Football, 13 play Football & Badminton, 18 play Badminton & Cricket; and 15 play none of the three. How many play ALL three?",
+    "options": [
+      "0",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 134 − 15 = 119.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 119 − (56+52+57) + (17+13+18) = 2.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 68 students know C++, 53 know Java, 60 know Python; 25 know C++ & Java, 24 know Java & Python, 28 know Python & C++; and 12 know all three. How many know ONLY C++?",
+    "options": [
+      "39",
+      "43",
+      "15",
+      "27"
+    ],
+    "answer": "27",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only C++ = n(C++) − 25 − 28 + 12 = 68 − 25 − 28 + 12 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option D (27). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "Out of 98 respondents, 68 enjoy Reading, 45 enjoy Music, 35 enjoy Travel; 28 enjoy Reading & Music, 16 enjoy Music & Travel, 25 enjoy Travel & Reading; and 11 enjoy all three. How many enjoy NONE of these?",
+    "options": [
+      "19",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": "8",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 68+45+35 − (28+16+25) + 11 = 90.\n• None = 98 − 90 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Prime numbers', 'Numbers ending in 7', and 'Composite numbers'?",
+    "options": [
+      "Three completely separate (mutually disjoint) circles",
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "A middle circle overlapping two outer circles that do not overlap each other"
+    ],
+    "answer": "A middle circle overlapping two outer circles that do not overlap each other",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Primes and composites are disjoint; 17 is prime and 27 is composite.\n• Hence: A middle circle overlapping two outer circles that do not overlap each other.\nStep 3: Check & Final Answer\nCorrect choice: Option D (A middle circle overlapping two outer circles that do not overlap each other). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Roses, Flowers, Red things'?",
+    "options": [
+      "Uncles, Nephews, Males",
+      "Mothers, Women, Doctors",
+      "Tall people, Rich people, Honest people",
+      "Mammals, Flying creatures, Birds"
+    ],
+    "answer": "Mothers, Women, Doctors",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Roses, Flowers, Red things' follows the pattern: One circle inside a second circle, with the third circle partially overlapping both.\n• 'Mothers, Women, Doctors' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Mothers, Women, Doctors). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for employees in Tea, Coffee, and Juice shows: Only Tea=11, Only Coffee=13, Only Juice=14, Tea∩Coffee only=15, Coffee∩Juice only=7, Juice∩Tea only=15, All three=12. How many employees are in Tea but in neither Coffee nor Juice?",
+    "options": [
+      "23",
+      "18",
+      "27",
+      "11"
+    ],
+    "answer": "11",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Only Tea = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 78 households (Newspaper A, Newspaper B, Newspaper C) has 13 outside all circles and regions: Only Newspaper A=11, Only Newspaper B=10, Only Newspaper C=6, Newspaper A∩Newspaper B only=x, Newspaper B∩Newspaper C only=11, Newspaper C∩Newspaper A only=9, All three=6. Find the value of x.",
+    "options": [
+      "12",
+      "25",
+      "15",
+      "9"
+    ],
+    "answer": "12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 78 − 13 = 65.\n• Sum of known regions = 53, so x = 65 − 53 = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 50% of engineers use Docker, 45% use Kubernetes, and 25% use both. If 100 engineers use ONLY Docker, how many use NEITHER?",
+    "options": [
+      "130",
+      "110",
+      "100",
+      "120"
+    ],
+    "answer": "120",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Docker = 50% − 25% = 25% = 100, so total = 400.\n• Neither = 100% − (50% + 45% − 25%) = 30%, giving 30% of 400 = 120.\n• Mental-math split: 10% of 400 = 40, so 30% = 3 × 40 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option D (120). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of CDAC trainees: 57 use Linux, 51 use Docker, 45 use Git; 30 use both Linux and Docker, 24 both Docker and Git, 24 both Git and Linux; and 12 use all three. How many use EXACTLY ONE?",
+    "options": [
+      "45",
+      "87",
+      "33",
+      "42"
+    ],
+    "answer": "33",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=18, BC=12, CA=12.\n• Only Linux=15, Only Docker=9, Only Git=9.\n• Exactly one = 15 + 9 + 9 = 33.\nStep 3: Check & Final Answer\nCorrect choice: Option C (33). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 100 players, 41 play Cricket, 50 play Football, 35 play Badminton; 17 play Cricket & Football, 20 play Football & Badminton, 15 play Badminton & Cricket; and 12 play all three. How many play AT LEAST two?",
+    "options": [
+      "40",
+      "52",
+      "16",
+      "28"
+    ],
+    "answer": "28",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• exactly two (16) + all three (12) = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option D (28). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 111 employees, 58 speak Hindi, 52 speak English, 61 speak Marathi; 28 speak Hindi & English, 29 speak English & Marathi, 30 speak Marathi & Hindi; and 15 speak none of the three. How many speak ALL three?",
+    "options": [
+      "16",
+      "14",
+      "12",
+      "10"
+    ],
+    "answer": "12",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 111 − 15 = 96.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 96 − (58+52+61) + (28+29+30) = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 34 applicants passed Math, 29 passed Physics, 46 passed Chemistry; 16 passed Math & Physics, 9 passed Physics & Chemistry, 13 passed Chemistry & Math; and 3 passed all three. How many passed ONLY Physics?",
+    "options": [
+      "4",
+      "10",
+      "7",
+      "13"
+    ],
+    "answer": "7",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Physics = n(Physics) − 16 − 9 + 3 = 29 − 16 − 9 + 3 = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option C (7). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "Out of 82 players, 28 play Cricket, 40 play Football, 43 play Badminton; 8 play Cricket & Football, 19 play Football & Badminton, 8 play Badminton & Cricket; and 4 play all three. How many play NONE of these?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 28+40+43 − (8+19+8) + 4 = 80.\n• None = 82 − 80 = 2.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Fathers', 'Men', and 'Engineers'?",
+    "options": [
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "One circle inside a second circle, with the third circle partially overlapping both",
+      "A middle circle overlapping two outer circles that do not overlap each other",
+      "Three completely separate (mutually disjoint) circles"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• All fathers are men; engineers overlaps fathers, non-father men, and women.\n• Hence: One circle inside a second circle, with the third circle partially overlapping both.\nStep 3: Check & Final Answer\nCorrect choice: Option B (One circle inside a second circle, with the third circle partially overlapping both). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for developers in SQL, JavaScript, and Java shows: Only SQL=14, Only JavaScript=18, Only Java=19, SQL∩JavaScript only=8, JavaScript∩Java only=3, Java∩SQL only=6, All three=12. How many developers are in SQL or JavaScript, but NOT in Java?",
+    "options": [
+      "40",
+      "20",
+      "43",
+      "52"
+    ],
+    "answer": "40",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Only SQL (14) + Only JavaScript (18) + SQL∩JavaScript only (8) = 40.\nStep 3: Check & Final Answer\nCorrect choice: Option A (40). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 83 employees (Hindi, English, Marathi) has 10 outside all circles and regions: Only Hindi=x, Only English=17, Only Marathi=16, Hindi∩English only=7, English∩Marathi only=6, Marathi∩Hindi only=10, All three=7. Find the value of x.",
+    "options": [
+      "10",
+      "7",
+      "20",
+      "13"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 83 − 10 = 73.\n• Sum of known regions = 63, so x = 73 − 63 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 55% of learners speak French, 50% speak German, and 25% speak both. If 90 learners speak ONLY French, what is the total number of learners?",
+    "options": [
+      "350",
+      "300",
+      "250",
+      "165"
+    ],
+    "answer": "300",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only French = 55% − 25% = 30%.\n• So 30% of total = 90 ⇒ total = 90 × 100 / 30 = 300.\nStep 3: Check & Final Answer\nCorrect choice: Option B (300). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of residents: 52 play Chess, 48 play Carrom, 39 play Table Tennis; 22 play both Chess and Carrom, 8 both Carrom and Table Tennis, 21 both Table Tennis and Chess; and 4 play all three. How many play EXACTLY ONE?",
+    "options": [
+      "53",
+      "39",
+      "92",
+      "49"
+    ],
+    "answer": "49",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=18, BC=4, CA=17.\n• Only Chess=13, Only Carrom=22, Only Table Tennis=14.\n• Exactly one = 13 + 22 + 14 = 49.\nStep 3: Check & Final Answer\nCorrect choice: Option D (49). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 101 residents, 37 play Chess, 43 play Carrom, 49 play Table Tennis; 13 play Chess & Carrom, 19 play Carrom & Table Tennis, 17 play Table Tennis & Chess; and 7 play all three. How many play EXACTLY two?",
+    "options": [
+      "49",
+      "28",
+      "35",
+      "27"
+    ],
+    "answer": "28",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• (13−7) + (19−7) + (17−7) = 6+12+10 = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option B (28). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 141 applicants, 69 passed Math, 62 passed Physics, 53 passed Chemistry; 28 passed Math & Physics, 17 passed Physics & Chemistry, 28 passed Chemistry & Math; and 19 passed none of the three. How many passed ALL three?",
+    "options": [
+      "13",
+      "15",
+      "11",
+      "9"
+    ],
+    "answer": "11",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 141 − 19 = 122.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 122 − (69+62+53) + (28+17+28) = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option C (11). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 40 players play Cricket, 38 play Football, 24 play Badminton; 15 play Cricket & Football, 16 play Football & Badminton, 9 play Badminton & Cricket; and 6 play all three. How many play ONLY Badminton?",
+    "options": [
+      "5",
+      "15",
+      "8",
+      "11"
+    ],
+    "answer": "5",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Badminton = n(Badminton) − 16 − 9 + 6 = 24 − 16 − 9 + 6 = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "In a survey, 38 students know C++, 62 know Java, 44 know Python; 19 know C++ & Java, 22 know Java & Python, 7 know Python & C++; 4 know all three, and 3 know none. What is the total number of students?",
+    "options": [
+      "103",
+      "107",
+      "99",
+      "100"
+    ],
+    "answer": "103",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 38+62+44 − (19+22+7) + 4 = 100.\n• Total = 100 + 3 = 103.\nStep 3: Check & Final Answer\nCorrect choice: Option A (103). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Mammals, Aquatic animals, Reptiles'?",
+    "options": [
+      "Managers, Drivers, Adults",
+      "Fathers, Men, Engineers",
+      "Boys, Students, Girls",
+      "Politicians, Poets, Women"
+    ],
+    "answer": "Boys, Students, Girls",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Mammals, Aquatic animals, Reptiles' follows the pattern: A middle circle overlapping two outer circles that do not overlap each other.\n• 'Boys, Students, Girls' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Boys, Students, Girls). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for households in Newspaper A, Newspaper B, and Newspaper C shows: Only Newspaper A=18, Only Newspaper B=5, Only Newspaper C=16, Newspaper A∩Newspaper B only=4, Newspaper B∩Newspaper C only=17, Newspaper C∩Newspaper A only=4, All three=12. How many households are in Newspaper A but in neither Newspaper B nor Newspaper C?",
+    "options": [
+      "30",
+      "18",
+      "35",
+      "16"
+    ],
+    "answer": "18",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Only Newspaper A = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option B (18). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 66 CDAC trainees (Linux, Docker, Git) has 8 outside all circles and regions: Only Linux=5, Only Docker=8, Only Git=x, Linux∩Docker only=4, Docker∩Git only=9, Git∩Linux only=13, All three=2. Find the value of x.",
+    "options": [
+      "25",
+      "17",
+      "20",
+      "14"
+    ],
+    "answer": "17",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 66 − 8 = 58.\n• Sum of known regions = 41, so x = 58 − 41 = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option B (17). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 65% of athletes play cricket, 50% play football, and 25% play both. If 160 athletes play ONLY cricket, what is the total number of athletes?",
+    "options": [
+      "260",
+      "450",
+      "400",
+      "350"
+    ],
+    "answer": "400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only cricket = 65% − 25% = 40%.\n• So 40% of total = 160 ⇒ total = 160 × 100 / 40 = 400.\nStep 3: Check & Final Answer\nCorrect choice: Option C (400). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of employees: 46 like Tea, 45 like Coffee, 68 like Juice; 19 like both Tea and Coffee, 28 both Coffee and Juice, 24 both Juice and Tea; and 11 like all three. How many like EXACTLY ONE?",
+    "options": [
+      "99",
+      "61",
+      "38",
+      "50"
+    ],
+    "answer": "50",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=8, BC=17, CA=13.\n• Only Tea=14, Only Coffee=9, Only Juice=27.\n• Exactly one = 14 + 9 + 27 = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 115 employees, 45 like Tea, 53 like Coffee, 41 like Juice; 19 like Tea & Coffee, 16 like Coffee & Juice, 15 like Juice & Tea; and 6 like all three. How many like EXACTLY two?",
+    "options": [
+      "38",
+      "32",
+      "50",
+      "42"
+    ],
+    "answer": "32",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• (19−6) + (16−6) + (15−6) = 13+10+9 = 32.\nStep 3: Check & Final Answer\nCorrect choice: Option B (32). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 93 students, 36 know C++, 37 know Java, 45 know Python; 12 know C++ & Java, 17 know Java & Python, 10 know Python & C++; and 7 know none of the three. How many know ALL three?",
+    "options": [
+      "7",
+      "11",
+      "5",
+      "9"
+    ],
+    "answer": "7",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 93 − 7 = 86.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 86 − (36+37+45) + (12+17+10) = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 56 CDAC trainees use Linux, 46 use Docker, 44 use Git; 23 use Linux & Docker, 14 use Docker & Git, 13 use Git & Linux; and 5 use all three. How many use ONLY Git?",
+    "options": [
+      "22",
+      "27",
+      "17",
+      "30"
+    ],
+    "answer": "22",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Git = n(Git) − 14 − 13 + 5 = 44 − 14 − 13 + 5 = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option A (22). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "In a survey, 42 employees like Tea, 42 like Coffee, 58 like Juice; 20 like Tea & Coffee, 24 like Coffee & Juice, 22 like Juice & Tea; 12 like all three, and 10 like none. What is the total number of employees?",
+    "options": [
+      "110",
+      "88",
+      "86",
+      "98"
+    ],
+    "answer": "98",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 42+42+58 − (20+24+22) + 12 = 88.\n• Total = 88 + 10 = 98.\nStep 3: Check & Final Answer\nCorrect choice: Option D (98). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Husbands', 'Men', and 'Pilots'?",
+    "options": [
+      "One circle inside a second circle, with the third circle partially overlapping both",
+      "Two completely separate circles both lying inside a third larger circle",
+      "Two overlapping circles, with the third circle completely separate",
+      "One circle completely inside a second circle, with the third circle completely separate"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• All husbands are men; pilots overlaps husbands, unmarried men, and women.\n• Hence: One circle inside a second circle, with the third circle partially overlapping both.\nStep 3: Check & Final Answer\nCorrect choice: Option A (One circle inside a second circle, with the third circle partially overlapping both). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Tall people, Rich people, Honest people'?",
+    "options": [
+      "Roses, Flowers, Red things",
+      "Doctors, Researchers, Marathon runners",
+      "Uncles, Nephews, Males",
+      "Boys, Students, Girls"
+    ],
+    "answer": "Doctors, Researchers, Marathon runners",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Tall people, Rich people, Honest people' follows the pattern: Three mutually overlapping circles (every pair overlaps, with a central common region).\n• 'Doctors, Researchers, Marathon runners' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Doctors, Researchers, Marathon runners). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for developers in SQL, JavaScript, and Java shows: Only SQL=17, Only JavaScript=8, Only Java=10, SQL∩JavaScript only=6, JavaScript∩Java only=13, Java∩SQL only=5, All three=10. How many developers are in SQL but in neither JavaScript nor Java?",
+    "options": [
+      "27",
+      "30",
+      "16",
+      "17"
+    ],
+    "answer": "17",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Only SQL = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option D (17). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 78 employees (Hindi, English, Marathi) has 7 outside all circles and regions: Only Hindi=x, Only English=15, Only Marathi=10, Hindi∩English only=11, English∩Marathi only=13, Marathi∩Hindi only=7, All three=2. Find the value of x.",
+    "options": [
+      "13",
+      "10",
+      "16",
+      "20"
+    ],
+    "answer": "13",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 78 − 7 = 71.\n• Sum of known regions = 58, so x = 71 − 58 = 13.\nStep 3: Check & Final Answer\nCorrect choice: Option A (13). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 60% of employees like tea, 60% like coffee, and 30% like both. If 150 employees like ONLY tea, what is the total number of employees?",
+    "options": [
+      "450",
+      "300",
+      "500",
+      "550"
+    ],
+    "answer": "500",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only tea = 60% − 30% = 30%.\n• So 30% of total = 150 ⇒ total = 150 × 100 / 30 = 500.\nStep 3: Check & Final Answer\nCorrect choice: Option C (500). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of students: 36 know C++, 45 know Java, 48 know Python; 23 know both C++ and Java, 20 both Java and Python, 12 both Python and C++; and 8 know all three. How many know EXACTLY ONE?",
+    "options": [
+      "43",
+      "51",
+      "31",
+      "82"
+    ],
+    "answer": "43",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=15, BC=12, CA=4.\n• Only C++=9, Only Java=10, Only Python=24.\n• Exactly one = 9 + 10 + 24 = 43.\nStep 3: Check & Final Answer\nCorrect choice: Option A (43). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 85 students, 49 know C++, 52 know Java, 38 know Python; 24 know C++ & Java, 22 know Java & Python, 21 know Python & C++; and 11 know all three. How many know AT LEAST two?",
+    "options": [
+      "67",
+      "45",
+      "34",
+      "56"
+    ],
+    "answer": "45",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• exactly two (34) + all three (11) = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option B (45). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 118 developers, 48 use SQL, 49 use JavaScript, 61 use Java; 15 use SQL & JavaScript, 21 use JavaScript & Java, 21 use Java & SQL; and 14 use none of the three. How many use ALL three?",
+    "options": [
+      "7",
+      "3",
+      "1",
+      "5"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 118 − 14 = 104.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 104 − (48+49+61) + (15+21+21) = 3.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 17 residents play Chess, 42 play Carrom, 32 play Table Tennis; 8 play Chess & Carrom, 14 play Carrom & Table Tennis, 8 play Table Tennis & Chess; and 5 play all three. How many play ONLY Carrom?",
+    "options": [
+      "30",
+      "25",
+      "34",
+      "20"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Carrom = n(Carrom) − 8 − 14 + 5 = 42 − 8 − 14 + 5 = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (25). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "In a survey, 44 employees speak Hindi, 47 speak English, 49 speak Marathi; 29 speak Hindi & English, 18 speak English & Marathi, 21 speak Marathi & Hindi; 12 speak all three, and 11 speak none. What is the total number of employees?",
+    "options": [
+      "95",
+      "84",
+      "83",
+      "107"
+    ],
+    "answer": "95",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 44+47+49 − (29+18+21) + 12 = 84.\n• Total = 84 + 11 = 95.\nStep 3: Check & Final Answer\nCorrect choice: Option A (95). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Brothers', 'Males', and 'Musicians'?",
+    "options": [
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "One circle inside a second circle, with the third circle partially overlapping both",
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Three mutually overlapping circles (every pair overlaps, with a central common region)"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• All brothers are males; musicians overlaps brothers, other males, and females.\n• Hence: One circle inside a second circle, with the third circle partially overlapping both.\nStep 3: Check & Final Answer\nCorrect choice: Option B (One circle inside a second circle, with the third circle partially overlapping both). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Professors, Writers, Humans'?",
+    "options": [
+      "Managers, Drivers, Adults",
+      "Programmers, Swimmers, Musicians",
+      "Mammals, Flying creatures, Birds",
+      "Sisters, Females, Coders"
+    ],
+    "answer": "Managers, Drivers, Adults",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Professors, Writers, Humans' follows the pattern: Two overlapping circles both lying completely inside a third larger circle.\n• 'Managers, Drivers, Adults' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Managers, Drivers, Adults). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for employees in Hindi, English, and Marathi shows: Only Hindi=16, Only English=16, Only Marathi=16, Hindi∩English only=10, English∩Marathi only=10, Marathi∩Hindi only=16, All three=3. How many employees are in Hindi but in neither English nor Marathi?",
+    "options": [
+      "19",
+      "13",
+      "26",
+      "16"
+    ],
+    "answer": "16",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Only Hindi = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option D (16). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 54 households (Newspaper A, Newspaper B, Newspaper C) has 10 outside all circles and regions: Only Newspaper A=x, Only Newspaper B=7, Only Newspaper C=13, Newspaper A∩Newspaper B only=8, Newspaper B∩Newspaper C only=4, Newspaper C∩Newspaper A only=3, All three=4. Find the value of x.",
+    "options": [
+      "2",
+      "8",
+      "15",
+      "5"
+    ],
+    "answer": "5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 54 − 10 = 44.\n• Sum of known regions = 39, so x = 44 − 39 = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 50% of readers read The Hindu, 45% read Indian Express, and 30% read both. If 40 readers read ONLY The Hindu, how many read NEITHER?",
+    "options": [
+      "60",
+      "40",
+      "70",
+      "80"
+    ],
+    "answer": "70",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only The Hindu = 50% − 30% = 20% = 40, so total = 200.\n• Neither = 100% − (50% + 45% − 30%) = 35%, giving 35% of 200 = 70.\nStep 3: Check & Final Answer\nCorrect choice: Option C (70). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of CDAC trainees: 23 use Linux, 55 use Docker, 39 use Git; 14 use both Linux and Docker, 19 both Docker and Git, 9 both Git and Linux; and 6 use all three. How many use EXACTLY ONE?",
+    "options": [
+      "57",
+      "81",
+      "24",
+      "51"
+    ],
+    "answer": "51",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=8, BC=13, CA=3.\n• Only Linux=6, Only Docker=28, Only Git=17.\n• Exactly one = 6 + 28 + 17 = 51.\nStep 3: Check & Final Answer\nCorrect choice: Option D (51). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Pairwise & At Least Two",
+    "question": "Among 116 players, 64 play Cricket, 54 play Football, 53 play Badminton; 22 play Cricket & Football, 20 play Football & Badminton, 26 play Badminton & Cricket; and 9 play all three. How many play AT LEAST two?",
+    "options": [
+      "50",
+      "41",
+      "68",
+      "59"
+    ],
+    "answer": "50",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Pairwise & At Least Two (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• exactly two (41) + all three (9) = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option A (50). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Find Triple Intersection",
+    "question": "In a group of 95 players, 45 play Cricket, 55 play Football, 39 play Badminton; 23 play Cricket & Football, 17 play Football & Badminton, 26 play Badminton & Cricket; and 10 play none of the three. How many play ALL three?",
+    "options": [
+      "10",
+      "14",
+      "16",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Find Triple Intersection (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• n(A∪B∪C) = 95 − 10 = 85.\n• By inclusion-exclusion, n(A∩B∩C) = n(A∪B∪C) − (nA+nB+nC) + (nAB+nBC+nCA) = 85 − (45+55+39) + (23+17+26) = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Only Region",
+    "question": "In a cohort, 39 employees like Tea, 51 like Coffee, 62 like Juice; 15 like Tea & Coffee, 20 like Coffee & Juice, 27 like Juice & Tea; and 10 like all three. How many like ONLY Coffee?",
+    "options": [
+      "26",
+      "36",
+      "16",
+      "31"
+    ],
+    "answer": "26",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Only Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only Coffee = n(Coffee) − 15 − 20 + 10 = 51 − 15 − 20 + 10 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option A (26). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Neither & Total",
+    "question": "Out of 79 employees, 32 like Tea, 40 like Coffee, 41 like Juice; 12 like Tea & Coffee, 18 like Coffee & Juice, 20 like Juice & Tea; and 6 like all three. How many like NONE of these?",
+    "options": [
+      "14",
+      "16",
+      "10",
+      "6"
+    ],
+    "answer": "10",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Neither & Total (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Union = 32+40+41 − (12+18+20) + 6 = 69.\n• None = 79 − 69 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Categorical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Uncles', 'Nephews', and 'Males'?",
+    "options": [
+      "Two overlapping circles both lying completely inside a third larger circle",
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "A middle circle overlapping two outer circles that do not overlap each other"
+    ],
+    "answer": "Two overlapping circles both lying completely inside a third larger circle",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Categorical Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Both uncles and nephews are males, and a male can be both an uncle and a nephew.\n• Hence: Two overlapping circles both lying completely inside a third larger circle.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Two overlapping circles both lying completely inside a third larger circle). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Equivalent Venn Topology",
+    "question": "Which of the following groups is represented by the SAME Venn diagram topology as 'Authors, Teachers, Men'?",
+    "options": [
+      "Pencils, Stationery, Wooden items",
+      "Graduates, Entrepreneurs, Athletes",
+      "Mammals, Aquatic animals, Reptiles",
+      "Professors, Writers, Humans"
+    ],
+    "answer": "Graduates, Entrepreneurs, Athletes",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Equivalent Venn Topology (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• 'Authors, Teachers, Men' follows the pattern: Three mutually overlapping circles (every pair overlaps, with a central common region).\n• 'Graduates, Entrepreneurs, Athletes' is the only option matching this exact topology.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Graduates, Entrepreneurs, Athletes). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Compound Region Identification",
+    "question": "A labeled 3-circle Venn diagram for employees in Hindi, English, and Marathi shows: Only Hindi=19, Only English=5, Only Marathi=16, Hindi∩English only=15, English∩Marathi only=6, Marathi∩Hindi only=14, All three=4. How many employees are in English and also in at least one of Hindi or Marathi?",
+    "options": [
+      "19",
+      "29",
+      "25",
+      "31"
+    ],
+    "answer": "25",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Compound Region Identification (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Summing the specified regions: Hindi∩English only (15) + English∩Marathi only (6) + All three (4) = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option C (25). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "Missing Venn Region",
+    "question": "A 3-circle Venn diagram for 81 residents (Chess, Carrom, Table Tennis) has 19 outside all circles and regions: Only Chess=x, Only Carrom=7, Only Table Tennis=11, Chess∩Carrom only=9, Carrom∩Table Tennis only=4, Table Tennis∩Chess only=12, All three=2. Find the value of x.",
+    "options": [
+      "36",
+      "20",
+      "17",
+      "14"
+    ],
+    "answer": "17",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — Missing Venn Region (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Sum of all 7 inner regions = 81 − 19 = 62.\n• Sum of known regions = 45, so x = 62 − 45 = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option C (17). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "2-Set Percentage Reverse",
+    "question": "In a survey, 65% of learners speak French, 50% speak German, and 20% speak both. If 405 learners speak ONLY French, how many speak NEITHER?",
+    "options": [
+      "45",
+      "180",
+      "55",
+      "35"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 2-Set Percentage Reverse (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Only French = 65% − 20% = 45% = 405, so total = 900.\n• Neither = 100% − (65% + 50% − 20%) = 5%, giving 5% of 900 = 45.\n• Mental-math split: 1% of 900 = 9, so 5% = 5 × 9 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option A (45). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  },
+  {
+    "id": "venn-diagram-medium-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "medium",
+    "subtopic": "3-Set Exactly One",
+    "question": "In a survey of respondents: 58 enjoy Reading, 39 enjoy Music, 39 enjoy Travel; 26 enjoy both Reading and Music, 14 both Music and Travel, 19 both Travel and Reading; and 11 enjoy all three. How many enjoy EXACTLY ONE?",
+    "options": [
+      "26",
+      "51",
+      "88",
+      "62"
+    ],
+    "answer": "51",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Venn Diagram — 3-Set Exactly One (Medium). Populate the innermost overlap/intersection FIRST, then subtract outward to compute each 'only' region cleanly.\nStep 2: Step-by-Step Solution\n• Pairwise-only: AB=15, BC=3, CA=8.\n• Only Reading=24, Only Music=10, Only Travel=17.\n• Exactly one = 24 + 10 + 17 = 51.\nStep 3: Check & Final Answer\nCorrect choice: Option B (51). Sanity check: Only A + Only B + Both + Neither (or all disjoint regions in 3-set) must equal the exact total.\nStep 4: Shortcut & Common Mistake\nCore formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = Total − Neither. Pitfall: double-subtracting 'Both' or forgetting the 'Neither' region."
+  }
+]

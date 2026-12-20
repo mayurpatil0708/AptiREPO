@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "perm-comb-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'COFFEE' are arranged in dictionary (alphabetical) order. What is the rank of 'COFFEE'?",
+    "options": [
+      "31",
+      "29",
+      "30",
+      "151"
+    ],
+    "answer": "30",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'COFFEE' has repeated letters (E×2, F×2); total distinct words = 180.\n• Summing multinomial counts of words starting before 'COFFEE' at each position yields 29 preceding words, so rank = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option C (30). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can this happen: 4 addressed envelopes and 4 letters are paired so that NO letter goes into its correct envelope?",
+    "options": [
+      "10",
+      "9",
+      "2",
+      "23"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• This is the derangement D(4) = 4! × Σ (-1)^i / i!\n• (i=0..4) = 9.\n• Expanded derangement: D(4) = 24 −24 +12 −4 +1 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 6 distinct tasks be assigned to 4 distinct servers so that every server receives AT LEAST ONE task?",
+    "options": [
+      "4092",
+      "1560",
+      "65",
+      "4096"
+    ],
+    "answer": "1560",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of onto functions from 6 items to 4 servers = k! × S(6, 4) = 24 × 65 = 1560 (by inclusion-exclusion).\nStep 3: Check & Final Answer\nCorrect choice: Option B (1560). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 5-digit numbers strictly greater than 39,000 can be formed using the digits {1, 2, 3, 4, 6, 7} if repetition is not allowed?",
+    "options": [
+      "372",
+      "366",
+      "354",
+      "360"
+    ],
+    "answer": "360",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 39,000 (not with rep) yields exactly 360 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option D (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 7 senior and 5 junior developers, choose 2 seniors and 3 juniors. If two specific seniors (Kriti and Mansi) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "210",
+      "200",
+      "100",
+      "10"
+    ],
+    "answer": "200",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(7, 2) - C(5, 0) = 20.\n• Junior sets = C(5, 3) = 10.\n• Total = 20 × 10 = 200.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option B (200). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z + w = 7 subject to 0 ≤ x ≤ 5, 1 ≤ y ≤ 4, 1 ≤ z ≤ 7, 2 ≤ w ≤ 6?",
+    "options": [
+      "24",
+      "23",
+      "20",
+      "17"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^7 in Π(t^lo + ... + t^hi)), exact count = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 4 men and 4 women be seated around a circular table so that no two women sit next to each other?",
+    "options": [
+      "576",
+      "36",
+      "288",
+      "144"
+    ],
+    "answer": "144",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Seat the 4 men in a circle in (3)! = 6 ways, creating 4 gaps; place the 4 women in 4! = 24 ways.\n• Total = 144.\nStep 3: Check & Final Answer\nCorrect choice: Option D (144). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many squares of all possible sizes are there on an 7 × 4 grid?",
+    "options": [
+      "56",
+      "60",
+      "88",
+      "280"
+    ],
+    "answer": "60",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum over side length s = 1..4 of (7-s+1)(4-s+1) = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option B (60). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles formed by the vertices of a 9-sided convex polygon share AT LEAST ONE side with the polygon?",
+    "options": [
+      "45",
+      "30",
+      "54",
+      "63"
+    ],
+    "answer": "54",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Exactly 1 shared side: n(n-4) = 45; exactly 2 shared sides: n = 9.\n• Total = 45 + 9 = 54.\nStep 3: Check & Final Answer\nCorrect choice: Option C (54). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grouping & Partitioning",
+    "question": "In how many ways can 6 distinct students be divided into 2 unlabeled (identical) teams of 3 students each?",
+    "options": [
+      "12",
+      "7",
+      "10",
+      "20"
+    ],
+    "answer": "10",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grouping & Partitioning (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Unlabeled equal groups: 6! / ((3!)^2 × 2!) = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many ways can the letters of 'FAVORITE' be arranged so that vowels occupy only the odd-numbered positions (1st, 3rd, 5th, ...)?",
+    "options": [
+      "576",
+      "24",
+      "40320",
+      "1152"
+    ],
+    "answer": "576",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• There are 4 odd positions for 4 vowels → P(4, 4) = 24 ways; remaining 4 consonants fill the rest in 4! = 24 ways.\n• Total = 576.\n• Expanded calculation: P(4, 4) = 4 × 3 × 2 × 1 = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option A (576). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A student has 2 identical pens, 4 identical pencils, and 5 identical erasers. In how many ways can the student select AT LEAST ONE item?",
+    "options": [
+      "90",
+      "87",
+      "89",
+      "40"
+    ],
+    "answer": "89",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Choices per type are (0..2), (0..4), (0..5) → (3)×(5)×(6) - 1 = 89 (subtracting empty selection).\nStep 3: Check & Final Answer\nCorrect choice: Option C (89). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'SUMMER' are arranged in dictionary (alphabetical) order. What is the rank of 'SUMMER'?",
+    "options": [
+      "67",
+      "293",
+      "294",
+      "295"
+    ],
+    "answer": "294",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'SUMMER' has repeated letters (M×2); total distinct words = 360.\n• Summing multinomial counts of words starting before 'SUMMER' at each position yields 293 preceding words, so rank = 294.\nStep 3: Check & Final Answer\nCorrect choice: Option C (294). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 6 distinct files be saved into 6 labeled folders (one per folder) so that AT LEAST 3 files land in their correct folder?",
+    "options": [
+      "55",
+      "56",
+      "65",
+      "40"
+    ],
+    "answer": "56",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Sum exact matches: C(6,3)×D(3)=40 + C(6,4)×D(2)=15 + C(6,5)×D(1)=0 + C(6,6)×D(0)=1 = 56.\n• Expanded calculation: C(6, 3) = (6 × 5 × 4) ÷ (3 × 2 × 1) = 120 ÷ 6 = 20.\n• Expanded derangement: D(3) = 6 −6 +3 −1 = 2.\nStep 3: Check & Final Answer\nCorrect choice: Option B (56). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 5-digit numbers strictly greater than 37,000 can be formed using the digits {0, 1, 2, 3, 6, 9} if repetition is not allowed?",
+    "options": [
+      "270",
+      "264",
+      "258",
+      "276"
+    ],
+    "answer": "264",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 37,000 (not with rep) yields exactly 264 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option B (264). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 7 senior and 5 junior developers, choose 2 seniors and 3 juniors. If two specific seniors (Ananya and Pooja) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "10",
+      "100",
+      "200",
+      "210"
+    ],
+    "answer": "200",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(7, 2) - C(5, 0) = 20.\n• Junior sets = C(5, 3) = 10.\n• Total = 20 × 10 = 200.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option C (200). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z = 10 subject to 1 ≤ x ≤ 6, 1 ≤ y ≤ 7, 1 ≤ z ≤ 7?",
+    "options": [
+      "28",
+      "34",
+      "36",
+      "31"
+    ],
+    "answer": "31",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^10 in Π(t^lo + ... + t^hi)), exact count = 31.\nStep 3: Check & Final Answer\nCorrect choice: Option D (31). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 7 delegates sit around a round table if 3 specific delegates insist on sitting together as a single block?",
+    "options": [
+      "48",
+      "144",
+      "720",
+      "576"
+    ],
+    "answer": "144",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Treat the 3 as 1 block → 5 units in a circle = (4)! = 24 ways, × 3! internal arrangements = 144.\nStep 3: Check & Final Answer\nCorrect choice: Option B (144). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many squares of all possible sizes are there on an 5 × 7 grid?",
+    "options": [
+      "80",
+      "120",
+      "85",
+      "420"
+    ],
+    "answer": "85",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum over side length s = 1..5 of (5-s+1)(7-s+1) = 85.\nStep 3: Check & Final Answer\nCorrect choice: Option C (85). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles formed by the vertices of a 11-sided convex polygon share AT LEAST ONE side with the polygon?",
+    "options": [
+      "90",
+      "99",
+      "77",
+      "88"
+    ],
+    "answer": "88",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Exactly 1 shared side: n(n-4) = 77; exactly 2 shared sides: n = 11.\n• Total = 77 + 11 = 88.\nStep 3: Check & Final Answer\nCorrect choice: Option D (88). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grouping & Partitioning",
+    "question": "In how many ways can 7 distinct books be partitioned into three unnamed bundles of sizes 2, 2, and 3?",
+    "options": [
+      "420",
+      "112",
+      "210",
+      "105"
+    ],
+    "answer": "105",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grouping & Partitioning (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Divide by 2! for the two equal-sized bundles of 2: 7! / (2! × 2! × 3! × 2!) = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option D (105). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'SURFACE' do the letters A, C, S appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "1680",
+      "120",
+      "5040",
+      "840"
+    ],
+    "answer": "840",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 7! = 5040 arrangements, the 3! = 6 relative orders of (A, C, S) are equally likely.\n• Ways = 7! / 3! = 840.\nStep 3: Check & Final Answer\nCorrect choice: Option D (840). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A student has 6 identical pens, 4 identical pencils, and 2 identical erasers. In how many ways can the student select AT LEAST ONE item?",
+    "options": [
+      "98",
+      "48",
+      "105",
+      "104"
+    ],
+    "answer": "104",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Choices per type are (0..6), (0..4), (0..2) → (7)×(5)×(3) - 1 = 104 (subtracting empty selection).\nStep 3: Check & Final Answer\nCorrect choice: Option D (104). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'TARGET' are arranged in dictionary (alphabetical) order. What is the rank of 'TARGET'?",
+    "options": [
+      "256",
+      "106",
+      "255",
+      "254"
+    ],
+    "answer": "255",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'TARGET' has repeated letters (T×2); total distinct words = 360.\n• Summing multinomial counts of words starting before 'TARGET' at each position yields 254 preceding words, so rank = 255.\nStep 3: Check & Final Answer\nCorrect choice: Option C (255). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 5 distinct files be saved into 5 labeled folders (one per folder) so that AT LEAST 3 files land in their correct folder?",
+    "options": [
+      "11",
+      "76",
+      "10",
+      "13"
+    ],
+    "answer": "11",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Sum exact matches: C(5,3)×D(2)=10 + C(5,4)×D(1)=0 + C(5,5)×D(0)=1 = 11.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\n• Expanded derangement: D(2) = 2 −2 +1 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 5 distinct balls be placed into 3 distinct boxes so that EXACTLY one box remains empty?",
+    "options": [
+      "96",
+      "30",
+      "90",
+      "150"
+    ],
+    "answer": "90",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Choose the empty box in 3 ways, then distribute 5 balls onto the remaining 2 boxes with none empty: 3 × (2)! × S(5, 2) = 90.\nStep 3: Check & Final Answer\nCorrect choice: Option C (90). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 5-digit numbers strictly greater than 40,000 can be formed using the digits {1, 2, 3, 5, 6, 9} if repetition is not allowed?",
+    "options": [
+      "372",
+      "366",
+      "360",
+      "354"
+    ],
+    "answer": "360",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 40,000 (not with rep) yields exactly 360 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option C (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 7 senior and 7 junior developers, choose 4 seniors and 2 juniors. If two specific seniors (Saurabh and Priya) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "735",
+      "105",
+      "210",
+      "525"
+    ],
+    "answer": "525",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(7, 4) - C(5, 2) = 25.\n• Junior sets = C(7, 2) = 21.\n• Total = 25 × 21 = 525.\n• Expanded calculation: C(7, 4) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option D (525). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z = 10 subject to 2 ≤ x ≤ 5, 1 ≤ y ≤ 5, 0 ≤ z ≤ 7?",
+    "options": [
+      "17",
+      "36",
+      "20",
+      "23"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^10 in Π(t^lo + ... + t^hi)), exact count = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 6 delegates sit around a round table if 3 specific delegates insist on sitting together as a single block?",
+    "options": [
+      "36",
+      "84",
+      "12",
+      "144"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Treat the 3 as 1 block → 4 units in a circle = (3)! = 6 ways, × 3! internal arrangements = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option A (36). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many rectangles that are NOT squares exist on an 8 × 8 rectangular grid?",
+    "options": [
+      "1194",
+      "204",
+      "1092",
+      "1296"
+    ],
+    "answer": "1092",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total rectangles = C(9,2)×C(9,2) = 1296; total squares = 204.\n• Non-square rectangles = 1296 - 204 = 1092.\n• Expanded calculation: C(9, 2) = (9 × 8) ÷ (2 × 1) = 72 ÷ 2 = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1092). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles can be formed using the vertices of a regular 14-sided polygon such that NO side of the triangle is a side of the polygon?",
+    "options": [
+      "140",
+      "364",
+      "224",
+      "210"
+    ],
+    "answer": "210",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Formula: n × C(n-4, 2) / 3 = 14 × C(10, 2) / 3 = 210.\n• Expanded calculation: C(10, 2) = (10 × 9) ÷ (2 × 1) = 90 ÷ 2 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option D (210). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'MINUTES' do the letters E, I, M appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "5040",
+      "120",
+      "1680",
+      "840"
+    ],
+    "answer": "840",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 7! = 5040 arrangements, the 3! = 6 relative orders of (E, I, M) are equally likely.\n• Ways = 7! / 3! = 840.\nStep 3: Check & Final Answer\nCorrect choice: Option D (840). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A student has 6 identical pens, 6 identical pencils, and 2 identical erasers. In how many ways can the student select AT LEAST ONE item?",
+    "options": [
+      "147",
+      "140",
+      "146",
+      "72"
+    ],
+    "answer": "146",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Choices per type are (0..6), (0..6), (0..2) → (7)×(7)×(3) - 1 = 146 (subtracting empty selection).\nStep 3: Check & Final Answer\nCorrect choice: Option C (146). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'VILLAGE' are arranged in dictionary (alphabetical) order. What is the rank of 'VILLAGE'?",
+    "options": [
+      "2395",
+      "125",
+      "2396",
+      "2397"
+    ],
+    "answer": "2396",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'VILLAGE' has repeated letters (L×2); total distinct words = 2520.\n• Summing multinomial counts of words starting before 'VILLAGE' at each position yields 2395 preceding words, so rank = 2396.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2396). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 6 distinct letters be placed into 6 matching addressed envelopes such that EXACTLY 1 letter(s) go into their correct envelope?",
+    "options": [
+      "264",
+      "720",
+      "44",
+      "265"
+    ],
+    "answer": "264",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Choose 1 correct letters in C(6, 1) = 6 ways, and derange the remaining 5 in D(5) = 44 ways.\n• Total = 264.\n• Expanded calculation: C(6, 1) = (6) ÷ (1) = 6 ÷ 1 = 6.\n• Expanded derangement: D(5) = 120 −120 +60 −20 +5 −1 = 44.\nStep 3: Check & Final Answer\nCorrect choice: Option A (264). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 7 distinct tasks be assigned to 4 distinct servers so that every server receives AT LEAST ONE task?",
+    "options": [
+      "8400",
+      "350",
+      "16380",
+      "16384"
+    ],
+    "answer": "8400",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of onto functions from 7 items to 4 servers = k! × S(7, 4) = 24 × 350 = 8400 (by inclusion-exclusion).\nStep 3: Check & Final Answer\nCorrect choice: Option A (8400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 4-digit even numbers strictly greater than 4,600 can be formed using the digits {3, 4, 5, 6, 9} if repetition is not allowed?",
+    "options": [
+      "32",
+      "38",
+      "26",
+      "44"
+    ],
+    "answer": "32",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 4,600 (not with rep) yields exactly 32 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option A (32). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "A team of 6 is to be formed from 11 engineers including Kavya and Pallavi. If Kavya and Pallavi agree to serve ONLY together (either both are selected or neither is), how many teams are possible?",
+    "options": [
+      "126",
+      "210",
+      "252",
+      "462"
+    ],
+    "answer": "210",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Neither chosen: C(9, 6) = 84; both chosen: C(9, 4) = 126.\n• Total = 210.\n• Expanded calculation: C(9, 6) = (9 × 8 × 7) ÷ (3 × 2 × 1) = 504 ÷ 6 = 84.\nStep 3: Check & Final Answer\nCorrect choice: Option B (210). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z + w = 19 subject to 2 ≤ x ≤ 4, 1 ≤ y ≤ 6, 0 ≤ z ≤ 5, 0 ≤ w ≤ 6?",
+    "options": [
+      "13",
+      "10",
+      "7",
+      "969"
+    ],
+    "answer": "10",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^19 in Π(t^lo + ... + t^hi)), exact count = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 7 people including Tushar and Kiran be seated around a circular table so that Tushar and Kiran do NOT sit adjacent to each other?",
+    "options": [
+      "240",
+      "480",
+      "120",
+      "720"
+    ],
+    "answer": "480",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total circular arrangements - (adjacent) = (6)! - 2×(5)! = 720 - 240 = 480.\nStep 3: Check & Final Answer\nCorrect choice: Option B (480). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many squares of all possible sizes are there on an 6 × 5 grid?",
+    "options": [
+      "100",
+      "70",
+      "315",
+      "65"
+    ],
+    "answer": "70",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum over side length s = 1..5 of (6-s+1)(5-s+1) = 70.\nStep 3: Check & Final Answer\nCorrect choice: Option B (70). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles formed by the vertices of a 14-sided convex polygon share EXACTLY ONE side with the polygon?",
+    "options": [
+      "168",
+      "350",
+      "154",
+      "140"
+    ],
+    "answer": "140",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Pick the polygon side in 14 ways; the 3rd vertex cannot be either endpoint or their 2 adjacent vertices → 10 choices.\n• Total = 14 × 10 = 140.\nStep 3: Check & Final Answer\nCorrect choice: Option D (140). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'PENCIL' do the letters C, E appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "360",
+      "120",
+      "180",
+      "720"
+    ],
+    "answer": "360",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 6! = 720 arrangements, the 2! = 2 relative orders of (C, E) are equally likely.\n• Ways = 6! / 2! = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option A (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A student has 4 identical pens, 6 identical pencils, and 2 identical erasers. In how many ways can the student select AT LEAST ONE item?",
+    "options": [
+      "104",
+      "48",
+      "100",
+      "105"
+    ],
+    "answer": "104",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Choices per type are (0..4), (0..6), (0..2) → (5)×(7)×(3) - 1 = 104 (subtracting empty selection).\nStep 3: Check & Final Answer\nCorrect choice: Option A (104). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'TOOTH' are arranged in dictionary (alphabetical) order. What is the rank of 'TOOTH'?",
+    "options": [
+      "6",
+      "25",
+      "26",
+      "24"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'TOOTH' has repeated letters (O×2, T×2); total distinct words = 30.\n• Summing multinomial counts of words starting before 'TOOTH' at each position yields 24 preceding words, so rank = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (25). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 4-digit numbers strictly greater than 6,000 can be formed using the digits {0, 1, 2, 5, 6} if repetition is allowed?",
+    "options": [
+      "124",
+      "118",
+      "136",
+      "130"
+    ],
+    "answer": "124",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 6,000 (with rep) yields exactly 124 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option A (124). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 5 senior and 4 junior developers, choose 3 seniors and 3 juniors. If two specific seniors (Pooja and Ritesh) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "12",
+      "4",
+      "28",
+      "40"
+    ],
+    "answer": "28",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(5, 3) - C(3, 1) = 7.\n• Junior sets = C(4, 3) = 4.\n• Total = 7 × 4 = 28.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (28). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z + w = 4 subject to 0 ≤ x ≤ 4, 2 ≤ y ≤ 4, 0 ≤ z ≤ 4, 0 ≤ w ≤ 6?",
+    "options": [
+      "13",
+      "10",
+      "14",
+      "7"
+    ],
+    "answer": "10",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^4 in Π(t^lo + ... + t^hi)), exact count = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 9 people including Siddharth and Bhavna be seated around a circular table so that Siddharth and Bhavna do NOT sit adjacent to each other?",
+    "options": [
+      "40320",
+      "5040",
+      "30240",
+      "10080"
+    ],
+    "answer": "30240",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total circular arrangements - (adjacent) = (8)! - 2×(7)! = 40320 - 10080 = 30240.\nStep 3: Check & Final Answer\nCorrect choice: Option C (30240). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many squares of all possible sizes are there on an 9 × 8 grid?",
+    "options": [
+      "232",
+      "1620",
+      "240",
+      "312"
+    ],
+    "answer": "240",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum over side length s = 1..8 of (9-s+1)(8-s+1) = 240.\nStep 3: Check & Final Answer\nCorrect choice: Option C (240). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles can be formed using the vertices of a regular 8-sided polygon such that NO side of the triangle is a side of the polygon?",
+    "options": [
+      "16",
+      "24",
+      "56",
+      "32"
+    ],
+    "answer": "16",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Formula: n × C(n-4, 2) / 3 = 8 × C(4, 2) / 3 = 16.\n• Expanded calculation: C(4, 2) = (4 × 3) ÷ (2 × 1) = 12 ÷ 2 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'CONFIG' do the letters F, I, O appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "240",
+      "24",
+      "120",
+      "720"
+    ],
+    "answer": "120",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 6! = 720 arrangements, the 3! = 6 relative orders of (F, I, O) are equally likely.\n• Ways = 6! / 3! = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A box contains 3 identical red balls, 2 identical blue balls, and 2 identical green balls. In how many different ways can 4 balls be selected (order does not matter)?",
+    "options": [
+      "8",
+      "6",
+      "15",
+      "10"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Count integer triples (x,y,z) with x+y+z=4, 0≤x≤3, 0≤y≤2, 0≤z≤2: exact count = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'TRIGGER' are arranged in dictionary (alphabetical) order. What is the rank of 'TRIGGER'?",
+    "options": [
+      "19",
+      "1242",
+      "1241",
+      "1243"
+    ],
+    "answer": "1242",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'TRIGGER' has repeated letters (G×2, R×2); total distinct words = 1260.\n• Summing multinomial counts of words starting before 'TRIGGER' at each position yields 1241 preceding words, so rank = 1242.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1242). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 5 distinct letters be placed into 5 matching addressed envelopes such that EXACTLY 3 letter(s) go into their correct envelope?",
+    "options": [
+      "44",
+      "1",
+      "10",
+      "20"
+    ],
+    "answer": "10",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Choose 3 correct letters in C(5, 3) = 10 ways, and derange the remaining 2 in D(2) = 1 ways.\n• Total = 10.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\n• Expanded derangement: D(2) = 2 −2 +1 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 5 distinct objects be partitioned into 4 identical non-empty groups?",
+    "options": [
+      "10",
+      "11",
+      "240",
+      "4"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• This is the Stirling number of the second kind S(5, 4) = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 5-digit even numbers strictly greater than 63,000 can be formed using the digits {2, 3, 4, 6, 9} if repetition is not allowed?",
+    "options": [
+      "40",
+      "22",
+      "28",
+      "34"
+    ],
+    "answer": "28",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 63,000 (not with rep) yields exactly 28 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option C (28). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "A team of 6 is to be formed from 13 engineers including Ishaan and Ananya. If Ishaan and Ananya agree to serve ONLY together (either both are selected or neither is), how many teams are possible?",
+    "options": [
+      "924",
+      "792",
+      "462",
+      "1716"
+    ],
+    "answer": "792",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Neither chosen: C(11, 6) = 462; both chosen: C(11, 4) = 330.\n• Total = 792.\n• Expanded calculation: C(11, 6) = (11 × 10 × 9 × 8 × 7) ÷ (5 × 4 × 3 × 2 × 1) = 55440 ÷ 120 = 462.\nStep 3: Check & Final Answer\nCorrect choice: Option B (792). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z + w = 8 subject to 0 ≤ x ≤ 5, 0 ≤ y ≤ 7, 2 ≤ z ≤ 4, 2 ≤ w ≤ 4?",
+    "options": [
+      "27",
+      "35",
+      "30",
+      "24"
+    ],
+    "answer": "27",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^8 in Π(t^lo + ... + t^hi)), exact count = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 8 delegates sit around a round table if 3 specific delegates insist on sitting together as a single block?",
+    "options": [
+      "120",
+      "240",
+      "4320",
+      "720"
+    ],
+    "answer": "720",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Treat the 3 as 1 block → 6 units in a circle = (5)! = 120 ways, × 3! internal arrangements = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option D (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles formed by the vertices of a 7-sided convex polygon share EXACTLY ONE side with the polygon?",
+    "options": [
+      "22",
+      "35",
+      "21",
+      "28"
+    ],
+    "answer": "21",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Pick the polygon side in 7 ways; the 3rd vertex cannot be either endpoint or their 2 adjacent vertices → 3 choices.\n• Total = 7 × 3 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option C (21). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'HEXAGON' do the letters N, O, X appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "840",
+      "1680",
+      "120",
+      "5040"
+    ],
+    "answer": "840",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 7! = 5040 arrangements, the 3! = 6 relative orders of (N, O, X) are equally likely.\n• Ways = 7! / 3! = 840.\nStep 3: Check & Final Answer\nCorrect choice: Option A (840). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A student has 6 identical pens, 5 identical pencils, and 4 identical erasers. In how many ways can the student select AT LEAST ONE item?",
+    "options": [
+      "210",
+      "209",
+      "203",
+      "120"
+    ],
+    "answer": "209",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Choices per type are (0..6), (0..5), (0..4) → (7)×(6)×(5) - 1 = 209 (subtracting empty selection).\nStep 3: Check & Final Answer\nCorrect choice: Option B (209). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 7 distinct letters be placed into 7 matching addressed envelopes such that EXACTLY 2 letter(s) go into their correct envelope?",
+    "options": [
+      "924",
+      "2520",
+      "1854",
+      "44"
+    ],
+    "answer": "924",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Choose 2 correct letters in C(7, 2) = 21 ways, and derange the remaining 5 in D(5) = 44 ways.\n• Total = 924.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\n• Expanded derangement: D(5) = 120 −120 +60 −20 +5 −1 = 44.\nStep 3: Check & Final Answer\nCorrect choice: Option A (924). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 4 distinct tasks be assigned to 3 distinct servers so that every server receives AT LEAST ONE task?",
+    "options": [
+      "6",
+      "81",
+      "78",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of onto functions from 4 items to 3 servers = k! × S(4, 3) = 6 × 6 = 36 (by inclusion-exclusion).\nStep 3: Check & Final Answer\nCorrect choice: Option D (36). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 5-digit even numbers strictly greater than 78,000 can be formed using the digits {0, 2, 3, 4, 7, 8} if repetition is not allowed?",
+    "options": [
+      "90",
+      "96",
+      "102",
+      "84"
+    ],
+    "answer": "90",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 78,000 (not with rep) yields exactly 90 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option A (90). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "A team of 4 is to be formed from 14 engineers including Akshay and Kriti. If Akshay and Kriti agree to serve ONLY together (either both are selected or neither is), how many teams are possible?",
+    "options": [
+      "440",
+      "220",
+      "561",
+      "1001"
+    ],
+    "answer": "561",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Neither chosen: C(12, 4) = 495; both chosen: C(12, 2) = 66.\n• Total = 561.\n• Expanded calculation: C(12, 4) = (12 × 11 × 10 × 9) ÷ (4 × 3 × 2 × 1) = 11880 ÷ 24 = 495.\nStep 3: Check & Final Answer\nCorrect choice: Option C (561). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z = 7 subject to 0 ≤ x ≤ 4, 1 ≤ y ≤ 7, 0 ≤ z ≤ 6?",
+    "options": [
+      "50",
+      "22",
+      "28",
+      "25"
+    ],
+    "answer": "25",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^7 in Π(t^lo + ... + t^hi)), exact count = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Circular Constraints",
+    "question": "In how many ways can 6 men and 6 women be seated around a circular table so that no two women sit next to each other?",
+    "options": [
+      "172800",
+      "14400",
+      "86400",
+      "518400"
+    ],
+    "answer": "86400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Constraints (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Seat the 6 men in a circle in (5)! = 120 ways, creating 6 gaps; place the 6 women in 6! = 720 ways.\n• Total = 86400.\nStep 3: Check & Final Answer\nCorrect choice: Option C (86400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many rectangles that are NOT squares exist on an 6 × 9 rectangular grid?",
+    "options": [
+      "945",
+      "791",
+      "868",
+      "154"
+    ],
+    "answer": "791",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total rectangles = C(7,2)×C(10,2) = 945; total squares = 154.\n• Non-square rectangles = 945 - 154 = 791.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option B (791). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles formed by the vertices of a 10-sided convex polygon share AT LEAST ONE side with the polygon?",
+    "options": [
+      "60",
+      "70",
+      "50",
+      "80"
+    ],
+    "answer": "70",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Exactly 1 shared side: n(n-4) = 60; exactly 2 shared sides: n = 10.\n• Total = 60 + 10 = 70.\nStep 3: Check & Final Answer\nCorrect choice: Option B (70). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grouping & Partitioning",
+    "question": "In how many ways can 6 distinct gift hampers be distributed equally among 3 named friends (2 hampers each)?",
+    "options": [
+      "45",
+      "92",
+      "15",
+      "90"
+    ],
+    "answer": "90",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grouping & Partitioning (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since recipients are distinct (labeled groups), ways = 6! / (2!)^3 = 90.\nStep 3: Check & Final Answer\nCorrect choice: Option D (90). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'DOMAIN' do the letters I, N appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "120",
+      "180",
+      "360",
+      "720"
+    ],
+    "answer": "360",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 6! = 720 arrangements, the 2! = 2 relative orders of (I, N) are equally likely.\n• Ways = 6! / 2! = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option C (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A box contains 2 identical red balls, 2 identical blue balls, and 2 identical green balls. In how many different ways can 3 balls be selected (order does not matter)?",
+    "options": [
+      "9",
+      "10",
+      "7",
+      "5"
+    ],
+    "answer": "7",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Count integer triples (x,y,z) with x+y+z=3, 0≤x≤2, 0≤y≤2, 0≤z≤2: exact count = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option C (7). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'STREET' are arranged in dictionary (alphabetical) order. What is the rank of 'STREET'?",
+    "options": [
+      "116",
+      "115",
+      "66",
+      "114"
+    ],
+    "answer": "115",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'STREET' has repeated letters (E×2, T×2); total distinct words = 180.\n• Summing multinomial counts of words starting before 'STREET' at each position yields 114 preceding words, so rank = 115.\nStep 3: Check & Final Answer\nCorrect choice: Option B (115). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 6 distinct letters be placed into 6 matching addressed envelopes such that EXACTLY 4 letter(s) go into their correct envelope?",
+    "options": [
+      "15",
+      "265",
+      "30",
+      "1"
+    ],
+    "answer": "15",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Choose 4 correct letters in C(6, 4) = 15 ways, and derange the remaining 2 in D(2) = 1 ways.\n• Total = 15.\n• Expanded calculation: C(6, 4) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\n• Expanded derangement: D(2) = 2 −2 +1 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 4 distinct objects be partitioned into 3 identical non-empty groups?",
+    "options": [
+      "7",
+      "6",
+      "3",
+      "36"
+    ],
+    "answer": "6",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• This is the Stirling number of the second kind S(4, 3) = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 5-digit even numbers strictly greater than 70,000 can be formed using the digits {0, 2, 4, 5, 6, 7} if repetition is not allowed?",
+    "options": [
+      "102",
+      "90",
+      "96",
+      "108"
+    ],
+    "answer": "96",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 70,000 (not with rep) yields exactly 96 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option C (96). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 7 senior and 7 junior developers, choose 2 seniors and 2 juniors. If two specific seniors (Meera and Aishwarya) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "210",
+      "420",
+      "441",
+      "21"
+    ],
+    "answer": "420",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(7, 2) - C(5, 0) = 20.\n• Junior sets = C(7, 2) = 21.\n• Total = 20 × 21 = 420.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option B (420). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z = 11 subject to 2 ≤ x ≤ 4, 1 ≤ y ≤ 5, 1 ≤ z ≤ 6?",
+    "options": [
+      "15",
+      "36",
+      "9",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^11 in Π(t^lo + ... + t^hi)), exact count = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many rectangles (including squares) can be formed on an 6 × 9 chessboard grid?",
+    "options": [
+      "945",
+      "791",
+      "540",
+      "810"
+    ],
+    "answer": "945",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Choose 2 horizontal lines from 7 and 2 vertical lines from 10: C(7, 2) × C(10, 2) = 21 × 45 = 945.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option A (945). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles can be formed using the vertices of a regular 11-sided polygon such that NO side of the triangle is a side of the polygon?",
+    "options": [
+      "88",
+      "87",
+      "77",
+      "165"
+    ],
+    "answer": "77",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Formula: n × C(n-4, 2) / 3 = 11 × C(7, 2) / 3 = 77.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option C (77). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many ways can the letters of 'FOREIGN' be arranged so that vowels occupy only the odd-numbered positions (1st, 3rd, 5th, ...)?",
+    "options": [
+      "576",
+      "96",
+      "144",
+      "5040"
+    ],
+    "answer": "576",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• There are 4 odd positions for 3 vowels → P(4, 3) = 24 ways; remaining 4 consonants fill the rest in 4! = 24 ways.\n• Total = 576.\n• Expanded calculation: P(4, 3) = 4 × 3 × 2 = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option A (576). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A box contains 2 identical red balls, 5 identical blue balls, and 3 identical green balls. In how many different ways can 3 balls be selected (order does not matter)?",
+    "options": [
+      "10",
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": "9",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Count integer triples (x,y,z) with x+y+z=3, 0≤x≤2, 0≤y≤5, 0≤z≤3: exact count = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'CORRECT' are arranged in dictionary (alphabetical) order. What is the rank of 'CORRECT'?",
+    "options": [
+      "158",
+      "1102",
+      "160",
+      "159"
+    ],
+    "answer": "159",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'CORRECT' has repeated letters (C×2, R×2); total distinct words = 1260.\n• Summing multinomial counts of words starting before 'CORRECT' at each position yields 158 preceding words, so rank = 159.\nStep 3: Check & Final Answer\nCorrect choice: Option D (159). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can this happen: 7 students place their hats on a rack and pick one each at random so that NO student gets their own hat?",
+    "options": [
+      "1854",
+      "5039",
+      "1855",
+      "265"
+    ],
+    "answer": "1854",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• This is the derangement D(7) = 7! × Σ (-1)^i / i!\n• (i=0..7) = 1854.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1854). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Distribution & Onto Functions",
+    "question": "In how many ways can 6 distinct objects be partitioned into 4 identical non-empty groups?",
+    "options": [
+      "65",
+      "1560",
+      "66",
+      "10"
+    ],
+    "answer": "65",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Distribution & Onto Functions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• This is the Stirling number of the second kind S(6, 4) = 65.\nStep 3: Check & Final Answer\nCorrect choice: Option A (65). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 4-digit numbers strictly greater than 2,100 can be formed using the digits {0, 1, 2, 6, 8} if repetition is allowed?",
+    "options": [
+      "355",
+      "361",
+      "349",
+      "343"
+    ],
+    "answer": "349",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 2,100 (with rep) yields exactly 349 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option C (349). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 5 senior and 7 junior developers, choose 2 seniors and 3 juniors. If two specific seniors (Arjun and Chetan) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "315",
+      "350",
+      "35",
+      "105"
+    ],
+    "answer": "315",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(5, 2) - C(3, 0) = 9.\n• Junior sets = C(7, 3) = 35.\n• Total = 9 × 35 = 315.\n• Expanded calculation: C(5, 2) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option A (315). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z = 11 subject to 2 ≤ x ≤ 7, 0 ≤ y ≤ 6, 2 ≤ z ≤ 4?",
+    "options": [
+      "20",
+      "14",
+      "17",
+      "36"
+    ],
+    "answer": "17",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^11 in Π(t^lo + ... + t^hi)), exact count = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option C (17). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Grid Squares & Rectangles",
+    "question": "How many rectangles that are NOT squares exist on an 6 × 4 rectangular grid?",
+    "options": [
+      "210",
+      "185",
+      "50",
+      "160"
+    ],
+    "answer": "160",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Grid Squares & Rectangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total rectangles = C(7,2)×C(5,2) = 210; total squares = 50.\n• Non-square rectangles = 210 - 50 = 160.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option D (160). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Polygon Triangles",
+    "question": "How many triangles formed by the vertices of a 15-sided convex polygon share EXACTLY ONE side with the polygon?",
+    "options": [
+      "165",
+      "180",
+      "195",
+      "440"
+    ],
+    "answer": "165",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Triangles (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Pick the polygon side in 15 ways; the 3rd vertex cannot be either endpoint or their 2 adjacent vertices → 11 choices.\n• Total = 15 × 11 = 165.\n• Neighbor-sum check: 15 × 10 = 150, plus 15 = 165 (units digit stays 5).\nStep 3: Check & Final Answer\nCorrect choice: Option A (165). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Relative Order & Positions",
+    "question": "In how many arrangements of the letters of 'FOREIGN' do the letters E, I, O appear in strict alphabetical relative order (not necessarily adjacent)?",
+    "options": [
+      "840",
+      "1680",
+      "120",
+      "5040"
+    ],
+    "answer": "840",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Relative Order & Positions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Among all 7! = 5040 arrangements, the 3! = 6 relative orders of (E, I, O) are equally likely.\n• Ways = 7! / 3! = 840.\nStep 3: Check & Final Answer\nCorrect choice: Option A (840). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Identical Item Selection",
+    "question": "A box contains 4 identical red balls, 2 identical blue balls, and 3 identical green balls. In how many different ways can 3 balls be selected (order does not matter)?",
+    "options": [
+      "11",
+      "7",
+      "10",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Identical Item Selection (Hard). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Count integer triples (x,y,z) with x+y+z=3, 0≤x≤4, 0≤y≤2, 0≤z≤3: exact count = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Dictionary Rank (Repeated)",
+    "question": "All distinct permutations of the letters of 'TALENT' are arranged in dictionary (alphabetical) order. What is the rank of 'TALENT'?",
+    "options": [
+      "114",
+      "246",
+      "248",
+      "247"
+    ],
+    "answer": "247",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Repeated) (Hard). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• 'TALENT' has repeated letters (T×2); total distinct words = 360.\n• Summing multinomial counts of words starting before 'TALENT' at each position yields 246 preceding words, so rank = 247.\nStep 3: Check & Final Answer\nCorrect choice: Option D (247). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Derangements",
+    "question": "In how many ways can 6 distinct files be saved into 6 labeled folders (one per folder) so that AT LEAST 4 files land in their correct folder?",
+    "options": [
+      "18",
+      "455",
+      "16",
+      "15"
+    ],
+    "answer": "16",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Derangements (Hard). Use the derangement identity D(n) = n! × Σ (−1)^i / i! for i = 0…n to count arrangements with NO element in its original position.\nStep 2: Step-by-Step Solution\n• Sum exact matches: C(6,4)×D(2)=15 + C(6,5)×D(1)=0 + C(6,6)×D(0)=1 = 16.\n• Expanded calculation: C(6, 4) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\n• Expanded derangement: D(2) = 2 −2 +1 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option C (16). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nMemorize D(1)=0, D(2)=1, D(3)=2, D(4)=9, D(5)=44 to answer immediately under time pressure. Pitfall: confusing derangements with total permutations n!."
+  },
+  {
+    "id": "perm-comb-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Numbers Greater Than X",
+    "question": "How many 4-digit numbers strictly greater than 7,400 can be formed using the digits {0, 1, 3, 4, 6, 9} if repetition is not allowed?",
+    "options": [
+      "60",
+      "66",
+      "54",
+      "72"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Numbers Greater Than X (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Partitioning valid numbers by leading prefix digits above 7,400 (not with rep) yields exactly 60 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option A (60). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Committee with Conflicts",
+    "question": "From 8 senior and 7 junior developers, choose 2 seniors and 2 juniors. If two specific seniors (Sandeep and Prachi) cannot work together, how many valid teams can be formed?",
+    "options": [
+      "21",
+      "315",
+      "567",
+      "588"
+    ],
+    "answer": "567",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee with Conflicts (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Valid senior sets = C(8, 2) - C(6, 0) = 27.\n• Junior sets = C(7, 2) = 21.\n• Total = 27 × 21 = 567.\n• Expanded calculation: C(8, 2) = (8 × 7) ÷ (2 × 1) = 56 ÷ 2 = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option C (567). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "hard",
+    "subtopic": "Bounded Integer Solutions",
+    "question": "How many integer solutions exist for the equation x + y + z = 10 subject to 0 ≤ x ≤ 4, 2 ≤ y ≤ 6, 0 ≤ z ≤ 6?",
+    "options": [
+      "45",
+      "25",
+      "19",
+      "22"
+    ],
+    "answer": "22",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Bounded Integer Solutions (Hard). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion (or generating function coefficient of t^10 in Π(t^lo + ... + t^hi)), exact count = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option D (22). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  }
+]

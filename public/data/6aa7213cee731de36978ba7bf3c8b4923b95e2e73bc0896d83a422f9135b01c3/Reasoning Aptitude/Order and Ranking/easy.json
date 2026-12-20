@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "order-ranking-easy-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Tushar ranks 7th from the front and 14th from the back. How many persons are there in the queue?",
+    "options": [
+      "20",
+      "21",
+      "22",
+      "19"
+    ],
+    "answer": "20",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 7 + 14 − 1 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option A (20). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 39 students, Tanya is at position 23 from the start. What is Tanya's rank from the end?",
+    "options": [
+      "16",
+      "23",
+      "17",
+      "18"
+    ],
+    "answer": "17",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from end = Total − (Rank from start) + 1 = 39 − 23 + 1 = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option C (17). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 58 people, Aishwarya is 15th from the left and Vikram is 7th from the right. How many people sit strictly between Aishwarya and Vikram?",
+    "options": [
+      "37",
+      "38",
+      "36",
+      "35"
+    ],
+    "answer": "36",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 15 + 7 = 22 < 58, there is no overlap.\n• Persons between = Total − (L + R) = 58 − (15 + 7) = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option C (36). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Sakshi is 5th from the left and Aarav is 15th from the right. When they interchange their positions, Sakshi becomes 25th from the left. How many students are there in the row?",
+    "options": [
+      "38",
+      "19",
+      "39",
+      "40"
+    ],
+    "answer": "39",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Sakshi occupies Aarav's original spot, which is 25th from the left and 15th from the right.\n• Total = 25 + 15 − 1 = 39.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (A, B, C, D) are compared by age: C is strictly between D and B. Exactly 1 person is younger than B. Who is the second youngest?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": "B",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from oldest to youngest is: D > C > B > A.\n• Thus, the second youngest is B.\nStep 3: Check & Final Answer\nCorrect choice: Option C (B). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Aarav ranks 28th from the front and 25th from the back. How many persons are there in the queue?",
+    "options": [
+      "53",
+      "51",
+      "52",
+      "54"
+    ],
+    "answer": "52",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 28 + 25 − 1 = 52.\nStep 3: Check & Final Answer\nCorrect choice: Option C (52). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 37 students, Kavya is at position 11 from the end. What is Kavya's rank from the start?",
+    "options": [
+      "27",
+      "26",
+      "28",
+      "11"
+    ],
+    "answer": "27",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from start = Total − (Rank from end) + 1 = 37 − 11 + 1 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 66 people, Radhika is 28th from the left and Tushar is 25th from the right. How many people sit strictly between Radhika and Tushar?",
+    "options": [
+      "14",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": "13",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 28 + 25 = 53 < 66, there is no overlap.\n• Persons between = Total − (L + R) = 66 − (28 + 25) = 13.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Pankaj is 4th from the left and Suresh is 12th from the right. When they interchange their positions, Pankaj becomes 30th from the left. How many students are there in the row?",
+    "options": [
+      "15",
+      "40",
+      "42",
+      "41"
+    ],
+    "answer": "41",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Pankaj occupies Suresh's original spot, which is 30th from the left and 12th from the right.\n• Total = 30 + 12 − 1 = 41.\nStep 3: Check & Final Answer\nCorrect choice: Option D (41). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Chetan, Tanvi, Deepak, Varun) are compared by marks: Varun is strictly between Chetan and Tanvi. Chetan is higher-scoring than Deepak. Tanvi is strictly between Varun and Deepak. Who is the second-lowest scorer?",
+    "options": [
+      "Deepak",
+      "Chetan",
+      "Varun",
+      "Tanvi"
+    ],
+    "answer": "Tanvi",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from highest scorer to lowest scorer is: Chetan > Varun > Tanvi > Deepak.\n• Thus, the second-lowest scorer is Tanvi.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Tanvi). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Prachi ranks 8th from the front and 20th from the back. How many persons are there in the queue?",
+    "options": [
+      "26",
+      "28",
+      "27",
+      "29"
+    ],
+    "answer": "27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 8 + 20 − 1 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 33 students, Anjali is at position 29 from the start. What is Anjali's rank from the end?",
+    "options": [
+      "4",
+      "5",
+      "29",
+      "6"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from end = Total − (Rank from start) + 1 = 33 − 29 + 1 = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 68 people, Suresh is 25th from the left and Neha is 26th from the right. How many people sit strictly between Suresh and Neha?",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "19"
+    ],
+    "answer": "17",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 25 + 26 = 51 < 68, there is no overlap.\n• Persons between = Total − (L + R) = 68 − (25 + 26) = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option A (17). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Chetan is 6th from the left and Radhika is 5th from the right. When they interchange their positions, Chetan becomes 22nd from the left. How many students are there in the row?",
+    "options": [
+      "10",
+      "25",
+      "26",
+      "27"
+    ],
+    "answer": "26",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Chetan occupies Radhika's original spot, which is 22nd from the left and 5th from the right.\n• Total = 22 + 5 − 1 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option C (26). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Chetan, Bhavna, Sneha, Nitin) are compared by height: Exactly 1 person is shorter than Nitin. Bhavna is strictly between Sneha and Nitin. Who is the tallest?",
+    "options": [
+      "Chetan",
+      "Bhavna",
+      "Sneha",
+      "Nitin"
+    ],
+    "answer": "Sneha",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from tallest to shortest is: Sneha > Bhavna > Nitin > Chetan.\n• Thus, the tallest is Sneha.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Sneha). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Mansi ranks 7th from the front and 13th from the back. How many persons are there in the queue?",
+    "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "answer": "19",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 7 + 13 − 1 = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option B (19). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 71 students, Manish is at position 66 from the left. What is Manish's rank from the right?",
+    "options": [
+      "6",
+      "66",
+      "5",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from right = Total − (Rank from left) + 1 = 71 − 66 + 1 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 45 people, Sonal is 6th from the left and Sakshi is 14th from the right. How many people sit strictly between Sonal and Sakshi?",
+    "options": [
+      "24",
+      "26",
+      "25",
+      "27"
+    ],
+    "answer": "25",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 6 + 14 = 20 < 45, there is no overlap.\n• Persons between = Total − (L + R) = 45 − (6 + 14) = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option C (25). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Nitin is 34th from the left and Ananya is 57th from the right. When they interchange their positions, Nitin becomes 6th from the left. How many students are there in the row?",
+    "options": [
+      "90",
+      "62",
+      "61",
+      "63"
+    ],
+    "answer": "62",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Nitin occupies Ananya's original spot, which is 6th from the left and 57th from the right.\n• Total = 6 + 57 − 1 = 62.\nStep 3: Check & Final Answer\nCorrect choice: Option B (62). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Komal, Mansi, Deepak, Harsh) are compared by age: Exactly 1 person is younger than Mansi. Deepak is strictly between Harsh and Mansi. Who is the youngest?",
+    "options": [
+      "Komal",
+      "Mansi",
+      "Deepak",
+      "Harsh"
+    ],
+    "answer": "Komal",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from oldest to youngest is: Harsh > Deepak > Mansi > Komal.\n• Thus, the youngest is Komal.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Komal). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a row, Pankaj ranks 34th from the left and 18th from the right. How many persons are there in the row?",
+    "options": [
+      "51",
+      "52",
+      "50",
+      "53"
+    ],
+    "answer": "51",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from left) + (Rank from right) − 1 = 34 + 18 − 1 = 51.\nStep 3: Check & Final Answer\nCorrect choice: Option A (51). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a class of 35 students, Vivek is at position 24 from the bottom. What is Vivek's rank from the top?",
+    "options": [
+      "11",
+      "24",
+      "13",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from top = Total − (Rank from bottom) + 1 = 35 − 24 + 1 = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 54 people, Sakshi is 10th from the left and Yash is 5th from the right. How many people sit strictly between Sakshi and Yash?",
+    "options": [
+      "40",
+      "38",
+      "39",
+      "41"
+    ],
+    "answer": "39",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 10 + 5 = 15 < 54, there is no overlap.\n• Persons between = Total − (L + R) = 54 − (10 + 5) = 39.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Aishwarya is 29th from the left and Akshay is 25th from the right. When they interchange their positions, Aishwarya becomes 44th from the left. How many students are there in the row?",
+    "options": [
+      "68",
+      "69",
+      "53",
+      "67"
+    ],
+    "answer": "68",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Aishwarya occupies Akshay's original spot, which is 44th from the left and 25th from the right.\n• Total = 44 + 25 − 1 = 68.\nStep 3: Check & Final Answer\nCorrect choice: Option A (68). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Aarav, Priya, Omkar, Mansi) are compared by height: Exactly 1 person is taller than Priya. Omkar is strictly between Priya and Aarav. Who is the shortest?",
+    "options": [
+      "Aarav",
+      "Priya",
+      "Omkar",
+      "Mansi"
+    ],
+    "answer": "Aarav",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from tallest to shortest is: Mansi > Priya > Omkar > Aarav.\n• Thus, the shortest is Aarav.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Aarav). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Rahul ranks 23rd from the top and 10th from the bottom. How many persons are there in the class?",
+    "options": [
+      "31",
+      "33",
+      "34",
+      "32"
+    ],
+    "answer": "32",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 23 + 10 − 1 = 32.\nStep 3: Check & Final Answer\nCorrect choice: Option D (32). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 41 students, Aarav is at position 16 from the left. What is Aarav's rank from the right?",
+    "options": [
+      "16",
+      "26",
+      "25",
+      "27"
+    ],
+    "answer": "26",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from right = Total − (Rank from left) + 1 = 41 − 16 + 1 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option B (26). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 59 people, Abhishek is 5th from the left and Riya is 27th from the right. How many people sit strictly between Abhishek and Riya?",
+    "options": [
+      "29",
+      "28",
+      "27",
+      "26"
+    ],
+    "answer": "27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 5 + 27 = 32 < 59, there is no overlap.\n• Persons between = Total − (L + R) = 59 − (5 + 27) = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Arjun is 8th from the left and Pranav is 7th from the right. When they interchange their positions, Arjun becomes 19th from the left. How many students are there in the row?",
+    "options": [
+      "25",
+      "14",
+      "24",
+      "26"
+    ],
+    "answer": "25",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Arjun occupies Pranav's original spot, which is 19th from the left and 7th from the right.\n• Total = 19 + 7 − 1 = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option A (25). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (P, Q, R, S) are compared by marks: Q is higher-scoring than R. S is strictly between Q and P. P is strictly between S and R. Who is the second-highest scorer?",
+    "options": [
+      "P",
+      "R",
+      "Q",
+      "S"
+    ],
+    "answer": "S",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from highest scorer to lowest scorer is: Q > S > P > R.\n• Thus, the second-highest scorer is S.\nStep 3: Check & Final Answer\nCorrect choice: Option D (S). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Tarun ranks 45th from the top and 16th from the bottom. How many persons are there in the class?",
+    "options": [
+      "60",
+      "61",
+      "62",
+      "59"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 45 + 16 − 1 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option A (60). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 61 students, Ankit is at position 32 from the end. What is Ankit's rank from the start?",
+    "options": [
+      "31",
+      "32",
+      "29",
+      "30"
+    ],
+    "answer": "30",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from start = Total − (Rank from end) + 1 = 61 − 32 + 1 = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option D (30). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 59 people, Meera is 13th from the left and Mohit is 9th from the right. How many people sit strictly between Meera and Mohit?",
+    "options": [
+      "37",
+      "38",
+      "39",
+      "36"
+    ],
+    "answer": "37",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 13 + 9 = 22 < 59, there is no overlap.\n• Persons between = Total − (L + R) = 59 − (13 + 9) = 37.\nStep 3: Check & Final Answer\nCorrect choice: Option A (37). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Anjali is 19th from the left and Nisha is 7th from the right. When they interchange their positions, Anjali becomes 40th from the left. How many students are there in the row?",
+    "options": [
+      "46",
+      "25",
+      "47",
+      "45"
+    ],
+    "answer": "46",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Anjali occupies Nisha's original spot, which is 40th from the left and 7th from the right.\n• Total = 40 + 7 − 1 = 46.\nStep 3: Check & Final Answer\nCorrect choice: Option A (46). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (A, B, C, D) are compared by marks: D is higher-scoring than A. C is strictly between D and B. B is strictly between C and A. Who is the lowest scorer?",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "answer": "A",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from highest scorer to lowest scorer is: D > C > B > A.\n• Thus, the lowest scorer is A.\nStep 3: Check & Final Answer\nCorrect choice: Option C (A). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a row, Mohit ranks 7th from the left and 12th from the right. How many persons are there in the row?",
+    "options": [
+      "18",
+      "20",
+      "17",
+      "19"
+    ],
+    "answer": "18",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from left) + (Rank from right) − 1 = 7 + 12 − 1 = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a class of 46 students, Amit is at position 12 from the top. What is Amit's rank from the bottom?",
+    "options": [
+      "12",
+      "34",
+      "36",
+      "35"
+    ],
+    "answer": "35",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from bottom = Total − (Rank from top) + 1 = 46 − 12 + 1 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option D (35). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 42 people, Kunal is 12th from the left and Tanya is 11th from the right. How many people sit strictly between Kunal and Tanya?",
+    "options": [
+      "18",
+      "21",
+      "19",
+      "20"
+    ],
+    "answer": "19",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 12 + 11 = 23 < 42, there is no overlap.\n• Persons between = Total − (L + R) = 42 − (12 + 11) = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Tushar is 22nd from the left and Harsh is 16th from the right. When they interchange their positions, Tushar becomes 33rd from the left. How many students are there in the row?",
+    "options": [
+      "48",
+      "37",
+      "49",
+      "47"
+    ],
+    "answer": "48",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Tushar occupies Harsh's original spot, which is 33rd from the left and 16th from the right.\n• Total = 33 + 16 − 1 = 48.\nStep 3: Check & Final Answer\nCorrect choice: Option A (48). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Omkar, Isha, Varun, Yash) are compared by weight: Isha is strictly between Varun and Yash. Exactly 1 person is heavier than Varun. Who is the second heaviest?",
+    "options": [
+      "Varun",
+      "Isha",
+      "Yash",
+      "Omkar"
+    ],
+    "answer": "Varun",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from heaviest to lightest is: Omkar > Varun > Isha > Yash.\n• Thus, the second heaviest is Varun.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Varun). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Pallavi ranks 15th from the top and 6th from the bottom. How many persons are there in the class?",
+    "options": [
+      "21",
+      "19",
+      "20",
+      "22"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 15 + 6 − 1 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 71 students, Siddharth is at position 5 from the left. What is Siddharth's rank from the right?",
+    "options": [
+      "67",
+      "68",
+      "5",
+      "66"
+    ],
+    "answer": "67",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from right = Total − (Rank from left) + 1 = 71 − 5 + 1 = 67.\nStep 3: Check & Final Answer\nCorrect choice: Option A (67). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 42 people, Amit is 6th from the left and Tejas is 13th from the right. How many people sit strictly between Amit and Tejas?",
+    "options": [
+      "25",
+      "23",
+      "22",
+      "24"
+    ],
+    "answer": "23",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 6 + 13 = 19 < 42, there is no overlap.\n• Persons between = Total − (L + R) = 42 − (6 + 13) = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option B (23). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Ananya is 18th from the left and Kunal is 17th from the right. When they interchange their positions, Ananya becomes 32nd from the left. How many students are there in the row?",
+    "options": [
+      "48",
+      "34",
+      "49",
+      "47"
+    ],
+    "answer": "48",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Ananya occupies Kunal's original spot, which is 32nd from the left and 17th from the right.\n• Total = 32 + 17 − 1 = 48.\nStep 3: Check & Final Answer\nCorrect choice: Option A (48). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Harsh, Komal, Aditi, Chetan) are compared by age: Chetan is strictly between Aditi and Komal. Exactly 1 person is older than Aditi. Who is the second oldest?",
+    "options": [
+      "Komal",
+      "Chetan",
+      "Harsh",
+      "Aditi"
+    ],
+    "answer": "Aditi",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from oldest to youngest is: Harsh > Aditi > Chetan > Komal.\n• Thus, the second oldest is Aditi.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Aditi). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Nandini ranks 17th from the top and 19th from the bottom. How many persons are there in the class?",
+    "options": [
+      "37",
+      "35",
+      "34",
+      "36"
+    ],
+    "answer": "35",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 17 + 19 − 1 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 85 students, Vaishali is at position 78 from the end. What is Vaishali's rank from the start?",
+    "options": [
+      "9",
+      "78",
+      "7",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from start = Total − (Rank from end) + 1 = 85 − 78 + 1 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 69 people, Nandini is 12th from the left and Sandeep is 28th from the right. How many people sit strictly between Nandini and Sandeep?",
+    "options": [
+      "28",
+      "30",
+      "29",
+      "31"
+    ],
+    "answer": "29",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 12 + 28 = 40 < 69, there is no overlap.\n• Persons between = Total − (L + R) = 69 − (12 + 28) = 29.\nStep 3: Check & Final Answer\nCorrect choice: Option C (29). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Varun is 15th from the left and Simran is 9th from the right. When they interchange their positions, Varun becomes 26th from the left. How many students are there in the row?",
+    "options": [
+      "34",
+      "33",
+      "35",
+      "23"
+    ],
+    "answer": "34",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Varun occupies Simran's original spot, which is 26th from the left and 9th from the right.\n• Total = 26 + 9 − 1 = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option A (34). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Rohan, Nikhil, Divya, Komal) are compared by height: Exactly 1 person is shorter than Rohan. Nikhil is strictly between Komal and Rohan. Who is the shortest?",
+    "options": [
+      "Divya",
+      "Rohan",
+      "Komal",
+      "Nikhil"
+    ],
+    "answer": "Divya",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from tallest to shortest is: Komal > Nikhil > Rohan > Divya.\n• Thus, the shortest is Divya.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Divya). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a row, Karthik ranks 23rd from the left and 10th from the right. How many persons are there in the row?",
+    "options": [
+      "31",
+      "32",
+      "34",
+      "33"
+    ],
+    "answer": "32",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from left) + (Rank from right) − 1 = 23 + 10 − 1 = 32.\nStep 3: Check & Final Answer\nCorrect choice: Option B (32). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 50 students, Sneha is at position 30 from the left. What is Sneha's rank from the right?",
+    "options": [
+      "21",
+      "22",
+      "30",
+      "20"
+    ],
+    "answer": "21",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from right = Total − (Rank from left) + 1 = 50 − 30 + 1 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option A (21). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 78 people, Komal is 20th from the left and Pooja is 8th from the right. How many people sit strictly between Komal and Pooja?",
+    "options": [
+      "51",
+      "49",
+      "50",
+      "52"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 20 + 8 = 28 < 78, there is no overlap.\n• Persons between = Total − (L + R) = 78 − (20 + 8) = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option C (50). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Ritesh is 38th from the left and Vivek is 37th from the right. When they interchange their positions, Ritesh becomes 23rd from the left. How many students are there in the row?",
+    "options": [
+      "59",
+      "58",
+      "74",
+      "60"
+    ],
+    "answer": "59",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Ritesh occupies Vivek's original spot, which is 23rd from the left and 37th from the right.\n• Total = 23 + 37 − 1 = 59.\nStep 3: Check & Final Answer\nCorrect choice: Option A (59). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Isha, Chetan, Harsh, Komal) are compared by weight: Komal is strictly between Harsh and Chetan. Chetan is strictly between Komal and Isha. Harsh is heavier than Isha. Who is the lightest?",
+    "options": [
+      "Harsh",
+      "Isha",
+      "Komal",
+      "Chetan"
+    ],
+    "answer": "Isha",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from heaviest to lightest is: Harsh > Komal > Chetan > Isha.\n• Thus, the lightest is Isha.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Isha). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Sakshi ranks 23rd from the front and 24th from the back. How many persons are there in the queue?",
+    "options": [
+      "46",
+      "47",
+      "45",
+      "48"
+    ],
+    "answer": "46",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 23 + 24 − 1 = 46.\nStep 3: Check & Final Answer\nCorrect choice: Option A (46). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 80 students, Gaurav is at position 59 from the end. What is Gaurav's rank from the start?",
+    "options": [
+      "23",
+      "59",
+      "21",
+      "22"
+    ],
+    "answer": "22",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from start = Total − (Rank from end) + 1 = 80 − 59 + 1 = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option D (22). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 35 people, Akshay is 11th from the left and Kriti is 12th from the right. How many people sit strictly between Akshay and Kriti?",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "11"
+    ],
+    "answer": "12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 11 + 12 = 23 < 35, there is no overlap.\n• Persons between = Total − (L + R) = 35 − (11 + 12) = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Sakshi is 13th from the left and Aarav is 11th from the right. When they interchange their positions, Sakshi becomes 30th from the left. How many students are there in the row?",
+    "options": [
+      "23",
+      "41",
+      "39",
+      "40"
+    ],
+    "answer": "40",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Sakshi occupies Aarav's original spot, which is 30th from the left and 11th from the right.\n• Total = 30 + 11 − 1 = 40.\nStep 3: Check & Final Answer\nCorrect choice: Option D (40). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (P, Q, R, S) are compared by age: Exactly 1 person is younger than Q. P is strictly between R and Q. Who is the youngest?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": "S",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from oldest to youngest is: R > P > Q > S.\n• Thus, the youngest is S.\nStep 3: Check & Final Answer\nCorrect choice: Option D (S). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a row, Vaishali ranks 25th from the left and 36th from the right. How many persons are there in the row?",
+    "options": [
+      "61",
+      "62",
+      "59",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from left) + (Rank from right) − 1 = 25 + 36 − 1 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option D (60). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 39 students, Aditya is at position 6 from the right. What is Aditya's rank from the left?",
+    "options": [
+      "6",
+      "34",
+      "33",
+      "35"
+    ],
+    "answer": "34",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from left = Total − (Rank from right) + 1 = 39 − 6 + 1 = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option B (34). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 51 people, Amit is 5th from the left and Ritesh is 23rd from the right. How many people sit strictly between Amit and Ritesh?",
+    "options": [
+      "22",
+      "24",
+      "25",
+      "23"
+    ],
+    "answer": "23",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 5 + 23 = 28 < 51, there is no overlap.\n• Persons between = Total − (L + R) = 51 − (5 + 23) = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option D (23). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Chetan is 9th from the left and Suresh is 6th from the right. When they interchange their positions, Chetan becomes 20th from the left. How many students are there in the row?",
+    "options": [
+      "26",
+      "25",
+      "14",
+      "24"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Chetan occupies Suresh's original spot, which is 20th from the left and 6th from the right.\n• Total = 20 + 6 − 1 = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (25). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (A, B, C, D) are compared by marks: B is strictly between D and C. D is strictly between A and B. A is higher-scoring than C. Who is the second-lowest scorer?",
+    "options": [
+      "B",
+      "A",
+      "D",
+      "C"
+    ],
+    "answer": "B",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from highest scorer to lowest scorer is: A > D > B > C.\n• Thus, the second-lowest scorer is B.\nStep 3: Check & Final Answer\nCorrect choice: Option A (B). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Sameer ranks 15th from the top and 47th from the bottom. How many persons are there in the class?",
+    "options": [
+      "63",
+      "61",
+      "60",
+      "62"
+    ],
+    "answer": "61",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 15 + 47 − 1 = 61.\nStep 3: Check & Final Answer\nCorrect choice: Option B (61). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 79 students, Isha is at position 6 from the left. What is Isha's rank from the right?",
+    "options": [
+      "75",
+      "73",
+      "74",
+      "6"
+    ],
+    "answer": "74",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from right = Total − (Rank from left) + 1 = 79 − 6 + 1 = 74.\nStep 3: Check & Final Answer\nCorrect choice: Option C (74). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 59 people, Chetan is 26th from the left and Amit is 24th from the right. How many people sit strictly between Chetan and Amit?",
+    "options": [
+      "11",
+      "10",
+      "8",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 26 + 24 = 50 < 59, there is no overlap.\n• Persons between = Total − (L + R) = 59 − (26 + 24) = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Ananya is 37th from the left and Kriti is 25th from the right. When they interchange their positions, Ananya becomes 18th from the left. How many students are there in the row?",
+    "options": [
+      "43",
+      "42",
+      "41",
+      "61"
+    ],
+    "answer": "42",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Ananya occupies Kriti's original spot, which is 18th from the left and 25th from the right.\n• Total = 18 + 25 − 1 = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option B (42). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Komal, Sneha, Aarav, Divya) are compared by weight: Exactly 1 person is lighter than Aarav. Sneha is strictly between Komal and Aarav. Who is the second lightest?",
+    "options": [
+      "Komal",
+      "Aarav",
+      "Sneha",
+      "Divya"
+    ],
+    "answer": "Aarav",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from heaviest to lightest is: Komal > Sneha > Aarav > Divya.\n• Thus, the second lightest is Aarav.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Aarav). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Divya ranks 16th from the top and 19th from the bottom. How many persons are there in the class?",
+    "options": [
+      "35",
+      "33",
+      "34",
+      "36"
+    ],
+    "answer": "34",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 16 + 19 − 1 = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option C (34). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a row of 41 students, Aditya is at position 34 from the left. What is Aditya's rank from the right?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "34"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from right = Total − (Rank from left) + 1 = 41 − 34 + 1 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 45 people, Siddharth is 15th from the left and Isha is 9th from the right. How many people sit strictly between Siddharth and Isha?",
+    "options": [
+      "22",
+      "23",
+      "21",
+      "20"
+    ],
+    "answer": "21",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 15 + 9 = 24 < 45, there is no overlap.\n• Persons between = Total − (L + R) = 45 − (15 + 9) = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option C (21). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Aarav is 40th from the left and Rahul is 28th from the right. When they interchange their positions, Aarav becomes 17th from the left. How many students are there in the row?",
+    "options": [
+      "67",
+      "45",
+      "44",
+      "43"
+    ],
+    "answer": "44",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Aarav occupies Rahul's original spot, which is 17th from the left and 28th from the right.\n• Total = 17 + 28 − 1 = 44.\nStep 3: Check & Final Answer\nCorrect choice: Option C (44). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Tanvi, Bhavna, Nitin, Rohan) are compared by marks: Exactly 1 person is higher-scoring than Tanvi. Bhavna is strictly between Tanvi and Nitin. Who is the highest scorer?",
+    "options": [
+      "Tanvi",
+      "Nitin",
+      "Rohan",
+      "Bhavna"
+    ],
+    "answer": "Rohan",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from highest scorer to lowest scorer is: Rohan > Tanvi > Bhavna > Nitin.\n• Thus, the highest scorer is Rohan.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Rohan). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Swati ranks 23rd from the front and 4th from the back. How many persons are there in the queue?",
+    "options": [
+      "25",
+      "28",
+      "27",
+      "26"
+    ],
+    "answer": "26",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 23 + 4 − 1 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option D (26). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a class of 66 students, Tushar is at position 36 from the top. What is Tushar's rank from the bottom?",
+    "options": [
+      "36",
+      "31",
+      "30",
+      "32"
+    ],
+    "answer": "31",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from bottom = Total − (Rank from top) + 1 = 66 − 36 + 1 = 31.\nStep 3: Check & Final Answer\nCorrect choice: Option B (31). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 47 people, Kunal is 13th from the left and Priya is 12th from the right. How many people sit strictly between Kunal and Priya?",
+    "options": [
+      "24",
+      "23",
+      "22",
+      "21"
+    ],
+    "answer": "22",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 13 + 12 = 25 < 47, there is no overlap.\n• Persons between = Total − (L + R) = 47 − (13 + 12) = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option C (22). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Ananya is 14th from the left and Tushar is 7th from the right. When they interchange their positions, Ananya becomes 49th from the left. How many students are there in the row?",
+    "options": [
+      "55",
+      "56",
+      "20",
+      "54"
+    ],
+    "answer": "55",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Ananya occupies Tushar's original spot, which is 49th from the left and 7th from the right.\n• Total = 49 + 7 − 1 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option A (55). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (A, B, C, D) are compared by height: Exactly 1 person is shorter than C. A is strictly between D and C. Who is the second tallest?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": "A",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from tallest to shortest is: D > A > C > B.\n• Thus, the second tallest is A.\nStep 3: Check & Final Answer\nCorrect choice: Option D (A). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a row, Rajesh ranks 39th from the left and 9th from the right. How many persons are there in the row?",
+    "options": [
+      "47",
+      "46",
+      "49",
+      "48"
+    ],
+    "answer": "47",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from left) + (Rank from right) − 1 = 39 + 9 − 1 = 47.\nStep 3: Check & Final Answer\nCorrect choice: Option A (47). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a class of 71 students, Anjali is at position 17 from the top. What is Anjali's rank from the bottom?",
+    "options": [
+      "54",
+      "17",
+      "56",
+      "55"
+    ],
+    "answer": "55",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from bottom = Total − (Rank from top) + 1 = 71 − 17 + 1 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option D (55). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 63 people, Ritu is 24th from the left and Rajesh is 9th from the right. How many people sit strictly between Ritu and Rajesh?",
+    "options": [
+      "30",
+      "32",
+      "29",
+      "31"
+    ],
+    "answer": "30",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 24 + 9 = 33 < 63, there is no overlap.\n• Persons between = Total − (L + R) = 63 − (24 + 9) = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option A (30). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Suresh is 34th from the left and Sandeep is 34th from the right. When they interchange their positions, Suresh becomes 4th from the left. How many students are there in the row?",
+    "options": [
+      "67",
+      "37",
+      "36",
+      "38"
+    ],
+    "answer": "37",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Suresh occupies Sandeep's original spot, which is 4th from the left and 34th from the right.\n• Total = 4 + 34 − 1 = 37.\nStep 3: Check & Final Answer\nCorrect choice: Option B (37). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Nikhil, Swati, Divya, Yash) are compared by age: Exactly 1 person is younger than Yash. Swati is strictly between Divya and Yash. Who is the second oldest?",
+    "options": [
+      "Divya",
+      "Nikhil",
+      "Yash",
+      "Swati"
+    ],
+    "answer": "Swati",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from oldest to youngest is: Divya > Swati > Yash > Nikhil.\n• Thus, the second oldest is Swati.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Swati). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a class, Pankaj ranks 10th from the top and 9th from the bottom. How many persons are there in the class?",
+    "options": [
+      "20",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from top) + (Rank from bottom) − 1 = 10 + 9 − 1 = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a class of 36 students, Manish is at position 30 from the top. What is Manish's rank from the bottom?",
+    "options": [
+      "8",
+      "7",
+      "30",
+      "6"
+    ],
+    "answer": "7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from bottom = Total − (Rank from top) + 1 = 36 − 30 + 1 = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 57 people, Kriti is 10th from the left and Komal is 13th from the right. How many people sit strictly between Kriti and Komal?",
+    "options": [
+      "35",
+      "36",
+      "34",
+      "33"
+    ],
+    "answer": "34",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 10 + 13 = 23 < 57, there is no overlap.\n• Persons between = Total − (L + R) = 57 − (10 + 13) = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option C (34). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Pankaj is 19th from the left and Pallavi is 20th from the right. When they interchange their positions, Pankaj becomes 42nd from the left. How many students are there in the row?",
+    "options": [
+      "60",
+      "61",
+      "62",
+      "38"
+    ],
+    "answer": "61",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Pankaj occupies Pallavi's original spot, which is 42nd from the left and 20th from the right.\n• Total = 42 + 20 − 1 = 61.\nStep 3: Check & Final Answer\nCorrect choice: Option B (61). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Bhavna, Harsh, Omkar, Isha) are compared by height: Exactly 1 person is taller than Omkar. Isha is strictly between Omkar and Harsh. Who is the second shortest?",
+    "options": [
+      "Isha",
+      "Omkar",
+      "Harsh",
+      "Bhavna"
+    ],
+    "answer": "Isha",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from tallest to shortest is: Bhavna > Omkar > Isha > Harsh.\n• Thus, the second shortest is Isha.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Isha). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a queue, Rahul ranks 18th from the front and 36th from the back. How many persons are there in the queue?",
+    "options": [
+      "53",
+      "55",
+      "54",
+      "52"
+    ],
+    "answer": "53",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from front) + (Rank from back) − 1 = 18 + 36 − 1 = 53.\nStep 3: Check & Final Answer\nCorrect choice: Option A (53). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 52 students, Nitin is at position 45 from the start. What is Nitin's rank from the end?",
+    "options": [
+      "9",
+      "7",
+      "45",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from end = Total − (Rank from start) + 1 = 52 − 45 + 1 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 45 people, Arjun is 19th from the left and Kiran is 20th from the right. How many people sit strictly between Arjun and Kiran?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 19 + 20 = 39 < 45, there is no overlap.\n• Persons between = Total − (L + R) = 45 − (19 + 20) = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Harsh is 10th from the left and Chetan is 13th from the right. When they interchange their positions, Harsh becomes 34th from the left. How many students are there in the row?",
+    "options": [
+      "46",
+      "47",
+      "22",
+      "45"
+    ],
+    "answer": "46",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Harsh occupies Chetan's original spot, which is 34th from the left and 13th from the right.\n• Total = 34 + 13 − 1 = 46.\nStep 3: Check & Final Answer\nCorrect choice: Option A (46). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Sneha, Pooja, Divya, Rohan) are compared by age: Exactly 1 person is younger than Sneha. Divya is older than Pooja. Exactly 1 person is older than Rohan. Who is the second youngest?",
+    "options": [
+      "Divya",
+      "Sneha",
+      "Rohan",
+      "Pooja"
+    ],
+    "answer": "Sneha",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from oldest to youngest is: Divya > Rohan > Sneha > Pooja.\n• Thus, the second youngest is Sneha.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Sneha). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Total from Dual Ranks",
+    "question": "In a row, Yash ranks 35th from the left and 16th from the right. How many persons are there in the row?",
+    "options": [
+      "51",
+      "49",
+      "50",
+      "52"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Total from Dual Ranks (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Total = (Rank from left) + (Rank from right) − 1 = 35 + 16 − 1 = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option C (50). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Rank from Opposite End",
+    "question": "In a line of 78 students, Ankit is at position 64 from the end. What is Ankit's rank from the start?",
+    "options": [
+      "14",
+      "64",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Rank from Opposite End (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Rank from start = Total − (Rank from end) + 1 = 78 − 64 + 1 = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Persons Between (Non-overlap)",
+    "question": "In a row of 76 people, Tushar is 12th from the left and Kiran is 6th from the right. How many people sit strictly between Tushar and Kiran?",
+    "options": [
+      "58",
+      "57",
+      "59",
+      "60"
+    ],
+    "answer": "58",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Persons Between (Non-overlap) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• Since 12 + 6 = 18 < 76, there is no overlap.\n• Persons between = Total − (L + R) = 76 − (12 + 6) = 58.\nStep 3: Check & Final Answer\nCorrect choice: Option A (58). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  },
+  {
+    "id": "order-ranking-easy-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Interchange / Swap Total",
+    "question": "In a row of students, Ritu is 40th from the left and Dev is 32nd from the right. When they interchange their positions, Ritu becomes 17th from the left. How many students are there in the row?",
+    "options": [
+      "47",
+      "71",
+      "49",
+      "48"
+    ],
+    "answer": "48",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Interchange / Swap Total (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• After swapping, Ritu occupies Dev's original spot, which is 17th from the left and 32nd from the right.\n• Total = 17 + 32 − 1 = 48.\nStep 3: Check & Final Answer\nCorrect choice: Option D (48). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "order-ranking-easy-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Order and Ranking",
+    "difficulty": "easy",
+    "subtopic": "Comparison Order (4 Persons)",
+    "question": "Four friends (Isha, Rohan, Tanvi, Deepak) are compared by marks: Isha is higher-scoring than Tanvi. Deepak is strictly between Rohan and Tanvi. Rohan is strictly between Isha and Deepak. Who is the highest scorer?",
+    "options": [
+      "Isha",
+      "Deepak",
+      "Rohan",
+      "Tanvi"
+    ],
+    "answer": "Isha",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Order and Ranking — Comparison Order (4 Persons) (Easy). Visualize a 1-based line from start/left to end/right using Total = L + R − 1 (subtract 1 so the person is not counted twice).\nStep 2: Step-by-Step Solution\n• From the clues, the unique order from highest scorer to lowest scorer is: Isha > Rohan > Deepak > Tanvi.\n• Thus, the highest scorer is Isha.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Isha). Check L + R vs. Total to distinguish non-overlapping (L + R < Total) from overlapping cases before counting people strictly between.\nStep 4: Shortcut & Common Mistake\nIn position swaps, assign both coordinates to the SAME physical seat after the move. Pitfall: forgetting the ±1 endpoint adjustment."
+  }
+]

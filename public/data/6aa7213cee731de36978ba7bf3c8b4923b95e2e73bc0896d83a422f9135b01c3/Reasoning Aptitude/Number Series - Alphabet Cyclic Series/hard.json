@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "series-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 2, 3, 8, 27, 112, ?",
+    "options": [
+      "560",
+      "565",
+      "570",
+      "575"
+    ],
+    "answer": "565",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n+1) = t(n) × n + n (for n = 1, 2, 3, 4, 5).\n• Computing the next term yields 565.\nStep 3: Check & Final Answer\nCorrect choice: Option B (565). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): P, R, U, Z, G, R, ?",
+    "options": [
+      "D",
+      "F",
+      "E",
+      "G"
+    ],
+    "answer": "E",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow consecutive primes (2, 3, 5, 7, 11, 13) (forward +): +2, +3, +5, +7, +11, +13.\n• Applying +13 to R gives E.\nStep 3: Check & Final Answer\nCorrect choice: Option C (E). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 4, 10, 17, 28, 46, 74, 115, ?",
+    "options": [
+      "169",
+      "172",
+      "166",
+      "175"
+    ],
+    "answer": "172",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [6, 7, 11, 18, 28, 41].\n• 2nd diffs: [1, 4, 7, 10, 13].\n• 3rd diffs are constant (+3).\n• Extending gives next 2nd diff = 16, next 1st diff = 57, next term = 172.\nStep 3: Check & Final Answer\nCorrect choice: Option B (172). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): WZA, XWF, ZQK, CHP, GVU, ?",
+    "options": [
+      "MGZ",
+      "LGZ",
+      "LGY",
+      "LHZ"
+    ],
+    "answer": "LGZ",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts -3×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant +5 (mod 26).\n• Next term: LGZ.\nStep 3: Check & Final Answer\nCorrect choice: Option B (LGZ). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n170, 290, 362, 528, 842, 962, 1370",
+    "options": [
+      "1370",
+      "528",
+      "362",
+      "290"
+    ],
+    "answer": "528",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: p² +1 for consecutive primes [13, 17, 19, 23, 29, 31, 37] → exact series [170, 290, 362, 530, 842, 962, 1370].\n• Only 528 breaks the pattern (should be 530).\nStep 3: Check & Final Answer\nCorrect choice: Option B (528). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Cyclic Alphanumeric Series",
+    "question": "Find the next term in the series (cyclic mod 26): Q10, M14, I18, E22, A26, ?",
+    "options": [
+      "V3",
+      "W5",
+      "W4",
+      "X4"
+    ],
+    "answer": "W4",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Reverse-Cyclic Alphanumeric Series (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -4 cyclically; the number is the REVERSE alphabet position (Z=1, Y=2, …, A=26).\n• Next term: W4.\nStep 3: Check & Final Answer\nCorrect choice: Option C (W4). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 3, 4, 8, 26, 122, ?",
+    "options": [
+      "718",
+      "732",
+      "722",
+      "726"
+    ],
+    "answer": "722",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n! +2 for n = 1..6.\n• Therefore the next term is 722.\nStep 3: Check & Final Answer\nCorrect choice: Option C (722). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Rotation Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the cyclic rotation pattern:\nxq_qs_s_q",
+    "options": [
+      "sxq",
+      "qxx",
+      "sqx",
+      "sxx"
+    ],
+    "answer": "sxx",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Rotation Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Grouping into 3-letter blocks shows cyclic left rotations of 'xqs': xqs | qsx | sxq.\n• Missing letters: 'sxx'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (sxx). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 16, 3, 21, 9, 26, 27, X, Y, two terms X and Y are missing. Find the value of (X + Y).",
+    "options": [
+      "117",
+      "112",
+      "116",
+      "107"
+    ],
+    "answer": "112",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+5): [16, 21, 26, 31] ⇒ X = 31.\n• Even positions form a GP (×3): [3, 9, 27, 81] ⇒ Y = 81.\n• Thus Find the value of (X + Y) = 112.\nStep 3: Check & Final Answer\nCorrect choice: Option B (112). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nF6, H11, J18, L31, N38, P51",
+    "options": [
+      "H11",
+      "L31",
+      "J18",
+      "F6"
+    ],
+    "answer": "L31",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +2 cyclically (mod 26) and numbers follow n² +2 (n = 2..7): ['F6', 'H11', 'J18', 'L27', 'N38', 'P51'].\n• Only L31 is wrong (should be L27).\nStep 3: Check & Final Answer\nCorrect choice: Option B (L31). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 1, 2, 6, 21, 88, 445\nRow 2: 7, (a), (b), (c), (d)\nWhat number comes in place of (d)?",
+    "options": [
+      "242",
+      "236",
+      "228",
+      "232"
+    ],
+    "answer": "232",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = t(n) × n + n.\n• Applying the same rule starting from 7 gives Row 2: [7, 8, 18, 57, 232].\n• Hence (d) = 232.\nStep 3: Check & Final Answer\nCorrect choice: Option D (232). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series N8, K19, H30, E41, ..., what is the 19th term?",
+    "options": [
+      "L206",
+      "L217",
+      "M206",
+      "K206"
+    ],
+    "answer": "L206",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -3 (mod 26): (13 + 18×(-3)) mod 26 → L.\n• Numbers form an AP: 8 + (18)×11 = 206.\n• So the 19th term is L206.\nStep 3: Check & Final Answer\nCorrect choice: Option A (L206). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 3, 3, 7, 19, 131, ?",
+    "options": [
+      "2493",
+      "2487",
+      "2490",
+      "2484"
+    ],
+    "answer": "2487",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = t(n−1) × t(n−2) -2.\n• Thus the next term is 2487.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2487). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 28, 14, 14, 21, 42, 105, ?",
+    "options": [
+      "315",
+      "310",
+      "325",
+      "320"
+    ],
+    "answer": "315",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: multipliers ×0.5, ×1, ×1.5, ×2, ×2.5, ×3.\n• Computing the next term yields 315.\nStep 3: Check & Final Answer\nCorrect choice: Option A (315). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): W, U, R, M, F, U, ?",
+    "options": [
+      "J",
+      "G",
+      "I",
+      "H"
+    ],
+    "answer": "H",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow consecutive primes (2, 3, 5, 7, 11, 13) (backward −): -2, -3, -5, -7, -11, -13.\n• Applying -13 to U gives H.\nStep 3: Check & Final Answer\nCorrect choice: Option D (H). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 3, 7, 15, 30, 55, 93, 147, ?",
+    "options": [
+      "214",
+      "217",
+      "220",
+      "223"
+    ],
+    "answer": "220",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [4, 8, 15, 25, 38, 54].\n• 2nd diffs: [4, 7, 10, 13, 16].\n• 3rd diffs are constant (+3).\n• Extending gives next 2nd diff = 19, next 1st diff = 73, next term = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option C (220). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): WBM, XYR, ZSW, CJB, GXG, ?",
+    "options": [
+      "MIL",
+      "LIL",
+      "LIK",
+      "LJL"
+    ],
+    "answer": "LIL",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts -3×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant +5 (mod 26).\n• Next term: LIL.\nStep 3: Check & Final Answer\nCorrect choice: Option B (LIL). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n360, 528, 843, 960, 1368, 1680, 1848",
+    "options": [
+      "528",
+      "360",
+      "1368",
+      "843"
+    ],
+    "answer": "843",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: p² -1 for consecutive primes [19, 23, 29, 31, 37, 41, 43] → exact series [360, 528, 840, 960, 1368, 1680, 1848].\n• Only 843 breaks the pattern (should be 840).\nStep 3: Check & Final Answer\nCorrect choice: Option D (843). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Cyclic Alphanumeric Series",
+    "question": "Find the next term in the series (cyclic mod 26): T7, P11, L15, H19, D23, ?",
+    "options": [
+      "Y0",
+      "Z2",
+      "A1",
+      "Z1"
+    ],
+    "answer": "Z1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Reverse-Cyclic Alphanumeric Series (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -4 cyclically; the number is the REVERSE alphabet position (Z=1, Y=2, …, A=26).\n• Next term: Z1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Z1). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 18, 48, 100, 180, 294, 448, ?",
+    "options": [
+      "648",
+      "644",
+      "658",
+      "652"
+    ],
+    "answer": "648",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n³ − n² starting at n = 3.\n• Therefore the next term is 648.\nStep 3: Check & Final Answer\nCorrect choice: Option A (648). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Rotation Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the cyclic rotation pattern:\nx_cqac_xcq_aq_ac",
+    "options": [
+      "aaxx",
+      "aqqx",
+      "aqxx",
+      "axxx"
+    ],
+    "answer": "aqxx",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Rotation Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Grouping into 4-letter blocks shows cyclic left rotations of 'xacq': xacq | acqx | cqxa | qxac.\n• Missing letters: 'aqxx'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (aqxx). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 7, 5, 11, 10, 15, 20, X, Y, two terms X and Y are missing. Find the value of (Y − X).",
+    "options": [
+      "17",
+      "16",
+      "25",
+      "21"
+    ],
+    "answer": "21",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+4): [7, 11, 15, 19] ⇒ X = 19.\n• Even positions form a GP (×2): [5, 10, 20, 40] ⇒ Y = 40.\n• Thus Find the value of (Y − X) = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option D (21). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nR15, W24, B33, G48, L63, Q80",
+    "options": [
+      "W24",
+      "B33",
+      "R15",
+      "L63"
+    ],
+    "answer": "B33",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +5 cyclically (mod 26) and numbers follow n² -1 (n = 4..9): ['R15', 'W24', 'B35', 'G48', 'L63', 'Q80'].\n• Only B33 is wrong (should be B35).\nStep 3: Check & Final Answer\nCorrect choice: Option B (B33). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 2, 3, 8, 27, 112, 565\nRow 2: 7, (a), (b), (c), (d)\nWhat number comes in place of (d)?",
+    "options": [
+      "236",
+      "228",
+      "242",
+      "232"
+    ],
+    "answer": "232",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = t(n) × n + n.\n• Applying the same rule starting from 7 gives Row 2: [7, 8, 18, 57, 232].\n• Hence (d) = 232.\nStep 3: Check & Final Answer\nCorrect choice: Option D (232). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series M9, V17, E25, N33, ..., what is the 19th term?",
+    "options": [
+      "S161",
+      "T153",
+      "S153",
+      "R153"
+    ],
+    "answer": "S153",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +9 (mod 26): (12 + 18×(9)) mod 26 → S.\n• Numbers form an AP: 9 + (18)×8 = 153.\n• So the 19th term is S153.\nStep 3: Check & Final Answer\nCorrect choice: Option C (S153). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 5, 4, 13, 30, 73, 176, ?",
+    "options": [
+      "425",
+      "431",
+      "428",
+      "422"
+    ],
+    "answer": "425",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = 2·t(n−1) +1·t(n−2).\n• Thus the next term is 425.\nStep 3: Check & Final Answer\nCorrect choice: Option A (425). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): D, F, I, N, U, F, ?",
+    "options": [
+      "S",
+      "T",
+      "R",
+      "U"
+    ],
+    "answer": "S",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow consecutive primes (2, 3, 5, 7, 11, 13) (forward +): +2, +3, +5, +7, +11, +13.\n• Applying +13 to F gives S.\nStep 3: Check & Final Answer\nCorrect choice: Option A (S). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 2, 5, 12, 26, 50, 87, 140, ?",
+    "options": [
+      "215",
+      "209",
+      "206",
+      "212"
+    ],
+    "answer": "212",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [3, 7, 14, 24, 37, 53].\n• 2nd diffs: [4, 7, 10, 13, 16].\n• 3rd diffs are constant (+3).\n• Extending gives next 2nd diff = 19, next 1st diff = 72, next term = 212.\nStep 3: Check & Final Answer\nCorrect choice: Option D (212). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): GUC, HSZ, JOW, MIT, QAQ, ?",
+    "options": [
+      "VQN",
+      "VRN",
+      "VQM",
+      "WQN"
+    ],
+    "answer": "VQN",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts -2×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant -3 (mod 26).\n• Next term: VQN.\nStep 3: Check & Final Answer\nCorrect choice: Option A (VQN). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n100, 180, 291, 448, 648, 900, 1210",
+    "options": [
+      "900",
+      "1210",
+      "291",
+      "648"
+    ],
+    "answer": "291",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: n³ − n² for n = 5..11 → exact series [100, 180, 294, 448, 648, 900, 1210].\n• Only 291 breaks the pattern (should be 294).\nStep 3: Check & Final Answer\nCorrect choice: Option C (291). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Position-Sum Alphanumeric Triplets",
+    "question": "Find the next term in the series (A=1..Z=26, cyclic mod 26): X43S, B18P, F19M, J20J, ?",
+    "options": [
+      "N21G",
+      "O21G",
+      "N21H",
+      "N23G"
+    ],
+    "answer": "N21G",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Position-Sum Alphanumeric Triplets (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +4, 2nd (right) letter shifts -3 (mod 26), and the middle number equals the sum of their 1-based positions.\n• Next term: N21G.\nStep 3: Check & Final Answer\nCorrect choice: Option A (N21G). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Growing-Block Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the pattern:\nax_x_axx_axx_xaxxxxx",
+    "options": [
+      "axxa",
+      "axax",
+      "axxx",
+      "xxxx"
+    ],
+    "answer": "axxx",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Growing-Block Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• The pattern consists of growing blocks ax axx axxx axxxx axxxxx (one 'a' followed by 1, 2, 3, 4, 5 'x's).\n• Missing letters: 'axxx'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (axxx). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 4, 5, 12, 10, 20, 20, X, Y, two terms X and Y are missing. Find the value of (X + Y).",
+    "options": [
+      "68",
+      "76",
+      "72",
+      "60"
+    ],
+    "answer": "68",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+8): [4, 12, 20, 28] ⇒ X = 28.\n• Even positions form a GP (×2): [5, 10, 20, 40] ⇒ Y = 40.\n• Thus Find the value of (X + Y) = 68.\nStep 3: Check & Final Answer\nCorrect choice: Option A (68). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nU12, Y19, C28, G43, K52, O67",
+    "options": [
+      "G43",
+      "C28",
+      "K52",
+      "U12"
+    ],
+    "answer": "G43",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +4 cyclically (mod 26) and numbers follow n² +3 (n = 3..8): ['U12', 'Y19', 'C28', 'G39', 'K52', 'O67'].\n• Only G43 is wrong (should be G39).\nStep 3: Check & Final Answer\nCorrect choice: Option A (G43). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 1, 2, 6, 21, 88, 445\nRow 2: 6, (a), (b), (c), (d)\nWhat number comes in place of (d)?",
+    "options": [
+      "212",
+      "208",
+      "218",
+      "204"
+    ],
+    "answer": "208",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = t(n) × n + n.\n• Applying the same rule starting from 6 gives Row 2: [6, 7, 16, 51, 208].\n• Hence (d) = 208.\nStep 3: Check & Final Answer\nCorrect choice: Option B (208). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series O14, R22, U30, X38, ..., what is the 23th term?",
+    "options": [
+      "C198",
+      "D190",
+      "B190",
+      "C190"
+    ],
+    "answer": "C190",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +3 (mod 26): (14 + 22×(3)) mod 26 → C.\n• Numbers form an AP: 14 + (22)×8 = 190.\n• So the 23th term is C190.\nStep 3: Check & Final Answer\nCorrect choice: Option D (C190). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 1, 6, 11, 16, 21, 26, ?",
+    "options": [
+      "34",
+      "28",
+      "31",
+      "37"
+    ],
+    "answer": "31",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = 2·t(n−1) -1·t(n−2).\n• Thus the next term is 31.\nStep 3: Check & Final Answer\nCorrect choice: Option C (31). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 8, 4, 4, 6, 12, 30, ?",
+    "options": [
+      "90",
+      "100",
+      "95",
+      "85"
+    ],
+    "answer": "90",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: multipliers ×0.5, ×1, ×1.5, ×2, ×2.5, ×3.\n• Computing the next term yields 90.\nStep 3: Check & Final Answer\nCorrect choice: Option A (90). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): H, F, C, X, Q, F, ?",
+    "options": [
+      "T",
+      "R",
+      "U",
+      "S"
+    ],
+    "answer": "S",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow consecutive primes (2, 3, 5, 7, 11, 13) (backward −): -2, -3, -5, -7, -11, -13.\n• Applying -13 to F gives S.\nStep 3: Check & Final Answer\nCorrect choice: Option D (S). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 14, 17, 21, 28, 40, 59, 87, ?",
+    "options": [
+      "128",
+      "124",
+      "122",
+      "126"
+    ],
+    "answer": "126",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [3, 4, 7, 12, 19, 28].\n• 2nd diffs: [1, 3, 5, 7, 9].\n• 3rd diffs are constant (+2).\n• Extending gives next 2nd diff = 11, next 1st diff = 39, next term = 126.\nStep 3: Check & Final Answer\nCorrect choice: Option D (126). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): RRC, STY, UXU, XDQ, BLM, ?",
+    "options": [
+      "GVH",
+      "GVI",
+      "HVI",
+      "GWI"
+    ],
+    "answer": "GVI",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts +2×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant -4 (mod 26).\n• Next term: GVI.\nStep 3: Check & Final Answer\nCorrect choice: Option B (GVI). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n100, 180, 294, 448, 642, 900, 1210",
+    "options": [
+      "642",
+      "900",
+      "294",
+      "448"
+    ],
+    "answer": "642",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: n³ − n² for n = 5..11 → exact series [100, 180, 294, 448, 648, 900, 1210].\n• Only 642 breaks the pattern (should be 648).\nStep 3: Check & Final Answer\nCorrect choice: Option A (642). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Cyclic Alphanumeric Series",
+    "question": "Find the next term in the series (cyclic mod 26): T7, Q10, N13, K16, H19, ?",
+    "options": [
+      "F22",
+      "E23",
+      "D21",
+      "E22"
+    ],
+    "answer": "E22",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Reverse-Cyclic Alphanumeric Series (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -3 cyclically; the number is the REVERSE alphabet position (Z=1, Y=2, …, A=26).\n• Next term: E22.\nStep 3: Check & Final Answer\nCorrect choice: Option D (E22). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 130, 222, 350, 520, 738, 1010, ?",
+    "options": [
+      "1352",
+      "1342",
+      "1338",
+      "1346"
+    ],
+    "answer": "1342",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n³ + n starting at n = 5.\n• Therefore the next term is 1342.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1342). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Growing-Block Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the pattern:\nay_y_ayy_ayy_yayyyyy",
+    "options": [
+      "yyyy",
+      "ayay",
+      "aayy",
+      "ayyy"
+    ],
+    "answer": "ayyy",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Growing-Block Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• The pattern consists of growing blocks ay ayy ayyy ayyyy ayyyyy (one 'a' followed by 1, 2, 3, 4, 5 'y's).\n• Missing letters: 'ayyy'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (ayyy). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 17, 4, 20, 8, 23, 16, X, Y, two terms X and Y are missing. Find the value of (Y − X).",
+    "options": [
+      "3",
+      "9",
+      "6",
+      "10"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+3): [17, 20, 23, 26] ⇒ X = 26.\n• Even positions form a GP (×2): [4, 8, 16, 32] ⇒ Y = 32.\n• Thus Find the value of (Y − X) = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nB7, Z16, X19, V28, T39, R52",
+    "options": [
+      "T39",
+      "X19",
+      "Z16",
+      "R52"
+    ],
+    "answer": "Z16",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -2 cyclically (mod 26) and numbers follow n² +3 (n = 2..7): ['B7', 'Z12', 'X19', 'V28', 'T39', 'R52'].\n• Only Z16 is wrong (should be Z12).\nStep 3: Check & Final Answer\nCorrect choice: Option C (Z16). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 3, 4, 10, 33, 136, 685\nRow 2: 4, (a), (b), (c), (d), (e)\nWhat number comes in place of (e)?",
+    "options": [
+      "815",
+      "801",
+      "805",
+      "809"
+    ],
+    "answer": "805",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = t(n) × n + n.\n• Applying the same rule starting from 4 gives Row 2: [4, 5, 12, 39, 160, 805].\n• Hence (e) = 805.\nStep 3: Check & Final Answer\nCorrect choice: Option C (805). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series L13, G17, B21, W25, ..., what is the 13th term?",
+    "options": [
+      "D65",
+      "D61",
+      "C61",
+      "E61"
+    ],
+    "answer": "D61",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -5 (mod 26): (11 + 12×(-5)) mod 26 → D.\n• Numbers form an AP: 13 + (12)×4 = 61.\n• So the 13th term is D61.\nStep 3: Check & Final Answer\nCorrect choice: Option B (D61). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 5, 6, 16, 28, 60, 116, ?",
+    "options": [
+      "233",
+      "239",
+      "242",
+      "236"
+    ],
+    "answer": "236",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = 1·t(n−1) +2·t(n−2).\n• Thus the next term is 236.\nStep 3: Check & Final Answer\nCorrect choice: Option D (236). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 3, 4, 10, 33, 136, ?",
+    "options": [
+      "685",
+      "680",
+      "695",
+      "690"
+    ],
+    "answer": "685",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n+1) = t(n) × n + n (for n = 1, 2, 3, 4, 5).\n• Computing the next term yields 685.\nStep 3: Check & Final Answer\nCorrect choice: Option A (685). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): Z, A, E, N, D, ?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "E"
+    ],
+    "answer": "C",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow consecutive squares (1, 4, 9, 16, 25) (forward +): +1, +4, +9, +16, +25.\n• Applying +25 to D gives C.\nStep 3: Check & Final Answer\nCorrect choice: Option B (C). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 2, 4, 9, 18, 32, 52, 79, ?",
+    "options": [
+      "113",
+      "112",
+      "114",
+      "115"
+    ],
+    "answer": "114",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [2, 5, 9, 14, 20, 27].\n• 2nd diffs: [3, 4, 5, 6, 7].\n• 3rd diffs are constant (+1).\n• Extending gives next 2nd diff = 8, next 1st diff = 35, next term = 114.\nStep 3: Check & Final Answer\nCorrect choice: Option C (114). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): UXG, VZC, XDY, AJU, ERQ, ?",
+    "options": [
+      "JBL",
+      "JCM",
+      "JBM",
+      "KBM"
+    ],
+    "answer": "JBM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts +2×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant -4 (mod 26).\n• Next term: JBM.\nStep 3: Check & Final Answer\nCorrect choice: Option C (JBM). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n172, 292, 360, 532, 844, 964, 1372",
+    "options": [
+      "532",
+      "360",
+      "1372",
+      "844"
+    ],
+    "answer": "360",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: p² +3 for consecutive primes [13, 17, 19, 23, 29, 31, 37] → exact series [172, 292, 364, 532, 844, 964, 1372].\n• Only 360 breaks the pattern (should be 364).\nStep 3: Check & Final Answer\nCorrect choice: Option B (360). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Position-Sum Alphanumeric Triplets",
+    "question": "Find the next term in the series (A=1..Z=26, cyclic mod 26): B22T, E22Q, H22N, K22K, ?",
+    "options": [
+      "N24H",
+      "N22I",
+      "O22H",
+      "N22H"
+    ],
+    "answer": "N22H",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Position-Sum Alphanumeric Triplets (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +3, 2nd (right) letter shifts -3 (mod 26), and the middle number equals the sum of their 1-based positions.\n• Next term: N22H.\nStep 3: Check & Final Answer\nCorrect choice: Option D (N22H). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 180, 294, 448, 648, 900, 1210, ?",
+    "options": [
+      "1588",
+      "1594",
+      "1584",
+      "1580"
+    ],
+    "answer": "1584",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n³ − n² starting at n = 6.\n• Therefore the next term is 1584.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1584). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Growing-Block Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the pattern:\nxb_b_xbb_xbb_bxbbbbb",
+    "options": [
+      "xbbb",
+      "xxbb",
+      "xbxb",
+      "xbbx"
+    ],
+    "answer": "xbbb",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Growing-Block Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• The pattern consists of growing blocks xb xbb xbbb xbbbb xbbbbb (one 'x' followed by 1, 2, 3, 4, 5 'b's).\n• Missing letters: 'xbbb'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (xbbb). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 4, 3, 12, 6, 20, 12, X, Y, two terms X and Y are missing. Find the value of (X + Y).",
+    "options": [
+      "44",
+      "52",
+      "60",
+      "56"
+    ],
+    "answer": "52",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+8): [4, 12, 20, 28] ⇒ X = 28.\n• Even positions form a GP (×2): [3, 6, 12, 24] ⇒ Y = 24.\n• Thus Find the value of (X + Y) = 52.\nStep 3: Check & Final Answer\nCorrect choice: Option B (52). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nH39, J52, L65, N84, P103, R124",
+    "options": [
+      "N84",
+      "P103",
+      "L65",
+      "J52"
+    ],
+    "answer": "L65",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +2 cyclically (mod 26) and numbers follow n² +3 (n = 6..11): ['H39', 'J52', 'L67', 'N84', 'P103', 'R124'].\n• Only L65 is wrong (should be L67).\nStep 3: Check & Final Answer\nCorrect choice: Option C (L65). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 4, 5, 12, 39, 160, 805\nRow 2: 8, (a), (b), (c), (d), (e)\nWhat number comes in place of (e)?",
+    "options": [
+      "1289",
+      "1295",
+      "1285",
+      "1281"
+    ],
+    "answer": "1285",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = t(n) × n + n.\n• Applying the same rule starting from 8 gives Row 2: [8, 9, 20, 63, 256, 1285].\n• Hence (e) = 1285.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1285). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series Q14, Z20, I26, R32, ..., what is the 17th term?",
+    "options": [
+      "E116",
+      "F110",
+      "D110",
+      "E110"
+    ],
+    "answer": "E110",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +9 (mod 26): (16 + 16×(9)) mod 26 → E.\n• Numbers form an AP: 14 + (16)×6 = 110.\n• So the 17th term is E110.\nStep 3: Check & Final Answer\nCorrect choice: Option D (E110). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 1, 6, 4, 22, 86, ?",
+    "options": [
+      "1887",
+      "1896",
+      "1890",
+      "1893"
+    ],
+    "answer": "1890",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = t(n−1) × t(n−2) -2.\n• Thus the next term is 1890.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1890). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): I, H, D, U, E, ?",
+    "options": [
+      "F",
+      "G",
+      "E",
+      "H"
+    ],
+    "answer": "F",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow consecutive squares (1, 4, 9, 16, 25) (backward −): -1, -4, -9, -16, -25.\n• Applying -25 to E gives F.\nStep 3: Check & Final Answer\nCorrect choice: Option A (F). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 4, 9, 15, 23, 34, 49, 69, ?",
+    "options": [
+      "94",
+      "95",
+      "93",
+      "96"
+    ],
+    "answer": "95",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [5, 6, 8, 11, 15, 20].\n• 2nd diffs: [1, 2, 3, 4, 5].\n• 3rd diffs are constant (+1).\n• Extending gives next 2nd diff = 6, next 1st diff = 26, next term = 95.\nStep 3: Check & Final Answer\nCorrect choice: Option B (95). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): XDK, YBH, AXE, DRB, HJY, ?",
+    "options": [
+      "MZV",
+      "MAV",
+      "NZV",
+      "MZU"
+    ],
+    "answer": "MZV",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts -2×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant -3 (mod 26).\n• Next term: MZV.\nStep 3: Check & Final Answer\nCorrect choice: Option A (MZV). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n48, 100, 186, 294, 448, 648, 900",
+    "options": [
+      "100",
+      "186",
+      "48",
+      "900"
+    ],
+    "answer": "186",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: n³ − n² for n = 4..10 → exact series [48, 100, 180, 294, 448, 648, 900].\n• Only 186 breaks the pattern (should be 180).\nStep 3: Check & Final Answer\nCorrect choice: Option B (186). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Position-Sum Alphanumeric Triplets",
+    "question": "Find the next term in the series (A=1..Z=26, cyclic mod 26): F30X, J30T, N30P, R30L, ?",
+    "options": [
+      "W30H",
+      "V32H",
+      "V30I",
+      "V30H"
+    ],
+    "answer": "V30H",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Position-Sum Alphanumeric Triplets (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +4, 2nd (right) letter shifts -4 (mod 26), and the middle number equals the sum of their 1-based positions.\n• Next term: V30H.\nStep 3: Check & Final Answer\nCorrect choice: Option D (V30H). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 68, 130, 222, 350, 520, 738, ?",
+    "options": [
+      "1010",
+      "1014",
+      "1020",
+      "1006"
+    ],
+    "answer": "1010",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n³ + n starting at n = 4.\n• Therefore the next term is 1010.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1010). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Rotation Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the cyclic rotation pattern:\n_zbzb__dz",
+    "options": [
+      "ddb",
+      "zdb",
+      "dzb",
+      "dbb"
+    ],
+    "answer": "ddb",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Rotation Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Grouping into 3-letter blocks shows cyclic left rotations of 'dzb': dzb | zbd | bdz.\n• Missing letters: 'ddb'.\nStep 3: Check & Final Answer\nCorrect choice: Option A (ddb). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 16, 6, 21, 12, 26, 24, X, Y, two terms X and Y are missing. Find the value of (Y − X).",
+    "options": [
+      "12",
+      "17",
+      "22",
+      "21"
+    ],
+    "answer": "17",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+5): [16, 21, 26, 31] ⇒ X = 31.\n• Even positions form a GP (×2): [6, 12, 24, 48] ⇒ Y = 48.\n• Thus Find the value of (Y − X) = 17.\nStep 3: Check & Final Answer\nCorrect choice: Option B (17). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nT24, V35, W48, Z63, B80, D99",
+    "options": [
+      "V35",
+      "Z63",
+      "W48",
+      "B80"
+    ],
+    "answer": "W48",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +2 cyclically (mod 26) and numbers follow n² -1 (n = 5..10): ['T24', 'V35', 'X48', 'Z63', 'B80', 'D99'].\n• Only W48 is wrong (should be X48).\nStep 3: Check & Final Answer\nCorrect choice: Option C (W48). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 2, 2, 2, 2, 2, 2\nRow 2: 10, (a), (b), (c), (d), (e)\nWhat number comes in place of (e)?",
+    "options": [
+      "268",
+      "262",
+      "254",
+      "258"
+    ],
+    "answer": "258",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = 2×t(n) -2.\n• Applying the same rule starting from 10 gives Row 2: [10, 18, 34, 66, 130, 258].\n• Hence (e) = 258.\nStep 3: Check & Final Answer\nCorrect choice: Option D (258). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series R9, U20, X31, A42, ..., what is the 17th term?",
+    "options": [
+      "N185",
+      "M185",
+      "O185",
+      "N196"
+    ],
+    "answer": "N185",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +3 (mod 26): (17 + 16×(3)) mod 26 → N.\n• Numbers form an AP: 9 + (16)×11 = 185.\n• So the 17th term is N185.\nStep 3: Check & Final Answer\nCorrect choice: Option A (N185). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 2, 3, 8, 19, 46, 111, ?",
+    "options": [
+      "268",
+      "271",
+      "274",
+      "265"
+    ],
+    "answer": "268",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = 2·t(n−1) +1·t(n−2).\n• Thus the next term is 268.\nStep 3: Check & Final Answer\nCorrect choice: Option A (268). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 5, 6, 14, 45, 184, ?",
+    "options": [
+      "920",
+      "925",
+      "930",
+      "935"
+    ],
+    "answer": "925",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n+1) = t(n) × n + n (for n = 1, 2, 3, 4, 5).\n• Computing the next term yields 925.\nStep 3: Check & Final Answer\nCorrect choice: Option B (925). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Special Shifts",
+    "question": "Find the next letter in the cyclic alphabet series (mod 26, wrapping Z↔A): P, Q, R, T, W, B, ?",
+    "options": [
+      "I",
+      "K",
+      "L",
+      "J"
+    ],
+    "answer": "J",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Special Shifts (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Shift magnitudes follow Fibonacci numbers (1, 1, 2, 3, 5, 8) (forward +): +1, +1, +2, +3, +5, +8.\n• Applying +8 to B gives J.\nStep 3: Check & Final Answer\nCorrect choice: Option D (J). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 13, 16, 23, 37, 61, 98, 151, ?",
+    "options": [
+      "217",
+      "223",
+      "220",
+      "226"
+    ],
+    "answer": "223",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [3, 7, 14, 24, 37, 53].\n• 2nd diffs: [4, 7, 10, 13, 16].\n• 3rd diffs are constant (+3).\n• Extending gives next 2nd diff = 19, next 1st diff = 72, next term = 223.\nStep 3: Check & Final Answer\nCorrect choice: Option B (223). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): XRF, YTK, AXP, DDU, HLZ, ?",
+    "options": [
+      "MWE",
+      "MVD",
+      "NVE",
+      "MVE"
+    ],
+    "answer": "MVE",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts +2×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant +5 (mod 26).\n• Next term: MVE.\nStep 3: Check & Final Answer\nCorrect choice: Option D (MVE). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n52, 124, 172, 292, 360, 532, 844",
+    "options": [
+      "532",
+      "124",
+      "292",
+      "360"
+    ],
+    "answer": "360",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: p² +3 for consecutive primes [7, 11, 13, 17, 19, 23, 29] → exact series [52, 124, 172, 292, 364, 532, 844].\n• Only 360 breaks the pattern (should be 364).\nStep 3: Check & Final Answer\nCorrect choice: Option D (360). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 2, 3, 7, 25, 121, ?",
+    "options": [
+      "721",
+      "731",
+      "725",
+      "717"
+    ],
+    "answer": "721",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n! +1 for n = 1..6.\n• Therefore the next term is 721.\nStep 3: Check & Final Answer\nCorrect choice: Option A (721). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Growing-Block Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the pattern:\nmy_y_myy_myy_ymyyyyy",
+    "options": [
+      "myym",
+      "mmyy",
+      "mymy",
+      "myyy"
+    ],
+    "answer": "myyy",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Growing-Block Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• The pattern consists of growing blocks my myy myyy myyyy myyyyy (one 'm' followed by 1, 2, 3, 4, 5 'y's).\n• Missing letters: 'myyy'.\nStep 3: Check & Final Answer\nCorrect choice: Option D (myyy). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 10, 2, 16, 4, 22, 8, X, Y, two terms X and Y are missing. Find the value of (Y − X).",
+    "options": [
+      "-18",
+      "-8",
+      "-6",
+      "-12"
+    ],
+    "answer": "-12",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+6): [10, 16, 22, 28] ⇒ X = 28.\n• Even positions form a GP (×2): [2, 4, 8, 16] ⇒ Y = 16.\n• Thus Find the value of (Y − X) = -12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (-12). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nU8, R15, O24, L32, I48, F63",
+    "options": [
+      "L32",
+      "F63",
+      "O24",
+      "I48"
+    ],
+    "answer": "L32",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift -3 cyclically (mod 26) and numbers follow n² -1 (n = 3..8): ['U8', 'R15', 'O24', 'L35', 'I48', 'F63'].\n• Only L32 is wrong (should be L35).\nStep 3: Check & Final Answer\nCorrect choice: Option A (L32). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 4, 5, 12, 39, 160, 805\nRow 2: 6, (a), (b), (c), (d), (e)\nWhat number comes in place of (e)?",
+    "options": [
+      "1045",
+      "1049",
+      "1041",
+      "1055"
+    ],
+    "answer": "1045",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = t(n) × n + n.\n• Applying the same rule starting from 6 gives Row 2: [6, 7, 16, 51, 208, 1045].\n• Hence (e) = 1045.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1045). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series G18, N24, U30, B36, ..., what is the 21th term?",
+    "options": [
+      "R138",
+      "P138",
+      "Q138",
+      "Q144"
+    ],
+    "answer": "Q138",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +7 (mod 26): (6 + 20×(7)) mod 26 → Q.\n• Numbers form an AP: 18 + (20)×6 = 138.\n• So the 21th term is Q138.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Q138). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 3, 2, 5, 9, 44, ?",
+    "options": [
+      "398",
+      "395",
+      "392",
+      "401"
+    ],
+    "answer": "395",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = t(n−1) × t(n−2) -1.\n• Thus the next term is 395.\nStep 3: Check & Final Answer\nCorrect choice: Option B (395). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 4, 5, 12, 39, 160, ?",
+    "options": [
+      "815",
+      "810",
+      "800",
+      "805"
+    ],
+    "answer": "805",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n+1) = t(n) × n + n (for n = 1, 2, 3, 4, 5).\n• Computing the next term yields 805.\nStep 3: Check & Final Answer\nCorrect choice: Option D (805). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: 3rd-Order Difference",
+    "question": "Find the next term in the series: 2, 8, 17, 30, 48, 72, 103, ?",
+    "options": [
+      "140",
+      "141",
+      "142",
+      "143"
+    ],
+    "answer": "142",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: 3rd-Order Difference (Hard). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• 1st diffs: [6, 9, 13, 18, 24, 31].\n• 2nd diffs: [3, 4, 5, 6, 7].\n• 3rd diffs are constant (+1).\n• Extending gives next 2nd diff = 8, next 1st diff = 39, next term = 142.\nStep 3: Check & Final Answer\nCorrect choice: Option C (142). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "series-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphabet Cyclic Series: Variable Multi-Letter",
+    "question": "Find the next 3-letter term (cyclic mod 26): DFX, ECZ, GWB, JND, NBF, ?",
+    "options": [
+      "SNH",
+      "SMH",
+      "SMG",
+      "TMH"
+    ],
+    "answer": "SMH",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphabet Cyclic Series: Variable Multi-Letter (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +1, +2, +3, +4, +5; 2nd letter shifts -3×1, ×2, ×3, ×4, ×5; 3rd letter shifts constant +2 (mod 26).\n• Next term: SMH.\nStep 3: Check & Final Answer\nCorrect choice: Option B (SMH). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Wrong Number Out (Hard)",
+    "question": "Identify the WRONG term in the following series:\n4, 18, 48, 100, 176, 294, 448",
+    "options": [
+      "176",
+      "4",
+      "448",
+      "294"
+    ],
+    "answer": "176",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Wrong Number Out (Hard) (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: n³ − n² for n = 2..8 → exact series [4, 18, 48, 100, 180, 294, 448].\n• Only 176 breaks the pattern (should be 180).\nStep 3: Check & Final Answer\nCorrect choice: Option A (176). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Position-Sum Alphanumeric Triplets",
+    "question": "Find the next term in the series (A=1..Z=26, cyclic mod 26): P39W, S38S, V37O, Y36K, ?",
+    "options": [
+      "B9G",
+      "B11G",
+      "B9H",
+      "C9G"
+    ],
+    "answer": "B9G",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Position-Sum Alphanumeric Triplets (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• 1st letter shifts +3, 2nd (right) letter shifts -4 (mod 26), and the middle number equals the sum of their 1-based positions.\n• Next term: B9G.\nStep 3: Check & Final Answer\nCorrect choice: Option A (B9G). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Mixed Power / Prime / Factorial",
+    "question": "Find the next term in the series: 2, 10, 30, 68, 130, 222, ?",
+    "options": [
+      "360",
+      "354",
+      "350",
+      "346"
+    ],
+    "answer": "350",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Mixed Power / Prime / Factorial (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Pattern: n³ + n starting at n = 1.\n• Therefore the next term is 350.\nStep 3: Check & Final Answer\nCorrect choice: Option C (350). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Rotation Continuous Pattern",
+    "question": "Fill in the blanks (left to right) to complete the cyclic rotation pattern:\n_byby_ya_",
+    "options": [
+      "aay",
+      "ayb",
+      "aab",
+      "aaa"
+    ],
+    "answer": "aab",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Rotation Continuous Pattern (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Grouping into 3-letter blocks shows cyclic left rotations of 'aby': aby | bya | yab.\n• Missing letters: 'aab'.\nStep 3: Check & Final Answer\nCorrect choice: Option C (aab). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Double Missing Terms",
+    "question": "In the series 14, 6, 19, 12, 24, 24, X, Y, two terms X and Y are missing. Find the value of (X + Y).",
+    "options": [
+      "81",
+      "82",
+      "72",
+      "77"
+    ],
+    "answer": "77",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Double Missing Terms (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Odd positions form an AP (+5): [14, 19, 24, 29] ⇒ X = 29.\n• Even positions form a GP (×2): [6, 12, 24, 48] ⇒ Y = 48.\n• Thus Find the value of (X + Y) = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option D (77). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Wrong-Term-Out",
+    "question": "Which term does NOT fit the pattern in the following series?\nX10, A17, D26, I37, J50, M65",
+    "options": [
+      "X10",
+      "I37",
+      "D26",
+      "M65"
+    ],
+    "answer": "I37",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Alphanumeric Wrong-Term-Out (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +3 cyclically (mod 26) and numbers follow n² +1 (n = 3..8): ['X10', 'A17', 'D26', 'G37', 'J50', 'M65'].\n• Only I37 is wrong (should be G37).\nStep 3: Check & Final Answer\nCorrect choice: Option B (I37). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Two-Row Equivalent",
+    "question": "Row 2 follows the EXACT same pattern as Row 1:\nRow 1: 7, 12, 22, 42, 82, 162\nRow 2: 12, (a), (b), (c), (d)\nWhat number comes in place of (d)?",
+    "options": [
+      "162",
+      "166",
+      "172",
+      "158"
+    ],
+    "answer": "162",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Two-Row Equivalent (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Row 1 rule: t(n+1) = 2×t(n) -2.\n• Applying the same rule starting from 12 gives Row 2: [12, 22, 42, 82, 162].\n• Hence (d) = 162.\nStep 3: Check & Final Answer\nCorrect choice: Option A (162). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Cyclic Alphabet-Number N-th Term",
+    "question": "In the cyclic series G11, J21, M31, P41, ..., what is the 24th term?",
+    "options": [
+      "Y241",
+      "X241",
+      "X251",
+      "W241"
+    ],
+    "answer": "X241",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Cyclic Alphabet-Number N-th Term (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Letters shift +3 (mod 26): (6 + 23×(3)) mod 26 → X.\n• Numbers form an AP: 11 + (23)×10 = 241.\n• So the 24th term is X241.\nStep 3: Check & Final Answer\nCorrect choice: Option B (X241). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Term-Interaction Recurrence",
+    "question": "Find the next term in the series: 4, 8, 12, 16, 20, 24, ?",
+    "options": [
+      "28",
+      "31",
+      "34",
+      "25"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Term-Interaction Recurrence (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n) = 2·t(n−1) -1·t(n−2).\n• Thus the next term is 28.\nStep 3: Check & Final Answer\nCorrect choice: Option A (28). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  },
+  {
+    "id": "series-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Series / Alphabet Cyclic Series",
+    "difficulty": "hard",
+    "subtopic": "Number Series: Progressive Multiplier",
+    "question": "Find the next term in the series: 1, 2, 8, 33, 148, ?",
+    "options": [
+      "775",
+      "770",
+      "765",
+      "760"
+    ],
+    "answer": "765",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Series / Alphabet Cyclic Series — Number Series: Progressive Multiplier (Hard). Check first differences, second differences, and consecutive ratios for numbers; convert letters to A=1…Z=26 indices for cyclic alphabet series.\nStep 2: Step-by-Step Solution\n• Rule: t(n+1) = t(n) × n + n² (for n = 1, 2, 3, 4, 5).\n• Computing the next term yields 765.\nStep 3: Check & Final Answer\nCorrect choice: Option C (765). Verify your pattern reproduces ALL consecutive terms in the sequence, not just the last pair.\nStep 4: Shortcut & Common Mistake\nWrap past Z (26) by subtracting 26, or before A (1) by adding 26. Pitfall: overlooking alternating twin-series interleaved every second term."
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "tsd-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 400 m ahead. They start running at 21 km/h and 6 km/h respectively. How far will the policeman run to catch the thief?",
+    "options": [
+      "160 m",
+      "560 m",
+      "960 m",
+      "660 m"
+    ],
+    "answer": "560 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 15 km/h = 25/6 m/s.\n• Time to catch = 400 ÷ 25/6 = 96 sec.\n• Distance by policeman = 21 × 5/18 × 96 = 560 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (560 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 200 m long train runs at 68 km/h. In how many seconds will it pass a person jogging at 4 km/h in the opposite direction?",
+    "options": [
+      "10.6 sec",
+      "10 sec",
+      "8 sec",
+      "12 sec"
+    ],
+    "answer": "10 sec",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 68 + 4 = 72 km/h = 20 m/s.\n• Time = 200 ÷ 20 = 10 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "The distance between Mumbai and Hyderabad is 395 km. A train leaves Mumbai at 10:00 AM at 70 km/h towards Hyderabad. Another train leaves Hyderabad at 10:30 AM at 50 km/h towards Mumbai. At what time will they meet?",
+    "options": [
+      "1:18 PM",
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM"
+    ],
+    "answer": "1:30 PM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Before the second train starts (30 min), the first covers 70 × 1/2 = 35 km.\n• Remaining distance = 395 − 35 = 360 km.\n• Relative speed = 70 + 50 = 120 km/h → Time to meet = 360 ÷ 120 hr = 3 hr.\n• Meeting time = 10:30 AM + 3 hr = 1:30 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1:30 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Kiran goes from home to a park at 15 km/h and walks back at 50 km/h. If the total round trip takes 13 hr, find the total distance travelled.",
+    "options": [
+      "305 km",
+      "150 km",
+      "422.5 km",
+      "300 km"
+    ],
+    "answer": "300 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 13 × (15×50) ÷ 65 = 150 km.\n• Total round-trip distance = 2d = 300 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (300 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 16 seconds and a 240 m long platform in 24 seconds. What is the length of the train?",
+    "options": [
+      "520 m",
+      "480 m",
+      "160 m",
+      "440 m"
+    ],
+    "answer": "480 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 24 − 16 = 8 sec.\n• Speed = 240 ÷ 8 = 30 m/s.\n• Train length = 30 × 16 = 480 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (480 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Rohan commutes to the station and arrives 8 min late at 6 km/h, and arrives 5 min early at 12 km/h. What is the distance to the station?",
+    "options": [
+      "0.6 km",
+      "1.3 km",
+      "2.6 km",
+      "3.9 km"
+    ],
+    "answer": "2.6 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 8 + 5 = 13 min = 13/60 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (6 × 12) ÷ (12 − 6) × 13/60 = 2.6 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2.6 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 400 m ahead. The thief runs at 12 km/h and the policeman chases at 15 km/h. How long will it take the policeman to catch the thief?",
+    "options": [
+      "9 min",
+      "53 sec",
+      "8 min 30 sec",
+      "8 min"
+    ],
+    "answer": "8 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = (15 − 12) × 5/18 = 5/6 m/s.\n• Time = 400 ÷ 5/6 = 480 sec = 8 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a bus is 90 km/h, and including stoppages it is 72 km/h. For how many minutes does the bus stop per hour?",
+    "options": [
+      "15 min",
+      "12 min",
+      "17 min",
+      "18 min"
+    ],
+    "answer": "12 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 90 − 72 = 18 km.\n• Time taken to cover 18 km at 90 km/h = (18 ÷ 90) × 60 = 12 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "The distance between Jaipur and Mumbai is 380 km. A train leaves Jaipur at 10:00 AM at 40 km/h towards Mumbai. Another train leaves Mumbai at 12:00 PM at 60 km/h towards Jaipur. At what time will they meet?",
+    "options": [
+      "3:30 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "1:48 PM"
+    ],
+    "answer": "3:00 PM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Before the second train starts (2 hr), the first covers 40 × 2 = 80 km.\n• Remaining distance = 380 − 80 = 300 km.\n• Relative speed = 40 + 60 = 100 km/h → Time to meet = 300 ÷ 100 hr = 3 hr.\n• Meeting time = 12:00 PM + 3 hr = 3:00 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3:00 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Vikram covers one-third of a journey at 90 km/h, the next one-third at 30 km/h, and the final one-third at 45 km/h. Find the average speed for the entire journey.",
+    "options": [
+      "41 km/h",
+      "55 km/h",
+      "49 km/h",
+      "45 km/h"
+    ],
+    "answer": "45 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Average speed = 3 ÷ (1/90 + 1/30 + 1/45) = 3 ÷ 1/15 = 45 km/h.\n• (Do not take the arithmetic mean 55 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (45 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 4/7 of his usual speed, Tarun reaches the office 24 minutes late. What is his usual time to cover the same distance?",
+    "options": [
+      "42 min",
+      "47 min",
+      "32 min",
+      "56 min"
+    ],
+    "answer": "32 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 4:7 → Time ratio = 7:4.\n• Difference = 7 − 4 = 3 parts = 24 min → 1 part = 8 min.\n• Usual time = 4 × 8 = 32 min = 32 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (32 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Priya goes from home to a park at 10 km/h and walks back at 20 km/h. If the total round trip takes 9 hr, find the total distance travelled.",
+    "options": [
+      "125 km",
+      "60 km",
+      "120 km",
+      "135 km"
+    ],
+    "answer": "120 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 9 × (10×20) ÷ 30 = 60 km.\n• Total round-trip distance = 2d = 120 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 7 seconds and a 280 m long platform in 35 seconds. What is the length of the train?",
+    "options": [
+      "50 m",
+      "110 m",
+      "56 m",
+      "70 m"
+    ],
+    "answer": "70 m",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 35 − 7 = 28 sec.\n• Speed = 280 ÷ 28 = 10 m/s.\n• Train length = 10 × 7 = 70 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (70 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Harsh commutes to the office and arrives 12 min early at 20 km/h, and arrives 30 min early at 30 km/h. What is the distance to the office?",
+    "options": [
+      "9 km",
+      "42 km",
+      "18 km",
+      "27 km"
+    ],
+    "answer": "18 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 30 − 12 = 18 min = 3/10 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (20 × 30) ÷ (30 − 20) × 18/60 = 18 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 240 m ahead. The thief runs at 15 km/h and the policeman chases at 17 km/h. How long will it take the policeman to catch the thief?",
+    "options": [
+      "8 min 12 sec",
+      "27 sec",
+      "7 min 12 sec",
+      "7 min 42 sec"
+    ],
+    "answer": "7 min 12 sec",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = (17 − 15) × 5/18 = 5/9 m/s.\n• Time = 240 ÷ 5/9 = 432 sec = 7 min 12 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option C (7 min 12 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 360 m long train runs at 78 km/h. In how many seconds will it pass a person jogging at 6 km/h in the same direction?",
+    "options": [
+      "18 sec",
+      "20 sec",
+      "16 sec",
+      "16.6 sec"
+    ],
+    "answer": "18 sec",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 78 − 6 = 72 km/h = 20 m/s.\n• Time = 360 ÷ 20 = 18 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a shuttle is 100 km/h, and including stoppages it is 70 km/h. For how many minutes does the shuttle stop per hour?",
+    "options": [
+      "18 min",
+      "25.7 min",
+      "30 min",
+      "23 min"
+    ],
+    "answer": "18 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 100 − 70 = 30 km.\n• Time taken to cover 30 km at 100 km/h = (30 ÷ 100) × 60 = 18 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "The distance between Nashik and Coimbatore is 285 km. A train leaves Nashik at 6:00 AM at 60 km/h towards Coimbatore. Another train leaves Coimbatore at 8:00 AM at 50 km/h towards Nashik. At what time will they meet?",
+    "options": [
+      "9:30 AM",
+      "9:00 AM",
+      "8:35 AM",
+      "10:00 AM"
+    ],
+    "answer": "9:30 AM",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Before the second train starts (2 hr), the first covers 60 × 2 = 120 km.\n• Remaining distance = 285 − 120 = 165 km.\n• Relative speed = 60 + 50 = 110 km/h → Time to meet = 165 ÷ 110 hr = 1 hr 30 min.\n• Meeting time = 8:00 AM + 1 hr 30 min = 9:30 AM.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9:30 AM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Pankaj goes from home to a park at 10 km/h and walks back at 50 km/h. If the total round trip takes 9 hr, find the total distance travelled.",
+    "options": [
+      "155 km",
+      "75 km",
+      "270 km",
+      "150 km"
+    ],
+    "answer": "150 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 9 × (10×50) ÷ 60 = 75 km.\n• Total round-trip distance = 2d = 150 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (150 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 18 seconds and a 420 m long platform in 39 seconds. What is the length of the train?",
+    "options": [
+      "320 m",
+      "360 m",
+      "194 m",
+      "400 m"
+    ],
+    "answer": "360 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 39 − 18 = 21 sec.\n• Speed = 420 ÷ 21 = 20 m/s.\n• Train length = 20 × 18 = 360 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (360 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Dhruv commutes to the college and arrives 24 min late at 30 km/h, and arrives 10 min late at 60 km/h. What is the distance to the college?",
+    "options": [
+      "21 km",
+      "14 km",
+      "7 km",
+      "34 km"
+    ],
+    "answer": "14 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 24 − 10 = 14 min = 7/30 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (30 × 60) ÷ (60 − 30) × 14/60 = 14 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 110 m long train takes 11 seconds to pass a man walking at 4 km/h in the same direction. Find the speed of the train.",
+    "options": [
+      "45 km/h",
+      "32 km/h",
+      "40 km/h",
+      "36 km/h"
+    ],
+    "answer": "40 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 110 ÷ 11 = 10 m/s = 36 km/h.\n• Since man moves in the same direction, train speed = 36 + 4 = 40 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (40 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "Pune and Indore are 170 km apart. A car starts from Pune at 7:00 AM at 50 km/h and another from Indore at 8:00 AM at 30 km/h towards each other. At what distance from Pune do they meet?",
+    "options": [
+      "125 km",
+      "145 km",
+      "106 km",
+      "45 km"
+    ],
+    "answer": "125 km",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start distance = 50 km. Remaining = 120 km.\n• They meet 1 hr 30 min after 8:00 AM.\n• Distance from Pune = 50 + 50 × 3/2 = 125 km.\nStep 3: Check & Final Answer\nCorrect choice: Option A (125 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Nandini covers one-third of a journey at 30 km/h, the next one-third at 40 km/h, and the final one-third at 60 km/h. Find the average speed for the entire journey.",
+    "options": [
+      "43.33 km/h",
+      "40 km/h",
+      "36 km/h",
+      "44 km/h"
+    ],
+    "answer": "40 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Average speed = 3 ÷ (1/30 + 1/40 + 1/60) = 3 ÷ 3/40 = 40 km/h.\n• (Do not take the arithmetic mean 43.33 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (40 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 3/10 of his usual speed, Rajesh reaches the office 77 minutes late. What is his usual time to cover the same distance?",
+    "options": [
+      "33 min",
+      "1 hr 50 min",
+      "4 hr 17 min",
+      "48 min"
+    ],
+    "answer": "33 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 3:10 → Time ratio = 10:3.\n• Difference = 10 − 3 = 7 parts = 77 min → 1 part = 11 min.\n• Usual time = 3 × 11 = 33 min = 33 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (33 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Amit goes from home to a park at 12 km/h and walks back at 60 km/h. If the total round trip takes 9 hr, find the total distance travelled.",
+    "options": [
+      "90 km",
+      "324 km",
+      "185 km",
+      "180 km"
+    ],
+    "answer": "180 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 9 × (12×60) ÷ 72 = 90 km.\n• Total round-trip distance = 2d = 180 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (180 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 10 seconds and a 400 m long platform in 30 seconds. What is the length of the train?",
+    "options": [
+      "240 m",
+      "133 m",
+      "160 m",
+      "200 m"
+    ],
+    "answer": "200 m",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 30 − 10 = 20 sec.\n• Speed = 400 ÷ 20 = 20 m/s.\n• Train length = 20 × 10 = 200 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (200 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Shreya commutes to the station and arrives 6 min early at 5 km/h, and arrives 15 min early at 8 km/h. What is the distance to the station?",
+    "options": [
+      "1 km",
+      "3 km",
+      "4.67 km",
+      "2 km"
+    ],
+    "answer": "2 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 15 − 6 = 9 min = 3/20 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (5 × 8) ÷ (8 − 5) × 9/60 = 2 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 400 m ahead. They start running at 10 km/h and 8 km/h respectively. How far will the policeman run to catch the thief?",
+    "options": [
+      "2100 m",
+      "1600 m",
+      "2000 m",
+      "2400 m"
+    ],
+    "answer": "2000 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 2 km/h = 5/9 m/s.\n• Time to catch = 400 ÷ 5/9 = 720 sec.\n• Distance by policeman = 10 × 5/18 × 720 = 2000 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2000 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Two Trains Crossing",
+    "question": "Two trains of lengths 180 m and 120 m run on parallel tracks at 45 km/h and 63 km/h in opposite directions. How long will they take to completely cross each other?",
+    "options": [
+      "6 sec",
+      "4 sec",
+      "10 sec",
+      "60 sec"
+    ],
+    "answer": "10 sec",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Two Trains Crossing (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Total distance = 180 + 120 = 300 m.\n• Relative speed = 45 + 63 = 108 km/h = 30 m/s.\n• Time = 300 ÷ 30 = 10 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 150 m long train takes 15 seconds to pass a man walking at 3 km/h in the same direction. Find the speed of the train.",
+    "options": [
+      "33 km/h",
+      "44 km/h",
+      "39 km/h",
+      "36 km/h"
+    ],
+    "answer": "39 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 150 ÷ 15 = 10 m/s = 36 km/h.\n• Since man moves in the same direction, train speed = 36 + 3 = 39 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a metro train is 80 km/h, and including stoppages it is 60 km/h. For how many minutes does the metro train stop per hour?",
+    "options": [
+      "20 min",
+      "10 min",
+      "15 min",
+      "14 min"
+    ],
+    "answer": "15 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 80 − 60 = 20 km.\n• Time taken to cover 20 km at 80 km/h = (20 ÷ 80) × 60 = 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "Coimbatore and Delhi are 195 km apart. A car starts from Coimbatore at 10:00 AM at 50 km/h and another from Delhi at 11:30 AM at 30 km/h towards each other. At what distance from Coimbatore do they meet?",
+    "options": [
+      "170 km",
+      "122 km",
+      "45 km",
+      "150 km"
+    ],
+    "answer": "150 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start distance = 75 km. Remaining = 120 km.\n• They meet 1 hr 30 min after 11:30 AM.\n• Distance from Coimbatore = 75 + 50 × 3/2 = 150 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (150 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Sneha goes from home to a park at 40 km/h and walks back at 45 km/h. If the total round trip takes 8 hr 30 min, find the total distance travelled.",
+    "options": [
+      "360 km",
+      "361.2 km",
+      "180 km",
+      "365 km"
+    ],
+    "answer": "360 km",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 17/2 × (40×45) ÷ 85 = 180 km.\n• Total round-trip distance = 2d = 360 km.\nStep 3: Check & Final Answer\nCorrect choice: Option A (360 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 18 seconds and a 120 m long platform in 30 seconds. What is the length of the train?",
+    "options": [
+      "72 m",
+      "180 m",
+      "220 m",
+      "140 m"
+    ],
+    "answer": "180 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 30 − 18 = 12 sec.\n• Speed = 120 ÷ 12 = 10 m/s.\n• Train length = 10 × 18 = 180 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (180 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Pankaj commutes to the college and arrives 12 min late at 24 km/h, and arrives 4 min early at 30 km/h. What is the distance to the college?",
+    "options": [
+      "48 km",
+      "37 km",
+      "16 km",
+      "32 km"
+    ],
+    "answer": "32 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 12 + 4 = 16 min = 4/15 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (24 × 30) ÷ (30 − 24) × 16/60 = 32 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (32 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A thief steals a car at 8:00 AM and drives at 36 km/h. The theft is discovered at 8:20 AM and the owner chases at 46 km/h. At what time will the thief be caught?",
+    "options": [
+      "8:29 AM",
+      "10:02 AM",
+      "9:12 AM",
+      "9:32 AM"
+    ],
+    "answer": "9:32 AM",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start = 20 min → Lead = 36 × 20/60 = 12 km.\n• Relative speed = 46 − 36 = 10 km/h.\n• Catch time after 8:20 AM = 12 ÷ 10 = 1 hr 12 min.\n• Clock time = 8:20 AM + 1 hr 12 min = 9:32 AM.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9:32 AM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Two Trains Crossing",
+    "question": "Two trains of lengths 160 m and 160 m run on parallel tracks at 36 km/h and 36 km/h in opposite directions. How long will they take to completely cross each other?",
+    "options": [
+      "16 sec",
+      "8 sec",
+      "19 sec",
+      "22 sec"
+    ],
+    "answer": "16 sec",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Two Trains Crossing (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Total distance = 160 + 160 = 320 m.\n• Relative speed = 36 + 36 = 72 km/h = 20 m/s.\n• Time = 320 ÷ 20 = 16 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 450 m long train runs at 86 km/h. In how many seconds will it pass a person jogging at 5 km/h in the same direction?",
+    "options": [
+      "22 sec",
+      "18 sec",
+      "18.8 sec",
+      "20 sec"
+    ],
+    "answer": "20 sec",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 86 − 5 = 81 km/h = 45/2 m/s.\n• Time = 450 ÷ 45/2 = 20 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a express train is 50 km/h, and including stoppages it is 30 km/h. For how many minutes does the express train stop per hour?",
+    "options": [
+      "20 min",
+      "40 min",
+      "29 min",
+      "24 min"
+    ],
+    "answer": "24 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 50 − 30 = 20 km.\n• Time taken to cover 20 km at 50 km/h = (20 ÷ 50) × 60 = 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (24 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "Pune and Indore are 460 km apart. A car starts from Pune at 7:00 AM at 40 km/h and another from Indore at 8:30 AM at 60 km/h towards each other. At what distance from Pune do they meet?",
+    "options": [
+      "240 km",
+      "220 km",
+      "184 km",
+      "270 km"
+    ],
+    "answer": "220 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start distance = 60 km. Remaining = 400 km.\n• They meet 4 hr after 8:30 AM.\n• Distance from Pune = 60 + 40 × 4 = 220 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (220 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 5/6 of her usual speed, Shreya reaches the office 10 minutes late. What is her usual time to cover the same distance?",
+    "options": [
+      "50 min",
+      "12 min",
+      "1 hr",
+      "1 hr 5 min"
+    ],
+    "answer": "50 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 5:6 → Time ratio = 6:5.\n• Difference = 6 − 5 = 1 parts = 10 min → 1 part = 10 min.\n• Usual time = 5 × 10 = 50 min = 50 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (50 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Dev travels to a town at 40 km/h and returns at 30 km/h. The whole journey takes 3 hr 30 min. How far is the town?",
+    "options": [
+      "64 km",
+      "120 km",
+      "122.5 km",
+      "60 km"
+    ],
+    "answer": "60 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• d/40 + d/30 = 7/2 ⇒ d = 7/2 × (40 × 30) ÷ (40 + 30) = 60 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (60 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 18 seconds and a 300 m long platform in 38 seconds. What is the length of the train?",
+    "options": [
+      "270 m",
+      "230 m",
+      "142 m",
+      "310 m"
+    ],
+    "answer": "270 m",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 38 − 18 = 20 sec.\n• Speed = 300 ÷ 20 = 15 m/s.\n• Train length = 15 × 18 = 270 m.\nStep 3: Check & Final Answer\nCorrect choice: Option A (270 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 300 m ahead. They start running at 15 km/h and 10 km/h respectively. How far will the policeman run to catch the thief?",
+    "options": [
+      "600 m",
+      "1200 m",
+      "1000 m",
+      "900 m"
+    ],
+    "answer": "900 m",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 5 km/h = 25/18 m/s.\n• Time to catch = 300 ÷ 25/18 = 216 sec.\n• Distance by policeman = 15 × 5/18 × 216 = 900 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (900 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "The distance between Nashik and Bengaluru is 510 km. A train leaves Nashik at 6:00 AM at 60 km/h towards Bengaluru. Another train leaves Bengaluru at 7:30 AM at 45 km/h towards Nashik. At what time will they meet?",
+    "options": [
+      "10:51 AM",
+      "11:00 AM",
+      "11:30 AM",
+      "12:00 PM"
+    ],
+    "answer": "11:30 AM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Before the second train starts (1 hr 30 min), the first covers 60 × 3/2 = 90 km.\n• Remaining distance = 510 − 90 = 420 km.\n• Relative speed = 60 + 45 = 105 km/h → Time to meet = 420 ÷ 105 hr = 4 hr.\n• Meeting time = 7:30 AM + 4 hr = 11:30 AM.\nStep 3: Check & Final Answer\nCorrect choice: Option C (11:30 AM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Aarav goes from home to a park at 5 km/h and walks back at 12 km/h. If the total round trip takes 8 hr 30 min, find the total distance travelled.",
+    "options": [
+      "30 km",
+      "72.2 km",
+      "65 km",
+      "60 km"
+    ],
+    "answer": "60 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 17/2 × (5×12) ÷ 17 = 30 km.\n• Total round-trip distance = 2d = 60 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (60 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train passes a signal pole in 6 seconds and completely crosses a 120 m long bridge in 12 seconds. Find the train's speed in km/h.",
+    "options": [
+      "81 km/h",
+      "20 km/h",
+      "36 km/h",
+      "72 km/h"
+    ],
+    "answer": "72 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed = 120 ÷ (12 − 6) = 20 m/s.\n• In km/h: 20 × 18/5 = 72 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (72 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Aditya commutes to the exam centre and arrives 20 min late at 24 km/h, and arrives 4 min late at 40 km/h. What is the distance to the exam centre?",
+    "options": [
+      "16 km",
+      "24 km",
+      "8 km",
+      "11 km"
+    ],
+    "answer": "16 km",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 20 − 4 = 16 min = 4/15 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (24 × 40) ÷ (40 − 24) × 16/60 = 16 km.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A thief steals a car at 7:00 AM and drives at 60 km/h. The theft is discovered at 7:15 AM and the owner chases at 63 km/h. At what time will the thief be caught?",
+    "options": [
+      "7:22 AM",
+      "12:45 PM",
+      "12:15 PM",
+      "12:00 PM"
+    ],
+    "answer": "12:15 PM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start = 15 min → Lead = 60 × 15/60 = 15 km.\n• Relative speed = 63 − 60 = 3 km/h.\n• Catch time after 7:15 AM = 15 ÷ 3 = 5 hr.\n• Clock time = 7:15 AM + 5 hr = 12:15 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12:15 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 255 m long train takes 17 seconds to pass a man walking at 3 km/h in the opposite direction. Find the speed of the train.",
+    "options": [
+      "51 km/h",
+      "57 km/h",
+      "54 km/h",
+      "56 km/h"
+    ],
+    "answer": "51 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 255 ÷ 17 = 15 m/s = 54 km/h.\n• Since man moves in the opposite direction, train speed = 54 − 3 = 51 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (51 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Rahul travels 2/3 of a trip at 45 km/h and the remaining 1/3 at 40 km/h. What is the average speed?",
+    "options": [
+      "46.2 km/h",
+      "43.2 km/h",
+      "43.33 km/h",
+      "42.5 km/h"
+    ],
+    "answer": "43.2 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Take total distance = 3 units.\n• Total time = 2/45 + 1/40 = 5/72 hr.\n• Average speed = 3 ÷ 5/72 = 43.2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option B (43.2 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Dev goes from home to a park at 12 km/h and walks back at 10 km/h. If the total round trip takes 11 hr, find the total distance travelled.",
+    "options": [
+      "121 km",
+      "125 km",
+      "60 km",
+      "120 km"
+    ],
+    "answer": "120 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 11 × (12×10) ÷ 22 = 60 km.\n• Total round-trip distance = 2d = 120 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (120 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 14 seconds and a 160 m long platform in 30 seconds. What is the length of the train?",
+    "options": [
+      "100 m",
+      "140 m",
+      "75 m",
+      "180 m"
+    ],
+    "answer": "140 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 30 − 14 = 16 sec.\n• Speed = 160 ÷ 16 = 10 m/s.\n• Train length = 10 × 14 = 140 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (140 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Amit commutes to the station and arrives 12 min late at 20 km/h, and arrives 12 min early at 40 km/h. What is the distance to the station?",
+    "options": [
+      "24 km",
+      "18 km",
+      "8 km",
+      "16 km"
+    ],
+    "answer": "16 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 12 + 12 = 24 min = 2/5 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (20 × 40) ÷ (40 − 20) × 24/60 = 16 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (16 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A thief steals a car at 3:00 PM and drives at 60 km/h. The theft is discovered at 3:24 PM and the owner chases at 66 km/h. At what time will the thief be caught?",
+    "options": [
+      "3:35 PM",
+      "7:00 PM",
+      "7:54 PM",
+      "7:24 PM"
+    ],
+    "answer": "7:24 PM",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start = 24 min → Lead = 60 × 24/60 = 24 km.\n• Relative speed = 66 − 60 = 6 km/h.\n• Catch time after 3:24 PM = 24 ÷ 6 = 4 hr.\n• Clock time = 3:24 PM + 4 hr = 7:24 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7:24 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a metro train is 60 km/h, and including stoppages it is 36 km/h. For how many minutes does the metro train stop per hour?",
+    "options": [
+      "19 min",
+      "29 min",
+      "40 min",
+      "24 min"
+    ],
+    "answer": "24 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 60 − 36 = 24 km.\n• Time taken to cover 24 km at 60 km/h = (24 ÷ 60) × 60 = 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (24 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "The distance between Kolkata and Nagpur is 200 km. A train leaves Kolkata at 7:00 AM at 30 km/h towards Nagpur. Another train leaves Nagpur at 9:00 AM at 40 km/h towards Kolkata. At what time will they meet?",
+    "options": [
+      "10:30 AM",
+      "11:30 AM",
+      "11:00 AM",
+      "9:51 AM"
+    ],
+    "answer": "11:00 AM",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Before the second train starts (2 hr), the first covers 30 × 2 = 60 km.\n• Remaining distance = 200 − 60 = 140 km.\n• Relative speed = 30 + 40 = 70 km/h → Time to meet = 140 ÷ 70 hr = 2 hr.\n• Meeting time = 9:00 AM + 2 hr = 11:00 AM.\nStep 3: Check & Final Answer\nCorrect choice: Option C (11:00 AM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 3/5 of his usual speed, Harsh reaches the office 12 minutes late. What is his usual time to cover the same distance?",
+    "options": [
+      "20 min",
+      "33 min",
+      "18 min",
+      "30 min"
+    ],
+    "answer": "18 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 3:5 → Time ratio = 5:3.\n• Difference = 5 − 3 = 2 parts = 12 min → 1 part = 6 min.\n• Usual time = 3 × 6 = 18 min = 18 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 8 seconds and a 300 m long platform in 20 seconds. What is the length of the train?",
+    "options": [
+      "160 m",
+      "200 m",
+      "120 m",
+      "240 m"
+    ],
+    "answer": "200 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 20 − 8 = 12 sec.\n• Speed = 300 ÷ 12 = 25 m/s.\n• Train length = 25 × 8 = 200 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (200 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Tarun commutes to the office and arrives 20 min late at 15 km/h, and arrives 5 min early at 30 km/h. What is the distance to the office?",
+    "options": [
+      "18.75 km",
+      "6.25 km",
+      "7.5 km",
+      "12.5 km"
+    ],
+    "answer": "12.5 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 20 + 5 = 25 min = 5/12 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (15 × 30) ÷ (30 − 15) × 25/60 = 12.5 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12.5 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A thief steals a car at 11:00 AM and drives at 50 km/h. The theft is discovered at 11:15 AM and the owner chases at 60 km/h. At what time will the thief be caught?",
+    "options": [
+      "12:15 PM",
+      "11:22 AM",
+      "1:00 PM",
+      "12:30 PM"
+    ],
+    "answer": "12:30 PM",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start = 15 min → Lead = 50 × 15/60 = 25/2 km.\n• Relative speed = 60 − 50 = 10 km/h.\n• Catch time after 11:15 AM = 25/2 ÷ 10 = 1 hr 15 min.\n• Clock time = 11:15 AM + 1 hr 15 min = 12:30 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12:30 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Two Trains Crossing",
+    "question": "Two trains of lengths 120 m and 240 m run on parallel tracks at 36 km/h and 36 km/h in opposite directions. How long will they take to completely cross each other?",
+    "options": [
+      "12 sec",
+      "18 sec",
+      "24 sec",
+      "6 sec"
+    ],
+    "answer": "18 sec",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Two Trains Crossing (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Total distance = 120 + 240 = 360 m.\n• Relative speed = 36 + 36 = 72 km/h = 20 m/s.\n• Time = 360 ÷ 20 = 18 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option B (18 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 360 m long train runs at 67 km/h. In how many seconds will it pass a person jogging at 5 km/h in the opposite direction?",
+    "options": [
+      "16 sec",
+      "18 sec",
+      "19.3 sec",
+      "20 sec"
+    ],
+    "answer": "18 sec",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 67 + 5 = 72 km/h = 20 m/s.\n• Time = 360 ÷ 20 = 18 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option B (18 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a bus is 75 km/h, and including stoppages it is 50 km/h. For how many minutes does the bus stop per hour?",
+    "options": [
+      "15 min",
+      "30 min",
+      "25 min",
+      "20 min"
+    ],
+    "answer": "20 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 75 − 50 = 25 km.\n• Time taken to cover 25 km at 75 km/h = (25 ÷ 75) × 60 = 20 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Sneha covers one-third of a journey at 36 km/h, the next one-third at 18 km/h, and the final one-third at 12 km/h. Find the average speed for the entire journey.",
+    "options": [
+      "14 km/h",
+      "22 km/h",
+      "13 km/h",
+      "18 km/h"
+    ],
+    "answer": "18 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Average speed = 3 ÷ (1/36 + 1/18 + 1/12) = 3 ÷ 1/6 = 18 km/h.\n• (Do not take the arithmetic mean 22 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (18 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 2/5 of her usual speed, Pooja reaches the office 21 minutes late. What is her usual time to cover the same distance?",
+    "options": [
+      "14 min",
+      "52 min",
+      "35 min",
+      "29 min"
+    ],
+    "answer": "14 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 2:5 → Time ratio = 5:2.\n• Difference = 5 − 2 = 3 parts = 21 min → 1 part = 7 min.\n• Usual time = 2 × 7 = 14 min = 14 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (14 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Kunal travels to a town at 10 km/h and returns at 20 km/h. The whole journey takes 9 hr. How far is the town?",
+    "options": [
+      "120 km",
+      "135 km",
+      "60 km",
+      "64 km"
+    ],
+    "answer": "60 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• d/10 + d/20 = 9 ⇒ d = 9 × (10 × 20) ÷ (10 + 20) = 60 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train passes a signal pole in 8 seconds and completely crosses a 360 m long bridge in 38 seconds. Find the train's speed in km/h.",
+    "options": [
+      "12 km/h",
+      "52.2 km/h",
+      "43.2 km/h",
+      "34.1 km/h"
+    ],
+    "answer": "43.2 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed = 360 ÷ (38 − 8) = 12 m/s.\n• In km/h: 12 × 18/5 = 43.2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (43.2 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 600 m ahead. They start running at 25 km/h and 10 km/h respectively. How far will the policeman run to catch the thief?",
+    "options": [
+      "1100 m",
+      "400 m",
+      "1000 m",
+      "1600 m"
+    ],
+    "answer": "1000 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 15 km/h = 25/6 m/s.\n• Time to catch = 600 ÷ 25/6 = 144 sec.\n• Distance by policeman = 25 × 5/18 × 144 = 1000 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1000 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 200 m long train runs at 42 km/h. In how many seconds will it pass a person jogging at 3 km/h in the opposite direction?",
+    "options": [
+      "17.1 sec",
+      "16 sec",
+      "18 sec",
+      "14 sec"
+    ],
+    "answer": "16 sec",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 42 + 3 = 45 km/h = 25/2 m/s.\n• Time = 200 ÷ 25/2 = 16 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "The distance between Delhi and Pune is 470 km. A train leaves Delhi at 10:00 AM at 70 km/h towards Pune. Another train leaves Pune at 10:30 AM at 75 km/h towards Delhi. At what time will they meet?",
+    "options": [
+      "1:00 PM",
+      "2:00 PM",
+      "1:14 PM",
+      "1:30 PM"
+    ],
+    "answer": "1:30 PM",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Before the second train starts (30 min), the first covers 70 × 1/2 = 35 km.\n• Remaining distance = 470 − 35 = 435 km.\n• Relative speed = 70 + 75 = 145 km/h → Time to meet = 435 ÷ 145 hr = 3 hr.\n• Meeting time = 10:30 AM + 3 hr = 1:30 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1:30 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 5/7 of her usual speed, Riya reaches the office 16 minutes late. What is her usual time to cover the same distance?",
+    "options": [
+      "40 min",
+      "56 min",
+      "22 min",
+      "55 min"
+    ],
+    "answer": "40 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 5:7 → Time ratio = 7:5.\n• Difference = 7 − 5 = 2 parts = 16 min → 1 part = 8 min.\n• Usual time = 5 × 8 = 40 min = 40 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (40 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Anjali goes from home to a park at 25 km/h and walks back at 20 km/h. If the total round trip takes 9 hr, find the total distance travelled.",
+    "options": [
+      "205 km",
+      "202.5 km",
+      "100 km",
+      "200 km"
+    ],
+    "answer": "200 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 9 × (25×20) ÷ 45 = 100 km.\n• Total round-trip distance = 2d = 200 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (200 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train passes a signal pole in 11 seconds and completely crosses a 480 m long bridge in 31 seconds. Find the train's speed in km/h.",
+    "options": [
+      "55.7 km/h",
+      "24 km/h",
+      "95.4 km/h",
+      "86.4 km/h"
+    ],
+    "answer": "86.4 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed = 480 ÷ (31 − 11) = 24 m/s.\n• In km/h: 24 × 18/5 = 86.4 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (86.4 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Rahul commutes to the CDAC campus and arrives 18 min late at 3 km/h, and arrives 8 min late at 6 km/h. What is the distance to the CDAC campus?",
+    "options": [
+      "0.5 km",
+      "1 km",
+      "2.6 km",
+      "1.5 km"
+    ],
+    "answer": "1 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 18 − 8 = 10 min = 1/6 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (3 × 6) ÷ (6 − 3) × 10/60 = 1 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A thief steals a car at 3:00 PM and drives at 36 km/h. The theft is discovered at 4:00 PM and the owner chases at 51 km/h. At what time will the thief be caught?",
+    "options": [
+      "6:24 PM",
+      "4:25 PM",
+      "6:54 PM",
+      "5:24 PM"
+    ],
+    "answer": "6:24 PM",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start = 1 hr → Lead = 36 × 60/60 = 36 km.\n• Relative speed = 51 − 36 = 15 km/h.\n• Catch time after 4:00 PM = 36 ÷ 15 = 2 hr 24 min.\n• Clock time = 4:00 PM + 2 hr 24 min = 6:24 PM.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6:24 PM). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Two Trains Crossing",
+    "question": "Two trains of lengths 260 m and 280 m run on parallel tracks at 90 km/h and 72 km/h in the same direction. How long will they take to completely cross each other?",
+    "options": [
+      "52 sec",
+      "56 sec",
+      "12 sec",
+      "108 sec"
+    ],
+    "answer": "108 sec",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Two Trains Crossing (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Total distance = 260 + 280 = 540 m.\n• Relative speed = 90 − 72 = 18 km/h = 5 m/s.\n• Time = 540 ÷ 5 = 108 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option D (108 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 150 m long train takes 6 seconds to pass a man walking at 5 km/h in the opposite direction. Find the speed of the train.",
+    "options": [
+      "85 km/h",
+      "90 km/h",
+      "80 km/h",
+      "95 km/h"
+    ],
+    "answer": "85 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 150 ÷ 6 = 25 m/s = 90 km/h.\n• Since man moves in the opposite direction, train speed = 90 − 5 = 85 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (85 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a express train is 100 km/h, and including stoppages it is 75 km/h. For how many minutes does the express train stop per hour?",
+    "options": [
+      "10 min",
+      "15 min",
+      "20 min",
+      "25 min"
+    ],
+    "answer": "15 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 100 − 75 = 25 km.\n• Time taken to cover 25 km at 100 km/h = (25 ÷ 100) × 60 = 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Akshay travels 2/3 of a trip at 20 km/h and the remaining 1/3 at 40 km/h. What is the average speed?",
+    "options": [
+      "27 km/h",
+      "30 km/h",
+      "24 km/h",
+      "26.67 km/h"
+    ],
+    "answer": "24 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Take total distance = 3 units.\n• Total time = 2/20 + 1/40 = 1/8 hr.\n• Average speed = 3 ÷ 1/8 = 24 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 2/5 of her usual speed, Simran reaches the office 12 minutes late. What is her usual time to cover the same distance?",
+    "options": [
+      "23 min",
+      "20 min",
+      "8 min",
+      "30 min"
+    ],
+    "answer": "8 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 2:5 → Time ratio = 5:2.\n• Difference = 5 − 2 = 3 parts = 12 min → 1 part = 4 min.\n• Usual time = 2 × 4 = 8 min = 8 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train passes a signal pole in 10 seconds and completely crosses a 360 m long bridge in 25 seconds. Find the train's speed in km/h.",
+    "options": [
+      "95.4 km/h",
+      "24 km/h",
+      "51.8 km/h",
+      "86.4 km/h"
+    ],
+    "answer": "86.4 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed = 360 ÷ (25 − 10) = 24 m/s.\n• In km/h: 24 × 18/5 = 86.4 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (86.4 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Bhavna commutes to the college and arrives 15 min late at 30 km/h, and arrives 8 min late at 40 km/h. What is the distance to the college?",
+    "options": [
+      "14 km",
+      "46 km",
+      "21 km",
+      "7 km"
+    ],
+    "answer": "14 km",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 15 − 8 = 7 min = 7/60 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (30 × 40) ÷ (40 − 30) × 7/60 = 14 km.\nStep 3: Check & Final Answer\nCorrect choice: Option A (14 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 500 m ahead. They start running at 14 km/h and 12 km/h respectively. How far will the policeman run to catch the thief?",
+    "options": [
+      "3500 m",
+      "3600 m",
+      "3000 m",
+      "4000 m"
+    ],
+    "answer": "3500 m",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 2 km/h = 5/9 m/s.\n• Time to catch = 500 ÷ 5/9 = 900 sec.\n• Distance by policeman = 14 × 5/18 × 900 = 3500 m.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3500 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Two Trains Crossing",
+    "question": "Two trains of lengths 280 m and 100 m run on parallel tracks at 90 km/h and 54 km/h in opposite directions. How long will they take to completely cross each other?",
+    "options": [
+      "38 sec",
+      "2.5 sec",
+      "9.5 sec",
+      "7 sec"
+    ],
+    "answer": "9.5 sec",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Two Trains Crossing (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Total distance = 280 + 100 = 380 m.\n• Relative speed = 90 + 54 = 144 km/h = 40 m/s.\n• Time = 380 ÷ 40 = 9.5 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9.5 sec). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 450 m long train takes 20 seconds to pass a man walking at 3 km/h in the opposite direction. Find the speed of the train.",
+    "options": [
+      "78 km/h",
+      "83 km/h",
+      "84 km/h",
+      "81 km/h"
+    ],
+    "answer": "78 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 450 ÷ 20 = 45/2 m/s = 81 km/h.\n• Since man moves in the opposite direction, train speed = 81 − 3 = 78 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (78 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a metro train is 72 km/h, and including stoppages it is 66 km/h. For how many minutes does the metro train stop per hour?",
+    "options": [
+      "6 min",
+      "5 min",
+      "5.5 min",
+      "10 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 72 − 66 = 6 km.\n• Time taken to cover 6 km at 72 km/h = (6 ÷ 72) × 60 = 5 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Bhavna travels 1/4 of a trip at 40 km/h and the remaining 3/4 at 30 km/h. What is the average speed?",
+    "options": [
+      "32 km/h",
+      "34 km/h",
+      "32.5 km/h",
+      "35 km/h"
+    ],
+    "answer": "32 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Take total distance = 4 units.\n• Total time = 1/40 + 3/30 = 1/8 hr.\n• Average speed = 4 ÷ 1/8 = 32 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (32 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Speed (Late / Early)",
+    "question": "Walking at 3/5 of her usual speed, Komal reaches the office 6 minutes late. What is her usual time to cover the same distance?",
+    "options": [
+      "9 min",
+      "10 min",
+      "24 min",
+      "15 min"
+    ],
+    "answer": "9 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Speed (Late / Early) (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Speed ratio = 3:5 → Time ratio = 5:3.\n• Difference = 5 − 3 = 2 parts = 6 min → 1 part = 3 min.\n• Usual time = 3 × 3 = 9 min = 9 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Pranav goes from home to a park at 5 km/h and walks back at 50 km/h. If the total round trip takes 11 hr, find the total distance travelled.",
+    "options": [
+      "105 km",
+      "50 km",
+      "100 km",
+      "302.5 km"
+    ],
+    "answer": "100 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 11 × (5×50) ÷ 55 = 50 km.\n• Total round-trip distance = 2d = 100 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (100 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 13 seconds and a 340 m long platform in 47 seconds. What is the length of the train?",
+    "options": [
+      "90 m",
+      "94 m",
+      "130 m",
+      "170 m"
+    ],
+    "answer": "130 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 47 − 13 = 34 sec.\n• Speed = 340 ÷ 34 = 10 m/s.\n• Train length = 10 × 13 = 130 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (130 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Early & Late Arrival",
+    "question": "Neha commutes to the exam centre and arrives 4 min early at 3 km/h, and arrives 24 min early at 6 km/h. What is the distance to the exam centre?",
+    "options": [
+      "2.8 km",
+      "3 km",
+      "1 km",
+      "2 km"
+    ],
+    "answer": "2 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Early & Late Arrival (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Time difference Δt = 24 − 4 = 20 min = 1/3 hr.\n• Distance = (s1 × s2) ÷ (s2 − s1) × Δt = (3 × 6) ÷ (6 − 3) × 20/60 = 2 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Thief & Policeman Chase",
+    "question": "A policeman spots a thief 400 m ahead. The thief runs at 8 km/h and the policeman chases at 12 km/h. How long will it take the policeman to catch the thief?",
+    "options": [
+      "6 min",
+      "6 min 30 sec",
+      "1 min 12 sec",
+      "7 min"
+    ],
+    "answer": "6 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Thief & Policeman Chase (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = (12 − 8) × 5/18 = 10/9 m/s.\n• Time = 400 ÷ 10/9 = 360 sec = 6 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Passing Walking Person",
+    "question": "A 220 m long train takes 11 seconds to pass a man walking at 6 km/h in the same direction. Find the speed of the train.",
+    "options": [
+      "78 km/h",
+      "72 km/h",
+      "83 km/h",
+      "66 km/h"
+    ],
+    "answer": "78 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Passing Walking Person (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Relative speed = 220 ÷ 11 = 20 m/s = 72 km/h.\n• Since man moves in the same direction, train speed = 72 + 6 = 78 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (78 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Stoppages per Hour",
+    "question": "Excluding stoppages, the speed of a shuttle is 80 km/h, and including stoppages it is 48 km/h. For how many minutes does the shuttle stop per hour?",
+    "options": [
+      "40 min",
+      "32 min",
+      "29 min",
+      "24 min"
+    ],
+    "answer": "24 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Stoppages per Hour (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Distance lost per hour due to stoppages = 80 − 48 = 32 km.\n• Time taken to cover 32 km at 80 km/h = (32 ÷ 80) × 60 = 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (24 min). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Staggered Start Meeting Point",
+    "question": "Bhopal and Mysuru are 650 km apart. A car starts from Bhopal at 6:00 AM at 70 km/h and another from Mysuru at 7:00 AM at 75 km/h towards each other. At what distance from Bhopal do they meet?",
+    "options": [
+      "370 km",
+      "350 km",
+      "300 km",
+      "314 km"
+    ],
+    "answer": "350 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Staggered Start Meeting Point (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Head start distance = 70 km. Remaining = 580 km.\n• They meet 4 hr after 7:00 AM.\n• Distance from Bhopal = 70 + 70 × 4 = 350 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (350 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Fractional Distance Average Speed",
+    "question": "Shruti covers one-third of a journey at 90 km/h, the next one-third at 30 km/h, and the final one-third at 45 km/h. Find the average speed for the entire journey.",
+    "options": [
+      "45 km/h",
+      "55 km/h",
+      "41 km/h",
+      "49 km/h"
+    ],
+    "answer": "45 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Fractional Distance Average Speed (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Average speed = 3 ÷ (1/90 + 1/30 + 1/45) = 3 ÷ 1/15 = 45 km/h.\n• (Do not take the arithmetic mean 55 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (45 km/h). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Round Trip Total Time",
+    "question": "Manish goes from home to a park at 40 km/h and walks back at 50 km/h. If the total round trip takes 4 hr 30 min, find the total distance travelled.",
+    "options": [
+      "205 km",
+      "202.5 km",
+      "100 km",
+      "200 km"
+    ],
+    "answer": "200 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Round Trip Total Time (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• One-way distance d = T × (s1 × s2) ÷ (s1 + s2) = 9/2 × (40×50) ÷ 90 = 100 km.\n• Total round-trip distance = 2d = 200 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (200 km). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  },
+  {
+    "id": "tsd-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "medium",
+    "subtopic": "Train Crossing Pole & Platform",
+    "question": "A train crosses a stationary pole in 10 seconds and a 120 m long platform in 18 seconds. What is the length of the train?",
+    "options": [
+      "67 m",
+      "190 m",
+      "150 m",
+      "110 m"
+    ],
+    "answer": "150 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed, Distance and Time — Train Crossing Pole & Platform (Medium). Anchor on Distance = Speed × Time and unify units first (km & hr, or m & s via ×5/18 and ×18/5).\nStep 2: Step-by-Step Solution\n• Extra time to cover platform = 18 − 10 = 8 sec.\n• Speed = 120 ÷ 8 = 15 m/s.\n• Train length = 15 × 10 = 150 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (150 m). Check physical intuition: higher speed reduces time; opposite-direction relative speeds add while same-direction speeds subtract.\nStep 4: Shortcut & Common Mistake\nFor equal-distance legs, average speed is 2ab/(a+b), NOT (a+b)/2. Add both lengths when trains cross platforms or each other. Pitfall: mixing km/h with seconds."
+  }
+]

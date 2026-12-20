@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "speed-maths-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 243 × 11 = ?",
+    "options": [
+      "2663",
+      "2433",
+      "2673",
+      "2683"
+    ],
+    "answer": "2673",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Multiply by (10 + 1): 243 × 11 = 2430 + 243 = 2673.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2673). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×25 Shortcut",
+    "question": "Compute quickly: 108 × 25 = ?",
+    "options": [
+      "2725",
+      "2750",
+      "2700",
+      "2675"
+    ],
+    "answer": "2700",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×25 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 25 = 100 ÷ 4: 108 × 25 = (108 ÷ 4) × 100 = 27 × 100 = 2700.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2700). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×15 Shortcut",
+    "question": "Find the value of 92 × 15.",
+    "options": [
+      "1365",
+      "1395",
+      "1380",
+      "1012"
+    ],
+    "answer": "1380",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×15 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 15 = 10 + 5: 92 × 15 = 920 + 460 = 1380.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1380). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 77 × 99 = ?",
+    "options": [
+      "7633",
+      "7622",
+      "7777",
+      "7623"
+    ],
+    "answer": "7623",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 77 × 99 = 7700 − 77 = 7623.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7623). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 92 × 98 using the base-100 shortcut.",
+    "options": [
+      "9026",
+      "9024",
+      "9016",
+      "9014"
+    ],
+    "answer": "9016",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are −8 and −2.\n• Left part: 92 − 2 = 90.\n• Right part: (−8)(−2) = 16.\n• Answer = 9016.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9016). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 225²?",
+    "options": [
+      "52925",
+      "48425",
+      "50725",
+      "50625"
+    ],
+    "answer": "50625",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 22 × 23 = 506 and append 25 → 50625.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50625). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 59² mentally.",
+    "options": [
+      "3581",
+      "3491",
+      "3481",
+      "3471"
+    ],
+    "answer": "3481",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-50 shortcut: n = 50 + (+9).\n• (25 + (+9)) × 100 + (9)² = 3400 + 81 = 3481.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3481). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √6,724.",
+    "options": [
+      "82",
+      "83",
+      "84",
+      "81"
+    ],
+    "answer": "82",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 6724 as 67 | 24.\n• Largest square ≤ 67 is 8² → tens digit 8.\n• Units digit 4 matches 2 (or 8); checking 8 × 9 = 72 confirms √6724 = 82.\nStep 3: Check & Final Answer\nCorrect choice: Option A (82). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 10 + 17 × (39 ÷ 3 − 5)",
+    "options": [
+      "146",
+      "151",
+      "226",
+      "216"
+    ],
+    "answer": "146",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS, solve brackets first: 39 ÷ 3 = 13, then 13 − 5 = 8.\n• Next multiply: 17 × 8 = 136.\n• Finally add: 10 + 136 = 146.\nStep 3: Check & Final Answer\nCorrect choice: Option A (146). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 60% of 165 = ?",
+    "options": [
+      "132",
+      "104",
+      "66",
+      "99"
+    ],
+    "answer": "99",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 60% = 3/5.\n• So 60% of 165 = (3/5) × 165 = 3 × 33 = 99.\n• Mental-math split: 10% of 165 = 16.5, so 60% = 6 × 16.5 = 99.\nStep 3: Check & Final Answer\nCorrect choice: Option D (99). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 90% of 60 = ?",
+    "options": [
+      "49",
+      "64",
+      "54",
+      "59"
+    ],
+    "answer": "54",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 90% of 60 = 60% of 90 = (60/100) × 90 = 54.\n• Mental-math split: 10% of 60 = 6, so 90% = 9 × 6 = 54.\nStep 3: Check & Final Answer\nCorrect choice: Option C (54). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 403 + 745 − 297 = ?",
+    "options": [
+      "849",
+      "853",
+      "857",
+      "851"
+    ],
+    "answer": "851",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (400 +3) + 745 − (300 -3) = (400 + 745 − 300) + (3 − (-3)) = 845 +6 = 851.\nStep 3: Check & Final Answer\nCorrect choice: Option D (851). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 27 × 11 = ?",
+    "options": [
+      "287",
+      "297",
+      "307",
+      "277"
+    ],
+    "answer": "297",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Using the ×11 shortcut for 27: keep units digit 7, middle digit 2+7=9, leading digit gives 297.\n• Check: 27 × 10 + 27 = 270 + 27 = 297.\nStep 3: Check & Final Answer\nCorrect choice: Option B (297). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×125 Shortcut",
+    "question": "Compute quickly: 360 × 125 = ?",
+    "options": [
+      "45000",
+      "45125",
+      "45500",
+      "44875"
+    ],
+    "answer": "45000",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×125 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 125 = 1000 ÷ 8: 360 × 125 = (360 ÷ 8) × 1000 = 45 × 1000 = 45000.\nStep 3: Check & Final Answer\nCorrect choice: Option A (45000). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×15 Shortcut",
+    "question": "Find the value of 176 × 15.",
+    "options": [
+      "2655",
+      "1936",
+      "2640",
+      "2625"
+    ],
+    "answer": "2640",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×15 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 15 = 10 + 5: 176 × 15 = 1760 + 880 = 2640.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2640). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 91 × 99 = ?",
+    "options": [
+      "9191",
+      "9009",
+      "9019",
+      "9008"
+    ],
+    "answer": "9009",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 91 × 99 = 9100 − 91 = 9009.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9009). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 96 × 95 using the base-100 shortcut.",
+    "options": [
+      "9130",
+      "9124",
+      "9120",
+      "9115"
+    ],
+    "answer": "9120",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are −4 and −5.\n• Left part: 96 − 5 = 91.\n• Right part: (−4)(−5) = 20.\n• Answer = 9120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9120). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 65²?",
+    "options": [
+      "4925",
+      "4225",
+      "4325",
+      "3625"
+    ],
+    "answer": "4225",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 6 × 7 = 42 and append 25 → 4225.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4225). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 44² mentally.",
+    "options": [
+      "1926",
+      "1936",
+      "1946",
+      "2036"
+    ],
+    "answer": "1936",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-50 shortcut: n = 50 + (-6).\n• (25 + (-6)) × 100 + (-6)² = 1900 + 36 = 1936.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1936). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √3,249.",
+    "options": [
+      "56",
+      "57",
+      "59",
+      "58"
+    ],
+    "answer": "57",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 3249 as 32 | 49.\n• Largest square ≤ 32 is 5² → tens digit 5.\n• Units digit 9 matches 7 (or 3); checking 5 × 6 = 30 confirms √3249 = 57.\nStep 3: Check & Final Answer\nCorrect choice: Option B (57). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 25 + 4 × (132 ÷ 12 − 7)",
+    "options": [
+      "62",
+      "41",
+      "46",
+      "116"
+    ],
+    "answer": "41",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS, solve brackets first: 132 ÷ 12 = 11, then 11 − 7 = 4.\n• Next multiply: 4 × 4 = 16.\n• Finally add: 25 + 16 = 41.\nStep 3: Check & Final Answer\nCorrect choice: Option B (41). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 11¹⁄₉% of 63 = ?",
+    "options": [
+      "14",
+      "7",
+      "0",
+      "56"
+    ],
+    "answer": "7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 11¹⁄₉% = 1/9.\n• So 11¹⁄₉% of 63 = (1/9) × 63 = 1 × 7 = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 45% of 20 = ?",
+    "options": [
+      "19",
+      "9",
+      "14",
+      "4"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 45% of 20 = 20% of 45 = (20/100) × 45 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 799 + 426 − 199 = ?",
+    "options": [
+      "1030",
+      "1024",
+      "1026",
+      "1028"
+    ],
+    "answer": "1026",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (800 -1) + 426 − (200 -1) = (800 + 426 − 200) + (-1 − (-1)) = 1026 +0 = 1026.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1026). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 305 × 11 = ?",
+    "options": [
+      "3055",
+      "3345",
+      "3355",
+      "3365"
+    ],
+    "answer": "3355",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Multiply by (10 + 1): 305 × 11 = 3050 + 305 = 3355.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3355). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×25 Shortcut",
+    "question": "Compute quickly: 172 × 25 = ?",
+    "options": [
+      "4325",
+      "4300",
+      "4350",
+      "4275"
+    ],
+    "answer": "4300",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×25 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 25 = 100 ÷ 4: 172 × 25 = (172 ÷ 4) × 100 = 43 × 100 = 4300.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4300). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×5 Shortcut",
+    "question": "Find the value of 622 × 5.",
+    "options": [
+      "3115",
+      "3100",
+      "3120",
+      "3110"
+    ],
+    "answer": "3110",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×5 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 5 = 10 ÷ 2: 622 × 5 = (622 ÷ 2) × 10 = 311 × 10 = 3110.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3110). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 48 × 99 = ?",
+    "options": [
+      "4848",
+      "4751",
+      "4762",
+      "4752"
+    ],
+    "answer": "4752",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 48 × 99 = 4800 − 48 = 4752.\nStep 3: Check & Final Answer\nCorrect choice: Option D (4752). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 105 × 108 using the base-100 shortcut.",
+    "options": [
+      "11332",
+      "11350",
+      "11345",
+      "11340"
+    ],
+    "answer": "11340",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are +5 and +8.\n• Cross sum: 105 + 8 = 113.\n• Compute 100 × 113 + (5 × 8) = 11300 + 40 = 11340.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11340). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 115²?",
+    "options": [
+      "14425",
+      "12125",
+      "13225",
+      "13325"
+    ],
+    "answer": "13225",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 11 × 12 = 132 and append 25 → 13225.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13225). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 47² mentally.",
+    "options": [
+      "2309",
+      "2199",
+      "2219",
+      "2209"
+    ],
+    "answer": "2209",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-50 shortcut: n = 50 + (-3).\n• (25 + (-3)) × 100 + (-3)² = 2200 + 9 = 2209.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2209). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Cube Root Shortcut",
+    "question": "Find ∛85,184.",
+    "options": [
+      "44",
+      "43",
+      "54",
+      "45"
+    ],
+    "answer": "44",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Cube Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 85,184 in threes from right: 85 | 184.\n• Largest cube ≤ 85 is 4³ → tens digit 4.\n• Units digit 4 uniquely corresponds to 4³ → units digit 4.\n• Hence ∛85,184 = 44.\nStep 3: Check & Final Answer\nCorrect choice: Option A (44). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 25 ÷ 5 + 9 × 10 − 25",
+    "options": [
+      "75",
+      "65",
+      "70",
+      "115"
+    ],
+    "answer": "70",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS: divide and multiply first: 25 ÷ 5 = 5 and 9 × 10 = 90.\n• Then 5 + 90 − 25 = 70.\nStep 3: Check & Final Answer\nCorrect choice: Option C (70). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 12.5% of 104 = ?",
+    "options": [
+      "0",
+      "13",
+      "26",
+      "91"
+    ],
+    "answer": "13",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 12.5% = 1/8.\n• So 12.5% of 104 = (1/8) × 104 = 1 × 13 = 13.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 95% of 40 = ?",
+    "options": [
+      "38",
+      "33",
+      "43",
+      "48"
+    ],
+    "answer": "38",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 95% of 40 = 40% of 95 = (40/100) × 95 = 38.\nStep 3: Check & Final Answer\nCorrect choice: Option A (38). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 797 + 495 − 499 = ?",
+    "options": [
+      "803",
+      "795",
+      "793",
+      "791"
+    ],
+    "answer": "793",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (800 -3) + 495 − (500 -1) = (800 + 495 − 500) + (-3 − (-1)) = 795 -2 = 793.\nStep 3: Check & Final Answer\nCorrect choice: Option C (793). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 81 × 11 = ?",
+    "options": [
+      "901",
+      "891",
+      "881",
+      "811"
+    ],
+    "answer": "891",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Using the ×11 shortcut for 81: keep units digit 1, middle digit 8+1=9, leading digit gives 891.\n• Check: 81 × 10 + 81 = 810 + 81 = 891.\nStep 3: Check & Final Answer\nCorrect choice: Option B (891). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×25 Shortcut",
+    "question": "Compute quickly: 232 × 25 = ?",
+    "options": [
+      "5775",
+      "5850",
+      "5800",
+      "5825"
+    ],
+    "answer": "5800",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×25 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 25 = 100 ÷ 4: 232 × 25 = (232 ÷ 4) × 100 = 58 × 100 = 5800.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5800). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×15 Shortcut",
+    "question": "Find the value of 76 × 15.",
+    "options": [
+      "1125",
+      "1140",
+      "1155",
+      "836"
+    ],
+    "answer": "1140",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×15 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 15 = 10 + 5: 76 × 15 = 760 + 380 = 1140.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1140). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 108 × 112 using the base-100 shortcut.",
+    "options": [
+      "12104",
+      "12096",
+      "12106",
+      "12084"
+    ],
+    "answer": "12096",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are +8 and +12.\n• Cross sum: 108 + 12 = 120.\n• Compute 100 × 120 + (8 × 12) = 12000 + 96 = 12096.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12096). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 185²?",
+    "options": [
+      "34225",
+      "32425",
+      "34325",
+      "36125"
+    ],
+    "answer": "34225",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 18 × 19 = 342 and append 25 → 34225.\nStep 3: Check & Final Answer\nCorrect choice: Option A (34225). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 89² mentally.",
+    "options": [
+      "7911",
+      "7921",
+      "8021",
+      "7931"
+    ],
+    "answer": "7921",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-100 shortcut: n = 100 + (-11).\n• (89 + (-11)) × 100 + (-11)² = 7800 + 121 = 7921.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7921). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √1,521.",
+    "options": [
+      "39",
+      "38",
+      "40",
+      "41"
+    ],
+    "answer": "39",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 1521 as 15 | 21.\n• Largest square ≤ 15 is 3² → tens digit 3.\n• Units digit 1 matches 9 (or 1); checking 3 × 4 = 12 confirms √1521 = 39.\nStep 3: Check & Final Answer\nCorrect choice: Option A (39). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 9 + 12 × (156 ÷ 12 + 4)",
+    "options": [
+      "357",
+      "169",
+      "218",
+      "213"
+    ],
+    "answer": "213",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS, solve brackets first: 156 ÷ 12 = 13, then 13 + 4 = 17.\n• Next multiply: 12 × 17 = 204.\n• Finally add: 9 + 204 = 213.\nStep 3: Check & Final Answer\nCorrect choice: Option D (213). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 41⅔% of 300 = ?",
+    "options": [
+      "125",
+      "150",
+      "100",
+      "175"
+    ],
+    "answer": "125",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 41⅔% = 5/12.\n• So 41⅔% of 300 = (5/12) × 300 = 5 × 25 = 125.\nStep 3: Check & Final Answer\nCorrect choice: Option A (125). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 200% of 125 = ?",
+    "options": [
+      "258",
+      "242",
+      "255",
+      "250"
+    ],
+    "answer": "250",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 200% of 125 = 125% of 200 = (125/100) × 200 = 250.\nStep 3: Check & Final Answer\nCorrect choice: Option D (250). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 803 + 555 − 203 = ?",
+    "options": [
+      "1153",
+      "1159",
+      "1157",
+      "1155"
+    ],
+    "answer": "1155",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (800 +3) + 555 − (200 +3) = (800 + 555 − 200) + (3 − (3)) = 1155 +0 = 1155.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1155). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 62 × 11 = ?",
+    "options": [
+      "672",
+      "692",
+      "682",
+      "622"
+    ],
+    "answer": "682",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Using the ×11 shortcut for 62: keep units digit 2, middle digit 6+2=8, leading digit gives 682.\n• Check: 62 × 10 + 62 = 620 + 62 = 682.\nStep 3: Check & Final Answer\nCorrect choice: Option C (682). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×125 Shortcut",
+    "question": "Compute quickly: 248 × 125 = ?",
+    "options": [
+      "31500",
+      "30875",
+      "31125",
+      "31000"
+    ],
+    "answer": "31000",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×125 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 125 = 1000 ÷ 8: 248 × 125 = (248 ÷ 8) × 1000 = 31 × 1000 = 31000.\nStep 3: Check & Final Answer\nCorrect choice: Option D (31000). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×15 Shortcut",
+    "question": "Find the value of 102 × 15.",
+    "options": [
+      "1545",
+      "1515",
+      "1122",
+      "1530"
+    ],
+    "answer": "1530",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×15 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 15 = 10 + 5: 102 × 15 = 1020 + 510 = 1530.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1530). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 28 × 99 = ?",
+    "options": [
+      "2772",
+      "2771",
+      "2828",
+      "2782"
+    ],
+    "answer": "2772",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 28 × 99 = 2800 − 28 = 2772.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2772). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 99 × 97 using the base-100 shortcut.",
+    "options": [
+      "9604",
+      "9603",
+      "9600",
+      "9613"
+    ],
+    "answer": "9603",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are −1 and −3.\n• Left part: 99 − 3 = 96.\n• Right part: (−1)(−3) = 03.\n• Answer = 9603.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9603). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 245²?",
+    "options": [
+      "60125",
+      "60025",
+      "57625",
+      "62525"
+    ],
+    "answer": "60025",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 24 × 25 = 600 and append 25 → 60025.\nStep 3: Check & Final Answer\nCorrect choice: Option B (60025). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 62² mentally.",
+    "options": [
+      "3844",
+      "3944",
+      "3834",
+      "3854"
+    ],
+    "answer": "3844",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-50 shortcut: n = 50 + (+12).\n• (25 + (+12)) × 100 + (12)² = 3700 + 144 = 3844.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3844). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √9,025.",
+    "options": [
+      "95",
+      "96",
+      "94",
+      "97"
+    ],
+    "answer": "95",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 9025 as 90 | 25.\n• Largest square ≤ 90 is 9² → tens digit 9.\n• Units digit 5 matches 5 (or 5); checking 9 × 10 = 90 confirms √9025 = 95.\nStep 3: Check & Final Answer\nCorrect choice: Option A (95). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 96 ÷ 8 + 4 × 2 − 7",
+    "options": [
+      "25",
+      "8",
+      "13",
+      "18"
+    ],
+    "answer": "13",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS: divide and multiply first: 96 ÷ 8 = 12 and 4 × 2 = 8.\n• Then 12 + 8 − 7 = 13.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 11¹⁄₉% of 279 = ?",
+    "options": [
+      "248",
+      "62",
+      "31",
+      "0"
+    ],
+    "answer": "31",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 11¹⁄₉% = 1/9.\n• So 11¹⁄₉% of 279 = (1/9) × 279 = 1 × 31 = 31.\nStep 3: Check & Final Answer\nCorrect choice: Option C (31). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 44% of 50 = ?",
+    "options": [
+      "24",
+      "20",
+      "27",
+      "22"
+    ],
+    "answer": "22",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 44% of 50 = 50% of 44 = (50/100) × 44 = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option D (22). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 498 + 784 − 399 = ?",
+    "options": [
+      "882",
+      "881",
+      "883",
+      "885"
+    ],
+    "answer": "883",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (500 -2) + 784 − (400 -1) = (500 + 784 − 400) + (-2 − (-1)) = 884 -1 = 883.\nStep 3: Check & Final Answer\nCorrect choice: Option C (883). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 95 × 11 = ?",
+    "options": [
+      "1055",
+      "1035",
+      "955",
+      "1045"
+    ],
+    "answer": "1045",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Using the ×11 shortcut for 95: keep units digit 5, middle digit 9+5=14 (write 4, carry 1 to 9 → 10), leading digit gives 1045.\n• Check: 95 × 10 + 95 = 950 + 95 = 1045.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1045). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×25 Shortcut",
+    "question": "Compute quickly: 244 × 25 = ?",
+    "options": [
+      "6125",
+      "6150",
+      "6075",
+      "6100"
+    ],
+    "answer": "6100",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×25 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 25 = 100 ÷ 4: 244 × 25 = (244 ÷ 4) × 100 = 61 × 100 = 6100.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6100). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×15 Shortcut",
+    "question": "Find the value of 98 × 15.",
+    "options": [
+      "1455",
+      "1470",
+      "1078",
+      "1485"
+    ],
+    "answer": "1470",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×15 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 15 = 10 + 5: 98 × 15 = 980 + 490 = 1470.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1470). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 55 × 99 = ?",
+    "options": [
+      "5444",
+      "5555",
+      "5455",
+      "5445"
+    ],
+    "answer": "5445",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 55 × 99 = 5500 − 55 = 5445.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5445). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 96 × 98 using the base-100 shortcut.",
+    "options": [
+      "9418",
+      "9408",
+      "9406",
+      "9412"
+    ],
+    "answer": "9408",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are −4 and −2.\n• Left part: 96 − 2 = 94.\n• Right part: (−4)(−2) = 08.\n• Answer = 9408.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9408). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 135²?",
+    "options": [
+      "16925",
+      "18325",
+      "18225",
+      "19625"
+    ],
+    "answer": "18225",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 13 × 14 = 182 and append 25 → 18225.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18225). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 46² mentally.",
+    "options": [
+      "2126",
+      "2216",
+      "2106",
+      "2116"
+    ],
+    "answer": "2116",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-50 shortcut: n = 50 + (-4).\n• (25 + (-4)) × 100 + (-4)² = 2100 + 16 = 2116.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2116). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √5,929.",
+    "options": [
+      "79",
+      "77",
+      "76",
+      "78"
+    ],
+    "answer": "77",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 5929 as 59 | 29.\n• Largest square ≤ 59 is 7² → tens digit 7.\n• Units digit 9 matches 7 (or 3); checking 7 × 8 = 56 confirms √5929 = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option B (77). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 70 ÷ 10 + 7 × 11 − 7",
+    "options": [
+      "77",
+      "35",
+      "82",
+      "147"
+    ],
+    "answer": "77",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS: divide and multiply first: 70 ÷ 10 = 7 and 7 × 11 = 77.\n• Then 7 + 77 − 7 = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option A (77). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 18.75% of 672 = ?",
+    "options": [
+      "84",
+      "126",
+      "546",
+      "168"
+    ],
+    "answer": "126",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 18.75% = 3/16.\n• So 18.75% of 672 = (3/16) × 672 = 3 × 42 = 126.\nStep 3: Check & Final Answer\nCorrect choice: Option B (126). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 148% of 25 = ?",
+    "options": [
+      "33",
+      "41",
+      "37",
+      "42"
+    ],
+    "answer": "37",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 148% of 25 = 25% of 148 = (25/100) × 148 = 37.\nStep 3: Check & Final Answer\nCorrect choice: Option C (37). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 602 + 642 − 501 = ?",
+    "options": [
+      "745",
+      "744",
+      "743",
+      "741"
+    ],
+    "answer": "743",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (600 +2) + 642 − (500 +1) = (600 + 642 − 500) + (2 − (1)) = 742 +1 = 743.\nStep 3: Check & Final Answer\nCorrect choice: Option C (743). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 28 × 11 = ?",
+    "options": [
+      "308",
+      "318",
+      "288",
+      "298"
+    ],
+    "answer": "308",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Using the ×11 shortcut for 28: keep units digit 8, middle digit 2+8=10 (write 0, carry 1 to 2 → 3), leading digit gives 308.\n• Check: 28 × 10 + 28 = 280 + 28 = 308.\nStep 3: Check & Final Answer\nCorrect choice: Option A (308). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×125 Shortcut",
+    "question": "Compute quickly: 96 × 125 = ?",
+    "options": [
+      "12125",
+      "12500",
+      "12000",
+      "11875"
+    ],
+    "answer": "12000",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×125 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 125 = 1000 ÷ 8: 96 × 125 = (96 ÷ 8) × 1000 = 12 × 1000 = 12000.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12000). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 39 × 99 = ?",
+    "options": [
+      "3860",
+      "3871",
+      "3861",
+      "3939"
+    ],
+    "answer": "3861",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 39 × 99 = 3900 − 39 = 3861.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3861). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 110 × 103 using the base-100 shortcut.",
+    "options": [
+      "11340",
+      "11327",
+      "11320",
+      "11330"
+    ],
+    "answer": "11330",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are +10 and +3.\n• Cross sum: 110 + 3 = 113.\n• Compute 100 × 113 + (10 × 3) = 11300 + 30 = 11330.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11330). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 105²?",
+    "options": [
+      "12125",
+      "11125",
+      "11025",
+      "10025"
+    ],
+    "answer": "11025",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 10 × 11 = 110 and append 25 → 11025.\n• Neighbor-sum check: 10 × 10 = 100, plus 10 = 110 (units digit stays 0).\nStep 3: Check & Final Answer\nCorrect choice: Option C (11025). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Near 50 / 100",
+    "question": "Calculate 94² mentally.",
+    "options": [
+      "8846",
+      "8836",
+      "8826",
+      "8936"
+    ],
+    "answer": "8836",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Near 50 / 100 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Near-100 shortcut: n = 100 + (-6).\n• (94 + (-6)) × 100 + (-6)² = 8800 + 36 = 8836.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8836). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √2,601.",
+    "options": [
+      "52",
+      "50",
+      "53",
+      "51"
+    ],
+    "answer": "51",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 2601 as 26 | 01.\n• Largest square ≤ 26 is 5² → tens digit 5.\n• Units digit 1 matches 1 (or 9); checking 5 × 6 = 30 confirms √2601 = 51.\nStep 3: Check & Final Answer\nCorrect choice: Option D (51). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 36 ÷ 9 + 4 × 10 − 25",
+    "options": [
+      "14",
+      "19",
+      "24",
+      "55"
+    ],
+    "answer": "19",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS: divide and multiply first: 36 ÷ 9 = 4 and 4 × 10 = 40.\n• Then 4 + 40 − 25 = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option B (19). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 16⅔% of 270 = ?",
+    "options": [
+      "0",
+      "90",
+      "225",
+      "45"
+    ],
+    "answer": "45",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 16⅔% = 1/6.\n• So 16⅔% of 270 = (1/6) × 270 = 1 × 45 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option D (45). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 60% of 75 = ?",
+    "options": [
+      "45",
+      "50",
+      "49",
+      "41"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 60% of 75 = 75% of 60 = (75/100) × 60 = 45.\n• Mental-math split: 10% of 75 = 7.5, so 60% = 6 × 7.5 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option A (45). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 603 + 462 − 602 = ?",
+    "options": [
+      "465",
+      "464",
+      "461",
+      "463"
+    ],
+    "answer": "463",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (600 +3) + 462 − (600 +2) = (600 + 462 − 600) + (3 − (2)) = 462 +1 = 463.\nStep 3: Check & Final Answer\nCorrect choice: Option D (463). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 504 × 11 = ?",
+    "options": [
+      "5554",
+      "5044",
+      "5534",
+      "5544"
+    ],
+    "answer": "5544",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Multiply by (10 + 1): 504 × 11 = 5040 + 504 = 5544.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5544). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 71 × 99 = ?",
+    "options": [
+      "7171",
+      "7039",
+      "7028",
+      "7029"
+    ],
+    "answer": "7029",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 71 × 99 = 7100 − 71 = 7029.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7029). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Base-100 Multiplication",
+    "question": "Find 93 × 96 using the base-100 shortcut.",
+    "options": [
+      "8938",
+      "8935",
+      "8924",
+      "8928"
+    ],
+    "answer": "8928",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Base-100 Multiplication (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Base 100 method: deviations are −7 and −4.\n• Left part: 93 − 4 = 89.\n• Right part: (−7)(−4) = 28.\n• Answer = 8928.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8928). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √9,409.",
+    "options": [
+      "96",
+      "97",
+      "99",
+      "98"
+    ],
+    "answer": "97",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 9409 as 94 | 09.\n• Largest square ≤ 94 is 9² → tens digit 9.\n• Units digit 9 matches 7 (or 3); checking 9 × 10 = 90 confirms √9409 = 97.\nStep 3: Check & Final Answer\nCorrect choice: Option B (97). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 6 + 14 × (25 ÷ 5 + 9)",
+    "options": [
+      "85",
+      "207",
+      "202",
+      "280"
+    ],
+    "answer": "202",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS, solve brackets first: 25 ÷ 5 = 5, then 5 + 9 = 14.\n• Next multiply: 14 × 14 = 196.\n• Finally add: 6 + 196 = 202.\nStep 3: Check & Final Answer\nCorrect choice: Option C (202). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 16⅔% of 186 = ?",
+    "options": [
+      "0",
+      "62",
+      "155",
+      "31"
+    ],
+    "answer": "31",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 16⅔% = 1/6.\n• So 16⅔% of 186 = (1/6) × 186 = 1 × 31 = 31.\nStep 3: Check & Final Answer\nCorrect choice: Option D (31). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 24% of 250 = ?",
+    "options": [
+      "60",
+      "56",
+      "65",
+      "64"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 24% of 250 = 250% of 24 = (250/100) × 24 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option A (60). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 903 + 307 − 102 = ?",
+    "options": [
+      "1109",
+      "1108",
+      "1110",
+      "1106"
+    ],
+    "answer": "1108",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (900 +3) + 307 − (100 +2) = (900 + 307 − 100) + (3 − (2)) = 1107 +1 = 1108.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1108). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×11 Shortcut",
+    "question": "Evaluate mentally: 88 × 11 = ?",
+    "options": [
+      "968",
+      "888",
+      "958",
+      "978"
+    ],
+    "answer": "968",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×11 Shortcut (Easy). Split 11 as (10 + 1) — add the number shifted left by one digit to itself — or sum adjacent digit pairs carrying tens from right to left.\nStep 2: Step-by-Step Solution\n• Using the ×11 shortcut for 88: keep units digit 8, middle digit 8+8=16 (write 6, carry 1 to 8 → 9), leading digit gives 968.\n• Check: 88 × 10 + 88 = 880 + 88 = 968.\nStep 3: Check & Final Answer\nCorrect choice: Option A (968). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nVerify the units digit matches the original units digit and the leading digit matches (plus any carry). Pitfall: dropping a carry when two adjacent digits sum to ≥ 10."
+  },
+  {
+    "id": "speed-maths-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×25 Shortcut",
+    "question": "Compute quickly: 228 × 25 = ?",
+    "options": [
+      "5750",
+      "5675",
+      "5700",
+      "5725"
+    ],
+    "answer": "5700",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×25 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 25 = 100 ÷ 4: 228 × 25 = (228 ÷ 4) × 100 = 57 × 100 = 5700.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5700). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×5 Shortcut",
+    "question": "Find the value of 284 × 5.",
+    "options": [
+      "1420",
+      "1425",
+      "1430",
+      "1410"
+    ],
+    "answer": "1420",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×5 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 5 = 10 ÷ 2: 284 × 5 = (284 ÷ 2) × 10 = 142 × 10 = 1420.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1420). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Multiplication ×99 Shortcut",
+    "question": "Evaluate mentally: 50 × 99 = ?",
+    "options": [
+      "4960",
+      "5050",
+      "4950",
+      "4949"
+    ],
+    "answer": "4950",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Multiplication ×99 Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Use 99 = 100 − 1: 50 × 99 = 5000 − 50 = 4950.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4950). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Squares Ending in 5",
+    "question": "What is 75²?",
+    "options": [
+      "5725",
+      "4925",
+      "5625",
+      "6425"
+    ],
+    "answer": "5625",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Squares Ending in 5 (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• For numbers ending in 5: take 7 × 8 = 56 and append 25 → 5625.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5625). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Square Root Shortcut",
+    "question": "Find √3,025.",
+    "options": [
+      "55",
+      "54",
+      "57",
+      "56"
+    ],
+    "answer": "55",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Square Root Shortcut (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Group 3025 as 30 | 25.\n• Largest square ≤ 30 is 5² → tens digit 5.\n• Units digit 5 matches 5 (or 5); checking 5 × 6 = 30 confirms √3025 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option A (55). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Basic BODMAS",
+    "question": "Simplify: 39 ÷ 3 + 7 × 15 − 27",
+    "options": [
+      "86",
+      "96",
+      "273",
+      "91"
+    ],
+    "answer": "91",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Basic BODMAS (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• By BODMAS: divide and multiply first: 39 ÷ 3 = 13 and 7 × 15 = 105.\n• Then 13 + 105 − 27 = 91.\nStep 3: Check & Final Answer\nCorrect choice: Option D (91). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Fraction-Percentage Equivalents",
+    "question": "Evaluate: 80% of 100 = ?",
+    "options": [
+      "80",
+      "100",
+      "60",
+      "20"
+    ],
+    "answer": "80",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Fraction-Percentage Equivalents (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Recognize 80% = 4/5.\n• So 80% of 100 = (4/5) × 100 = 4 × 20 = 80.\n• Mental-math split: 10% of 100 = 10, so 80% = 8 × 10 = 80.\nStep 3: Check & Final Answer\nCorrect choice: Option A (80). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  },
+  {
+    "id": "speed-maths-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Percentage Swap Trick",
+    "question": "Calculate mentally: 40% of 50 = ?",
+    "options": [
+      "22",
+      "20",
+      "18",
+      "25"
+    ],
+    "answer": "20",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Percentage Swap Trick (Easy). Identify the ONE physical seat whose Left and Right ranks are both known after swapping (moved person's new rank + other person's old opposite-end rank).\nStep 2: Step-by-Step Solution\n• Use the swap identity a% of b = b% of a: 40% of 50 = 50% of 40 = (50/100) × 40 = 20.\n• Mental-math split: 10% of 50 = 5, so 40% = 4 × 5 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option B (20). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nApply Total = L + R − 1 to that single seat. Pitfall: combining the same person's old rank with their new rank."
+  },
+  {
+    "id": "speed-maths-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "easy",
+    "subtopic": "Rounding & Compensation",
+    "question": "Compute quickly: 701 + 316 − 198 = ?",
+    "options": [
+      "819",
+      "822",
+      "821",
+      "817"
+    ],
+    "answer": "819",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Speed Maths — Rounding & Compensation (Easy). Spot the fastest mental-math identity (rounding, base multiplication, square/cube root, or BODMAS order) before calculating.\nStep 2: Step-by-Step Solution\n• Round to hundreds: (700 +1) + 316 − (200 -2) = (700 + 316 − 200) + (1 − (-2)) = 816 +3 = 819.\nStep 3: Check & Final Answer\nCorrect choice: Option A (819). Round each input to 1–2 significant digits to verify the scale and units match.\nStep 4: Shortcut & Common Mistake\nKeep squares to 30, cubes to 15, and key fraction equivalents ready. Pitfall: skipping BODMAS order or rounding too heavily when options are close."
+  }
+]

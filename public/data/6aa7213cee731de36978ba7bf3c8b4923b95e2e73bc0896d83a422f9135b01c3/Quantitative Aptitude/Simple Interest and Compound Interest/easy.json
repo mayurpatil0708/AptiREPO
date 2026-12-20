@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "si-ci-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "In how many years will ₹13,000 earn ₹2,080 as simple interest at 4% p.a.?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• T = (SI × 100) / (P × R) = (2,080 × 100) ÷ (13,000 × 4) = 4 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "A sum invested at 10% p.a. simple interest amounts to ₹10,660 in 3 years. Find the principal sum.",
+    "options": [
+      "₹8,200",
+      "₹7,800",
+      "₹8,700",
+      "₹7,462"
+    ],
+    "answer": "₹8,200",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = P(1 + RT/100) ⇒ 10,660 = P × 1.3.\n• P = 10,660 × 100 ÷ 130 = ₹8,200.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹8,200). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money triples in 40 years?",
+    "options": [
+      "5%",
+      "7%",
+      "7.5%",
+      "3%"
+    ],
+    "answer": "5%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (3 − 1)P = 2P.\n• R = (2 × 100) ÷ 40 = 5%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Tanvi invests ₹42,500 at 6% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹5,253",
+      "₹47,753",
+      "₹5,100",
+      "₹5,406"
+    ],
+    "answer": "₹5,253",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 42,500 × (1 + 6/100)² = ₹47,753.\n• CI = A − P = ₹47,753 − ₹42,500 = ₹5,253.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹5,253). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹1,250 is invested for 2 years at 4% p.a. compounded annually.",
+    "options": [
+      "₹1,350",
+      "₹1,352",
+      "₹1,354",
+      "₹102"
+    ],
+    "answer": "₹1,352",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 1,250 × (1 + 4/100)² = 1,250 × (26/25)² = ₹1,352.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹1,352). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹600 for 2 years at 10% p.a. (compounded annually).",
+    "options": [
+      "₹60",
+      "₹12",
+      "₹6",
+      "₹16"
+    ],
+    "answer": "₹6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 600 × (10/100)² = ₹6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹6). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Karthik invests ₹1,400 at 10% p.a. simple interest, while Kriti invests the same sum at 10% p.a. compound interest (annual). After 2 years, how much more interest does Kriti earn than Karthik?",
+    "options": [
+      "₹14",
+      "₹24",
+      "₹140",
+      "₹28"
+    ],
+    "answer": "₹14",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 1,400 × (10/100)² = ₹14.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹14). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Calculate the simple interest on ₹6,400 at 15% p.a. for 292 days (take 1 year = 365 days).",
+    "options": [
+      "₹960",
+      "₹1,536",
+      "₹768",
+      "₹818"
+    ],
+    "answer": "₹768",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 292/365 = 4/5 years.\n• SI = (6,400 × 15 × 4) ÷ (100 × 5) = ₹768.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹768). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 3 times itself in 7 years. At the same rate, in how many years will it become 9 times itself?",
+    "options": [
+      "21",
+      "14",
+      "9",
+      "28"
+    ],
+    "answer": "14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 3 every 7 years, to reach 9 = 3² times it takes 2 × 7 = 14 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "What principal amount earns ₹3,000 as simple interest at 4% p.a. in 5 years?",
+    "options": [
+      "₹14,500",
+      "₹15,000",
+      "₹15,500",
+      "₹18,000"
+    ],
+    "answer": "₹15,000",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• P = (SI × 100) / (R × T) = (3,000 × 100) ÷ (4 × 5) = ₹15,000.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹15,000). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "Tejas invests ₹8,800 at 9% p.a. simple interest for 5 years. What total amount does Tejas receive at maturity?",
+    "options": [
+      "₹12,560",
+      "₹13,552",
+      "₹12,760",
+      "₹3,960"
+    ],
+    "answer": "₹12,760",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (8,800 × 9 × 5) ÷ 100 = ₹3,960.\n• Amount = P + SI = ₹8,800 + ₹3,960 = ₹12,760.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹12,760). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money quadruples in 60 years?",
+    "options": [
+      "5%",
+      "7%",
+      "3%",
+      "6.67%"
+    ],
+    "answer": "5%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (4 − 1)P = 3P.\n• R = (3 × 100) ÷ 60 = 5%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Vikram invests ₹8,000 at 5% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹800",
+      "₹8,820",
+      "₹840",
+      "₹820"
+    ],
+    "answer": "₹820",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 8,000 × (1 + 5/100)² = ₹8,820.\n• CI = A − P = ₹8,820 − ₹8,000 = ₹820.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹820). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹31,250 is invested for 2 years at 8% p.a. compounded annually.",
+    "options": [
+      "₹36,250",
+      "₹36,650",
+      "₹36,450",
+      "₹5,200"
+    ],
+    "answer": "₹36,450",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 31,250 × (1 + 8/100)² = 31,250 × (27/25)² = ₹36,450.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹36,450). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹40,000 for 2 years at 6% p.a. (compounded annually).",
+    "options": [
+      "₹2,400",
+      "₹150",
+      "₹288",
+      "₹144"
+    ],
+    "answer": "₹144",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 40,000 × (6/100)² = ₹144.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹144). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A laptop purchased for ₹9,400 depreciates at 15% per annum. What is its value after 1 year?",
+    "options": [
+      "₹7,840",
+      "₹7,990",
+      "₹1,410",
+      "₹10,810"
+    ],
+    "answer": "₹7,990",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 9,400 × (1 − 15/100)¹ = ₹7,990.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹7,990). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Abhishek invests ₹1,400 at 10% p.a. simple interest, while Nandini invests the same sum at 10% p.a. compound interest (annual). After 2 years, how much more interest does Nandini earn than Abhishek?",
+    "options": [
+      "₹14",
+      "₹140",
+      "₹24",
+      "₹28"
+    ],
+    "answer": "₹14",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 1,400 × (10/100)² = ₹14.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹14). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Calculate the simple interest on ₹6,800 at 20% p.a. for 219 days (take 1 year = 365 days).",
+    "options": [
+      "₹1,088",
+      "₹866",
+      "₹1,632",
+      "₹816"
+    ],
+    "answer": "₹816",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 219/365 = 3/5 years.\n• SI = (6,800 × 20 × 3) ÷ (100 × 5) = ₹816.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹816). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 3 times itself in 11 years. At the same rate, in how many years will it become 27 times itself?",
+    "options": [
+      "14",
+      "44",
+      "143",
+      "33"
+    ],
+    "answer": "33",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 3 every 11 years, to reach 27 = 3³ times it takes 3 × 11 = 33 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (33). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "Nandini deposits ₹1,700 at 5% p.a. simple interest for 4 years. How much simple interest is earned?",
+    "options": [
+      "₹425",
+      "₹340",
+      "₹2,040",
+      "₹170"
+    ],
+    "answer": "₹340",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (P × R × T) / 100 = (1,700 × 5 × 4) ÷ 100 = ₹340.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹340). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "A sum invested at 10% p.a. simple interest amounts to ₹8,520 in 2 years. Find the principal sum.",
+    "options": [
+      "₹6,700",
+      "₹7,600",
+      "₹7,100",
+      "₹6,816"
+    ],
+    "answer": "₹7,100",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = P(1 + RT/100) ⇒ 8,520 = P × 1.2.\n• P = 8,520 × 100 ÷ 120 = ₹7,100.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹7,100). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money quadruples in 75 years?",
+    "options": [
+      "6%",
+      "2%",
+      "4%",
+      "5.33%"
+    ],
+    "answer": "4%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (4 − 1)P = 3P.\n• R = (3 × 100) ÷ 75 = 4%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Shreya invests ₹5,200 at 5% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹546",
+      "₹5,733",
+      "₹533",
+      "₹520"
+    ],
+    "answer": "₹533",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 5,200 × (1 + 5/100)² = ₹5,733.\n• CI = A − P = ₹5,733 − ₹5,200 = ₹533.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹533). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹32,000 is invested for 3 years at 5% p.a. compounded annually.",
+    "options": [
+      "₹37,288",
+      "₹5,044",
+      "₹37,044",
+      "₹36,800"
+    ],
+    "answer": "₹37,044",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 32,000 × (1 + 5/100)³ = 32,000 × (21/20)³ = ₹37,044.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹37,044). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹3,125 for 2 years at 8% p.a. (compounded annually).",
+    "options": [
+      "₹20",
+      "₹28",
+      "₹40",
+      "₹250"
+    ],
+    "answer": "₹20",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 3,125 × (8/100)² = ₹20.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹20). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Tanya invests ₹27,500 at 6% p.a. simple interest, while Mohit invests the same sum at 6% p.a. compound interest (annual). After 2 years, how much more interest does Mohit earn than Tanya?",
+    "options": [
+      "₹1,650",
+      "₹99",
+      "₹109",
+      "₹198"
+    ],
+    "answer": "₹99",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 27,500 × (6/100)² = ₹99.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹99). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Find the simple interest on ₹8,200 at 10% p.a. for 9 months.",
+    "options": [
+      "₹7,380",
+      "₹307",
+      "₹675",
+      "₹615"
+    ],
+    "answer": "₹615",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 9/12 = 3/4 years.\n• SI = (8,200 × 10 × 9) ÷ (100 × 12) = ₹615.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹615). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 3 times itself in 12 years. At the same rate, in how many years will it become 27 times itself?",
+    "options": [
+      "48",
+      "36",
+      "156",
+      "15"
+    ],
+    "answer": "36",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 3 every 12 years, to reach 27 = 3³ times it takes 3 × 12 = 36 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (36). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "At what annual rate of simple interest will ₹2,700 yield ₹810 interest in 3 years?",
+    "options": [
+      "10%",
+      "9%",
+      "20%",
+      "12%"
+    ],
+    "answer": "10%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• R = (SI × 100) / (P × T) = (810 × 100) ÷ (2,700 × 3) = 10%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "Sneha invests ₹6,800 at 9% p.a. simple interest for 5 years. What total amount does Sneha receive at maturity?",
+    "options": [
+      "₹9,860",
+      "₹3,060",
+      "₹10,472",
+      "₹9,660"
+    ],
+    "answer": "₹9,860",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (6,800 × 9 × 5) ÷ 100 = ₹3,060.\n• Amount = P + SI = ₹6,800 + ₹3,060 = ₹9,860.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹9,860). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "In how many years will a sum of money doubles at 25% p.a. simple interest?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "2"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Required SI = 1P.\n• T = (1 × 100) ÷ 25 = 4 years.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Pankaj invests ₹1,700 at 10% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹340",
+      "₹374",
+      "₹2,057",
+      "₹357"
+    ],
+    "answer": "₹357",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 1,700 × (1 + 10/100)² = ₹2,057.\n• CI = A − P = ₹2,057 − ₹1,700 = ₹357.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹357). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹16,592 is invested for 2 years at 25% p.a. compounded annually.",
+    "options": [
+      "₹9,333",
+      "₹26,962",
+      "₹25,925",
+      "₹24,888"
+    ],
+    "answer": "₹25,925",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 16,592 × (1 + 25/100)² = 16,592 × (5/4)² = ₹25,925.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹25,925). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹5,625 for 2 years at 4% p.a. (compounded annually).",
+    "options": [
+      "₹13",
+      "₹18",
+      "₹9",
+      "₹225"
+    ],
+    "answer": "₹9",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 5,625 × (4/100)² = ₹9.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹9). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Tejas invests ₹1,700 at 10% p.a. simple interest, while Kiran invests the same sum at 10% p.a. compound interest (annual). After 2 years, how much more interest does Kiran earn than Tejas?",
+    "options": [
+      "₹34",
+      "₹27",
+      "₹17",
+      "₹170"
+    ],
+    "answer": "₹17",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 1,700 × (10/100)² = ₹17.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹17). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Find the simple interest on ₹10,100 at 6% p.a. for 8 months.",
+    "options": [
+      "₹464",
+      "₹404",
+      "₹4,848",
+      "₹202"
+    ],
+    "answer": "₹404",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 8/12 = 2/3 years.\n• SI = (10,100 × 6 × 8) ÷ (100 × 12) = ₹404.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹404). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 4 times itself in 3 years. At the same rate, in how many years will it become 16 times itself?",
+    "options": [
+      "9",
+      "15",
+      "5",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 4 every 3 years, to reach 16 = 4² times it takes 2 × 3 = 6 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "At what annual rate of simple interest will ₹4,800 yield ₹2,160 interest in 3 years?",
+    "options": [
+      "15%",
+      "30%",
+      "14%",
+      "17%"
+    ],
+    "answer": "15%",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• R = (SI × 100) / (P × T) = (2,160 × 100) ÷ (4,800 × 3) = 15%.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "A sum invested at 15% p.a. simple interest amounts to ₹4,550 in 5 years. Find the principal sum.",
+    "options": [
+      "₹1,138",
+      "₹3,100",
+      "₹2,600",
+      "₹2,200"
+    ],
+    "answer": "₹2,600",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = P(1 + RT/100) ⇒ 4,550 = P × 1.75.\n• P = 4,550 × 100 ÷ 175 = ₹2,600.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹2,600). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money triples in 16 years?",
+    "options": [
+      "10.5%",
+      "18.75%",
+      "12.5%",
+      "14.5%"
+    ],
+    "answer": "12.5%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (3 − 1)P = 2P.\n• R = (2 × 100) ÷ 16 = 12.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12.5%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Sandeep invests ₹6,400 at 5% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹656",
+      "₹640",
+      "₹672",
+      "₹7,056"
+    ],
+    "answer": "₹656",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 6,400 × (1 + 5/100)² = ₹7,056.\n• CI = A − P = ₹7,056 − ₹6,400 = ₹656.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹656). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹1,152 is invested for 3 years at 25% p.a. compounded annually.",
+    "options": [
+      "₹2,484",
+      "₹1,098",
+      "₹2,250",
+      "₹2,016"
+    ],
+    "answer": "₹2,250",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 1,152 × (1 + 25/100)³ = 1,152 × (5/4)³ = ₹2,250.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹2,250). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹8,750 for 2 years at 12% p.a. (compounded annually).",
+    "options": [
+      "₹138",
+      "₹1,050",
+      "₹126",
+      "₹252"
+    ],
+    "answer": "₹126",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 8,750 × (12/100)² = ₹126.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹126). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A machine purchased for ₹14,800 depreciates at 5% per annum. What is its value after 1 year?",
+    "options": [
+      "₹14,010",
+      "₹15,540",
+      "₹14,060",
+      "₹740"
+    ],
+    "answer": "₹14,060",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 14,800 × (1 − 5/100)¹ = ₹14,060.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹14,060). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Tejas invests ₹10,000 at 6% p.a. simple interest, while Varun invests the same sum at 6% p.a. compound interest (annual). After 2 years, how much more interest does Varun earn than Tejas?",
+    "options": [
+      "₹72",
+      "₹36",
+      "₹46",
+      "₹600"
+    ],
+    "answer": "₹36",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 10,000 × (6/100)² = ₹36.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹36). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Find the simple interest on ₹10,400 at 15% p.a. for 10 months.",
+    "options": [
+      "₹15,600",
+      "₹650",
+      "₹1,360",
+      "₹1,300"
+    ],
+    "answer": "₹1,300",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 10/12 = 5/6 years.\n• SI = (10,400 × 15 × 10) ÷ (100 × 12) = ₹1,300.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,300). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 2 times itself in 6 years. At the same rate, in how many years will it become 16 times itself?",
+    "options": [
+      "24",
+      "30",
+      "90",
+      "10"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 2 every 6 years, to reach 16 = 2⁴ times it takes 4 × 6 = 24 years.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "Aditi invests ₹11,000 at 15% p.a. simple interest for 2 years. What total amount does Aditi receive at maturity?",
+    "options": [
+      "₹14,100",
+      "₹15,950",
+      "₹14,300",
+      "₹3,300"
+    ],
+    "answer": "₹14,300",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (11,000 × 15 × 2) ÷ 100 = ₹3,300.\n• Amount = P + SI = ₹11,000 + ₹3,300 = ₹14,300.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹14,300). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "In how many years will a sum of money triples at 25% p.a. simple interest?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "10"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Required SI = 2P.\n• T = (2 × 100) ÷ 25 = 8 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Tushar invests ₹9,375 at 12% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹2,520",
+      "₹2,385",
+      "₹2,250",
+      "₹11,760"
+    ],
+    "answer": "₹2,385",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 9,375 × (1 + 12/100)² = ₹11,760.\n• CI = A − P = ₹11,760 − ₹9,375 = ₹2,385.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹2,385). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹30,425 is invested for 2 years at 20% p.a. compounded annually.",
+    "options": [
+      "₹13,387",
+      "₹45,029",
+      "₹42,595",
+      "₹43,812"
+    ],
+    "answer": "₹43,812",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 30,425 × (1 + 20/100)² = 30,425 × (6/5)² = ₹43,812.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹43,812). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹3,200 for 2 years at 15% p.a. (compounded annually).",
+    "options": [
+      "₹87",
+      "₹72",
+      "₹480",
+      "₹144"
+    ],
+    "answer": "₹72",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 3,200 × (15/100)² = ₹72.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹72). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A printer purchased for ₹164,000 depreciates at 5% per annum. What is its value after 2 years?",
+    "options": [
+      "₹148,010",
+      "₹180,810",
+      "₹147,600",
+      "₹15,990"
+    ],
+    "answer": "₹148,010",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 164,000 × (1 − 5/100)² = ₹148,010.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹148,010). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Priya invests ₹6,400 at 15% p.a. simple interest, while Isha invests the same sum at 15% p.a. compound interest (annual). After 2 years, how much more interest does Isha earn than Priya?",
+    "options": [
+      "₹288",
+      "₹144",
+      "₹960",
+      "₹154"
+    ],
+    "answer": "₹144",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 6,400 × (15/100)² = ₹144.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹144). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Find the simple interest on ₹10,700 at 12% p.a. for 10 months.",
+    "options": [
+      "₹1,130",
+      "₹12,840",
+      "₹535",
+      "₹1,070"
+    ],
+    "answer": "₹1,070",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 10/12 = 5/6 years.\n• SI = (10,700 × 12 × 10) ÷ (100 × 12) = ₹1,070.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,070). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 2 times itself in 10 years. At the same rate, in how many years will it become 4 times itself?",
+    "options": [
+      "30",
+      "12",
+      "22",
+      "20"
+    ],
+    "answer": "20",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 2 every 10 years, to reach 4 = 2² times it takes 2 × 10 = 20 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "At what annual rate of simple interest will ₹5,700 yield ₹684 interest in 2 years?",
+    "options": [
+      "12%",
+      "5%",
+      "8%",
+      "6%"
+    ],
+    "answer": "6%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• R = (SI × 100) / (P × T) = (684 × 100) ÷ (5,700 × 2) = 6%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "A sum invested at 8% p.a. simple interest amounts to ₹5,320 in 5 years. Find the principal sum.",
+    "options": [
+      "₹3,192",
+      "₹3,400",
+      "₹4,300",
+      "₹3,800"
+    ],
+    "answer": "₹3,800",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = P(1 + RT/100) ⇒ 5,320 = P × 1.4.\n• P = 5,320 × 100 ÷ 140 = ₹3,800.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹3,800). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "In how many years will a sum of money quadruples at 5% p.a. simple interest?",
+    "options": [
+      "80",
+      "62",
+      "60",
+      "58"
+    ],
+    "answer": "60",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Required SI = 3P.\n• T = (3 × 100) ÷ 5 = 60 years.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Siddharth invests ₹15,000 at 6% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹1,854",
+      "₹1,800",
+      "₹1,908",
+      "₹16,854"
+    ],
+    "answer": "₹1,854",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 15,000 × (1 + 6/100)² = ₹16,854.\n• CI = A − P = ₹16,854 − ₹15,000 = ₹1,854.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹1,854). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹11,825 is invested for 2 years at 20% p.a. compounded annually.",
+    "options": [
+      "₹17,501",
+      "₹17,028",
+      "₹5,203",
+      "₹16,555"
+    ],
+    "answer": "₹17,028",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 11,825 × (1 + 20/100)² = 11,825 × (6/5)² = ₹17,028.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹17,028). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹17,500 for 2 years at 6% p.a. (compounded annually).",
+    "options": [
+      "₹126",
+      "₹69",
+      "₹1,050",
+      "₹63"
+    ],
+    "answer": "₹63",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 17,500 × (6/100)² = ₹63.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹63). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A car purchased for ₹17,000 depreciates at 20% per annum. What is its value after 2 years?",
+    "options": [
+      "₹24,480",
+      "₹10,200",
+      "₹6,120",
+      "₹10,880"
+    ],
+    "answer": "₹10,880",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 17,000 × (1 − 20/100)² = ₹10,880.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹10,880). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Aditya invests ₹3,750 at 8% p.a. simple interest, while Meera invests the same sum at 8% p.a. compound interest (annual). After 2 years, how much more interest does Meera earn than Aditya?",
+    "options": [
+      "₹300",
+      "₹34",
+      "₹24",
+      "₹48"
+    ],
+    "answer": "₹24",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 3,750 × (8/100)² = ₹24.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹24). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Calculate the simple interest on ₹4,900 at 10% p.a. for 73 days (take 1 year = 365 days).",
+    "options": [
+      "₹98",
+      "₹196",
+      "₹103",
+      "₹148"
+    ],
+    "answer": "₹98",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 73/365 = 1/5 years.\n• SI = (4,900 × 10 × 1) ÷ (100 × 5) = ₹98.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹98). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 4 times itself in 4 years. At the same rate, in how many years will it become 16 times itself?",
+    "options": [
+      "20",
+      "12",
+      "8",
+      "6"
+    ],
+    "answer": "8",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 4 every 4 years, to reach 16 = 4² times it takes 2 × 4 = 8 years.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "What principal amount earns ₹2,700 as simple interest at 7.5% p.a. in 2 years?",
+    "options": [
+      "₹18,500",
+      "₹18,000",
+      "₹20,700",
+      "₹17,500"
+    ],
+    "answer": "₹18,000",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• P = (SI × 100) / (R × T) = (2,700 × 100) ÷ (7.5 × 2) = ₹18,000.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹18,000). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "A sum invested at 10% p.a. simple interest amounts to ₹18,300 in 5 years. Find the principal sum.",
+    "options": [
+      "₹9,150",
+      "₹12,700",
+      "₹11,800",
+      "₹12,200"
+    ],
+    "answer": "₹12,200",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = P(1 + RT/100) ⇒ 18,300 = P × 1.5.\n• P = 18,300 × 100 ÷ 150 = ₹12,200.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹12,200). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "In how many years will a sum of money quadruples at 12.5% p.a. simple interest?",
+    "options": [
+      "24",
+      "26",
+      "22",
+      "32"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Required SI = 3P.\n• T = (3 × 100) ÷ 12.5 = 24 years.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Sandeep invests ₹6,000 at 15% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹2,070",
+      "₹1,935",
+      "₹7,935",
+      "₹1,800"
+    ],
+    "answer": "₹1,935",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 6,000 × (1 + 15/100)² = ₹7,935.\n• CI = A − P = ₹7,935 − ₹6,000 = ₹1,935.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹1,935). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹39,100 is invested for 2 years at 10% p.a. compounded annually.",
+    "options": [
+      "₹47,311",
+      "₹46,920",
+      "₹8,211",
+      "₹47,702"
+    ],
+    "answer": "₹47,311",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 39,100 × (1 + 10/100)² = 39,100 × (11/10)² = ₹47,311.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹47,311). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹6,000 for 2 years at 15% p.a. (compounded annually).",
+    "options": [
+      "₹900",
+      "₹135",
+      "₹270",
+      "₹150"
+    ],
+    "answer": "₹135",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 6,000 × (15/100)² = ₹135.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹135). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A camera purchased for ₹67,000 depreciates at 10% per annum. What is its value after 2 years?",
+    "options": [
+      "₹53,600",
+      "₹54,270",
+      "₹12,730",
+      "₹81,070"
+    ],
+    "answer": "₹54,270",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 67,000 × (1 − 10/100)² = ₹54,270.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹54,270). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Comparing SI vs CI (2 Years)",
+    "question": "Tanvi invests ₹25,000 at 6% p.a. simple interest, while Vivek invests the same sum at 6% p.a. compound interest (annual). After 2 years, how much more interest does Vivek earn than Tanvi?",
+    "options": [
+      "₹90",
+      "₹100",
+      "₹180",
+      "₹1,500"
+    ],
+    "answer": "₹90",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Comparing SI vs CI (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Extra interest earned under CI over SI in 2 years = P × (R/100)² = 25,000 × (6/100)² = ₹90.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹90). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Find the simple interest on ₹10,800 at 9% p.a. for 18 months.",
+    "options": [
+      "₹1,458",
+      "₹1,518",
+      "₹17,496",
+      "₹729"
+    ],
+    "answer": "₹1,458",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 18/12 = 3/2 years.\n• SI = (10,800 × 9 × 18) ÷ (100 × 12) = ₹1,458.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹1,458). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 2 times itself in 5 years. At the same rate, in how many years will it become 8 times itself?",
+    "options": [
+      "8",
+      "35",
+      "20",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 2 every 5 years, to reach 8 = 2³ times it takes 3 × 5 = 15 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "At what annual rate of simple interest will ₹3,200 yield ₹720 interest in 3 years?",
+    "options": [
+      "15%",
+      "7.5%",
+      "6.5%",
+      "9.5%"
+    ],
+    "answer": "7.5%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• R = (SI × 100) / (P × T) = (720 × 100) ÷ (3,200 × 3) = 7.5%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7.5%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "Saurabh invests ₹7,700 at 6% p.a. simple interest for 4 years. What total amount does Saurabh receive at maturity?",
+    "options": [
+      "₹10,010",
+      "₹1,848",
+      "₹9,348",
+      "₹9,548"
+    ],
+    "answer": "₹9,548",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (7,700 × 6 × 4) ÷ 100 = ₹1,848.\n• Amount = P + SI = ₹7,700 + ₹1,848 = ₹9,548.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹9,548). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money triples in 8 years?",
+    "options": [
+      "27%",
+      "37.5%",
+      "23%",
+      "25%"
+    ],
+    "answer": "25%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (3 − 1)P = 2P.\n• R = (2 × 100) ÷ 8 = 25%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Yash invests ₹1,200 at 10% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹252",
+      "₹240",
+      "₹1,452",
+      "₹264"
+    ],
+    "answer": "₹252",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 1,200 × (1 + 10/100)² = ₹1,452.\n• CI = A − P = ₹1,452 − ₹1,200 = ₹252.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹252). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹40,000 is invested for 3 years at 5% p.a. compounded annually.",
+    "options": [
+      "₹6,305",
+      "₹46,610",
+      "₹46,305",
+      "₹46,000"
+    ],
+    "answer": "₹46,305",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 40,000 × (1 + 5/100)³ = 40,000 × (21/20)³ = ₹46,305.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹46,305). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹8,125 for 2 years at 4% p.a. (compounded annually).",
+    "options": [
+      "₹17",
+      "₹26",
+      "₹325",
+      "₹13"
+    ],
+    "answer": "₹13",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 8,125 × (4/100)² = ₹13.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹13). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A laptop purchased for ₹45,000 depreciates at 10% per annum. What is its value after 2 years?",
+    "options": [
+      "₹54,450",
+      "₹8,550",
+      "₹36,000",
+      "₹36,450"
+    ],
+    "answer": "₹36,450",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 45,000 × (1 − 10/100)² = ₹36,450.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹36,450). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Calculate the simple interest on ₹10,400 at 10% p.a. for 146 days (take 1 year = 365 days).",
+    "options": [
+      "₹624",
+      "₹416",
+      "₹832",
+      "₹466"
+    ],
+    "answer": "₹416",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 146/365 = 2/5 years.\n• SI = (10,400 × 10 × 2) ÷ (100 × 5) = ₹416.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹416). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 3 times itself in 10 years. At the same rate, in how many years will it become 9 times itself?",
+    "options": [
+      "12",
+      "40",
+      "20",
+      "30"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 3 every 10 years, to reach 9 = 3² times it takes 2 × 10 = 20 years.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "In how many years will ₹1,700 earn ₹170 as simple interest at 5% p.a.?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• T = (SI × 100) / (P × R) = (170 × 100) ÷ (1,700 × 5) = 2 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "Ananya invests ₹2,100 at 5% p.a. simple interest for 3 years. What total amount does Ananya receive at maturity?",
+    "options": [
+      "₹2,215",
+      "₹2,415",
+      "₹315",
+      "₹2,520"
+    ],
+    "answer": "₹2,415",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (2,100 × 5 × 3) ÷ 100 = ₹315.\n• Amount = P + SI = ₹2,100 + ₹315 = ₹2,415.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹2,415). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money triples in 20 years?",
+    "options": [
+      "8%",
+      "12%",
+      "10%",
+      "15%"
+    ],
+    "answer": "10%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (3 − 1)P = 2P.\n• R = (2 × 100) ÷ 20 = 10%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Harsh invests ₹3,750 at 4% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹306",
+      "₹312",
+      "₹300",
+      "₹4,056"
+    ],
+    "answer": "₹306",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 3,750 × (1 + 4/100)² = ₹4,056.\n• CI = A − P = ₹4,056 − ₹3,750 = ₹306.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹306). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹35,875 is invested for 2 years at 20% p.a. compounded annually.",
+    "options": [
+      "₹53,095",
+      "₹50,225",
+      "₹15,785",
+      "₹51,660"
+    ],
+    "answer": "₹51,660",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 35,875 × (1 + 20/100)² = 35,875 × (6/5)² = ₹51,660.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹51,660). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹1,200 for 2 years at 10% p.a. (compounded annually).",
+    "options": [
+      "₹22",
+      "₹12",
+      "₹24",
+      "₹120"
+    ],
+    "answer": "₹12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 1,200 × (10/100)² = ₹12.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹12). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  },
+  {
+    "id": "si-ci-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Asset Depreciation",
+    "question": "A camera purchased for ₹11,520 depreciates at 25% per annum. What is its value after 2 years?",
+    "options": [
+      "₹5,760",
+      "₹18,000",
+      "₹6,480",
+      "₹5,040"
+    ],
+    "answer": "₹6,480",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Asset Depreciation (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Depreciated value = 11,520 × (1 − 25/100)² = ₹6,480.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹6,480). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "SI for Months / Days",
+    "question": "Calculate the simple interest on ₹6,800 at 10% p.a. for 219 days (take 1 year = 365 days).",
+    "options": [
+      "₹816",
+      "₹408",
+      "₹544",
+      "₹458"
+    ],
+    "answer": "₹408",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — SI for Months / Days (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• Time = 219/365 = 3/5 years.\n• SI = (6,800 × 10 × 3) ÷ (100 × 5) = ₹408.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹408). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Growth Multiple Rule",
+    "question": "A sum of money invested at compound interest becomes 3 times itself in 6 years. At the same rate, in how many years will it become 9 times itself?",
+    "options": [
+      "12",
+      "8",
+      "24",
+      "18"
+    ],
+    "answer": "12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Growth Multiple Rule (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Under CI, if a sum multiplies by 3 every 6 years, to reach 9 = 3² times it takes 2 × 6 = 12 years.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "si-ci-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Basic Simple Interest Formula",
+    "question": "Dhruv deposits ₹15,600 at 9% p.a. simple interest for 5 years. How much simple interest is earned?",
+    "options": [
+      "₹8,424",
+      "₹22,620",
+      "₹7,020",
+      "₹3,510"
+    ],
+    "answer": "₹7,020",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Basic Simple Interest Formula (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (P × R × T) / 100 = (15,600 × 9 × 5) ÷ 100 = ₹7,020.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹7,020). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Simple Interest Maturity Amount",
+    "question": "Amit invests ₹4,100 at 8% p.a. simple interest for 3 years. What total amount does Amit receive at maturity?",
+    "options": [
+      "₹4,884",
+      "₹984",
+      "₹5,084",
+      "₹5,412"
+    ],
+    "answer": "₹5,084",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Simple Interest Maturity Amount (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (4,100 × 8 × 3) ÷ 100 = ₹984.\n• Amount = P + SI = ₹4,100 + ₹984 = ₹5,084.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹5,084). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Sum Doubling / Tripling (SI)",
+    "question": "At what annual rate of simple interest does a sum of money quadruples in 48 years?",
+    "options": [
+      "8.25%",
+      "8.33%",
+      "4.25%",
+      "6.25%"
+    ],
+    "answer": "6.25%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Sum Doubling / Tripling (SI) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• SI = (4 − 1)P = 3P.\n• R = (3 × 100) ÷ 48 = 6.25%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6.25%). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Interest (2 Years)",
+    "question": "Nandini invests ₹7,500 at 4% p.a. compound interest compounded annually for 2 years. Find the compound interest earned.",
+    "options": [
+      "₹600",
+      "₹8,112",
+      "₹612",
+      "₹624"
+    ],
+    "answer": "₹612",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Interest (2 Years) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 7,500 × (1 + 4/100)² = ₹8,112.\n• CI = A − P = ₹8,112 − ₹7,500 = ₹612.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹612). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "Compound Amount (Annual)",
+    "question": "Find the total amount obtained when ₹2,500 is invested for 2 years at 8% p.a. compounded annually.",
+    "options": [
+      "₹416",
+      "₹2,916",
+      "₹2,900",
+      "₹2,932"
+    ],
+    "answer": "₹2,916",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — Compound Amount (Annual) (Easy). Distinguish SI (flat on original P) from CI (compounded factor (1 + R/100) per period) and match R and T to the compounding interval.\nStep 2: Step-by-Step Solution\n• A = 2,500 × (1 + 8/100)² = 2,500 × (27/25)² = ₹2,916.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹2,916). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nMemorize 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100). Pitfall: forgetting to adjust R and T for half-yearly/quarterly compounding."
+  },
+  {
+    "id": "si-ci-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "easy",
+    "subtopic": "CI − SI Difference (2 Years)",
+    "question": "Calculate the difference between compound interest and simple interest on ₹11,250 for 2 years at 12% p.a. (compounded annually).",
+    "options": [
+      "₹162",
+      "₹174",
+      "₹1,350",
+      "₹324"
+    ],
+    "answer": "₹162",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Simple Interest and Compound Interest — CI − SI Difference (2 Years) (Easy). Use direct identities instead of computing CI and SI separately: 2-yr (CI−SI) = P(R/100)² and 3-yr (CI−SI) = P(R/100)²(3 + R/100).\nStep 2: Step-by-Step Solution\n• For 2 years, CI − SI = P × (R / 100)² = 11,250 × (12/100)² = ₹162.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹162). Sanity check: for R > 0 and more than 1 compounding period, CI must always exceed SI on the same principal.\nStep 4: Shortcut & Common Mistake\nRatio (3-yr diff) ÷ (2-yr diff) = (300 + R)/100 gives R in one step! Pitfall: confusing total interest with the (CI − SI) difference."
+  }
+]

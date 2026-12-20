@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "average-ages-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 7 numbers is 32. If 6 of them are 15, 39, 19, 29, 43, 37, find the remaining number.",
+    "options": [
+      "35",
+      "42",
+      "2",
+      "49"
+    ],
+    "answer": "42",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 7 × 32 = 224.\n• Sum of given 6 numbers = 182.\n• Missing number = 224 − 182 = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option B (42). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 67 positive even numbers?",
+    "options": [
+      "67",
+      "66",
+      "69",
+      "68"
+    ],
+    "answer": "68",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n even numbers = n(n + 1), so average = n + 1 = 68.\nStep 3: Check & Final Answer\nCorrect choice: Option D (68). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 6 consecutive odd integers is 86. What is the smallest of these numbers?",
+    "options": [
+      "83",
+      "81",
+      "80",
+      "86"
+    ],
+    "answer": "81",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 86.\n• The numbers are 81, 83, 85, 87, 89, 91. Hence the smallest is 81.\nStep 3: Check & Final Answer\nCorrect choice: Option B (81). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Abhishek is 4 times as old as Rajesh. If the sum of their present ages is 50 years, what will Abhishek's age be after 4 years?",
+    "options": [
+      "14",
+      "50",
+      "44",
+      "40"
+    ],
+    "answer": "44",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 4x + x = 50 ⇒ x = 10 (Rajesh's age), so Abhishek's present age = 40 years.\n• After 4 years, Abhishek will be 40 + 4 = 44 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option C (44). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Harsh and Tarun are in the ratio 5 : 7. After 8 years, the sum of their ages will be 136 years. What is Harsh's present age (in years)?",
+    "options": [
+      "70",
+      "58",
+      "53",
+      "50"
+    ],
+    "answer": "50",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 136 − 2×8 = 120 years.\n• 1 part = 120 ÷ (5 + 7) = 10. Present ages: Harsh = 50, Tarun = 70.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 6, and its tens digit exceeds the units digit by 2. Find the number.",
+    "options": [
+      "42",
+      "24",
+      "33",
+      "51"
+    ],
+    "answer": "42",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 6, x − y = 2.\n• Solving gives x = 4, y = 2. So the number is 42.\nStep 3: Check & Final Answer\nCorrect choice: Option A (42). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 10 students in a class increases by 2 kg when a student weighing 56 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "76",
+      "58",
+      "36",
+      "86"
+    ],
+    "answer": "76",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 10 × 2 = 20 kg.\n• New student's weight = 56 + 20 = 76 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (76). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 6 from 35 to 125 (inclusive)?",
+    "options": [
+      "78",
+      "84",
+      "75",
+      "80"
+    ],
+    "answer": "78",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 36 and last term 120.\n• Average = (36 + 120) ÷ 2 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option A (78). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 6 members is 40 years. What will be their average age after 4 years?",
+    "options": [
+      "64",
+      "44",
+      "40",
+      "41"
+    ],
+    "answer": "44",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 4 years, so the average also shifts by 4.\n• Required average = 40 + 4 = 44 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (44). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 5 numbers: 44, 64, 54, 46, 42.",
+    "options": [
+      "62.5",
+      "52",
+      "50",
+      "41.67"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 44 + 64 + 54 + 46 + 42 = 250.\n• Average = 250 ÷ 5 = 50.\nStep 3: Check & Final Answer\nCorrect choice: Option C (50). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 24 natural numbers?",
+    "options": [
+      "12",
+      "11.5",
+      "12.5",
+      "300"
+    ],
+    "answer": "12.5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Average of first n natural numbers = (n + 1) / 2 = (24 + 1) / 2 = 12.5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12.5). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 7 consecutive integers is 78. What is the largest of these numbers?",
+    "options": [
+      "78",
+      "80",
+      "81",
+      "85"
+    ],
+    "answer": "81",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 78.\n• The numbers are 75, 76, 77, 78, 79, 80, 81. Hence the largest is 81.\nStep 3: Check & Final Answer\nCorrect choice: Option C (81). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Gaurav is 4 times as old as Pooja. If the sum of their present ages is 45 years, what will Gaurav's age be after 7 years?",
+    "options": [
+      "43",
+      "45",
+      "16",
+      "36"
+    ],
+    "answer": "43",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 4x + x = 45 ⇒ x = 9 (Pooja's age), so Gaurav's present age = 36 years.\n• After 7 years, Gaurav will be 36 + 7 = 43 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option A (43). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Pallavi and Meera are in the ratio 5 : 9. After 4 years, the sum of their ages will be 162 years. What is Pallavi's present age (in years)?",
+    "options": [
+      "56",
+      "99",
+      "59",
+      "55"
+    ],
+    "answer": "55",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 162 − 2×4 = 154 years.\n• 1 part = 154 ÷ (5 + 9) = 11. Present ages: Pallavi = 55, Meera = 99.\nStep 3: Check & Final Answer\nCorrect choice: Option D (55). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 3, and its tens digit exceeds the units digit by 1. Find the number.",
+    "options": [
+      "30",
+      "22",
+      "21",
+      "12"
+    ],
+    "answer": "21",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 3, x − y = 1.\n• Solving gives x = 2, y = 1. So the number is 21.\nStep 3: Check & Final Answer\nCorrect choice: Option C (21). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 11 students in a class increases by 3 kg when a student weighing 66 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "99",
+      "33",
+      "69",
+      "110"
+    ],
+    "answer": "99",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 11 × 3 = 33 kg.\n• New student's weight = 66 + 33 = 99 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (99). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 6 from 31 to 123 (inclusive)?",
+    "options": [
+      "75",
+      "77",
+      "84",
+      "78"
+    ],
+    "answer": "78",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 36 and last term 120.\n• Average = (36 + 120) ÷ 2 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option D (78). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 6 members is 35 years. What was their average age 9 years ago?",
+    "options": [
+      "21",
+      "26",
+      "33",
+      "36"
+    ],
+    "answer": "26",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 9 years, so the average also shifts by 9.\n• Required average = 35 − 9 = 26 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (26). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 6 numbers: 24, 39, 44, 24, 19, 24.",
+    "options": [
+      "31",
+      "24.86",
+      "29",
+      "34.8"
+    ],
+    "answer": "29",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 24 + 39 + 44 + 24 + 19 + 24 = 174.\n• Average = 174 ÷ 6 = 29.\nStep 3: Check & Final Answer\nCorrect choice: Option C (29). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 6 numbers is 68. If 5 of them are 61, 86, 66, 83, 67, find the remaining number.",
+    "options": [
+      "4",
+      "45",
+      "51",
+      "39"
+    ],
+    "answer": "45",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 6 × 68 = 408.\n• Sum of given 5 numbers = 363.\n• Missing number = 408 − 363 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option B (45). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 13 positive odd numbers?",
+    "options": [
+      "14",
+      "13",
+      "12",
+      "169"
+    ],
+    "answer": "13",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n odd numbers = n², so average = n² / n = n = 13.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 9 consecutive odd integers is 61. What is the smallest of these numbers?",
+    "options": [
+      "61",
+      "53",
+      "52",
+      "55"
+    ],
+    "answer": "53",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 61.\n• The numbers are 53, 55, 57, 59, 61, 63, 65, 67, 69. Hence the smallest is 53.\nStep 3: Check & Final Answer\nCorrect choice: Option B (53). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Manish is 5 times as old as Anjali. If the sum of their present ages is 84 years, what will Manish's age be after 8 years?",
+    "options": [
+      "78",
+      "22",
+      "84",
+      "70"
+    ],
+    "answer": "78",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 5x + x = 84 ⇒ x = 14 (Anjali's age), so Manish's present age = 70 years.\n• After 8 years, Manish will be 70 + 8 = 78 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option A (78). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Isha and Vikram are in the ratio 5 : 2. After 12 years, the sum of their ages will be 80 years. What is Isha's present age (in years)?",
+    "options": [
+      "48",
+      "40",
+      "16",
+      "52"
+    ],
+    "answer": "40",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 80 − 2×12 = 56 years.\n• 1 part = 56 ÷ (5 + 2) = 8. Present ages: Isha = 40, Vikram = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (40). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 15, and its tens digit exceeds the units digit by 1. Find the number.",
+    "options": [
+      "78",
+      "87",
+      "96",
+      "88"
+    ],
+    "answer": "87",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 15, x − y = 1.\n• Solving gives x = 8, y = 7. So the number is 87.\nStep 3: Check & Final Answer\nCorrect choice: Option B (87). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 8 students in a class increases by 3 kg when a student weighing 72 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "96",
+      "48",
+      "75",
+      "104"
+    ],
+    "answer": "96",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 8 × 3 = 24 kg.\n• New student's weight = 72 + 24 = 96 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (96). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 12 from 22 to 133 (inclusive)?",
+    "options": [
+      "90",
+      "78",
+      "77.5",
+      "72"
+    ],
+    "answer": "78",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 24 and last term 132.\n• Average = (24 + 132) ÷ 2 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option B (78). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 7 members is 20 years. What was their average age 7 years ago?",
+    "options": [
+      "19",
+      "21",
+      "13",
+      "8"
+    ],
+    "answer": "13",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 7 years, so the average also shifts by 7.\n• Required average = 20 − 7 = 13 years.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 7 numbers: 65, 63, 69, 76, 45, 47, 76.",
+    "options": [
+      "73.5",
+      "65",
+      "63",
+      "55.13"
+    ],
+    "answer": "63",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 65 + 63 + 69 + 76 + 45 + 47 + 76 = 441.\n• Average = 441 ÷ 7 = 63.\nStep 3: Check & Final Answer\nCorrect choice: Option C (63). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 5 numbers is 55. If 4 of them are 50, 55, 72, 59, find the remaining number.",
+    "options": [
+      "34",
+      "44",
+      "39",
+      "4"
+    ],
+    "answer": "39",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 5 × 55 = 275.\n• Sum of given 4 numbers = 236.\n• Missing number = 275 − 236 = 39.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 52 natural numbers?",
+    "options": [
+      "26",
+      "26.5",
+      "25.5",
+      "1378"
+    ],
+    "answer": "26.5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Average of first n natural numbers = (n + 1) / 2 = (52 + 1) / 2 = 26.5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (26.5). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 9 consecutive integers is 54. What is the smallest of these numbers?",
+    "options": [
+      "45",
+      "54",
+      "51",
+      "50"
+    ],
+    "answer": "50",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 54.\n• The numbers are 50, 51, 52, 53, 54, 55, 56, 57, 58. Hence the smallest is 50.\nStep 3: Check & Final Answer\nCorrect choice: Option D (50). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Nikhil is 5 times as old as Dev. If the sum of their present ages is 126 years, what will Nikhil's age be after 3 years?",
+    "options": [
+      "108",
+      "126",
+      "24",
+      "105"
+    ],
+    "answer": "108",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 5x + x = 126 ⇒ x = 21 (Dev's age), so Nikhil's present age = 105 years.\n• After 3 years, Nikhil will be 105 + 3 = 108 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option A (108). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Tejas and Ritesh are in the ratio 3 : 1. After 7 years, the sum of their ages will be 30 years. What is Tejas's present age (in years)?",
+    "options": [
+      "19",
+      "12",
+      "17",
+      "4"
+    ],
+    "answer": "12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 30 − 2×7 = 16 years.\n• 1 part = 16 ÷ (3 + 1) = 4. Present ages: Tejas = 12, Ritesh = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 12 students in a class increases by 2 kg when a student weighing 66 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "90",
+      "42",
+      "102",
+      "68"
+    ],
+    "answer": "90",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 12 × 2 = 24 kg.\n• New student's weight = 66 + 24 = 90 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (90). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 8 from 20 to 77 (inclusive)?",
+    "options": [
+      "44",
+      "48.5",
+      "56",
+      "48"
+    ],
+    "answer": "48",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 24 and last term 72.\n• Average = (24 + 72) ÷ 2 = 48.\nStep 3: Check & Final Answer\nCorrect choice: Option D (48). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 5 members is 41 years. What was their average age 11 years ago?",
+    "options": [
+      "40",
+      "30",
+      "43",
+      "38"
+    ],
+    "answer": "30",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 11 years, so the average also shifts by 11.\n• Required average = 41 − 11 = 30 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (30). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 7 numbers: 75, 76, 64, 42, 60, 49, 40.",
+    "options": [
+      "60",
+      "67.67",
+      "58",
+      "50.75"
+    ],
+    "answer": "58",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 75 + 76 + 64 + 42 + 60 + 49 + 40 = 406.\n• Average = 406 ÷ 7 = 58.\nStep 3: Check & Final Answer\nCorrect choice: Option C (58). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 6 numbers is 44. If 5 of them are 40, 40, 49, 42, 29, find the remaining number.",
+    "options": [
+      "64",
+      "58",
+      "4",
+      "70"
+    ],
+    "answer": "64",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 6 × 44 = 264.\n• Sum of given 5 numbers = 200.\n• Missing number = 264 − 200 = 64.\nStep 3: Check & Final Answer\nCorrect choice: Option A (64). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 56 positive even numbers?",
+    "options": [
+      "55",
+      "58",
+      "57",
+      "56"
+    ],
+    "answer": "57",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n even numbers = n(n + 1), so average = n + 1 = 57.\nStep 3: Check & Final Answer\nCorrect choice: Option C (57). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 6 consecutive even integers is 55. What is the smallest of these numbers?",
+    "options": [
+      "55",
+      "52",
+      "50",
+      "49"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 55.\n• The numbers are 50, 52, 54, 56, 58, 60. Hence the smallest is 50.\nStep 3: Check & Final Answer\nCorrect choice: Option C (50). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Aditi is 4 times as old as Tarun. If the sum of their present ages is 110 years, what will Aditi's age be after 9 years?",
+    "options": [
+      "88",
+      "97",
+      "110",
+      "31"
+    ],
+    "answer": "97",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 4x + x = 110 ⇒ x = 22 (Tarun's age), so Aditi's present age = 88 years.\n• After 9 years, Aditi will be 88 + 9 = 97 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option B (97). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Prachi and Rajesh are in the ratio 2 : 3. After 12 years, the sum of their ages will be 64 years. What is Prachi's present age (in years)?",
+    "options": [
+      "24",
+      "16",
+      "28",
+      "20"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 64 − 2×12 = 40 years.\n• 1 part = 40 ÷ (2 + 3) = 8. Present ages: Prachi = 16, Rajesh = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 7 students in a class decreases by 2 kg when a student weighing 53 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "46",
+      "39",
+      "67",
+      "51"
+    ],
+    "answer": "39",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 7 × 2 = 14 kg.\n• New student's weight = 53 − 14 = 39 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (39). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 11 from 53 to 109 (inclusive)?",
+    "options": [
+      "77",
+      "71.5",
+      "81",
+      "88"
+    ],
+    "answer": "77",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 55 and last term 99.\n• Average = (55 + 99) ÷ 2 = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option A (77). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 5 members is 26 years. What was their average age 8 years ago?",
+    "options": [
+      "18",
+      "15",
+      "27",
+      "24"
+    ],
+    "answer": "18",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 8 years, so the average also shifts by 8.\n• Required average = 26 − 8 = 18 years.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 5 numbers: 19, 38, 17, 9, 12.",
+    "options": [
+      "21",
+      "15.83",
+      "23.75",
+      "19"
+    ],
+    "answer": "19",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 19 + 38 + 17 + 9 + 12 = 95.\n• Average = 95 ÷ 5 = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 6 numbers is 25. If 5 of them are 8, 40, 41, 31, 19, find the remaining number.",
+    "options": [
+      "2",
+      "11",
+      "17",
+      "5"
+    ],
+    "answer": "11",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 6 × 25 = 150.\n• Sum of given 5 numbers = 139.\n• Missing number = 150 − 139 = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 46 positive odd numbers?",
+    "options": [
+      "46",
+      "47",
+      "45",
+      "2116"
+    ],
+    "answer": "46",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n odd numbers = n², so average = n² / n = n = 46.\nStep 3: Check & Final Answer\nCorrect choice: Option A (46). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 8 consecutive integers is 56.5. What is the largest of these numbers?",
+    "options": [
+      "56",
+      "64",
+      "59",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 56.5.\n• The numbers are 53, 54, 55, 56, 57, 58, 59, 60. Hence the largest is 60.\nStep 3: Check & Final Answer\nCorrect choice: Option D (60). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "The sum of the present ages of Manish and Chetan is 43 years, and Manish is 11 years older than Chetan. What is Chetan's present age (in years)?",
+    "options": [
+      "27",
+      "18",
+      "21",
+      "16"
+    ],
+    "answer": "16",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Manish + Chetan = 43, Manish − Chetan = 11.\n• Solving gives Manish = 27 years and Chetan = 16 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (16). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Tanvi and Karthik are in the ratio 6 : 7. After 8 years, the sum of their ages will be 107 years. What is Tanvi's present age (in years)?",
+    "options": [
+      "45",
+      "50",
+      "49",
+      "42"
+    ],
+    "answer": "42",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 107 − 2×8 = 91 years.\n• 1 part = 91 ÷ (6 + 7) = 7. Present ages: Tanvi = 42, Karthik = 49.\nStep 3: Check & Final Answer\nCorrect choice: Option D (42). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 10, and its tens digit exceeds the units digit by 2. Find the number.",
+    "options": [
+      "55",
+      "46",
+      "73",
+      "64"
+    ],
+    "answer": "64",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 10, x − y = 2.\n• Solving gives x = 6, y = 4. So the number is 64.\nStep 3: Check & Final Answer\nCorrect choice: Option D (64). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 6 students in a class decreases by 1.5 kg when a student weighing 75 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "73.5",
+      "84",
+      "72",
+      "66"
+    ],
+    "answer": "66",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 6 × 1.5 = 9 kg.\n• New student's weight = 75 − 9 = 66 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (66). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 8 from 22 to 73 (inclusive)?",
+    "options": [
+      "44",
+      "56",
+      "47.5",
+      "48"
+    ],
+    "answer": "48",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 24 and last term 72.\n• Average = (24 + 72) ÷ 2 = 48.\nStep 3: Check & Final Answer\nCorrect choice: Option D (48). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 7 members is 36 years. What will be their average age after 9 years?",
+    "options": [
+      "99",
+      "37",
+      "40",
+      "45"
+    ],
+    "answer": "45",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 9 years, so the average also shifts by 9.\n• Required average = 36 + 9 = 45 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (45). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 7 numbers: 61, 42, 68, 62, 35, 34, 55.",
+    "options": [
+      "44.63",
+      "51",
+      "53",
+      "59.5"
+    ],
+    "answer": "51",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 61 + 42 + 68 + 62 + 35 + 34 + 55 = 357.\n• Average = 357 ÷ 7 = 51.\nStep 3: Check & Final Answer\nCorrect choice: Option B (51). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 5 numbers is 61. If 4 of them are 79, 69, 73, 61, find the remaining number.",
+    "options": [
+      "23",
+      "18",
+      "28",
+      "9"
+    ],
+    "answer": "23",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 5 × 61 = 305.\n• Sum of given 4 numbers = 282.\n• Missing number = 305 − 282 = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option A (23). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 88 positive even numbers?",
+    "options": [
+      "87",
+      "90",
+      "89",
+      "88"
+    ],
+    "answer": "89",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n even numbers = n(n + 1), so average = n + 1 = 89.\nStep 3: Check & Final Answer\nCorrect choice: Option C (89). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 5 consecutive odd integers is 55. What is the smallest of these numbers?",
+    "options": [
+      "50",
+      "53",
+      "55",
+      "51"
+    ],
+    "answer": "51",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 55.\n• The numbers are 51, 53, 55, 57, 59. Hence the smallest is 51.\nStep 3: Check & Final Answer\nCorrect choice: Option D (51). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Vaishali is 3 times as old as Pooja. If the sum of their present ages is 76 years, what will Vaishali's age be after 2 years?",
+    "options": [
+      "59",
+      "21",
+      "76",
+      "57"
+    ],
+    "answer": "59",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 3x + x = 76 ⇒ x = 19 (Pooja's age), so Vaishali's present age = 57 years.\n• After 2 years, Vaishali will be 57 + 2 = 59 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option A (59). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Ritesh and Kriti are in the ratio 7 : 6. After 12 years, the sum of their ages will be 180 years. What is Kriti's present age (in years)?",
+    "options": [
+      "72",
+      "77",
+      "84",
+      "76"
+    ],
+    "answer": "72",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 180 − 2×12 = 156 years.\n• 1 part = 156 ÷ (7 + 6) = 12. Present ages: Ritesh = 84, Kriti = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option A (72). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 4, and its tens digit exceeds the units digit by 2. Find the number.",
+    "options": [
+      "22",
+      "40",
+      "13",
+      "31"
+    ],
+    "answer": "31",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 4, x − y = 2.\n• Solving gives x = 3, y = 1. So the number is 31.\nStep 3: Check & Final Answer\nCorrect choice: Option D (31). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 11 students in a class increases by 3 kg when a student weighing 62 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "65",
+      "95",
+      "106",
+      "29"
+    ],
+    "answer": "95",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 11 × 3 = 33 kg.\n• New student's weight = 62 + 33 = 95 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (95). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 7 from 17 to 111 (inclusive)?",
+    "options": [
+      "63",
+      "64",
+      "70",
+      "59.5"
+    ],
+    "answer": "63",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 21 and last term 105.\n• Average = (21 + 105) ÷ 2 = 63.\nStep 3: Check & Final Answer\nCorrect choice: Option A (63). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 5 members is 33 years. What was their average age 3 years ago?",
+    "options": [
+      "30",
+      "32",
+      "34",
+      "18"
+    ],
+    "answer": "30",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 3 years, so the average also shifts by 3.\n• Required average = 33 − 3 = 30 years.\nStep 3: Check & Final Answer\nCorrect choice: Option A (30). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 5 numbers: 64, 56, 57, 42, 36.",
+    "options": [
+      "53",
+      "63.75",
+      "51",
+      "42.5"
+    ],
+    "answer": "51",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 64 + 56 + 57 + 42 + 36 = 255.\n• Average = 255 ÷ 5 = 51.\nStep 3: Check & Final Answer\nCorrect choice: Option C (51). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 5 numbers is 30. If 4 of them are 19, 19, 46, 21, find the remaining number.",
+    "options": [
+      "50",
+      "45",
+      "4",
+      "40"
+    ],
+    "answer": "45",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 5 × 30 = 150.\n• Sum of given 4 numbers = 105.\n• Missing number = 150 − 105 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option B (45). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "Find the average of the first 15 positive multiples of 9.",
+    "options": [
+      "81",
+      "67.5",
+      "72",
+      "135"
+    ],
+    "answer": "72",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• First = 9, last = 135.\n• Average = (first + last) / 2 = (9 + 135) / 2 = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option C (72). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 6 consecutive even integers is 51. What is the largest of these numbers?",
+    "options": [
+      "51",
+      "54",
+      "56",
+      "57"
+    ],
+    "answer": "56",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 51.\n• The numbers are 46, 48, 50, 52, 54, 56. Hence the largest is 56.\nStep 3: Check & Final Answer\nCorrect choice: Option C (56). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "The sum of the present ages of Sakshi and Tanvi is 84 years, and Sakshi is 6 years older than Tanvi. What is Tanvi's present age (in years)?",
+    "options": [
+      "42",
+      "45",
+      "40",
+      "39"
+    ],
+    "answer": "39",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sakshi + Tanvi = 84, Sakshi − Tanvi = 6.\n• Solving gives Sakshi = 45 years and Tanvi = 39 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (39). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Sameer and Kavya are in the ratio 2 : 3. After 6 years, the sum of their ages will be 32 years. What is Sameer's present age (in years)?",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 32 − 2×6 = 20 years.\n• 1 part = 20 ÷ (2 + 3) = 4. Present ages: Sameer = 8, Kavya = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 9 from 51 to 103 (inclusive)?",
+    "options": [
+      "85.5",
+      "72",
+      "77",
+      "76.5"
+    ],
+    "answer": "76.5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 54 and last term 99.\n• Average = (54 + 99) ÷ 2 = 76.5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (76.5). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 5 members is 39 years. What will be their average age after 6 years?",
+    "options": [
+      "40",
+      "69",
+      "45",
+      "50"
+    ],
+    "answer": "45",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 6 years, so the average also shifts by 6.\n• Required average = 39 + 6 = 45 years.\nStep 3: Check & Final Answer\nCorrect choice: Option C (45). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 6 numbers: 11, 22, 17, 75, 19, 18.",
+    "options": [
+      "32.4",
+      "23.14",
+      "27",
+      "29"
+    ],
+    "answer": "27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 11 + 22 + 17 + 75 + 19 + 18 = 162.\n• Average = 162 ÷ 6 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 6 numbers is 57. If 5 of them are 63, 57, 64, 69, 73, find the remaining number.",
+    "options": [
+      "16",
+      "22",
+      "10",
+      "8"
+    ],
+    "answer": "16",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 6 × 57 = 342.\n• Sum of given 5 numbers = 326.\n• Missing number = 342 − 326 = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 57 positive even numbers?",
+    "options": [
+      "58",
+      "56",
+      "59",
+      "57"
+    ],
+    "answer": "58",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n even numbers = n(n + 1), so average = n + 1 = 58.\nStep 3: Check & Final Answer\nCorrect choice: Option A (58). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 5 consecutive even integers is 46. What is the smallest of these numbers?",
+    "options": [
+      "42",
+      "44",
+      "46",
+      "41"
+    ],
+    "answer": "42",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 46.\n• The numbers are 42, 44, 46, 48, 50. Hence the smallest is 42.\nStep 3: Check & Final Answer\nCorrect choice: Option A (42). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Saurabh is 4 times as old as Aarav. If the sum of their present ages is 105 years, what will Saurabh's age be after 5 years?",
+    "options": [
+      "26",
+      "105",
+      "89",
+      "84"
+    ],
+    "answer": "89",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 4x + x = 105 ⇒ x = 21 (Aarav's age), so Saurabh's present age = 84 years.\n• After 5 years, Saurabh will be 84 + 5 = 89 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option C (89). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Shruti and Ananya are in the ratio 2 : 5. After 5 years, the sum of their ages will be 31 years. What is Ananya's present age (in years)?",
+    "options": [
+      "6",
+      "20",
+      "18",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 31 − 2×5 = 21 years.\n• 1 part = 21 ÷ (2 + 5) = 3. Present ages: Shruti = 6, Ananya = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 16, and its tens digit exceeds the units digit by 2. Find the number.",
+    "options": [
+      "106",
+      "97",
+      "79",
+      "88"
+    ],
+    "answer": "97",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 16, x − y = 2.\n• Solving gives x = 9, y = 7. So the number is 97.\nStep 3: Check & Final Answer\nCorrect choice: Option B (97). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 10 students in a class decreases by 1.5 kg when a student weighing 72 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "70.5",
+      "87",
+      "67",
+      "57"
+    ],
+    "answer": "57",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 10 × 1.5 = 15 kg.\n• New student's weight = 72 − 15 = 57 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (57). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 3 from 52 to 116 (inclusive)?",
+    "options": [
+      "94",
+      "84",
+      "82.5",
+      "87"
+    ],
+    "answer": "84",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 54 and last term 114.\n• Average = (54 + 114) ÷ 2 = 84.\nStep 3: Check & Final Answer\nCorrect choice: Option B (84). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 5 members is 46 years. What will be their average age after 5 years?",
+    "options": [
+      "47",
+      "51",
+      "71",
+      "61"
+    ],
+    "answer": "51",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 5 years, so the average also shifts by 5.\n• Required average = 46 + 5 = 51 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (51). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 7 numbers: 40, 60, 40, 53, 43, 91, 44.",
+    "options": [
+      "55",
+      "61.83",
+      "46.38",
+      "53"
+    ],
+    "answer": "53",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 40 + 60 + 40 + 53 + 43 + 91 + 44 = 371.\n• Average = 371 ÷ 7 = 53.\nStep 3: Check & Final Answer\nCorrect choice: Option D (53). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 6 numbers is 47. If 5 of them are 57, 32, 54, 52, 28, find the remaining number.",
+    "options": [
+      "65",
+      "3",
+      "59",
+      "53"
+    ],
+    "answer": "59",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 6 × 47 = 282.\n• Sum of given 5 numbers = 223.\n• Missing number = 282 − 223 = 59.\nStep 3: Check & Final Answer\nCorrect choice: Option C (59). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 31 positive even numbers?",
+    "options": [
+      "31",
+      "30",
+      "33",
+      "32"
+    ],
+    "answer": "32",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n even numbers = n(n + 1), so average = n + 1 = 32.\nStep 3: Check & Final Answer\nCorrect choice: Option D (32). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 8 consecutive odd integers is 20. What is the largest of these numbers?",
+    "options": [
+      "25",
+      "28",
+      "20",
+      "27"
+    ],
+    "answer": "27",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 20.\n• The numbers are 13, 15, 17, 19, 21, 23, 25, 27. Hence the largest is 27.\nStep 3: Check & Final Answer\nCorrect choice: Option D (27). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "The sum of the present ages of Omkar and Yash is 68 years, and Omkar is 20 years older than Yash. What is Yash's present age (in years)?",
+    "options": [
+      "34",
+      "24",
+      "25",
+      "44"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Omkar + Yash = 68, Omkar − Yash = 20.\n• Solving gives Omkar = 44 years and Yash = 24 years.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Age Ratio with Future Sum",
+    "question": "The present ages of Arjun and Tarun are in the ratio 3 : 4. After 3 years, the sum of their ages will be 69 years. What is Tarun's present age (in years)?",
+    "options": [
+      "36",
+      "27",
+      "39",
+      "37"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Age Ratio with Future Sum (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Present sum = 69 − 2×3 = 63 years.\n• 1 part = 63 ÷ (3 + 4) = 9. Present ages: Arjun = 27, Tarun = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option A (36). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "average-ages-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Two-Digit Number Properties",
+    "question": "The sum of the digits of a two-digit number is 8, and its tens digit exceeds the units digit by 4. Find the number.",
+    "options": [
+      "53",
+      "26",
+      "62",
+      "71"
+    ],
+    "answer": "62",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Two-Digit Number Properties (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Let tens digit = x, units digit = y. x + y = 8, x − y = 4.\n• Solving gives x = 6, y = 2. So the number is 62.\nStep 3: Check & Final Answer\nCorrect choice: Option C (62). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 8 students in a class decreases by 1.5 kg when a student weighing 46 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "34",
+      "58",
+      "44.5",
+      "42"
+    ],
+    "answer": "34",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 8 × 1.5 = 12 kg.\n• New student's weight = 46 − 12 = 34 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (34). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Multiples in Range",
+    "question": "What is the average of all multiples of 11 from 11 to 106 (inclusive)?",
+    "options": [
+      "49.5",
+      "66",
+      "58.5",
+      "55"
+    ],
+    "answer": "55",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Multiples in Range (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The multiples form an AP with first term 11 and last term 99.\n• Average = (11 + 99) ÷ 2 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option D (55). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Family Average Over Time",
+    "question": "The present average age of a family of 4 members is 42 years. What was their average age 6 years ago?",
+    "options": [
+      "40",
+      "43",
+      "18",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Family Average Over Time (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Each member's age changes by 6 years, so the average also shifts by 6.\n• Required average = 42 − 6 = 36 years.\nStep 3: Check & Final Answer\nCorrect choice: Option D (36). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Basic Average",
+    "question": "Find the average of the following 7 numbers: 64, 7, 27, 24, 9, 27, 17.",
+    "options": [
+      "21.88",
+      "25",
+      "27",
+      "29.17"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Basic Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum = 64 + 7 + 27 + 24 + 9 + 27 + 17 = 175.\n• Average = 175 ÷ 7 = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (25). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Finding Missing Observation",
+    "question": "The average of 7 numbers is 55. If 6 of them are 64, 49, 39, 68, 41, 35, find the remaining number.",
+    "options": [
+      "89",
+      "96",
+      "82",
+      "6"
+    ],
+    "answer": "89",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Finding Missing Observation (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Total sum = 7 × 55 = 385.\n• Sum of given 6 numbers = 296.\n• Missing number = 385 − 296 = 89.\nStep 3: Check & Final Answer\nCorrect choice: Option A (89). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Average of Standard Series",
+    "question": "What is the average of the first 19 positive odd numbers?",
+    "options": [
+      "20",
+      "361",
+      "19",
+      "18"
+    ],
+    "answer": "19",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Average of Standard Series (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Sum of first n odd numbers = n², so average = n² / n = n = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Consecutive Numbers Average",
+    "question": "The average of 6 consecutive even integers is 25. What is the smallest of these numbers?",
+    "options": [
+      "25",
+      "19",
+      "22",
+      "20"
+    ],
+    "answer": "20",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Consecutive Numbers Average (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• The average equals the middle term = 25.\n• The numbers are 20, 22, 24, 26, 28, 30. Hence the smallest is 20.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Simple Age Word Problems",
+    "question": "Sneha is 2 times as old as Prachi. If the sum of their present ages is 24 years, what will Sneha's age be after 5 years?",
+    "options": [
+      "16",
+      "21",
+      "13",
+      "24"
+    ],
+    "answer": "21",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Simple Age Word Problems (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• 2x + x = 24 ⇒ x = 8 (Prachi's age), so Sneha's present age = 16 years.\n• After 5 years, Sneha will be 16 + 5 = 21 years old.\nStep 3: Check & Final Answer\nCorrect choice: Option B (21). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  },
+  {
+    "id": "average-ages-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Average and Problem on Ages, Numbers",
+    "difficulty": "easy",
+    "subtopic": "Replacing One Member",
+    "question": "The average weight of 15 students in a class increases by 1 kg when a student weighing 50 kg is replaced by a new student. What is the weight (in kg) of the new student?",
+    "options": [
+      "65",
+      "80",
+      "51",
+      "35"
+    ],
+    "answer": "65",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Average and Problem on Ages, Numbers — Replacing One Member (Easy). Pivot on Sum = Average × Count for number sets, and represent present ages with one variable x before shifting backward/forward.\nStep 2: Step-by-Step Solution\n• Net change in total weight = 15 × 1 = 15 kg.\n• New student's weight = 50 + 15 = 65 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (65). Substitute the solved value back into the sum or future/past age condition to confirm balance.\nStep 4: Shortcut & Common Mistake\nFor consecutive or evenly spaced sets, average equals the exact midpoint of the first and last term. Pitfall: shifting only one person's age instead of everyone's."
+  }
+]

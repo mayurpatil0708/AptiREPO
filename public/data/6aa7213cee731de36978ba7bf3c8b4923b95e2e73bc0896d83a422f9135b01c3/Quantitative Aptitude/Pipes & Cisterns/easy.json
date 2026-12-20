@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "pipes-cisterns-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 22 hr and Pipe B fills it in 45 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "67 hr",
+      "14 52/67 hr",
+      "17 52/67 hr",
+      "33 1/2 hr"
+    ],
+    "answer": "14 52/67 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(22, 45) = 990 units.\n• Rates: A = 45, B = 22 → Combined = 67 units/hr.\n• Time = 990 ÷ 67 = 14 52/67 hr.\n• LCM via GCD: GCD(22, 45) = 1, so LCM(22, 45) = (22 × 45) ÷ 1 = 990.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14 52/67 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 23 min and an outlet pipe B can empty the full cistern in 38 min. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "58 4/15 min",
+      "15 min",
+      "62 4/15 min",
+      "14 20/61 min"
+    ],
+    "answer": "58 4/15 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/23 − 1/38 = 15/874 tank/min.\n• Time to fill = 58 4/15 min.\n• (Common trap: adding rates gives 14 20/61 min.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (58 4/15 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 30, 40, and 60 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "13 1/3 min",
+      "15 1/3 min",
+      "14 1/3 min",
+      "43 1/3 min"
+    ],
+    "answer": "13 1/3 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 120 units.\n• Combined rate = 4 + 3 + 2 = 9 units/min → Time = 13 1/3 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (13 1/3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 15 min, but due to a leak at the bottom it takes 24 min. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "40 min",
+      "9 min",
+      "46 min",
+      "39 min"
+    ],
+    "answer": "40 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/15 − 1/24 = 1/40 tank/min.\n• Time for leak alone to empty full tank = 40 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (40 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 14 min and Pipe B empties it in 29 min. Both are opened together for 6 min. What fraction of the cistern is still empty?",
+    "options": [
+      "158/203",
+      "45/203",
+      "1783/2030",
+      "15/406"
+    ],
+    "answer": "158/203",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/14 − 1/29 = 15/406 tank/min.\n• Filled in 6 min = 45/203; Remaining empty = 158/203.\nStep 3: Check & Final Answer\nCorrect choice: Option A (158/203). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 16 litres/minute and fills an empty tank in 36 min. What is the capacity of the tank?",
+    "options": [
+      "576 L",
+      "656 L",
+      "1152 L",
+      "288 L"
+    ],
+    "answer": "576 L",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 36 min.\n• Capacity = Flow rate × Time = 16 × 36 = 576 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (576 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 1/6 full. Pipes A and B can fill the whole cistern alone in 16 min and 48 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "11 min",
+      "2 min",
+      "12 min",
+      "10 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 1/6 = 5/6.\n• Combined rate = 1/16 + 1/48 = 1/12/min → Time = 10 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + Two Empty Pipes",
+    "question": "An inlet pipe fills a tank in 8 hr, while two drain pipes empty it in 24 hr and 39 hr respectively. Starting empty with all three open, how long to fill the tank?",
+    "options": [
+      "5 1/5 hr",
+      "17 1/3 hr",
+      "20 1/3 hr",
+      "18 1/3 hr"
+    ],
+    "answer": "17 1/3 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + Two Empty Pipes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net fill rate = 1/8 − 1/24 − 1/39 = 3/52 tank/hr → Time = 17 1/3 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (17 1/3 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 21 min and Pipe B fills it in 35 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "56 min",
+      "16 1/8 min",
+      "13 1/8 min",
+      "28 min"
+    ],
+    "answer": "13 1/8 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(21, 35) = 105 units.\n• Rates: A = 5, B = 3 → Combined = 8 units/min.\n• Time = 105 ÷ 8 = 13 1/8 min.\n• LCM via GCD: GCD(21, 35) = 7, so LCM(21, 35) = (21 × 35) ÷ 7 = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13 1/8 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 19 hr and an outlet pipe B can empty the full cistern in 36 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "44 4/17 hr",
+      "40 4/17 hr",
+      "12 24/55 hr",
+      "17 hr"
+    ],
+    "answer": "40 4/17 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/19 − 1/36 = 17/684 tank/hr.\n• Time to fill = 40 4/17 hr.\n• (Common trap: adding rates gives 12 24/55 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (40 4/17 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 20, 30, and 60 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "12 min",
+      "11 min",
+      "10 min",
+      "36 2/3 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 60 units.\n• Combined rate = 3 + 2 + 1 = 6 units/min → Time = 10 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 12 hr, but due to a leak at the bottom it takes 18 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "6 hr",
+      "36 hr",
+      "30 hr",
+      "42 hr"
+    ],
+    "answer": "36 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/12 − 1/18 = 1/36 tank/hr.\n• Time for leak alone to empty full tank = 36 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (36 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 21 min and Pipe B empties it in 31 min. Both are opened together for 7 min. What fraction of the cistern is filled?",
+    "options": [
+      "10/651",
+      "193/930",
+      "10/93",
+      "83/93"
+    ],
+    "answer": "10/93",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/21 − 1/31 = 10/651 tank/min.\n• Filled in 7 min = 10/93; Remaining empty = 83/93.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10/93). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 5 litres/minute and fills an empty tank in 40 min. What is the capacity of the tank?",
+    "options": [
+      "225 L",
+      "200 L",
+      "400 L",
+      "100 L"
+    ],
+    "answer": "200 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 40 min.\n• Capacity = Flow rate × Time = 5 × 40 = 200 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (200 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 7/8 full. Pipes A and B can fill the whole cistern alone in 48 min and 16 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "3 1/2 min",
+      "12 min",
+      "10 1/2 min",
+      "1 1/2 min"
+    ],
+    "answer": "1 1/2 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 7/8 = 1/8.\n• Combined rate = 1/48 + 1/16 = 1/12/min → Time = 1 1/2 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1 1/2 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 19 hr and Pipe B fills it in 14 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 2/33 hr",
+      "33 hr",
+      "16 1/2 hr",
+      "11 2/33 hr"
+    ],
+    "answer": "8 2/33 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(19, 14) = 266 units.\n• Rates: A = 14, B = 19 → Combined = 33 units/hr.\n• Time = 266 ÷ 33 = 8 2/33 hr.\n• LCM via GCD: GCD(19, 14) = 1, so LCM(19, 14) = (19 × 14) ÷ 1 = 266.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 2/33 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 18 hr and an outlet pipe B can empty the full cistern in 25 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "10 20/43 hr",
+      "64 2/7 hr",
+      "7 hr",
+      "68 2/7 hr"
+    ],
+    "answer": "64 2/7 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/18 − 1/25 = 7/450 tank/hr.\n• Time to fill = 64 2/7 hr.\n• (Common trap: adding rates gives 10 20/43 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (64 2/7 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 10, 15, and 30 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "5 min",
+      "7 min",
+      "18 1/3 min",
+      "6 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 30 units.\n• Combined rate = 3 + 2 + 1 = 6 units/min → Time = 5 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 7 hr, but due to a leak at the bottom it takes 8 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "62 hr",
+      "56 hr",
+      "15 hr",
+      "1 hr"
+    ],
+    "answer": "56 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/7 − 1/8 = 1/56 tank/hr.\n• Time for leak alone to empty full tank = 56 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (56 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 25 min and Pipe B empties it in 32 min. Both are opened together for 19 min. What fraction of the cistern is filled?",
+    "options": [
+      "213/800",
+      "667/800",
+      "133/800",
+      "7/800"
+    ],
+    "answer": "133/800",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/25 − 1/32 = 7/800 tank/min.\n• Filled in 19 min = 133/800; Remaining empty = 667/800.\nStep 3: Check & Final Answer\nCorrect choice: Option C (133/800). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 10 litres/minute and fills an empty tank in 36 min. What is the capacity of the tank?",
+    "options": [
+      "720 L",
+      "360 L",
+      "180 L",
+      "410 L"
+    ],
+    "answer": "360 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 36 min.\n• Capacity = Flow rate × Time = 10 × 36 = 360 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (360 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 2/5 full. Pipes A and B can fill the whole cistern alone in 40 min and 20 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "5 1/3 min",
+      "10 min",
+      "8 min",
+      "13 1/3 min"
+    ],
+    "answer": "8 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 2/5 = 3/5.\n• Combined rate = 1/40 + 1/20 = 3/40/min → Time = 8 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + Two Empty Pipes",
+    "question": "An inlet pipe fills a tank in 11 hr, while two outlets empty it in 18 hr and 28 hr. Starting FULL with all three open, how long to empty the tank?",
+    "options": [
+      "2773 hr",
+      "5 247/505 hr",
+      "2772 hr",
+      "2775 hr"
+    ],
+    "answer": "2772 hr",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + Two Empty Pipes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net empty rate = 1/18 + 1/28 − 1/11 = 1/2772 tank/hr → Time = 2772 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2772 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 17 hr and Pipe B fills it in 34 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "11 1/3 hr",
+      "14 1/3 hr",
+      "25 1/2 hr",
+      "51 hr"
+    ],
+    "answer": "11 1/3 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(17, 34) = 34 units.\n• Rates: A = 2, B = 1 → Combined = 3 units/hr.\n• Time = 34 ÷ 3 = 11 1/3 hr.\n• LCM via GCD: GCD(17, 34) = 17, so LCM(17, 34) = (17 × 34) ÷ 17 = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11 1/3 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 23 min and an outlet pipe B can empty the full cistern in 40 min. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "14 38/63 min",
+      "58 2/17 min",
+      "54 2/17 min",
+      "17 min"
+    ],
+    "answer": "54 2/17 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/23 − 1/40 = 17/920 tank/min.\n• Time to fill = 54 2/17 min.\n• (Common trap: adding rates gives 14 38/63 min.)\nStep 3: Check & Final Answer\nCorrect choice: Option C (54 2/17 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 12, 18, and 36 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 min",
+      "7 min",
+      "22 min",
+      "6 min"
+    ],
+    "answer": "6 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 36 units.\n• Combined rate = 3 + 2 + 1 = 6 units/min → Time = 6 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 15 min, but due to a leak at the bottom it takes 40 min. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "30 min",
+      "25 min",
+      "24 min",
+      "55 min"
+    ],
+    "answer": "24 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/15 − 1/40 = 1/24 tank/min.\n• Time for leak alone to empty full tank = 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 8 litres/minute and fills an empty tank in 24 min. What is the capacity of the tank?",
+    "options": [
+      "96 L",
+      "192 L",
+      "232 L",
+      "384 L"
+    ],
+    "answer": "192 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 24 min.\n• Capacity = Flow rate × Time = 8 × 24 = 192 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (192 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 7/8 full. Pipes A and B can fill the whole cistern alone in 30 min and 24 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "11 2/3 min",
+      "3 2/3 min",
+      "1 2/3 min",
+      "13 1/3 min"
+    ],
+    "answer": "1 2/3 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 7/8 = 1/8.\n• Combined rate = 1/30 + 1/24 = 3/40/min → Time = 1 2/3 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1 2/3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 11 hr and Pipe B fills it in 44 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 4/5 hr",
+      "11 4/5 hr",
+      "55 hr",
+      "27 1/2 hr"
+    ],
+    "answer": "8 4/5 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(11, 44) = 44 units.\n• Rates: A = 4, B = 1 → Combined = 5 units/hr.\n• Time = 44 ÷ 5 = 8 4/5 hr.\n• LCM via GCD: GCD(11, 44) = 11, so LCM(11, 44) = (11 × 44) ÷ 11 = 44.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 4/5 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 22 hr and an outlet pipe B can empty the full cistern in 40 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "48 8/9 hr",
+      "14 6/31 hr",
+      "18 hr",
+      "52 8/9 hr"
+    ],
+    "answer": "48 8/9 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/22 − 1/40 = 9/440 tank/hr.\n• Time to fill = 48 8/9 hr.\n• (Common trap: adding rates gives 14 6/31 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (48 8/9 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 24, 30, and 40 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "31 1/3 min",
+      "11 min",
+      "12 min",
+      "10 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 120 units.\n• Combined rate = 5 + 4 + 3 = 12 units/min → Time = 10 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 8 hr, but due to a leak at the bottom it takes 9 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "17 hr",
+      "72 hr",
+      "1 hr",
+      "78 hr"
+    ],
+    "answer": "72 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/8 − 1/9 = 1/72 tank/hr.\n• Time for leak alone to empty full tank = 72 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (72 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 20 litres/minute and fills an empty tank in 50 min. What is the capacity of the tank?",
+    "options": [
+      "1100 L",
+      "500 L",
+      "2000 L",
+      "1000 L"
+    ],
+    "answer": "1000 L",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 50 min.\n• Capacity = Flow rate × Time = 20 × 50 = 1000 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1000 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 2/5 full. Pipes A and B can fill the whole cistern alone in 30 min and 15 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "6 min",
+      "4 min",
+      "8 min",
+      "10 min"
+    ],
+    "answer": "6 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 2/5 = 3/5.\n• Combined rate = 1/30 + 1/15 = 1/10/min → Time = 6 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 37 min and Pipe B fills it in 55 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "25 11/92 min",
+      "92 min",
+      "46 min",
+      "22 11/92 min"
+    ],
+    "answer": "22 11/92 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(37, 55) = 2035 units.\n• Rates: A = 55, B = 37 → Combined = 92 units/min.\n• Time = 2035 ÷ 92 = 22 11/92 min.\n• LCM via GCD: GCD(37, 55) = 1, so LCM(37, 55) = (37 × 55) ÷ 1 = 2035.\nStep 3: Check & Final Answer\nCorrect choice: Option D (22 11/92 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 7 min and an outlet pipe B can empty the full cistern in 10 min. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "4 2/17 min",
+      "27 1/3 min",
+      "23 1/3 min",
+      "3 min"
+    ],
+    "answer": "23 1/3 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/7 − 1/10 = 3/70 tank/min.\n• Time to fill = 23 1/3 min.\n• (Common trap: adding rates gives 4 2/17 min.)\nStep 3: Check & Final Answer\nCorrect choice: Option C (23 1/3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 12, 15, and 20 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "5 min",
+      "15 2/3 min",
+      "6 min",
+      "7 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 60 units.\n• Combined rate = 5 + 4 + 3 = 12 units/min → Time = 5 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 8 hr, but due to a leak at the bottom it takes 12 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "4 hr",
+      "24 hr",
+      "20 hr",
+      "30 hr"
+    ],
+    "answer": "24 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/8 − 1/12 = 1/24 tank/hr.\n• Time for leak alone to empty full tank = 24 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 20 litres/minute and fills an empty tank in 20 min. What is the capacity of the tank?",
+    "options": [
+      "800 L",
+      "500 L",
+      "400 L",
+      "200 L"
+    ],
+    "answer": "400 L",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 20 min.\n• Capacity = Flow rate × Time = 20 × 20 = 400 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (400 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 4/9 full. Pipes A and B can fill the whole cistern alone in 16 min and 48 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "6 2/3 min",
+      "8 2/3 min",
+      "12 min",
+      "5 1/3 min"
+    ],
+    "answer": "6 2/3 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 4/9 = 5/9.\n• Combined rate = 1/16 + 1/48 = 1/12/min → Time = 6 2/3 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6 2/3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 41 min and Pipe B fills it in 38 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "19 57/79 min",
+      "39 1/2 min",
+      "22 57/79 min",
+      "79 min"
+    ],
+    "answer": "19 57/79 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(41, 38) = 1558 units.\n• Rates: A = 38, B = 41 → Combined = 79 units/min.\n• Time = 1558 ÷ 79 = 19 57/79 min.\n• LCM via GCD: GCD(41, 38) = 1, so LCM(41, 38) = (41 × 38) ÷ 1 = 1558.\nStep 3: Check & Final Answer\nCorrect choice: Option A (19 57/79 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 12 hr and an outlet pipe B can empty the full cistern in 21 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "9 hr",
+      "28 hr",
+      "7 7/11 hr",
+      "32 hr"
+    ],
+    "answer": "28 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/12 − 1/21 = 1/28 tank/hr.\n• Time to fill = 28 hr.\n• (Common trap: adding rates gives 7 7/11 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (28 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 6, 10, and 15 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "3 min",
+      "5 min",
+      "4 min",
+      "10 1/3 min"
+    ],
+    "answer": "3 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 30 units.\n• Combined rate = 5 + 3 + 2 = 10 units/min → Time = 3 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 16 min, but due to a leak at the bottom it takes 32 min. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "38 min",
+      "16 min",
+      "48 min",
+      "32 min"
+    ],
+    "answer": "32 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/16 − 1/32 = 1/32 tank/min.\n• Time for leak alone to empty full tank = 32 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (32 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 29 min and Pipe B fills it in 21 min. Both are opened together for 5 min. What fraction of the cistern is still empty?",
+    "options": [
+      "250/609",
+      "4199/6090",
+      "50/609",
+      "359/609"
+    ],
+    "answer": "359/609",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/29 + 1/21 = 50/609 tank/min.\n• Filled in 5 min = 250/609; Remaining empty = 359/609.\nStep 3: Check & Final Answer\nCorrect choice: Option D (359/609). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 5 litres/minute and fills an empty tank in 24 min. What is the capacity of the tank?",
+    "options": [
+      "60 L",
+      "145 L",
+      "120 L",
+      "240 L"
+    ],
+    "answer": "120 L",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 24 min.\n• Capacity = Flow rate × Time = 5 × 24 = 120 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 3/10 full. Pipes A and B can fill the whole cistern alone in 36 min and 20 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "9 min",
+      "3 6/7 min",
+      "11 min",
+      "12 6/7 min"
+    ],
+    "answer": "9 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 3/10 = 7/10.\n• Combined rate = 1/36 + 1/20 = 7/90/min → Time = 9 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 42 min and Pipe B fills it in 28 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "16 4/5 min",
+      "70 min",
+      "19 4/5 min",
+      "35 min"
+    ],
+    "answer": "16 4/5 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(42, 28) = 84 units.\n• Rates: A = 2, B = 3 → Combined = 5 units/min.\n• Time = 84 ÷ 5 = 16 4/5 min.\n• LCM via GCD: GCD(42, 28) = 14, so LCM(42, 28) = (42 × 28) ÷ 14 = 84.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16 4/5 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 10 hr and an outlet pipe B can empty the full cistern in 20 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "20 hr",
+      "6 2/3 hr",
+      "10 hr",
+      "24 hr"
+    ],
+    "answer": "20 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/10 − 1/20 = 1/20 tank/hr.\n• Time to fill = 20 hr.\n• (Common trap: adding rates gives 6 2/3 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (20 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 20, 24, and 30 hr respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "9 hr",
+      "8 hr",
+      "24 2/3 hr",
+      "10 hr"
+    ],
+    "answer": "8 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 120 units.\n• Combined rate = 6 + 5 + 4 = 15 units/hr → Time = 8 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 19 min, but due to a leak at the bottom it takes 20 min. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "380 min",
+      "1 min",
+      "386 min",
+      "39 min"
+    ],
+    "answer": "380 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/19 − 1/20 = 1/380 tank/min.\n• Time for leak alone to empty full tank = 380 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (380 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 5/6 full. Pipes A and B can fill the whole cistern alone in 12 min and 48 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "3 3/5 min",
+      "1 3/5 min",
+      "8 min",
+      "9 3/5 min"
+    ],
+    "answer": "1 3/5 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 5/6 = 1/6.\n• Combined rate = 1/12 + 1/48 = 5/48/min → Time = 1 3/5 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1 3/5 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + Two Empty Pipes",
+    "question": "An inlet pipe fills a tank in 10 hr, while two drain pipes empty it in 16 hr and 27 hr respectively. Starting empty with all three open, how long to fill the tank?",
+    "options": [
+      "2163 hr",
+      "2161 hr",
+      "5 5/431 hr",
+      "2160 hr"
+    ],
+    "answer": "2160 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + Two Empty Pipes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net fill rate = 1/10 − 1/16 − 1/27 = 1/2160 tank/hr → Time = 2160 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2160 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 35 hr and Pipe B fills it in 30 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "16 2/13 hr",
+      "19 2/13 hr",
+      "32 1/2 hr",
+      "65 hr"
+    ],
+    "answer": "16 2/13 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(35, 30) = 210 units.\n• Rates: A = 6, B = 7 → Combined = 13 units/hr.\n• Time = 210 ÷ 13 = 16 2/13 hr.\n• LCM via GCD: GCD(35, 30) = 5, so LCM(35, 30) = (35 × 30) ÷ 5 = 210.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16 2/13 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 8 hr and an outlet pipe B can empty the full cistern in 14 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "5 1/11 hr",
+      "18 2/3 hr",
+      "6 hr",
+      "22 2/3 hr"
+    ],
+    "answer": "18 2/3 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/8 − 1/14 = 3/56 tank/hr.\n• Time to fill = 18 2/3 hr.\n• (Common trap: adding rates gives 5 1/11 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (18 2/3 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 18 min, but due to a leak at the bottom it takes 19 min. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "342 min",
+      "348 min",
+      "37 min",
+      "1 min"
+    ],
+    "answer": "342 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/18 − 1/19 = 1/342 tank/min.\n• Time for leak alone to empty full tank = 342 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (342 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 26 min and Pipe B empties it in 32 min. Both are opened together for 4 min. What fraction of the cistern is still empty?",
+    "options": [
+      "101/104",
+      "557/520",
+      "3/104",
+      "3/416"
+    ],
+    "answer": "101/104",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/26 − 1/32 = 3/416 tank/min.\n• Filled in 4 min = 3/104; Remaining empty = 101/104.\nStep 3: Check & Final Answer\nCorrect choice: Option A (101/104). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 16 litres/minute and fills an empty tank in 15 min. What is the capacity of the tank?",
+    "options": [
+      "480 L",
+      "240 L",
+      "120 L",
+      "320 L"
+    ],
+    "answer": "240 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 15 min.\n• Capacity = Flow rate × Time = 16 × 15 = 240 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (240 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 1/10 full. Pipes A and B can fill the whole cistern alone in 15 min and 12 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "6 min",
+      "2/3 min",
+      "6 2/3 min",
+      "8 min"
+    ],
+    "answer": "6 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 1/10 = 9/10.\n• Combined rate = 1/15 + 1/12 = 3/20/min → Time = 6 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + Two Empty Pipes",
+    "question": "An inlet pipe fills a tank in 15 hr, while two drain pipes empty it in 35 hr and 28 hr respectively. Starting empty with all three open, how long to fill the tank?",
+    "options": [
+      "423 hr",
+      "420 hr",
+      "7 7/11 hr",
+      "421 hr"
+    ],
+    "answer": "420 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + Two Empty Pipes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net fill rate = 1/15 − 1/35 − 1/28 = 1/420 tank/hr → Time = 420 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (420 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 42 hr and Pipe B fills it in 38 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "40 hr",
+      "80 hr",
+      "22 19/20 hr",
+      "19 19/20 hr"
+    ],
+    "answer": "19 19/20 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(42, 38) = 798 units.\n• Rates: A = 19, B = 21 → Combined = 40 units/hr.\n• Time = 798 ÷ 40 = 19 19/20 hr.\n• LCM via GCD: GCD(42, 38) = 2, so LCM(42, 38) = (42 × 38) ÷ 2 = 798.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19 19/20 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 23 hr and an outlet pipe B can empty the full cistern in 39 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "14 29/62 hr",
+      "16 hr",
+      "60 1/16 hr",
+      "56 1/16 hr"
+    ],
+    "answer": "56 1/16 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/23 − 1/39 = 16/897 tank/hr.\n• Time to fill = 56 1/16 hr.\n• (Common trap: adding rates gives 14 29/62 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (56 1/16 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 12, 24, and 36 hr respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "24 hr",
+      "6 6/11 hr",
+      "7 6/11 hr",
+      "8 6/11 hr"
+    ],
+    "answer": "6 6/11 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 72 units.\n• Combined rate = 6 + 3 + 2 = 11 units/hr → Time = 6 6/11 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6 6/11 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 17 hr, but due to a leak at the bottom it takes 18 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "312 hr",
+      "1 hr",
+      "306 hr",
+      "35 hr"
+    ],
+    "answer": "306 hr",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/17 − 1/18 = 1/306 tank/hr.\n• Time for leak alone to empty full tank = 306 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option C (306 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 10 litres/minute and fills an empty tank in 30 min. What is the capacity of the tank?",
+    "options": [
+      "350 L",
+      "300 L",
+      "150 L",
+      "600 L"
+    ],
+    "answer": "300 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 30 min.\n• Capacity = Flow rate × Time = 10 × 30 = 300 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (300 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 1/4 full. Pipes A and B can fill the whole cistern alone in 24 min and 48 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "12 min",
+      "14 min",
+      "16 min",
+      "4 min"
+    ],
+    "answer": "12 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 1/4 = 3/4.\n• Combined rate = 1/24 + 1/48 = 1/16/min → Time = 12 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 31 min and Pipe B fills it in 30 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "18 15/61 min",
+      "15 15/61 min",
+      "61 min",
+      "30 1/2 min"
+    ],
+    "answer": "15 15/61 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(31, 30) = 930 units.\n• Rates: A = 30, B = 31 → Combined = 61 units/min.\n• Time = 930 ÷ 61 = 15 15/61 min.\n• LCM via GCD: GCD(31, 30) = 1, so LCM(31, 30) = (31 × 30) ÷ 1 = 930.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15 15/61 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 20 hr and an outlet pipe B can empty the full cistern in 36 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "45 hr",
+      "49 hr",
+      "12 6/7 hr",
+      "16 hr"
+    ],
+    "answer": "45 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/20 − 1/36 = 1/45 tank/hr.\n• Time to fill = 45 hr.\n• (Common trap: adding rates gives 12 6/7 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (45 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 28, 42, and 84 hr respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "51 1/3 hr",
+      "16 hr",
+      "14 hr",
+      "15 hr"
+    ],
+    "answer": "14 hr",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 84 units.\n• Combined rate = 3 + 2 + 1 = 6 units/hr → Time = 14 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option C (14 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 14 hr, but due to a leak at the bottom it takes 28 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "42 hr",
+      "14 hr",
+      "34 hr",
+      "28 hr"
+    ],
+    "answer": "28 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/14 − 1/28 = 1/28 tank/hr.\n• Time for leak alone to empty full tank = 28 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option D (28 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 23 min and Pipe B fills it in 14 min. Both are opened together for 7 min. What fraction of the cistern is filled?",
+    "options": [
+      "9/46",
+      "37/46",
+      "37/322",
+      "104/115"
+    ],
+    "answer": "37/46",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/23 + 1/14 = 37/322 tank/min.\n• Filled in 7 min = 37/46; Remaining empty = 9/46.\nStep 3: Check & Final Answer\nCorrect choice: Option B (37/46). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 25 litres/minute and fills an empty tank in 40 min. What is the capacity of the tank?",
+    "options": [
+      "2000 L",
+      "1000 L",
+      "1125 L",
+      "500 L"
+    ],
+    "answer": "1000 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 40 min.\n• Capacity = Flow rate × Time = 25 × 40 = 1000 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1000 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 2/9 full. Pipes A and B can fill the whole cistern alone in 20 min and 30 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "11 1/3 min",
+      "9 1/3 min",
+      "12 min",
+      "2 2/3 min"
+    ],
+    "answer": "9 1/3 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 2/9 = 7/9.\n• Combined rate = 1/20 + 1/30 = 1/12/min → Time = 9 1/3 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9 1/3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 10 min and Pipe B fills it in 37 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "47 min",
+      "7 41/47 min",
+      "23 1/2 min",
+      "10 41/47 min"
+    ],
+    "answer": "7 41/47 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(10, 37) = 370 units.\n• Rates: A = 37, B = 10 → Combined = 47 units/min.\n• Time = 370 ÷ 47 = 7 41/47 min.\n• LCM via GCD: GCD(10, 37) = 1, so LCM(10, 37) = (10 × 37) ÷ 1 = 370.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7 41/47 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 19 min and an outlet pipe B can empty the full cistern in 31 min. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "12 min",
+      "53 1/12 min",
+      "11 39/50 min",
+      "49 1/12 min"
+    ],
+    "answer": "49 1/12 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/19 − 1/31 = 12/589 tank/min.\n• Time to fill = 49 1/12 min.\n• (Common trap: adding rates gives 11 39/50 min.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (49 1/12 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 40, 60, and 120 hr respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "73 1/3 hr",
+      "20 hr",
+      "22 hr",
+      "21 hr"
+    ],
+    "answer": "20 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 120 units.\n• Combined rate = 3 + 2 + 1 = 6 units/hr → Time = 20 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (20 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 11 min, but due to a leak at the bottom it takes 12 min. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "138 min",
+      "23 min",
+      "132 min",
+      "1 min"
+    ],
+    "answer": "132 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/11 − 1/12 = 1/132 tank/min.\n• Time for leak alone to empty full tank = 132 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (132 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 27 min and Pipe B empties it in 33 min. Both are opened together for 13 min. What fraction of the cistern is still empty?",
+    "options": [
+      "3007/2970",
+      "26/297",
+      "2/297",
+      "271/297"
+    ],
+    "answer": "271/297",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/27 − 1/33 = 2/297 tank/min.\n• Filled in 13 min = 26/297; Remaining empty = 271/297.\nStep 3: Check & Final Answer\nCorrect choice: Option D (271/297). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 5 litres/minute and fills an empty tank in 30 min. What is the capacity of the tank?",
+    "options": [
+      "150 L",
+      "75 L",
+      "175 L",
+      "300 L"
+    ],
+    "answer": "150 L",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 30 min.\n• Capacity = Flow rate × Time = 5 × 30 = 150 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (150 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 1/6 full. Pipes A and B can fill the whole cistern alone in 12 min and 36 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "7 1/2 min",
+      "1 1/2 min",
+      "9 1/2 min",
+      "9 min"
+    ],
+    "answer": "7 1/2 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 1/6 = 5/6.\n• Combined rate = 1/12 + 1/36 = 1/9/min → Time = 7 1/2 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7 1/2 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 37 min and Pipe B fills it in 59 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "48 min",
+      "22 71/96 min",
+      "96 min",
+      "25 71/96 min"
+    ],
+    "answer": "22 71/96 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(37, 59) = 2183 units.\n• Rates: A = 59, B = 37 → Combined = 96 units/min.\n• Time = 2183 ÷ 96 = 22 71/96 min.\n• LCM via GCD: GCD(37, 59) = 1, so LCM(37, 59) = (37 × 59) ÷ 1 = 2183.\nStep 3: Check & Final Answer\nCorrect choice: Option B (22 71/96 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 9 min and an outlet pipe B can empty the full cistern in 17 min. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "8 min",
+      "23 1/8 min",
+      "5 23/26 min",
+      "19 1/8 min"
+    ],
+    "answer": "19 1/8 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/9 − 1/17 = 8/153 tank/min.\n• Time to fill = 19 1/8 min.\n• (Common trap: adding rates gives 5 23/26 min.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (19 1/8 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 10, 20, and 30 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "20 min",
+      "7 5/11 min",
+      "5 5/11 min",
+      "6 5/11 min"
+    ],
+    "answer": "5 5/11 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 60 units.\n• Combined rate = 6 + 3 + 2 = 11 units/min → Time = 5 5/11 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 5/11 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 11 min and Pipe B empties it in 17 min. Both are opened together for 3 min. What fraction of the cistern is filled?",
+    "options": [
+      "367/1870",
+      "6/187",
+      "18/187",
+      "169/187"
+    ],
+    "answer": "18/187",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/11 − 1/17 = 6/187 tank/min.\n• Filled in 3 min = 18/187; Remaining empty = 169/187.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18/187). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 4 litres/minute and fills an empty tank in 36 min. What is the capacity of the tank?",
+    "options": [
+      "164 L",
+      "144 L",
+      "72 L",
+      "288 L"
+    ],
+    "answer": "144 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 36 min.\n• Capacity = Flow rate × Time = 4 × 36 = 144 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (144 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 3/4 full. Pipes A and B can fill the whole cistern alone in 24 min and 16 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "2 2/5 min",
+      "7 1/5 min",
+      "9 3/5 min",
+      "4 2/5 min"
+    ],
+    "answer": "2 2/5 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 3/4 = 1/4.\n• Combined rate = 1/24 + 1/16 = 5/48/min → Time = 2 2/5 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2 2/5 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 27 hr and Pipe B fills it in 12 hr. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 4/13 hr",
+      "11 4/13 hr",
+      "39 hr",
+      "19 1/2 hr"
+    ],
+    "answer": "8 4/13 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(27, 12) = 108 units.\n• Rates: A = 4, B = 9 → Combined = 13 units/hr.\n• Time = 108 ÷ 13 = 8 4/13 hr.\n• LCM via GCD: GCD(27, 12) = 3, so LCM(27, 12) = (27 × 12) ÷ 3 = 108.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 4/13 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 13 min and an outlet pipe B can empty the full cistern in 38 min. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "23 19/25 min",
+      "9 35/51 min",
+      "19 19/25 min",
+      "25 min"
+    ],
+    "answer": "19 19/25 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/13 − 1/38 = 25/494 tank/min.\n• Time to fill = 19 19/25 min.\n• (Common trap: adding rates gives 9 35/51 min.)\nStep 3: Check & Final Answer\nCorrect choice: Option C (19 19/25 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 20, 24, and 30 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 min",
+      "24 2/3 min",
+      "10 min",
+      "9 min"
+    ],
+    "answer": "8 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 120 units.\n• Combined rate = 6 + 5 + 4 = 15 units/min → Time = 8 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 18 hr, but due to a leak at the bottom it takes 27 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "54 hr",
+      "60 hr",
+      "9 hr",
+      "45 hr"
+    ],
+    "answer": "54 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/18 − 1/27 = 1/54 tank/hr.\n• Time for leak alone to empty full tank = 54 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option A (54 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Fraction Filled in k Minutes",
+    "question": "Pipe A fills a cistern in 18 min and Pipe B empties it in 29 min. Both are opened together for 3 min. What fraction of the cistern is filled?",
+    "options": [
+      "11/174",
+      "11/522",
+      "163/174",
+      "71/435"
+    ],
+    "answer": "11/174",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Fraction Filled in k Minutes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/18 − 1/29 = 11/522 tank/min.\n• Filled in 3 min = 11/174; Remaining empty = 163/174.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11/174). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 12 litres/minute and fills an empty tank in 15 min. What is the capacity of the tank?",
+    "options": [
+      "360 L",
+      "180 L",
+      "90 L",
+      "240 L"
+    ],
+    "answer": "180 L",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 15 min.\n• Capacity = Flow rate × Time = 12 × 15 = 180 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (180 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Time to Fill Remaining Fraction",
+    "question": "A cistern is already 1/5 full. Pipes A and B can fill the whole cistern alone in 12 min and 36 min respectively. How long will both together take to fill the remaining part?",
+    "options": [
+      "9 1/5 min",
+      "7 1/5 min",
+      "9 min",
+      "1 4/5 min"
+    ],
+    "answer": "7 1/5 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Time to Fill Remaining Fraction (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Remaining fraction = 1 − 1/5 = 4/5.\n• Combined rate = 1/12 + 1/36 = 1/9/min → Time = 7 1/5 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7 1/5 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + Two Empty Pipes",
+    "question": "An inlet pipe fills a tank in 12 hr, while two drain pipes empty it in 30 hr and 45 hr respectively. Starting empty with all three open, how long to fill the tank?",
+    "options": [
+      "39 hr",
+      "7 1/5 hr",
+      "36 hr",
+      "37 hr"
+    ],
+    "answer": "36 hr",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + Two Empty Pipes (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net fill rate = 1/12 − 1/30 − 1/45 = 1/36 tank/hr → Time = 36 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option C (36 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Two Filling Pipes Together",
+    "question": "Pipe A fills a tank in 13 min and Pipe B fills it in 26 min. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 2/3 min",
+      "11 2/3 min",
+      "19 1/2 min",
+      "39 min"
+    ],
+    "answer": "8 2/3 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Two Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Assume capacity = LCM(13, 26) = 26 units.\n• Rates: A = 2, B = 1 → Combined = 3 units/min.\n• Time = 26 ÷ 3 = 8 2/3 min.\n• LCM via GCD: GCD(13, 26) = 13, so LCM(13, 26) = (13 × 26) ÷ 13 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 2/3 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "One Fill + One Empty Pipe",
+    "question": "Pipe A can fill a cistern in 10 hr and an outlet pipe B can empty the full cistern in 14 hr. If both are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "4 hr",
+      "39 hr",
+      "5 5/6 hr",
+      "35 hr"
+    ],
+    "answer": "35 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — One Fill + One Empty Pipe (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Net rate = 1/10 − 1/14 = 1/35 tank/hr.\n• Time to fill = 35 hr.\n• (Common trap: adding rates gives 5 5/6 hr.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (35 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Three Filling Pipes Together",
+    "question": "Three inlet pipes A, B, and C can fill a tank alone in 20, 40, and 60 min respectively. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "12 10/11 min",
+      "10 10/11 min",
+      "11 10/11 min",
+      "40 min"
+    ],
+    "answer": "10 10/11 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Three Filling Pipes Together (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• LCM = 120 units.\n• Combined rate = 6 + 3 + 2 = 11 units/min → Time = 10 10/11 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 10/11 min). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Leak Time from Fill Times",
+    "question": "A pipe normally fills a tank in 14 hr, but due to a leak at the bottom it takes 21 hr. If the tank is full, how long will the leak alone take to empty it?",
+    "options": [
+      "42 hr",
+      "7 hr",
+      "35 hr",
+      "48 hr"
+    ],
+    "answer": "42 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Leak Time from Fill Times (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Leak's emptying rate = 1/14 − 1/21 = 1/42 tank/hr.\n• Time for leak alone to empty full tank = 42 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option A (42 hr). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  },
+  {
+    "id": "pipes-cisterns-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "easy",
+    "subtopic": "Tank Capacity from Flow Rate",
+    "question": "An inlet pipe pours water at 25 litres/minute and fills an empty tank in 50 min. What is the capacity of the tank?",
+    "options": [
+      "1375 L",
+      "625 L",
+      "2500 L",
+      "1250 L"
+    ],
+    "answer": "1250 L",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Pipes & Cisterns — Tank Capacity from Flow Rate (Easy). Set tank capacity = LCM of all pipe times. Treat inlet pipes as positive (+) rates and outlet/leak pipes as negative (−) rates.\nStep 2: Step-by-Step Solution\n• Time = 50 min.\n• Capacity = Flow rate × Time = 25 × 50 = 1250 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1250 L). Confirm net rate sign matches filling (+) vs. emptying (−) and check total filled fraction at the end.\nStep 4: Shortcut & Common Mistake\nFor alternating pipes, calculate full-cycle net work and leave the final inlet turn so the tank does not overfill. Pitfall: forgetting to subtract leak/outlet rates."
+  }
+]

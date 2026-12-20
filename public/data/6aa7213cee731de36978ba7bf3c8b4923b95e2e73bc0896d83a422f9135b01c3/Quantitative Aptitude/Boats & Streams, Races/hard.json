@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "boats-races-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 11 km downstream and 14 km upstream in 3 hours. It can also cover 55 km downstream and 28 km upstream in 9 hours. Find the speed of the boat in still water.",
+    "options": [
+      "7 km/h",
+      "2 km/h",
+      "9 km/h",
+      "11 km/h"
+    ],
+    "answer": "9 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 11x + 14y = 3 and 55x + 28y = 9.\n• Solving the linear system gives D = 11 km/h and U = 7 km/h.\n• Boat speed b = (11+7)/2 = 9 km/h; Stream speed s = (11−7)/2 = 2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 3 km/h, a boat rows 30 km downstream and comes back in 10 hr 30 min. Find the speed of the boat in still water.",
+    "options": [
+      "10 km/h",
+      "5 km/h",
+      "9 km/h",
+      "7 km/h"
+    ],
+    "answer": "7 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 30/(b + 3) + 30/(b − 3) = 21/2 ⇒ 60b = 21/2(b² − 9).\n• Solving the quadratic equation (b > 3) yields b = 7 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 15 km/h) starts upstream in a 6 km/h river for 3 hours. Its engine then fails and it drifts downstream with the current for 1 hour. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "5 hr",
+      "5 hr 17 min",
+      "5 hr 30 min",
+      "4 hr 30 min"
+    ],
+    "answer": "5 hr",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (15−6) × 3 = 27 km.\n• Drift during failure = 6 × 1 = 6 km back towards pier.\n• Remaining distance downstream = 27 − 6 = 21 km at 21 km/h → 1 hr.\n• Total time = 4 hr + 1 hr = 5 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 hr). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 300 m circular track at 8 m/s, 9 m/s, and 10 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "5 min",
+      "2 min 30 sec",
+      "7 min",
+      "10 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 1 m/s and 2 m/s.\n• First meeting times: 300 s and 150 s.\n• All 3 meet together at LCM(300, 150) = 300 sec = 5 min.\n• LCM via GCD: GCD(300, 150) = 150, so LCM(300, 150) = (300 × 150) ÷ 150 = 300.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Shreya and Pankaj run continuously around a circular track starting from the same point in the same direction with speeds 5 m/s and 2 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "5 points",
+      "3 points",
+      "7 points",
+      "4 points"
+    ],
+    "answer": "3 points",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 5:2 = 5:2.\n• Same direction → |p − q| = 5 − 2 = 3 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 480 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 400 m from bank B. What is the width of the river?",
+    "options": [
+      "1840 m",
+      "560 m",
+      "880 m",
+      "1040 m"
+    ],
+    "answer": "1040 m",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 480 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 480 = 1440 m.\n• Ferry A has also travelled W + 400 m ⇒ W + 400 = 1440 ⇒ W = 1440 − 400 = 1040 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1040 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 14 km/h in still water. It goes 11 km upstream in a river flowing at 3 km/h, then crosses a still-water lake, and finally goes 17 km downstream in the same river. If the total trip takes 4 hours, how wide is the lake?",
+    "options": [
+      "42 km",
+      "14 km",
+      "33 km",
+      "28 km"
+    ],
+    "answer": "28 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 11/11 = 1 hr; Downstream time = 17/17 = 1 hr.\n• Time across lake = 4 − (1 + 1) = 2 hr.\n• Width of lake = 14 × 2 = 28 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (28 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 42 km downstream and 11 km upstream in 3 hours. It can also cover 21 km downstream and 44 km upstream in 5 hours. Find the speed of the boat in still water.",
+    "options": [
+      "16 km/h",
+      "5 km/h",
+      "21 km/h",
+      "11 km/h"
+    ],
+    "answer": "16 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 42x + 11y = 3 and 21x + 44y = 5.\n• Solving the linear system gives D = 21 km/h and U = 11 km/h.\n• Boat speed b = (21+11)/2 = 16 km/h; Stream speed s = (21−11)/2 = 5 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "A motorboat whose speed in still water is 10 km/h goes 45 km downstream and returns to the starting point in a total of 12 hr. Find the speed of the stream.",
+    "options": [
+      "5 km/h",
+      "4 km/h",
+      "7 km/h",
+      "6 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 45/(10 + s) + 45/(10 − s) = 12 ⇒ 900 ÷ (100 − s²) = 12.\n• So 100 − s² = 75 ⇒ s² = 25 ⇒ s = 5 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 10 km/h) starts upstream in a 4 km/h river for 3 hours. Its engine then fails and it drifts downstream with the current for 1 hour. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "5 hr 30 min",
+      "5 hr 17 min",
+      "4 hr 30 min",
+      "5 hr"
+    ],
+    "answer": "5 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (10−4) × 3 = 18 km.\n• Drift during failure = 4 × 1 = 4 km back towards pier.\n• Remaining distance downstream = 18 − 4 = 14 km at 14 km/h → 1 hr.\n• Total time = 4 hr + 1 hr = 5 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 hr). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 400 m circular track at 2 m/s, 3 m/s, and 8 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "8 min 40 sec",
+      "3 min 20 sec",
+      "6 min 40 sec",
+      "13 min 20 sec"
+    ],
+    "answer": "6 min 40 sec",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 1 m/s and 6 m/s.\n• First meeting times: 400 s and 200/3 s.\n• All 3 meet together at LCM(400, 200/3) = 400 sec = 6 min 40 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6 min 40 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Yash and Ishaan run continuously around a circular track starting from the same point in the same direction with speeds 14 m/s and 12 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "2 points",
+      "13 points",
+      "3 points",
+      "1 point"
+    ],
+    "answer": "1 point",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 14:12 = 7:6.\n• Same direction → |p − q| = 7 − 6 = 1 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1 point). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 15 km/h in still water. It goes 26 km upstream in a river flowing at 2 km/h, then crosses a still-water lake, and finally goes 17 km downstream in the same river. If the total trip takes 6 hours, how wide is the lake?",
+    "options": [
+      "30 km",
+      "43 km",
+      "60 km",
+      "45 km"
+    ],
+    "answer": "45 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 26/13 = 2 hr; Downstream time = 17/17 = 1 hr.\n• Time across lake = 6 − (2 + 1) = 3 hr.\n• Width of lake = 15 × 3 = 45 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (45 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 51 km downstream and 28 km upstream in 7 hours. It can also cover 68 km downstream and 14 km upstream in 6 hours. Find the speed of the boat in still water.",
+    "options": [
+      "5 km/h",
+      "7 km/h",
+      "12 km/h",
+      "17 km/h"
+    ],
+    "answer": "12 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 51x + 28y = 7 and 68x + 14y = 6.\n• Solving the linear system gives D = 17 km/h and U = 7 km/h.\n• Boat speed b = (17+7)/2 = 12 km/h; Stream speed s = (17−7)/2 = 5 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 4 km/h, a boat rows 80 km downstream and comes back in 15 hr. Find the speed of the boat in still water.",
+    "options": [
+      "16 km/h",
+      "14 km/h",
+      "12 km/h",
+      "10 km/h"
+    ],
+    "answer": "12 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 80/(b + 4) + 80/(b − 4) = 15 ⇒ 160b = 15(b² − 16).\n• Solving the quadratic equation (b > 4) yields b = 12 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 10 km/h) starts upstream in a 2 km/h river for 4 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "8 hr 50 min",
+      "7 hr 50 min",
+      "8 hr 40 min",
+      "8 hr 20 min"
+    ],
+    "answer": "8 hr 20 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (10−2) × 4 = 32 km.\n• Drift during failure = 2 × 2 = 4 km back towards pier.\n• Remaining distance downstream = 32 − 4 = 28 km at 12 km/h → 2 hr 20 min.\n• Total time = 6 hr + 2 hr 20 min = 8 hr 20 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8 hr 20 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a life buoy under a bridge. After 30 minutes, the rower notices it, immediately turns around, and catches the life buoy 4.5 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "9 km/h",
+      "5.5 km/h",
+      "4.5 km/h",
+      "2.25 km/h"
+    ],
+    "answer": "4.5 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the life buoy is stationary and the boat moves at constant speed away for 30 min.\n• So turning back also takes exactly 30 min! Total drift time = 2 × 30 = 60 min = 1 hr.\n• Stream speed = 4.5 ÷ 1 = 4.5 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 9 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option C (4.5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Dev and Aarav run continuously around a circular track starting from the same point in opposite directions with speeds 11 m/s and 4 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "15 points",
+      "7 points",
+      "16 points",
+      "17 points"
+    ],
+    "answer": "15 points",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 11:4 = 11:4.\n• Opposite directions → p + q = 11 + 4 = 15 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 560 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 600 m from bank B. What is the width of the river?",
+    "options": [
+      "520 m",
+      "1160 m",
+      "1080 m",
+      "2280 m"
+    ],
+    "answer": "1080 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 560 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 560 = 1680 m.\n• Ferry A has also travelled W + 600 m ⇒ W + 600 = 1680 ⇒ W = 1680 − 600 = 1080 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1080 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 13 km/h in still water. It goes 8 km upstream in a river flowing at 5 km/h, then crosses a still-water lake, and finally goes 36 km downstream in the same river. If the total trip takes 4 hours, how wide is the lake?",
+    "options": [
+      "44 km",
+      "26 km",
+      "5 km",
+      "13 km"
+    ],
+    "answer": "13 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 8/8 = 1 hr; Downstream time = 36/18 = 2 hr.\n• Time across lake = 4 − (1 + 2) = 1 hr.\n• Width of lake = 13 × 1 = 13 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (13 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 19 km downstream and 39 km upstream in 4 hours. It can also cover 57 km downstream and 65 km upstream in 8 hours. Find the speed of the boat in still water.",
+    "options": [
+      "19 km/h",
+      "13 km/h",
+      "3 km/h",
+      "16 km/h"
+    ],
+    "answer": "16 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 19x + 39y = 4 and 57x + 65y = 8.\n• Solving the linear system gives D = 19 km/h and U = 13 km/h.\n• Boat speed b = (19+13)/2 = 16 km/h; Stream speed s = (19−13)/2 = 3 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (16 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 3 km/h, a boat rows 80 km downstream and comes back in 13 hr. Find the speed of the boat in still water.",
+    "options": [
+      "16 km/h",
+      "15 km/h",
+      "11 km/h",
+      "13 km/h"
+    ],
+    "answer": "13 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 80/(b + 3) + 80/(b − 3) = 13 ⇒ 160b = 13(b² − 9).\n• Solving the quadratic equation (b > 3) yields b = 13 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (13 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 8 km/h) starts upstream in a 4 km/h river for 3 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "6 hr",
+      "5 hr 50 min",
+      "5 hr 20 min",
+      "4 hr 50 min"
+    ],
+    "answer": "5 hr 20 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (8−4) × 3 = 12 km.\n• Drift during failure = 4 × 2 = 8 km back towards pier.\n• Remaining distance downstream = 12 − 8 = 4 km at 12 km/h → 20 min.\n• Total time = 5 hr + 20 min = 5 hr 20 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 hr 20 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a cap under a bridge. After 15 minutes, the rower notices it, immediately turns around, and catches the cap 3 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "12 km/h",
+      "7 km/h",
+      "3 km/h",
+      "6 km/h"
+    ],
+    "answer": "6 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the cap is stationary and the boat moves at constant speed away for 15 min.\n• So turning back also takes exactly 15 min! Total drift time = 2 × 15 = 30 min = 1/2 hr.\n• Stream speed = 3 ÷ 1/2 = 6 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 12 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (6 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three cyclists ride around a 900 m circular velodrome in the same direction at 4 m/s, 8 m/s, and 9 m/s, starting together. When will all three meet again at the starting line?",
+    "options": [
+      "15 min",
+      "7 min 30 sec",
+      "16 min",
+      "30 min"
+    ],
+    "answer": "15 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Individual lap times: 225 s, 225/2 s, 100 s.\n• LCM = 900 sec = 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Ananya and Sneha run continuously around a circular track starting from the same point in opposite directions with speeds 18 m/s and 14 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "17 points",
+      "16 points",
+      "32 points",
+      "2 points"
+    ],
+    "answer": "16 points",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 18:14 = 9:7.\n• Opposite directions → p + q = 9 + 7 = 16 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Race with Variable Half-Speeds",
+    "question": "In a 600 m race, Tarun runs the first half at 10 m/s and the second half at 6 m/s, while Tushar runs steadily at 10 m/s. By how many seconds does Tushar beat Tarun?",
+    "options": [
+      "16 sec",
+      "30 sec",
+      "15 sec",
+      "20 sec"
+    ],
+    "answer": "20 sec",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Race with Variable Half-Speeds (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Time of variable-speed runner = 300/10 + 300/6 = 80 sec.\n• Time of steady runner = 600/10 = 60 sec.\n• Winning margin = |80 − 60| = 20 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 9 km/h in still water. It goes 5 km upstream in a river flowing at 4 km/h, then crosses a still-water lake, and finally goes 13 km downstream in the same river. If the total trip takes 3 hours, how wide is the lake?",
+    "options": [
+      "7 km",
+      "5 km",
+      "9 km",
+      "18 km"
+    ],
+    "answer": "9 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 5/5 = 1 hr; Downstream time = 13/13 = 1 hr.\n• Time across lake = 3 − (1 + 1) = 1 hr.\n• Width of lake = 9 × 1 = 9 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 42 km downstream and 11 km upstream in 3 hours. It can also cover 105 km downstream and 44 km upstream in 9 hours. Find the speed of the boat in still water.",
+    "options": [
+      "16 km/h",
+      "5 km/h",
+      "11 km/h",
+      "21 km/h"
+    ],
+    "answer": "16 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 42x + 11y = 3 and 105x + 44y = 9.\n• Solving the linear system gives D = 21 km/h and U = 11 km/h.\n• Boat speed b = (21+11)/2 = 16 km/h; Stream speed s = (21−11)/2 = 5 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "A motorboat whose speed in still water is 9 km/h goes 30 km downstream and returns to the starting point in a total of 12 hr. Find the speed of the stream.",
+    "options": [
+      "7 km/h",
+      "8 km/h",
+      "6 km/h",
+      "5 km/h"
+    ],
+    "answer": "6 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 30/(9 + s) + 30/(9 − s) = 12 ⇒ 540 ÷ (81 − s²) = 12.\n• So 81 − s² = 45 ⇒ s² = 36 ⇒ s = 6 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 18 km/h) starts upstream in a 2 km/h river for 4 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "9 hr 12 min",
+      "8 hr 30 min",
+      "9 hr",
+      "9 hr 30 min"
+    ],
+    "answer": "9 hr",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (18−2) × 4 = 64 km.\n• Drift during failure = 2 × 2 = 4 km back towards pier.\n• Remaining distance downstream = 64 − 4 = 60 km at 20 km/h → 3 hr.\n• Total time = 6 hr + 3 hr = 9 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 hr). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a hat under a bridge. After 15 minutes, the rower notices it, immediately turns around, and catches the hat 2.25 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "2.25 km/h",
+      "4.5 km/h",
+      "9 km/h",
+      "5.5 km/h"
+    ],
+    "answer": "4.5 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the hat is stationary and the boat moves at constant speed away for 15 min.\n• So turning back also takes exactly 15 min! Total drift time = 2 × 15 = 30 min = 1/2 hr.\n• Stream speed = 2.25 ÷ 1/2 = 4.5 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 9 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (4.5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 900 m circular track at 3 m/s, 6 m/s, and 10 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "16 min",
+      "7 min 30 sec",
+      "30 min",
+      "15 min"
+    ],
+    "answer": "15 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 3 m/s and 7 m/s.\n• First meeting times: 300 s and 900/7 s.\n• All 3 meet together at LCM(300, 900/7) = 900 sec = 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Ritesh and Pallavi run continuously around a circular track starting from the same point in opposite directions with speeds 9 m/s and 6 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "15 points",
+      "1 point",
+      "5 points",
+      "6 points"
+    ],
+    "answer": "5 points",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 9:6 = 3:2.\n• Opposite directions → p + q = 3 + 2 = 5 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 600 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 480 m from bank B. What is the width of the river?",
+    "options": [
+      "720 m",
+      "2280 m",
+      "1320 m",
+      "1080 m"
+    ],
+    "answer": "1320 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 600 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 600 = 1800 m.\n• Ferry A has also travelled W + 480 m ⇒ W + 480 = 1800 ⇒ W = 1800 − 480 = 1320 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1320 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Race with Variable Half-Speeds",
+    "question": "In a 1200 m race, Bhavna runs the first half at 10 m/s and the second half at 6 m/s, while Manish runs steadily at 5 m/s. By how many seconds does Bhavna beat Manish?",
+    "options": [
+      "75 sec",
+      "90 sec",
+      "79 sec",
+      "80 sec"
+    ],
+    "answer": "80 sec",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Race with Variable Half-Speeds (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Time of variable-speed runner = 600/10 + 600/6 = 160 sec.\n• Time of steady runner = 1200/5 = 240 sec.\n• Winning margin = |160 − 240| = 80 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option D (80 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 11 km/h in still water. It goes 16 km upstream in a river flowing at 3 km/h, then crosses a still-water lake, and finally goes 28 km downstream in the same river. If the total trip takes 6 hours, how wide is the lake?",
+    "options": [
+      "33 km",
+      "11 km",
+      "44 km",
+      "22 km"
+    ],
+    "answer": "22 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 16/8 = 2 hr; Downstream time = 28/14 = 2 hr.\n• Time across lake = 6 − (2 + 2) = 2 hr.\n• Width of lake = 11 × 2 = 22 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (22 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 80 km downstream and 42 km upstream in 7 hours. It can also cover 20 km downstream and 42 km upstream in 4 hours. Find the speed of the stream.",
+    "options": [
+      "14 km/h",
+      "3 km/h",
+      "20 km/h",
+      "17 km/h"
+    ],
+    "answer": "3 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 80x + 42y = 7 and 20x + 42y = 4.\n• Solving the linear system gives D = 20 km/h and U = 14 km/h.\n• Boat speed b = (20+14)/2 = 17 km/h; Stream speed s = (20−14)/2 = 3 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 6 km/h, a boat rows 60 km downstream and comes back in 10 hr 30 min. Find the speed of the boat in still water.",
+    "options": [
+      "20 km/h",
+      "12 km/h",
+      "16 km/h",
+      "14 km/h"
+    ],
+    "answer": "14 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 60/(b + 6) + 60/(b − 6) = 21/2 ⇒ 120b = 21/2(b² − 36).\n• Solving the quadratic equation (b > 6) yields b = 14 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 17 km/h) starts upstream in a 3 km/h river for 2 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "4 hr 36 min",
+      "5 hr 36 min",
+      "5 hr 6 min",
+      "5 hr 24 min"
+    ],
+    "answer": "5 hr 6 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (17−3) × 2 = 28 km.\n• Drift during failure = 3 × 2 = 6 km back towards pier.\n• Remaining distance downstream = 28 − 6 = 22 km at 20 km/h → 1 hr 6 min.\n• Total time = 4 hr + 1 hr 6 min = 5 hr 6 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 hr 6 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a hat under a bridge. After 30 minutes, the rower notices it, immediately turns around, and catches the hat 4 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "2 km/h",
+      "4 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the hat is stationary and the boat moves at constant speed away for 30 min.\n• So turning back also takes exactly 30 min! Total drift time = 2 × 30 = 60 min = 1 hr.\n• Stream speed = 4 ÷ 1 = 4 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 8 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (4 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 300 m circular track at 3 m/s, 6 m/s, and 8 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "7 min",
+      "10 min",
+      "2 min 30 sec",
+      "5 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 3 m/s and 5 m/s.\n• First meeting times: 100 s and 60 s.\n• All 3 meet together at LCM(100, 60) = 300 sec = 5 min.\n• LCM via GCD: GCD(100, 60) = 20, so LCM(100, 60) = (100 × 60) ÷ 20 = 300.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Akshay and Pallavi run continuously around a circular track starting from the same point in the same direction with speeds 8 m/s and 2 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "4 points",
+      "5 points",
+      "6 points",
+      "3 points"
+    ],
+    "answer": "3 points",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 8:2 = 4:1.\n• Same direction → |p − q| = 4 − 1 = 3 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 920 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 940 m from bank B. What is the width of the river?",
+    "options": [
+      "3700 m",
+      "900 m",
+      "1820 m",
+      "1860 m"
+    ],
+    "answer": "1820 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 920 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 920 = 2760 m.\n• Ferry A has also travelled W + 940 m ⇒ W + 940 = 2760 ⇒ W = 2760 − 940 = 1820 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1820 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 8 km/h in still water. It goes 5 km upstream in a river flowing at 3 km/h, then crosses a still-water lake, and finally goes 22 km downstream in the same river. If the total trip takes 4 hours, how wide is the lake?",
+    "options": [
+      "27 km",
+      "8 km",
+      "5 km",
+      "16 km"
+    ],
+    "answer": "8 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 5/5 = 1 hr; Downstream time = 22/11 = 2 hr.\n• Time across lake = 4 − (1 + 2) = 1 hr.\n• Width of lake = 8 × 1 = 8 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 13 km downstream and 36 km upstream in 5 hours. It can also cover 13 km downstream and 27 km upstream in 4 hours. Find the speed of the boat in still water.",
+    "options": [
+      "11 km/h",
+      "2 km/h",
+      "9 km/h",
+      "13 km/h"
+    ],
+    "answer": "11 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 13x + 36y = 5 and 13x + 27y = 4.\n• Solving the linear system gives D = 13 km/h and U = 9 km/h.\n• Boat speed b = (13+9)/2 = 11 km/h; Stream speed s = (13−9)/2 = 2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "A motorboat whose speed in still water is 16 km/h goes 30 km downstream and returns to the starting point in a total of 4 hr. Find the speed of the stream.",
+    "options": [
+      "3 km/h",
+      "4 km/h",
+      "6 km/h",
+      "5 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 30/(16 + s) + 30/(16 − s) = 4 ⇒ 960 ÷ (256 − s²) = 4.\n• So 256 − s² = 240 ⇒ s² = 16 ⇒ s = 4 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 15 km/h) starts upstream in a 5 km/h river for 1 hour. Its engine then fails and it drifts downstream with the current for 1 hour. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "2 hr 45 min",
+      "2 hr 15 min",
+      "2 hr 30 min",
+      "1 hr 45 min"
+    ],
+    "answer": "2 hr 15 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (15−5) × 1 = 10 km.\n• Drift during failure = 5 × 1 = 5 km back towards pier.\n• Remaining distance downstream = 10 − 5 = 5 km at 20 km/h → 15 min.\n• Total time = 2 hr + 15 min = 2 hr 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 hr 15 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a cap under a bridge. After 45 minutes, the rower notices it, immediately turns around, and catches the cap 6 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "2 km/h",
+      "5 km/h",
+      "8 km/h",
+      "4 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the cap is stationary and the boat moves at constant speed away for 45 min.\n• So turning back also takes exactly 45 min! Total drift time = 2 × 45 = 90 min = 3/2 hr.\n• Stream speed = 6 ÷ 3/2 = 4 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 8 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (4 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three cyclists ride around a 600 m circular velodrome in the same direction at 3 m/s, 5 m/s, and 9 m/s, starting together. When will all three meet again at the starting line?",
+    "options": [
+      "11 min",
+      "5 min",
+      "10 min",
+      "20 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Individual lap times: 200 s, 120 s, 200/3 s.\n• LCM = 600 sec = 10 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Manish and Aarav run continuously around a circular track starting from the same point in the same direction with speeds 8 m/s and 3 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "6 points",
+      "7 points",
+      "11 points",
+      "5 points"
+    ],
+    "answer": "5 points",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 8:3 = 8:3.\n• Same direction → |p − q| = 8 − 3 = 5 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 1120 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 1220 m from bank B. What is the width of the river?",
+    "options": [
+      "2140 m",
+      "4580 m",
+      "1020 m",
+      "2340 m"
+    ],
+    "answer": "2140 m",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 1120 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 1120 = 3360 m.\n• Ferry A has also travelled W + 1220 m ⇒ W + 1220 = 3360 ⇒ W = 3360 − 1220 = 2140 m.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2140 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 13 km/h in still water. It goes 16 km upstream in a river flowing at 5 km/h, then crosses a still-water lake, and finally goes 36 km downstream in the same river. If the total trip takes 5 hours, how wide is the lake?",
+    "options": [
+      "52 km",
+      "13 km",
+      "5 km",
+      "26 km"
+    ],
+    "answer": "13 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 16/8 = 2 hr; Downstream time = 36/18 = 2 hr.\n• Time across lake = 5 − (2 + 2) = 1 hr.\n• Width of lake = 13 × 1 = 13 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 48 km downstream and 12 km upstream in 4 hours. It can also cover 80 km downstream and 24 km upstream in 7 hours. Find the speed of the stream.",
+    "options": [
+      "16 km/h",
+      "2 km/h",
+      "14 km/h",
+      "12 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 48x + 12y = 4 and 80x + 24y = 7.\n• Solving the linear system gives D = 16 km/h and U = 12 km/h.\n• Boat speed b = (16+12)/2 = 14 km/h; Stream speed s = (16−12)/2 = 2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "A motorboat whose speed in still water is 12 km/h goes 16 km downstream and returns to the starting point in a total of 3 hr. Find the speed of the stream.",
+    "options": [
+      "4 km/h",
+      "5 km/h",
+      "3 km/h",
+      "6 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 16/(12 + s) + 16/(12 − s) = 3 ⇒ 384 ÷ (144 − s²) = 3.\n• So 144 − s² = 128 ⇒ s² = 16 ⇒ s = 4 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 10 km/h) starts upstream in a 2 km/h river for 2 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "5 hr 30 min",
+      "5 hr",
+      "4 hr 30 min",
+      "5 hr 20 min"
+    ],
+    "answer": "5 hr",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (10−2) × 2 = 16 km.\n• Drift during failure = 2 × 2 = 4 km back towards pier.\n• Remaining distance downstream = 16 − 4 = 12 km at 12 km/h → 1 hr.\n• Total time = 4 hr + 1 hr = 5 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5 hr). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a hat under a bridge. After 60 minutes, the rower notices it, immediately turns around, and catches the hat 10 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "5 km/h",
+      "2.5 km/h",
+      "10 km/h",
+      "6 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the hat is stationary and the boat moves at constant speed away for 60 min.\n• So turning back also takes exactly 60 min! Total drift time = 2 × 60 = 120 min = 2 hr.\n• Stream speed = 10 ÷ 2 = 5 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 10 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 1200 m circular track at 3 m/s, 8 m/s, and 10 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "20 min",
+      "40 min",
+      "21 min",
+      "10 min"
+    ],
+    "answer": "20 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 5 m/s and 7 m/s.\n• First meeting times: 240 s and 1200/7 s.\n• All 3 meet together at LCM(240, 1200/7) = 1200 sec = 20 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (20 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Tanya and Ananya run continuously around a circular track starting from the same point in opposite directions with speeds 8 m/s and 3 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "5 points",
+      "11 points",
+      "12 points",
+      "13 points"
+    ],
+    "answer": "11 points",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 8:3 = 8:3.\n• Opposite directions → p + q = 8 + 3 = 11 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 1020 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 920 m from bank B. What is the width of the river?",
+    "options": [
+      "1120 m",
+      "2140 m",
+      "3980 m",
+      "1940 m"
+    ],
+    "answer": "2140 m",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 1020 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 1020 = 3060 m.\n• Ferry A has also travelled W + 920 m ⇒ W + 920 = 3060 ⇒ W = 3060 − 920 = 2140 m.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2140 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 10 km/h in still water. It goes 10 km upstream in a river flowing at 5 km/h, then crosses a still-water lake, and finally goes 15 km downstream in the same river. If the total trip takes 6 hours, how wide is the lake?",
+    "options": [
+      "20 km",
+      "40 km",
+      "25 km",
+      "30 km"
+    ],
+    "answer": "30 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 10/5 = 2 hr; Downstream time = 15/15 = 1 hr.\n• Time across lake = 6 − (2 + 1) = 3 hr.\n• Width of lake = 10 × 3 = 30 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (30 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 26 km downstream and 28 km upstream in 6 hours. It can also cover 26 km downstream and 7 km upstream in 3 hours. Find the speed of the boat in still water.",
+    "options": [
+      "3 km/h",
+      "7 km/h",
+      "13 km/h",
+      "10 km/h"
+    ],
+    "answer": "10 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 26x + 28y = 6 and 26x + 7y = 3.\n• Solving the linear system gives D = 13 km/h and U = 7 km/h.\n• Boat speed b = (13+7)/2 = 10 km/h; Stream speed s = (13−7)/2 = 3 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 12 km/h) starts upstream in a 4 km/h river for 3 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "5 hr 30 min",
+      "6 hr 30 min",
+      "6 hr 45 min",
+      "6 hr"
+    ],
+    "answer": "6 hr",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (12−4) × 3 = 24 km.\n• Drift during failure = 4 × 2 = 8 km back towards pier.\n• Remaining distance downstream = 24 − 8 = 16 km at 16 km/h → 1 hr.\n• Total time = 5 hr + 1 hr = 6 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6 hr). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a water bottle under a bridge. After 60 minutes, the rower notices it, immediately turns around, and catches the water bottle 10 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "2.5 km/h",
+      "6 km/h",
+      "5 km/h",
+      "10 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the water bottle is stationary and the boat moves at constant speed away for 60 min.\n• So turning back also takes exactly 60 min! Total drift time = 2 × 60 = 120 min = 2 hr.\n• Stream speed = 10 ÷ 2 = 5 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 10 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 600 m circular track at 2 m/s, 6 m/s, and 9 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "10 min",
+      "20 min",
+      "12 min",
+      "5 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 4 m/s and 7 m/s.\n• First meeting times: 150 s and 600/7 s.\n• All 3 meet together at LCM(150, 600/7) = 600 sec = 10 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Vikram and Mansi run continuously around a circular track starting from the same point in the same direction with speeds 6 m/s and 3 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "1 point",
+      "3 points",
+      "4 points",
+      "2 points"
+    ],
+    "answer": "1 point",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 6:3 = 2:1.\n• Same direction → |p − q| = 2 − 1 = 1 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1 point). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 10 km/h in still water. It goes 6 km upstream in a river flowing at 4 km/h, then crosses a still-water lake, and finally goes 14 km downstream in the same river. If the total trip takes 3 hours, how wide is the lake?",
+    "options": [
+      "5 km",
+      "20 km",
+      "13 km",
+      "10 km"
+    ],
+    "answer": "10 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 6/6 = 1 hr; Downstream time = 14/14 = 1 hr.\n• Time across lake = 3 − (1 + 1) = 1 hr.\n• Width of lake = 10 × 1 = 10 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 76 km downstream and 9 km upstream in 5 hours. It can also cover 38 km downstream and 36 km upstream in 6 hours. Find the speed of the stream.",
+    "options": [
+      "14 km/h",
+      "5 km/h",
+      "9 km/h",
+      "19 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 76x + 9y = 5 and 38x + 36y = 6.\n• Solving the linear system gives D = 19 km/h and U = 9 km/h.\n• Boat speed b = (19+9)/2 = 14 km/h; Stream speed s = (19−9)/2 = 5 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 5 km/h, a boat rows 30 km downstream and comes back in 4 hr 30 min. Find the speed of the boat in still water.",
+    "options": [
+      "17 km/h",
+      "20 km/h",
+      "13 km/h",
+      "15 km/h"
+    ],
+    "answer": "15 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 30/(b + 5) + 30/(b − 5) = 9/2 ⇒ 60b = 9/2(b² − 25).\n• Solving the quadratic equation (b > 5) yields b = 15 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 17 km/h) starts upstream in a 3 km/h river for 1 hour. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "3 hr 42 min",
+      "3 hr 24 min",
+      "3 hr 54 min",
+      "2 hr 54 min"
+    ],
+    "answer": "3 hr 24 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (17−3) × 1 = 14 km.\n• Drift during failure = 3 × 2 = 6 km back towards pier.\n• Remaining distance downstream = 14 − 6 = 8 km at 20 km/h → 24 min.\n• Total time = 3 hr + 24 min = 3 hr 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3 hr 24 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a life buoy under a bridge. After 45 minutes, the rower notices it, immediately turns around, and catches the life buoy 2.25 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "1.5 km/h",
+      "0.75 km/h",
+      "2.5 km/h",
+      "3 km/h"
+    ],
+    "answer": "1.5 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the life buoy is stationary and the boat moves at constant speed away for 45 min.\n• So turning back also takes exactly 45 min! Total drift time = 2 × 45 = 90 min = 3/2 hr.\n• Stream speed = 2.25 ÷ 3/2 = 1.5 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 3 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (1.5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three cyclists ride around a 400 m circular velodrome in the same direction at 2 m/s, 3 m/s, and 5 m/s, starting together. When will all three meet again at the starting line?",
+    "options": [
+      "7 min 40 sec",
+      "13 min 20 sec",
+      "3 min 20 sec",
+      "6 min 40 sec"
+    ],
+    "answer": "6 min 40 sec",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Individual lap times: 200 s, 400/3 s, 80 s.\n• LCM = 400 sec = 6 min 40 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6 min 40 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Kriti and Aishwarya run continuously around a circular track starting from the same point in opposite directions with speeds 6 m/s and 3 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "3 points",
+      "9 points",
+      "4 points",
+      "1 point"
+    ],
+    "answer": "3 points",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 6:3 = 2:1.\n• Opposite directions → p + q = 2 + 1 = 3 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Race with Variable Half-Speeds",
+    "question": "In a 800 m race, Kiran runs the first half at 10 m/s and the second half at 5 m/s, while Kavya runs steadily at 10 m/s. By how many seconds does Kavya beat Kiran?",
+    "options": [
+      "26.7 sec",
+      "50 sec",
+      "40 sec",
+      "35 sec"
+    ],
+    "answer": "40 sec",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Race with Variable Half-Speeds (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Time of variable-speed runner = 400/10 + 400/5 = 120 sec.\n• Time of steady runner = 800/10 = 80 sec.\n• Winning margin = |120 − 80| = 40 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option C (40 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 13 km/h in still water. It goes 20 km upstream in a river flowing at 3 km/h, then crosses a still-water lake, and finally goes 32 km downstream in the same river. If the total trip takes 5 hours, how wide is the lake?",
+    "options": [
+      "52 km",
+      "26 km",
+      "5 km",
+      "13 km"
+    ],
+    "answer": "13 km",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 20/10 = 2 hr; Downstream time = 32/16 = 2 hr.\n• Time across lake = 5 − (2 + 2) = 1 hr.\n• Width of lake = 13 × 1 = 13 km.\nStep 3: Check & Final Answer\nCorrect choice: Option D (13 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 4 km/h, a boat rows 63 km downstream and comes back in 15 hr. Find the speed of the boat in still water.",
+    "options": [
+      "10 km/h",
+      "8 km/h",
+      "12 km/h",
+      "14 km/h"
+    ],
+    "answer": "10 km/h",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 63/(b + 4) + 63/(b − 4) = 15 ⇒ 126b = 15(b² − 16).\n• Solving the quadratic equation (b > 4) yields b = 10 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 10 km/h) starts upstream in a 2 km/h river for 3 hours. Its engine then fails and it drifts downstream with the current for 1 hour. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "6 hr",
+      "6 hr 20 min",
+      "5 hr 20 min",
+      "5 hr 50 min"
+    ],
+    "answer": "5 hr 50 min",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (10−2) × 3 = 24 km.\n• Drift during failure = 2 × 1 = 2 km back towards pier.\n• Remaining distance downstream = 24 − 2 = 22 km at 12 km/h → 1 hr 50 min.\n• Total time = 4 hr + 1 hr 50 min = 5 hr 50 min.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 hr 50 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 900 m circular track at 4 m/s, 9 m/s, and 12 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "15 min",
+      "7 min 30 sec",
+      "16 min",
+      "30 min"
+    ],
+    "answer": "15 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 5 m/s and 8 m/s.\n• First meeting times: 180 s and 225/2 s.\n• All 3 meet together at LCM(180, 225/2) = 900 sec = 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Kriti and Nisha run continuously around a circular track starting from the same point in the same direction with speeds 7 m/s and 1 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "8 points",
+      "5 points",
+      "6 points",
+      "7 points"
+    ],
+    "answer": "6 points",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 7:1 = 7:1.\n• Same direction → |p − q| = 7 − 1 = 6 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 620 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 820 m from bank B. What is the width of the river?",
+    "options": [
+      "420 m",
+      "1440 m",
+      "1040 m",
+      "2680 m"
+    ],
+    "answer": "1040 m",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 620 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 620 = 1860 m.\n• Ferry A has also travelled W + 820 m ⇒ W + 820 = 1860 ⇒ W = 1860 − 820 = 1040 m.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1040 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 13 km/h in still water. It goes 8 km upstream in a river flowing at 5 km/h, then crosses a still-water lake, and finally goes 18 km downstream in the same river. If the total trip takes 5 hours, how wide is the lake?",
+    "options": [
+      "26 km",
+      "52 km",
+      "39 km",
+      "49 km"
+    ],
+    "answer": "39 km",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 8/8 = 1 hr; Downstream time = 18/18 = 1 hr.\n• Time across lake = 5 − (1 + 1) = 3 hr.\n• Width of lake = 13 × 3 = 39 km.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "A motorboat whose speed in still water is 16 km/h goes 63 km downstream and returns to the starting point in a total of 8 hr. Find the speed of the stream.",
+    "options": [
+      "1 km/h",
+      "3 km/h",
+      "2 km/h",
+      "4 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 63/(16 + s) + 63/(16 − s) = 8 ⇒ 2016 ÷ (256 − s²) = 8.\n• So 256 − s² = 252 ⇒ s² = 4 ⇒ s = 2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 18 km/h) starts upstream in a 2 km/h river for 2 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "5 hr 54 min",
+      "4 hr 54 min",
+      "5 hr 24 min",
+      "5 hr 36 min"
+    ],
+    "answer": "5 hr 24 min",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (18−2) × 2 = 32 km.\n• Drift during failure = 2 × 2 = 4 km back towards pier.\n• Remaining distance downstream = 32 − 4 = 28 km at 20 km/h → 1 hr 24 min.\n• Total time = 4 hr + 1 hr 24 min = 5 hr 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 hr 24 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a cap under a bridge. After 30 minutes, the rower notices it, immediately turns around, and catches the cap 2 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "3 km/h",
+      "1 km/h",
+      "2 km/h",
+      "4 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the cap is stationary and the boat moves at constant speed away for 30 min.\n• So turning back also takes exactly 30 min! Total drift time = 2 × 30 = 60 min = 1 hr.\n• Stream speed = 2 ÷ 1 = 2 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 4 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option C (2 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three athletes start together in the same direction on a 600 m circular track at 2 m/s, 4 m/s, and 9 m/s. After how long will all three meet for the first time anywhere on the track?",
+    "options": [
+      "10 min",
+      "20 min",
+      "5 min",
+      "12 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Relative to the slowest runner, gaps close at 2 m/s and 7 m/s.\n• First meeting times: 300 s and 600/7 s.\n• All 3 meet together at LCM(300, 600/7) = 600 sec = 10 min.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Karthik and Vivek run continuously around a circular track starting from the same point in opposite directions with speeds 6 m/s and 4 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "6 points",
+      "1 point",
+      "5 points",
+      "10 points"
+    ],
+    "answer": "5 points",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 6:4 = 3:2.\n• Opposite directions → p + q = 3 + 2 = 5 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 points). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 780 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 760 m from bank B. What is the width of the river?",
+    "options": [
+      "800 m",
+      "1540 m",
+      "3100 m",
+      "1580 m"
+    ],
+    "answer": "1580 m",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 780 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 780 = 2340 m.\n• Ferry A has also travelled W + 760 m ⇒ W + 760 = 2340 ⇒ W = 2340 − 760 = 1580 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1580 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Race with Variable Half-Speeds",
+    "question": "In a 800 m race, Riya runs the first half at 10 m/s and the second half at 5 m/s, while Nandini runs steadily at 8 m/s. By how many seconds does Nandini beat Riya?",
+    "options": [
+      "6.7 sec",
+      "15 sec",
+      "20 sec",
+      "30 sec"
+    ],
+    "answer": "20 sec",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Race with Variable Half-Speeds (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Time of variable-speed runner = 400/10 + 400/5 = 120 sec.\n• Time of steady runner = 800/8 = 100 sec.\n• Winning margin = |120 − 100| = 20 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 14 km/h in still water. It goes 9 km upstream in a river flowing at 5 km/h, then crosses a still-water lake, and finally goes 38 km downstream in the same river. If the total trip takes 6 hours, how wide is the lake?",
+    "options": [
+      "28 km",
+      "42 km",
+      "47 km",
+      "56 km"
+    ],
+    "answer": "42 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 9/9 = 1 hr; Downstream time = 38/19 = 2 hr.\n• Time across lake = 6 − (1 + 2) = 3 hr.\n• Width of lake = 14 × 3 = 42 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (42 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 6 km/h, a boat rows 63 km downstream and comes back in 14 hr. Find the speed of the boat in still water.",
+    "options": [
+      "18 km/h",
+      "14 km/h",
+      "12 km/h",
+      "10 km/h"
+    ],
+    "answer": "12 km/h",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 63/(b + 6) + 63/(b − 6) = 14 ⇒ 126b = 14(b² − 36).\n• Solving the quadratic equation (b > 6) yields b = 12 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 16 km/h) starts upstream in a 4 km/h river for 1 hour. Its engine then fails and it drifts downstream with the current for 1 hour. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "1 hr 54 min",
+      "2 hr 24 min",
+      "2 hr 54 min",
+      "2 hr 36 min"
+    ],
+    "answer": "2 hr 24 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (16−4) × 1 = 12 km.\n• Drift during failure = 4 × 1 = 4 km back towards pier.\n• Remaining distance downstream = 12 − 4 = 8 km at 20 km/h → 24 min.\n• Total time = 2 hr + 24 min = 2 hr 24 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 hr 24 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "3-Runner Circular Race",
+    "question": "Three cyclists ride around a 900 m circular velodrome in the same direction at 3 m/s, 8 m/s, and 12 m/s, starting together. When will all three meet again at the starting line?",
+    "options": [
+      "7 min 30 sec",
+      "15 min",
+      "30 min",
+      "16 min"
+    ],
+    "answer": "15 min",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — 3-Runner Circular Race (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Individual lap times: 300 s, 225/2 s, 75 s.\n• LCM = 900 sec = 15 min.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15 min). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Distinct Meeting Points on Circle",
+    "question": "Saurabh and Pranav run continuously around a circular track starting from the same point in the same direction with speeds 9 m/s and 6 m/s. At how many distinct points on the track will they meet?",
+    "options": [
+      "1 point",
+      "5 points",
+      "3 points",
+      "2 points"
+    ],
+    "answer": "1 point",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Distinct Meeting Points on Circle (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Reduce speed ratio to lowest terms: 9:6 = 3:2.\n• Same direction → |p − q| = 3 − 2 = 1 distinct points.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1 point). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Width / Track Length from 2 Crossings",
+    "question": "Two ferries start simultaneously from opposite banks A and B of a river at constant speeds. They first pass each other 480 m from bank A. Each reaches the opposite bank, turns around immediately, and they pass each other a second time 520 m from bank B. What is the width of the river?",
+    "options": [
+      "1000 m",
+      "1960 m",
+      "440 m",
+      "920 m"
+    ],
+    "answer": "920 m",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Width / Track Length from 2 Crossings (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• At the 1st meeting, combined distance = W, so ferry A travels 480 m.\n• At the 2nd meeting, combined distance = 3W, so ferry A travels 3 × 480 = 1440 m.\n• Ferry A has also travelled W + 520 m ⇒ W + 520 = 1440 ⇒ W = 1440 − 520 = 920 m.\nStep 3: Check & Final Answer\nCorrect choice: Option D (920 m). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Race with Variable Half-Speeds",
+    "question": "In a 800 m race, Sneha runs the first half at 10 m/s and the second half at 5 m/s, while Simran runs steadily at 10 m/s. By how many seconds does Simran beat Sneha?",
+    "options": [
+      "35 sec",
+      "40 sec",
+      "50 sec",
+      "26.7 sec"
+    ],
+    "answer": "40 sec",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Race with Variable Half-Speeds (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Time of variable-speed runner = 400/10 + 400/5 = 120 sec.\n• Time of steady runner = 800/10 = 80 sec.\n• Winning margin = |120 − 80| = 40 sec.\nStep 3: Check & Final Answer\nCorrect choice: Option B (40 sec). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Three-Leg River & Lake Journey",
+    "question": "A vessel travels at 12 km/h in still water. It goes 18 km upstream in a river flowing at 3 km/h, then crosses a still-water lake, and finally goes 30 km downstream in the same river. If the total trip takes 6 hours, how wide is the lake?",
+    "options": [
+      "36 km",
+      "24 km",
+      "12 km",
+      "48 km"
+    ],
+    "answer": "24 km",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Three-Leg River & Lake Journey (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream time = 18/9 = 2 hr; Downstream time = 30/15 = 2 hr.\n• Time across lake = 6 − (2 + 2) = 2 hr.\n• Width of lake = 12 × 2 = 24 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24 km). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Simultaneous Boat & Stream System",
+    "question": "A boat covers 28 km downstream and 30 km upstream in 5 hours. It can also cover 14 km downstream and 50 km upstream in 6 hours. Find the speed of the stream.",
+    "options": [
+      "12 km/h",
+      "10 km/h",
+      "14 km/h",
+      "2 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Simultaneous Boat & Stream System (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Let x = 1/D and y = 1/U.\n• 28x + 30y = 5 and 14x + 50y = 6.\n• Solving the linear system gives D = 14 km/h and U = 10 km/h.\n• Boat speed b = (14+10)/2 = 12 km/h; Stream speed s = (14−10)/2 = 2 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Quadratic Round-Trip Boat Problem",
+    "question": "In a river flowing at 2 km/h, a boat rows 40 km downstream and comes back in 4 hr 30 min. Find the speed of the boat in still water.",
+    "options": [
+      "14 km/h",
+      "20 km/h",
+      "16 km/h",
+      "18 km/h"
+    ],
+    "answer": "18 km/h",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Quadratic Round-Trip Boat Problem (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• 40/(b + 2) + 40/(b − 2) = 9/2 ⇒ 80b = 9/2(b² − 4).\n• Solving the quadratic equation (b > 2) yields b = 18 km/h.\nStep 3: Check & Final Answer\nCorrect choice: Option D (18 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Boat Breakdown & Drift",
+    "question": "A boat (still-water speed 9 km/h) starts upstream in a 3 km/h river for 3 hours. Its engine then fails and it drifts downstream with the current for 2 hours. Once restarted, it immediately heads downstream back to the starting pier. What is the total journey time?",
+    "options": [
+      "6 hr 30 min",
+      "5 hr 55 min",
+      "6 hr",
+      "5 hr 30 min"
+    ],
+    "answer": "6 hr",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Boat Breakdown & Drift (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• Upstream distance = (9−3) × 3 = 18 km.\n• Drift during failure = 3 × 2 = 6 km back towards pier.\n• Remaining distance downstream = 18 − 6 = 12 km at 12 km/h → 1 hr.\n• Total time = 5 hr + 1 hr = 6 hr.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6 hr). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  },
+  {
+    "id": "boats-races-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "hard",
+    "subtopic": "Floating Object (Hat / Bottle Drop)",
+    "question": "A rower going upstream loses a water bottle under a bridge. After 45 minutes, the rower notices it, immediately turns around, and catches the water bottle 6.75 km downstream from the bridge. Find the speed of the stream.",
+    "options": [
+      "5.5 km/h",
+      "4.5 km/h",
+      "9 km/h",
+      "2.25 km/h"
+    ],
+    "answer": "4.5 km/h",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Boats & Streams, Races — Floating Object (Hat / Bottle Drop) (Hard). Use D = b + s (downstream) and U = b − s (upstream), or compare distances/times covered by runners at the instant the winner finishes.\nStep 2: Step-by-Step Solution\n• In the frame of the river water, the water bottle is stationary and the boat moves at constant speed away for 45 min.\n• So turning back also takes exactly 45 min! Total drift time = 2 × 45 = 90 min = 3/2 hr.\n• Stream speed = 6.75 ÷ 3/2 = 4.5 km/h.\n• (Common trap: forgetting the return time doubles the drift, giving 9 km/h.)\nStep 3: Check & Final Answer\nCorrect choice: Option B (4.5 km/h). Verify D > b > U, with b = (D + U)/2 and s = (D − U)/2.\nStep 4: Shortcut & Common Mistake\nIn races, 'A beats B by x m' locks the distance ratio at finish time. Pitfall: adding stream speed upstream or averaging speeds arithmetically."
+  }
+]

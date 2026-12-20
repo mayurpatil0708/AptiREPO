@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "time-work-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Anjali can finish a task in 21 days and Mohit in 13 days. They start together, but Anjali leaves after 6 days. In how many total days is the entire task completed?",
+    "options": [
+      "3 2/7 days",
+      "11 2/7 days",
+      "10 2/7 days",
+      "9 2/7 days"
+    ],
+    "answer": "9 2/7 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 6 days together, work done = 6 × (1/21 + 1/13) = 68/91.\n• Remaining = 1 − 68/91 = 23/91.\n• Mohit alone takes 23/91 × 13 = 3 2/7 days.\n• Total days = 6 + 3 2/7 = 9 2/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9 2/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Vikram can finish a job in 25 days and Shreya in 29 days. They begin together, but Vikram leaves 2 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "13 23/54 days",
+      "12 19/54 days",
+      "14 1/2 days",
+      "16 1/2 days"
+    ],
+    "answer": "14 1/2 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Vikram stays for those extra 2 days → total work = 1 + 2/25 = 27/25.\n• Total days = (27/25) ÷ (1/25 + 1/29) = 14 1/2 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (14 1/2 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Aditi can build a module in 18 days and Pallavi in 21 days. Aditi starts alone and Pallavi joins after 7 days. In how many total days is the module completed?",
+    "options": [
+      "12 12/13 days",
+      "5 12/13 days",
+      "9 9/13 days",
+      "13 12/13 days"
+    ],
+    "answer": "12 12/13 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 7 days, Aditi finishes 7/18 = 7/18. Remaining = 11/18.\n• Together time = 11/18 ÷ (1/18 + 1/21) = 5 12/13 days.\n• Total days = 7 + 5 12/13 = 12 12/13 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12 12/13 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Dhruv can finish a piece of work in 23 days and Anjali in 11 days. They work on alternate days, with Anjali starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "14 15/17 days",
+      "14 15/23 days",
+      "15 7/46 days",
+      "15 4/23 days"
+    ],
+    "answer": "14 15/23 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/23 + 1/11 = 34/253.\n• After 7 full cycles (14 days), work done = 238/253, remaining = 15/253.\n• Simulating day by day from day 15 (Anjali's turn): finishes in 14 15/23 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14 15/23 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 8 men or 4 women can complete a job in 11 days, in how many days will 10 men and 2 women together complete it?",
+    "options": [
+      "10 2/7 days",
+      "6 2/7 days",
+      "8 2/7 days",
+      "7 1/3 days"
+    ],
+    "answer": "6 2/7 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(8×11); 1 woman's rate = 1/(4×11).\n• Combined rate of 10 men and 2 women = 10/(88) + 2/(44) = 7/44.\n• Time required = 6 2/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6 2/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 11 workers working 10 hours a day finish 150 units in 16 days, how many days will 12 workers working 8 hours a day take to finish 90 units?",
+    "options": [
+      "14 days",
+      "11 days",
+      "30.6 days",
+      "8 days"
+    ],
+    "answer": "11 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (11×16×10) ÷ 150 = (12×D2×8) ÷ 90 ⇒ D2 = 11 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Rajesh & Sameer can do a job in 20 days, Sameer & Aditi in 12 days, and Aditi & Rajesh in 10 days. How many days will all three take together?",
+    "options": [
+      "8 4/7 days",
+      "17 1/7 days",
+      "10 4/7 days",
+      "4 2/7 days"
+    ],
+    "answer": "8 4/7 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2(Rajesh+Sameer+Aditi)'s rate = 1/20 + 1/12 + 1/10 = 7/30.\n• Divide by 2 → (Rajesh+Sameer+Aditi)'s rate = 7/60 → Time = 8 4/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 4/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Sonal can finish a contract in 14 days and Aarav in 16 days for ₹5,320. Sonal works for 3 days and leaves; Aarav completes the remaining work alone. What is Sonal's share of the wage?",
+    "options": [
+      "₹4,180",
+      "₹1,025",
+      "₹2,660",
+      "₹1,140"
+    ],
+    "answer": "₹1,140",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Sonal's work = 3/14.\n• Sonal's share = 3/14 × ₹5,320 = ₹1,140.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,140). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Nandini is 60% less efficient than Kriti. If Kriti alone finishes a task in 12 days, in how many days will both finish it together?",
+    "options": [
+      "10 4/7 days",
+      "8 4/7 days",
+      "21 days",
+      "30 days"
+    ],
+    "answer": "8 4/7 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Nandini alone takes 30 days.\n• Together = (30 × 12) ÷ (30 + 12) = 8 4/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 4/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Extra Men Needed on Time",
+    "question": "A contractor hires 45 men to complete a road in 45 days. After 30 days, only 1/4 of the work is done. How many EXTRA men must be employed to finish the remaining work on time?",
+    "options": [
+      "225 men",
+      "220 men",
+      "235 men",
+      "270 men"
+    ],
+    "answer": "225 men",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Extra Men Needed on Time (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1 ÷ W1 = M2·D2 ÷ W2 ⇒ (45×30) ÷ (1/4) = (M2×15) ÷ (3/4).\n• M2 = 270 men. Extra men needed = 270 − 45 = 225 men.\n• (Common trap: answering total men 270 instead of extra men 225.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (225 men). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Kavya can finish a task in 13 days and Siddharth in 26 days. They start together, but Kavya leaves after 6 days. In how many more days will Siddharth finish the remaining work?",
+    "options": [
+      "9 days",
+      "10 days",
+      "14 days",
+      "8 days"
+    ],
+    "answer": "8 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 6 days together, work done = 6 × (1/13 + 1/26) = 9/13.\n• Remaining = 1 − 9/13 = 4/13.\n• Siddharth alone takes 4/13 × 26 = 8 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Rajesh can finish a job in 13 days and Ishaan in 18 days. They begin together, but Rajesh leaves 2 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "8 22/31 days",
+      "7 17/31 days",
+      "6 12/31 days",
+      "10 22/31 days"
+    ],
+    "answer": "8 22/31 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Rajesh stays for those extra 2 days → total work = 1 + 2/13 = 15/13.\n• Total days = (15/13) ÷ (1/13 + 1/18) = 8 22/31 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8 22/31 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Komal can build a module in 31 days and Vivek in 23 days. Komal starts alone and Vivek joins after 8 days. In how many total days is the module completed?",
+    "options": [
+      "18 43/54 days",
+      "17 43/54 days",
+      "9 43/54 days",
+      "13 11/54 days"
+    ],
+    "answer": "17 43/54 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 8 days, Komal finishes 8/31 = 8/31. Remaining = 23/31.\n• Together time = 23/31 ÷ (1/31 + 1/23) = 9 43/54 days.\n• Total days = 8 + 9 43/54 = 17 43/54 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (17 43/54 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Mansi can finish a piece of work in 15 days and Arjun in 25 days. They work on alternate days, with Mansi starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "18 3/5 days",
+      "19 1/10 days",
+      "18 3/4 days",
+      "19 days"
+    ],
+    "answer": "18 3/5 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/15 + 1/25 = 8/75.\n• After 9 full cycles (18 days), work done = 24/25, remaining = 1/25.\n• Simulating day by day from day 19 (Mansi's turn): finishes in 18 3/5 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18 3/5 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 4 men or 6 women can complete a job in 34 days, in how many days will 12 men and 10 women together complete it?",
+    "options": [
+      "9 2/7 days",
+      "7 2/7 days",
+      "6 2/11 days",
+      "11 2/7 days"
+    ],
+    "answer": "7 2/7 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(4×34); 1 woman's rate = 1/(6×34).\n• Combined rate of 12 men and 10 women = 12/(136) + 10/(204) = 7/51.\n• Time required = 7 2/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7 2/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 14 workers working 10 hours a day finish 1540 units in 11 days, how many days will 9 workers working 10 hours a day take to finish 990 units?",
+    "options": [
+      "11 days",
+      "26.6 days",
+      "14 days",
+      "8 days"
+    ],
+    "answer": "11 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (14×11×10) ÷ 1540 = (9×D2×10) ÷ 990 ⇒ D2 = 11 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Vivek & Pankaj finish a work in 12 days, Pankaj & Swati in 10 days, and Swati & Vivek in 20 days. In how many days can Vivek alone finish it?",
+    "options": [
+      "60 days",
+      "30 days",
+      "65 days",
+      "15 days"
+    ],
+    "answer": "60 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• (Vivek+Pankaj+Swati)'s rate = 7/60.\n• Vivek's rate = (Vivek+Pankaj+Swati) − (Pankaj+Swati) = 7/60 − 1/10 = 1/60.\n• So Vivek alone takes 60 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (60 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Nikhil can finish a contract in 17 days and Nisha in 20 days for ₹6,460. Nikhil works for 7 days and leaves; Nisha completes the remaining work alone. What is Nikhil's share of the wage?",
+    "options": [
+      "₹3,230",
+      "₹2,410",
+      "₹2,660",
+      "₹3,800"
+    ],
+    "answer": "₹2,660",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Nikhil's work = 7/17.\n• Nikhil's share = 7/17 × ₹6,460 = ₹2,660.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹2,660). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Tejas is 40% more efficient than Tushar. If Tushar alone finishes a task in 35 days, in how many days will both finish it together?",
+    "options": [
+      "16 7/12 days",
+      "30 days",
+      "25 days",
+      "14 7/12 days"
+    ],
+    "answer": "14 7/12 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Tejas alone takes 25 days.\n• Together = (25 × 35) ÷ (25 + 35) = 14 7/12 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14 7/12 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Saurabh can finish a task in 9 days and Karthik in 19 days. They start together, but Saurabh leaves after 2 days. In how many more days will Karthik finish the remaining work?",
+    "options": [
+      "12 8/9 days",
+      "12 7/9 days",
+      "14 7/9 days",
+      "13 7/9 days"
+    ],
+    "answer": "12 7/9 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 2 days together, work done = 2 × (1/9 + 1/19) = 56/171.\n• Remaining = 1 − 56/171 = 115/171.\n• Karthik alone takes 115/171 × 19 = 12 7/9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12 7/9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Deepak can finish a job in 22 days and Shreya in 29 days. They begin together, but Deepak leaves 3 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "17 11/51 days",
+      "12 26/51 days",
+      "10 41/51 days",
+      "14 11/51 days"
+    ],
+    "answer": "14 11/51 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Deepak stays for those extra 3 days → total work = 1 + 3/22 = 25/22.\n• Total days = (25/22) ÷ (1/22 + 1/29) = 14 11/51 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14 11/51 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Nitin can build a module in 25 days and Vikram in 10 days. Nitin starts alone and Vikram joins after 5 days. In how many total days is the module completed?",
+    "options": [
+      "11 5/7 days",
+      "10 5/7 days",
+      "7 1/7 days",
+      "5 5/7 days"
+    ],
+    "answer": "10 5/7 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 5 days, Nitin finishes 5/25 = 1/5. Remaining = 4/5.\n• Together time = 4/5 ÷ (1/25 + 1/10) = 5 5/7 days.\n• Total days = 5 + 5 5/7 = 10 5/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 5/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Aditi can finish a piece of work in 23 days and Isha in 25 days. They work on alternate days, with Isha starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "23 22/23 days",
+      "23 23/24 days",
+      "23 24/25 days",
+      "24 23/50 days"
+    ],
+    "answer": "23 24/25 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/23 + 1/25 = 48/575.\n• After 11 full cycles (22 days), work done = 528/575, remaining = 47/575.\n• Simulating day by day from day 23 (Isha's turn): finishes in 23 24/25 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (23 24/25 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 8 men or 4 women can complete a job in 26 days, in how many days will 6 men and 6 women together complete it?",
+    "options": [
+      "13 5/9 days",
+      "17 1/3 days",
+      "15 5/9 days",
+      "11 5/9 days"
+    ],
+    "answer": "11 5/9 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(8×26); 1 woman's rate = 1/(4×26).\n• Combined rate of 6 men and 6 women = 6/(208) + 6/(104) = 9/104.\n• Time required = 11 5/9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11 5/9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 22 workers working 9 hours a day finish 1320 units in 9 days, how many days will 9 workers working 8 hours a day take to finish 480 units?",
+    "options": [
+      "12 days",
+      "68.1 days",
+      "6 days",
+      "9 days"
+    ],
+    "answer": "9 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (22×9×9) ÷ 1320 = (9×D2×8) ÷ 480 ⇒ D2 = 9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Aarav & Rohan can do a job in 15 days, Rohan & Nikhil in 12 days, and Nikhil & Aarav in 20 days. How many days will all three take together?",
+    "options": [
+      "20 days",
+      "10 days",
+      "5 days",
+      "12 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2(Aarav+Rohan+Nikhil)'s rate = 1/15 + 1/12 + 1/20 = 1/5.\n• Divide by 2 → (Aarav+Rohan+Nikhil)'s rate = 1/10 → Time = 10 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Anjali can finish a contract in 13 days and Komal in 18 days for ₹2,080. Anjali works for 6 days and leaves; Komal completes the remaining work alone. What is Anjali's share of the wage?",
+    "options": [
+      "₹795",
+      "₹960",
+      "₹1,120",
+      "₹1,040"
+    ],
+    "answer": "₹960",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Anjali's work = 6/13.\n• Anjali's share = 6/13 × ₹2,080 = ₹960.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹960). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Shruti is 50% less efficient than Tarun. If Tarun completes a job in 4 days, how many days will Shruti alone take?",
+    "options": [
+      "6 days",
+      "11 days",
+      "8 days",
+      "4 days"
+    ],
+    "answer": "8 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Efficiency ratio Shruti:Tarun = 1/2:1 = 1:2.\n• Time ratio = 2:1 → Shruti's days = 4 × 2/1 = 8 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Tanvi can finish a task in 16 days and Aishwarya in 21 days. They start together, but Tanvi leaves after 8 days. In how many more days will Aishwarya finish the remaining work?",
+    "options": [
+      "3 1/2 days",
+      "10 1/2 days",
+      "2 1/2 days",
+      "4 1/2 days"
+    ],
+    "answer": "2 1/2 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 8 days together, work done = 8 × (1/16 + 1/21) = 37/42.\n• Remaining = 1 − 37/42 = 5/42.\n• Aishwarya alone takes 5/42 × 21 = 2 1/2 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2 1/2 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Tanvi can finish a job in 18 days and Ishaan in 25 days. They begin together, but Tanvi leaves 5 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "13 16/43 days",
+      "7 24/43 days",
+      "18 16/43 days",
+      "10 20/43 days"
+    ],
+    "answer": "13 16/43 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Tanvi stays for those extra 5 days → total work = 1 + 5/18 = 23/18.\n• Total days = (23/18) ÷ (1/18 + 1/25) = 13 16/43 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (13 16/43 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Kriti can build a module in 22 days and Nikhil in 8 days. Kriti starts alone and Nikhil joins after 4 days. In how many total days is the module completed?",
+    "options": [
+      "9 4/5 days",
+      "4 4/5 days",
+      "5 13/15 days",
+      "8 4/5 days"
+    ],
+    "answer": "8 4/5 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 4 days, Kriti finishes 4/22 = 2/11. Remaining = 9/11.\n• Together time = 9/11 ÷ (1/22 + 1/8) = 4 4/5 days.\n• Total days = 4 + 4 4/5 = 8 4/5 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8 4/5 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Gaurav can finish a piece of work in 19 days and Vikram in 24 days. They work on alternate days, with Gaurav starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "21 9/43 days",
+      "21 7/24 days",
+      "21 2/19 days",
+      "21 23/38 days"
+    ],
+    "answer": "21 2/19 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/19 + 1/24 = 43/456.\n• After 10 full cycles (20 days), work done = 215/228, remaining = 13/228.\n• Simulating day by day from day 21 (Gaurav's turn): finishes in 21 2/19 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (21 2/19 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 4 men or 6 women can complete a job in 19 days, in how many days will 12 men and 4 women together complete it?",
+    "options": [
+      "5 2/11 days",
+      "7 2/11 days",
+      "9 2/11 days",
+      "4 3/4 days"
+    ],
+    "answer": "5 2/11 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(4×19); 1 woman's rate = 1/(6×19).\n• Combined rate of 12 men and 4 women = 12/(76) + 4/(114) = 11/57.\n• Time required = 5 2/11 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5 2/11 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 17 workers working 6 hours a day finish 2040 units in 10 days, how many days will 12 workers working 10 hours a day take to finish 2400 units?",
+    "options": [
+      "13 days",
+      "7.2 days",
+      "7 days",
+      "10 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (17×10×6) ÷ 2040 = (12×D2×10) ÷ 2400 ⇒ D2 = 10 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Sonal & Suresh finish a work in 20 days, Suresh & Mansi in 12 days, and Mansi & Sonal in 10 days. In how many days can Sonal alone finish it?",
+    "options": [
+      "15 days",
+      "32 days",
+      "30 days",
+      "60 days"
+    ],
+    "answer": "30 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• (Sonal+Suresh+Mansi)'s rate = 7/60.\n• Sonal's rate = (Sonal+Suresh+Mansi) − (Suresh+Mansi) = 7/60 − 1/12 = 1/30.\n• So Sonal alone takes 30 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (30 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Sneha can finish a contract in 18 days and Vaishali in 19 days for ₹1,470. Sneha works for 6 days and leaves; Vaishali completes the remaining work alone. What is Sneha's share of the wage?",
+    "options": [
+      "₹472",
+      "₹980",
+      "₹735",
+      "₹490"
+    ],
+    "answer": "₹490",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Sneha's work = 6/18 = 1/3.\n• Sneha's share = 1/3 × ₹1,470 = ₹490.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹490). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Prachi is 60% less efficient than Dev. If Dev alone finishes a task in 10 days, in how many days will both finish it together?",
+    "options": [
+      "25 days",
+      "9 1/7 days",
+      "17 1/2 days",
+      "7 1/7 days"
+    ],
+    "answer": "7 1/7 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Prachi alone takes 25 days.\n• Together = (25 × 10) ÷ (25 + 10) = 7 1/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7 1/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Meera can finish a task in 19 days and Tanya in 24 days. They start together, but Meera leaves after 2 days. In how many more days will Tanya finish the remaining work?",
+    "options": [
+      "19 10/19 days",
+      "21 9/19 days",
+      "19 9/19 days",
+      "20 9/19 days"
+    ],
+    "answer": "19 9/19 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 2 days together, work done = 2 × (1/19 + 1/24) = 43/228.\n• Remaining = 1 − 43/228 = 185/228.\n• Tanya alone takes 185/228 × 24 = 19 9/19 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19 9/19 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Ananya can finish a job in 27 days and Kriti in 13 days. They begin together, but Ananya leaves 3 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "7 4/5 days",
+      "12 3/4 days",
+      "9 3/4 days",
+      "8 31/40 days"
+    ],
+    "answer": "9 3/4 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Ananya stays for those extra 3 days → total work = 1 + 3/27 = 10/9.\n• Total days = (10/9) ÷ (1/27 + 1/13) = 9 3/4 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 3/4 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Gaurav can build a module in 20 days and Rajesh in 17 days. Gaurav starts alone and Rajesh joins after 6 days. In how many total days is the module completed?",
+    "options": [
+      "13 16/37 days",
+      "6 16/37 days",
+      "12 16/37 days",
+      "9 7/37 days"
+    ],
+    "answer": "12 16/37 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 6 days, Gaurav finishes 6/20 = 3/10. Remaining = 7/10.\n• Together time = 7/10 ÷ (1/20 + 1/17) = 6 16/37 days.\n• Total days = 6 + 6 16/37 = 12 16/37 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12 16/37 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Aditya can finish a piece of work in 8 days and Kriti in 16 days. They work on alternate days, with Aditya starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "10 2/3 days",
+      "10 1/2 days",
+      "11 1/2 days",
+      "11 days"
+    ],
+    "answer": "10 1/2 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/8 + 1/16 = 3/16.\n• After 5 full cycles (10 days), work done = 15/16, remaining = 1/16.\n• Simulating day by day from day 11 (Aditya's turn): finishes in 10 1/2 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 1/2 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 12 men or 13 women can complete a job in 20 days, in how many days will 12 men and 12 women together complete it?",
+    "options": [
+      "10 days",
+      "14 2/5 days",
+      "12 2/5 days",
+      "10 2/5 days"
+    ],
+    "answer": "10 2/5 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(12×20); 1 woman's rate = 1/(13×20).\n• Combined rate of 12 men and 12 women = 12/(240) + 12/(260) = 5/52.\n• Time required = 10 2/5 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 2/5 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 11 workers working 7 hours a day finish 990 units in 15 days, how many days will 25 workers working 7 hours a day take to finish 1800 units?",
+    "options": [
+      "3.6 days",
+      "9 days",
+      "15 days",
+      "12 days"
+    ],
+    "answer": "12 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (11×15×7) ÷ 990 = (25×D2×7) ÷ 1800 ⇒ D2 = 12 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Ritu & Ananya finish a work in 10 days, Ananya & Kriti in 12 days, and Kriti & Ritu in 20 days. In how many days can Ritu alone finish it?",
+    "options": [
+      "26 days",
+      "30 days",
+      "60 days",
+      "15 days"
+    ],
+    "answer": "30 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• (Ritu+Ananya+Kriti)'s rate = 7/60.\n• Ritu's rate = (Ritu+Ananya+Kriti) − (Ananya+Kriti) = 7/60 − 1/12 = 1/30.\n• So Ritu alone takes 30 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (30 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Rajesh is 60% less efficient than Suresh. If Suresh alone finishes a task in 16 days, in how many days will both finish it together?",
+    "options": [
+      "11 3/7 days",
+      "28 days",
+      "13 3/7 days",
+      "40 days"
+    ],
+    "answer": "11 3/7 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Rajesh alone takes 40 days.\n• Together = (40 × 16) ÷ (40 + 16) = 11 3/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11 3/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Extra Men Needed on Time",
+    "question": "A contractor hires 25 men to complete a road in 40 days. After 24 days, only 1/5 of the work is done. How many EXTRA men must be employed to finish the remaining work on time?",
+    "options": [
+      "150 men",
+      "120 men",
+      "135 men",
+      "125 men"
+    ],
+    "answer": "125 men",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Extra Men Needed on Time (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1 ÷ W1 = M2·D2 ÷ W2 ⇒ (25×24) ÷ (1/5) = (M2×16) ÷ (4/5).\n• M2 = 150 men. Extra men needed = 150 − 25 = 125 men.\n• (Common trap: answering total men 150 instead of extra men 125.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (125 men). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Tanvi can finish a task in 8 days and Aarav in 18 days. They start together, but Tanvi leaves after 4 days. In how many total days is the entire task completed?",
+    "options": [
+      "10 days",
+      "9 days",
+      "11 days",
+      "5 days"
+    ],
+    "answer": "9 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 4 days together, work done = 4 × (1/8 + 1/18) = 13/18.\n• Remaining = 1 − 13/18 = 5/18.\n• Aarav alone takes 5/18 × 18 = 5 days.\n• Total days = 4 + 5 = 9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Akshay can finish a job in 23 days and Kriti in 26 days. They begin together, but Akshay leaves 4 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "12 10/49 days",
+      "10 4/49 days",
+      "18 16/49 days",
+      "14 16/49 days"
+    ],
+    "answer": "14 16/49 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Akshay stays for those extra 4 days → total work = 1 + 4/23 = 27/23.\n• Total days = (27/23) ÷ (1/23 + 1/26) = 14 16/49 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14 16/49 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Kriti can build a module in 23 days and Bhavna in 16 days. Kriti starts alone and Bhavna joins after 6 days. In how many total days is the module completed?",
+    "options": [
+      "9 17/39 days",
+      "13 38/39 days",
+      "6 38/39 days",
+      "12 38/39 days"
+    ],
+    "answer": "12 38/39 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 6 days, Kriti finishes 6/23 = 6/23. Remaining = 17/23.\n• Together time = 17/23 ÷ (1/23 + 1/16) = 6 38/39 days.\n• Total days = 6 + 6 38/39 = 12 38/39 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12 38/39 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Anjali can finish a piece of work in 10 days and Ritu in 27 days. They work on alternate days, with Ritu starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "15 1/27 days",
+      "14 22/37 days",
+      "15 29/54 days",
+      "14 11/27 days"
+    ],
+    "answer": "15 1/27 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/10 + 1/27 = 37/270.\n• After 7 full cycles (14 days), work done = 259/270, remaining = 11/270.\n• Simulating day by day from day 15 (Ritu's turn): finishes in 15 1/27 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15 1/27 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 12 men or 15 women can complete a job in 23 days, in how many days will 8 men and 14 women together complete it?",
+    "options": [
+      "12 6/11 days",
+      "14 3/8 days",
+      "16 3/8 days",
+      "18 3/8 days"
+    ],
+    "answer": "14 3/8 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(12×23); 1 woman's rate = 1/(15×23).\n• Combined rate of 8 men and 14 women = 8/(276) + 14/(345) = 8/115.\n• Time required = 14 3/8 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14 3/8 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 20 workers working 9 hours a day finish 360 units in 17 days, how many days will 17 workers working 10 hours a day take to finish 200 units?",
+    "options": [
+      "7 days",
+      "10 days",
+      "13 days",
+      "32.4 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (20×17×9) ÷ 360 = (17×D2×10) ÷ 200 ⇒ D2 = 10 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Kavya & Sandeep can do a job in 20 days, Sandeep & Kiran in 15 days, and Kiran & Kavya in 12 days. How many days will all three take together?",
+    "options": [
+      "20 days",
+      "5 days",
+      "10 days",
+      "12 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2(Kavya+Sandeep+Kiran)'s rate = 1/20 + 1/15 + 1/12 = 1/5.\n• Divide by 2 → (Kavya+Sandeep+Kiran)'s rate = 1/10 → Time = 10 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Dhruv can finish a contract in 14 days and Ritesh in 29 days for ₹3,920. Dhruv works for 4 days and leaves; Ritesh completes the remaining work alone. What is Dhruv's share of the wage?",
+    "options": [
+      "₹1,120",
+      "₹634",
+      "₹1,960",
+      "₹2,800"
+    ],
+    "answer": "₹1,120",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Dhruv's work = 4/14 = 2/7.\n• Dhruv's share = 2/7 × ₹3,920 = ₹1,120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹1,120). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Aditya is 60% more efficient than Kavya. If Kavya completes a job in 56 days, how many days will Aditya alone take?",
+    "options": [
+      "22.4 days",
+      "33 days",
+      "35 days",
+      "38 days"
+    ],
+    "answer": "35 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Efficiency ratio Aditya:Kavya = 8/5:1 = 8:5.\n• Time ratio = 5:8 → Aditya's days = 56 × 5/8 = 35 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (35 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Kriti can finish a task in 22 days and Omkar in 29 days. They start together, but Kriti leaves after 10 days. In how many total days is the entire task completed?",
+    "options": [
+      "17 9/11 days",
+      "16 9/11 days",
+      "15 9/11 days",
+      "5 9/11 days"
+    ],
+    "answer": "15 9/11 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 10 days together, work done = 10 × (1/22 + 1/29) = 255/319.\n• Remaining = 1 − 255/319 = 64/319.\n• Omkar alone takes 64/319 × 29 = 5 9/11 days.\n• Total days = 10 + 5 9/11 = 15 9/11 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15 9/11 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Karthik can finish a job in 24 days and Shruti in 11 days. They begin together, but Karthik leaves 3 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "7 19/35 days",
+      "11 17/35 days",
+      "8 17/35 days",
+      "6 3/5 days"
+    ],
+    "answer": "8 17/35 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Karthik stays for those extra 3 days → total work = 1 + 3/24 = 9/8.\n• Total days = (9/8) ÷ (1/24 + 1/11) = 8 17/35 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8 17/35 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Siddharth can build a module in 14 days and Ritesh in 15 days. Siddharth starts alone and Ritesh joins after 2 days. In how many total days is the module completed?",
+    "options": [
+      "7 7/29 days",
+      "8 6/29 days",
+      "9 6/29 days",
+      "6 6/29 days"
+    ],
+    "answer": "8 6/29 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 2 days, Siddharth finishes 2/14 = 1/7. Remaining = 6/7.\n• Together time = 6/7 ÷ (1/14 + 1/15) = 6 6/29 days.\n• Total days = 2 + 6 6/29 = 8 6/29 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 6/29 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Vivek can finish a piece of work in 21 days and Pranav in 17 days. They work on alternate days, with Vivek starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "18 15/17 days",
+      "19 13/34 days",
+      "18 5/7 days",
+      "18 15/19 days"
+    ],
+    "answer": "18 15/17 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/21 + 1/17 = 38/357.\n• After 9 full cycles (18 days), work done = 114/119, remaining = 5/119.\n• Simulating day by day from day 19 (Vivek's turn): finishes in 18 15/17 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18 15/17 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 8 men or 12 women can complete a job in 34 days, in how many days will 12 men and 14 women together complete it?",
+    "options": [
+      "14 3/4 days",
+      "16 3/4 days",
+      "10 6/13 days",
+      "12 3/4 days"
+    ],
+    "answer": "12 3/4 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(8×34); 1 woman's rate = 1/(12×34).\n• Combined rate of 12 men and 14 women = 12/(272) + 14/(408) = 4/51.\n• Time required = 12 3/4 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12 3/4 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 25 workers working 9 hours a day finish 1050 units in 24 days, how many days will 28 workers working 10 hours a day take to finish 980 units?",
+    "options": [
+      "15 days",
+      "21 days",
+      "18 days",
+      "20.7 days"
+    ],
+    "answer": "18 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (25×24×9) ÷ 1050 = (28×D2×10) ÷ 980 ⇒ D2 = 18 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Sakshi & Tejas finish a work in 12 days, Tejas & Vaishali in 20 days, and Vaishali & Sakshi in 10 days. In how many days can Sakshi alone finish it?",
+    "options": [
+      "8 days",
+      "15 days",
+      "30 days",
+      "60 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• (Sakshi+Tejas+Vaishali)'s rate = 7/60.\n• Sakshi's rate = (Sakshi+Tejas+Vaishali) − (Tejas+Vaishali) = 7/60 − 1/20 = 1/15.\n• So Sakshi alone takes 15 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Rohan can finish a contract in 13 days and Nandini in 21 days for ₹3,900. Rohan works for 6 days and leaves; Nandini completes the remaining work alone. What is Rohan's share of the wage?",
+    "options": [
+      "₹1,352",
+      "₹2,100",
+      "₹1,950",
+      "₹1,800"
+    ],
+    "answer": "₹1,800",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Rohan's work = 6/13.\n• Rohan's share = 6/13 × ₹3,900 = ₹1,800.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,800). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Bhavna is 100% more efficient than Kavya. If Kavya alone finishes a task in 16 days, in how many days will both finish it together?",
+    "options": [
+      "7 1/3 days",
+      "8 days",
+      "5 1/3 days",
+      "12 days"
+    ],
+    "answer": "5 1/3 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Bhavna alone takes 8 days.\n• Together = (8 × 16) ÷ (8 + 16) = 5 1/3 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5 1/3 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Isha can finish a task in 17 days and Bhavna in 21 days. They start together, but Isha leaves after 5 days. In how many more days will Bhavna finish the remaining work?",
+    "options": [
+      "11 14/17 days",
+      "14 14/17 days",
+      "9 14/17 days",
+      "10 14/17 days"
+    ],
+    "answer": "9 14/17 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 5 days together, work done = 5 × (1/17 + 1/21) = 190/357.\n• Remaining = 1 − 190/357 = 167/357.\n• Bhavna alone takes 167/357 × 21 = 9 14/17 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 14/17 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Pankaj can finish a job in 25 days and Saurabh in 20 days. They begin together, but Pankaj leaves 4 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "9 1/3 days",
+      "12 8/9 days",
+      "16 8/9 days",
+      "11 1/9 days"
+    ],
+    "answer": "12 8/9 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Pankaj stays for those extra 4 days → total work = 1 + 4/25 = 29/25.\n• Total days = (29/25) ÷ (1/25 + 1/20) = 12 8/9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12 8/9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Nisha can build a module in 31 days and Radhika in 9 days. Nisha starts alone and Radhika joins after 5 days. In how many total days is the module completed?",
+    "options": [
+      "5 17/20 days",
+      "10 17/20 days",
+      "6 39/40 days",
+      "11 17/20 days"
+    ],
+    "answer": "10 17/20 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 5 days, Nisha finishes 5/31 = 5/31. Remaining = 26/31.\n• Together time = 26/31 ÷ (1/31 + 1/9) = 5 17/20 days.\n• Total days = 5 + 5 17/20 = 10 17/20 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 17/20 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 10 men or 6 women can complete a job in 25 days, in how many days will 5 men and 7 women together complete it?",
+    "options": [
+      "17 days",
+      "15 days",
+      "20 5/6 days",
+      "19 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(10×25); 1 woman's rate = 1/(6×25).\n• Combined rate of 5 men and 7 women = 5/(250) + 7/(150) = 1/15.\n• Time required = 15 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 14 workers working 10 hours a day finish 1080 units in 18 days, how many days will 20 workers working 8 hours a day take to finish 480 units?",
+    "options": [
+      "7 days",
+      "4 days",
+      "35.4 days",
+      "10 days"
+    ],
+    "answer": "7 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (14×18×10) ÷ 1080 = (20×D2×8) ÷ 480 ⇒ D2 = 7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Tushar & Tejas can do a job in 12 days, Tejas & Meera in 20 days, and Meera & Tushar in 15 days. How many days will all three take together?",
+    "options": [
+      "12 days",
+      "10 days",
+      "20 days",
+      "5 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2(Tushar+Tejas+Meera)'s rate = 1/12 + 1/20 + 1/15 = 1/5.\n• Divide by 2 → (Tushar+Tejas+Meera)'s rate = 1/10 → Time = 10 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Priya can finish a contract in 11 days and Isha in 30 days for ₹2,860. Priya works for 3 days and leaves; Isha completes the remaining work alone. What is Priya's share of the wage?",
+    "options": [
+      "₹1,430",
+      "₹780",
+      "₹2,080",
+      "₹346"
+    ],
+    "answer": "₹780",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Priya's work = 3/11.\n• Priya's share = 3/11 × ₹2,860 = ₹780.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹780). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Pranav is 75% more efficient than Isha. If Isha completes a job in 56 days, how many days will Pranav alone take?",
+    "options": [
+      "32 days",
+      "14 days",
+      "35 days",
+      "30 days"
+    ],
+    "answer": "32 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Efficiency ratio Pranav:Isha = 7/4:1 = 7:4.\n• Time ratio = 4:7 → Pranav's days = 56 × 4/7 = 32 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (32 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Extra Men Needed on Time",
+    "question": "A contractor hires 40 men to complete a road in 40 days. After 24 days, only 1/6 of the work is done. How many EXTRA men must be employed to finish the remaining work on time?",
+    "options": [
+      "300 men",
+      "270 men",
+      "255 men",
+      "260 men"
+    ],
+    "answer": "260 men",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Extra Men Needed on Time (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1 ÷ W1 = M2·D2 ÷ W2 ⇒ (40×24) ÷ (1/6) = (M2×16) ÷ (5/6).\n• M2 = 300 men. Extra men needed = 300 − 40 = 260 men.\n• (Common trap: answering total men 300 instead of extra men 260.)\nStep 3: Check & Final Answer\nCorrect choice: Option D (260 men). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Vivek can finish a task in 17 days and Ananya in 30 days. They start together, but Vivek leaves after 7 days. In how many more days will Ananya finish the remaining work?",
+    "options": [
+      "11 11/17 days",
+      "12 11/17 days",
+      "10 11/17 days",
+      "17 11/17 days"
+    ],
+    "answer": "10 11/17 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 7 days together, work done = 7 × (1/17 + 1/30) = 329/510.\n• Remaining = 1 − 329/510 = 181/510.\n• Ananya alone takes 181/510 × 30 = 10 11/17 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10 11/17 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Aditi can finish a job in 27 days and Dev in 25 days. They begin together, but Aditi leaves 2 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "12 1/52 days",
+      "13 49/52 days",
+      "15 49/52 days",
+      "12 51/52 days"
+    ],
+    "answer": "13 49/52 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Aditi stays for those extra 2 days → total work = 1 + 2/27 = 29/27.\n• Total days = (29/27) ÷ (1/27 + 1/25) = 13 49/52 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13 49/52 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Tushar can build a module in 22 days and Vaishali in 9 days. Tushar starts alone and Vaishali joins after 6 days. In how many total days is the module completed?",
+    "options": [
+      "10 20/31 days",
+      "11 20/31 days",
+      "4 20/31 days",
+      "6 12/31 days"
+    ],
+    "answer": "10 20/31 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 6 days, Tushar finishes 6/22 = 3/11. Remaining = 8/11.\n• Together time = 8/11 ÷ (1/22 + 1/9) = 4 20/31 days.\n• Total days = 6 + 4 20/31 = 10 20/31 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10 20/31 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Riya can finish a piece of work in 16 days and Rohan in 24 days. They work on alternate days, with Riya starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "19 days",
+      "19 1/3 days",
+      "19 1/5 days",
+      "19 1/2 days"
+    ],
+    "answer": "19 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/16 + 1/24 = 5/48.\n• After 9 full cycles (18 days), work done = 15/16, remaining = 1/16.\n• Simulating day by day from day 19 (Riya's turn): finishes in 19 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (19 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 10 men or 12 women can complete a job in 32 days, in how many days will 2 men and 6 women together complete it?",
+    "options": [
+      "45 5/7 days",
+      "49 5/7 days",
+      "40 days",
+      "47 5/7 days"
+    ],
+    "answer": "45 5/7 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(10×32); 1 woman's rate = 1/(12×32).\n• Combined rate of 2 men and 6 women = 2/(320) + 6/(384) = 7/320.\n• Time required = 45 5/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (45 5/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 7 workers working 6 hours a day finish 300 units in 24 days, how many days will 24 workers working 7 hours a day take to finish 700 units?",
+    "options": [
+      "14 days",
+      "17 days",
+      "11 days",
+      "2.6 days"
+    ],
+    "answer": "14 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (7×24×6) ÷ 300 = (24×D2×7) ÷ 700 ⇒ D2 = 14 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (14 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Nitin & Sonal finish a work in 12 days, Sonal & Aishwarya in 10 days, and Aishwarya & Nitin in 20 days. In how many days can Nitin alone finish it?",
+    "options": [
+      "15 days",
+      "30 days",
+      "60 days",
+      "62 days"
+    ],
+    "answer": "60 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• (Nitin+Sonal+Aishwarya)'s rate = 7/60.\n• Nitin's rate = (Nitin+Sonal+Aishwarya) − (Sonal+Aishwarya) = 7/60 − 1/10 = 1/60.\n• So Nitin alone takes 60 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Suresh can finish a contract in 23 days and Sonal in 24 days for ₹5,060. Suresh works for 9 days and leaves; Sonal completes the remaining work alone. What is Suresh's share of the wage?",
+    "options": [
+      "₹1,929",
+      "₹3,080",
+      "₹2,530",
+      "₹1,980"
+    ],
+    "answer": "₹1,980",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Suresh's work = 9/23.\n• Suresh's share = 9/23 × ₹5,060 = ₹1,980.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,980). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Sneha is 25% more efficient than Swati. If Swati completes a job in 30 days, how many days will Sneha alone take?",
+    "options": [
+      "22.5 days",
+      "24 days",
+      "27 days",
+      "22 days"
+    ],
+    "answer": "24 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Efficiency ratio Sneha:Swati = 5/4:1 = 5:4.\n• Time ratio = 4:5 → Sneha's days = 30 × 4/5 = 24 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Extra Men Needed on Time",
+    "question": "A contractor hires 30 men to complete a road in 40 days. After 25 days, only 1/6 of the work is done. How many EXTRA men must be employed to finish the remaining work on time?",
+    "options": [
+      "220 men",
+      "215 men",
+      "250 men",
+      "230 men"
+    ],
+    "answer": "220 men",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Extra Men Needed on Time (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1 ÷ W1 = M2·D2 ÷ W2 ⇒ (30×25) ÷ (1/6) = (M2×15) ÷ (5/6).\n• M2 = 250 men. Extra men needed = 250 − 30 = 220 men.\n• (Common trap: answering total men 250 instead of extra men 220.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (220 men). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Mohit can finish a task in 23 days and Pallavi in 29 days. They start together, but Mohit leaves after 2 days. In how many more days will Pallavi finish the remaining work?",
+    "options": [
+      "25 11/23 days",
+      "24 11/23 days",
+      "26 11/23 days",
+      "24 12/23 days"
+    ],
+    "answer": "24 11/23 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 2 days together, work done = 2 × (1/23 + 1/29) = 104/667.\n• Remaining = 1 − 104/667 = 563/667.\n• Pallavi alone takes 563/667 × 29 = 24 11/23 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24 11/23 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Ishaan can finish a job in 17 days and Priya in 19 days. They begin together, but Ishaan leaves 5 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "8 35/36 days",
+      "6 1/3 days",
+      "16 11/18 days",
+      "11 11/18 days"
+    ],
+    "answer": "11 11/18 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Ishaan stays for those extra 5 days → total work = 1 + 5/17 = 22/17.\n• Total days = (22/17) ÷ (1/17 + 1/19) = 11 11/18 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11 11/18 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Nandini can finish a piece of work in 8 days and Aditi in 10 days. They work on alternate days, with Aditi starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "8 8/9 days",
+      "8 4/5 days",
+      "9 days",
+      "9 1/2 days"
+    ],
+    "answer": "9 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/8 + 1/10 = 9/40.\n• After 4 full cycles (8 days), work done = 9/10, remaining = 1/10.\n• Simulating day by day from day 9 (Aditi's turn): finishes in 9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 8 men or 12 women can complete a job in 20 days, in how many days will 10 men and 12 women together complete it?",
+    "options": [
+      "10 8/9 days",
+      "12 8/9 days",
+      "8 8/9 days",
+      "7 3/11 days"
+    ],
+    "answer": "8 8/9 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(8×20); 1 woman's rate = 1/(12×20).\n• Combined rate of 10 men and 12 women = 10/(160) + 12/(240) = 9/80.\n• Time required = 8 8/9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8 8/9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 28 workers working 8 hours a day finish 1760 units in 15 days, how many days will 26 workers working 7 hours a day take to finish 1430 units?",
+    "options": [
+      "22.7 days",
+      "12 days",
+      "18 days",
+      "15 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (28×15×8) ÷ 1760 = (26×D2×7) ÷ 1430 ⇒ D2 = 15 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Priya & Kiran can do a job in 10 days, Kiran & Riya in 12 days, and Riya & Priya in 20 days. How many days will all three take together?",
+    "options": [
+      "17 1/7 days",
+      "8 4/7 days",
+      "4 2/7 days",
+      "10 4/7 days"
+    ],
+    "answer": "8 4/7 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2(Priya+Kiran+Riya)'s rate = 1/10 + 1/12 + 1/20 = 7/30.\n• Divide by 2 → (Priya+Kiran+Riya)'s rate = 7/60 → Time = 8 4/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 4/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Sameer can finish a contract in 24 days and Pranav in 23 days for ₹1,410. Sameer works for 8 days and leaves; Pranav completes the remaining work alone. What is Sameer's share of the wage?",
+    "options": [
+      "₹705",
+      "₹470",
+      "₹940",
+      "₹483"
+    ],
+    "answer": "₹470",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Sameer's work = 8/24 = 1/3.\n• Sameer's share = 1/3 × ₹1,410 = ₹470.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹470). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Percentage Efficiency Comparison",
+    "question": "Rajesh is 20% less efficient than Sneha. If Sneha completes a job in 28 days, how many days will Rajesh alone take?",
+    "options": [
+      "33.6 days",
+      "35 days",
+      "33 days",
+      "38 days"
+    ],
+    "answer": "35 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Percentage Efficiency Comparison (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Efficiency ratio Rajesh:Sneha = 4/5:1 = 4:5.\n• Time ratio = 5:4 → Rajesh's days = 28 × 5/4 = 35 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Extra Men Needed on Time",
+    "question": "A contractor hires 60 men to complete a road in 45 days. After 30 days, only 2/5 of the work is done. How many EXTRA men must be employed to finish the remaining work on time?",
+    "options": [
+      "120 men",
+      "130 men",
+      "180 men",
+      "115 men"
+    ],
+    "answer": "120 men",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Extra Men Needed on Time (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1 ÷ W1 = M2·D2 ÷ W2 ⇒ (60×30) ÷ (2/5) = (M2×15) ÷ (3/5).\n• M2 = 180 men. Extra men needed = 180 − 60 = 120 men.\n• (Common trap: answering total men 180 instead of extra men 120.)\nStep 3: Check & Final Answer\nCorrect choice: Option A (120 men). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves After x Days",
+    "question": "Prachi can finish a task in 21 days and Rohan in 30 days. They start together, but Prachi leaves after 2 days. In how many total days is the entire task completed?",
+    "options": [
+      "27 1/7 days",
+      "25 1/7 days",
+      "28 1/7 days",
+      "29 1/7 days"
+    ],
+    "answer": "27 1/7 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 2 days together, work done = 2 × (1/21 + 1/30) = 17/105.\n• Remaining = 1 − 17/105 = 88/105.\n• Rohan alone takes 88/105 × 30 = 25 1/7 days.\n• Total days = 2 + 25 1/7 = 27 1/7 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27 1/7 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Leaves Before Completion",
+    "question": "Vivek can finish a job in 28 days and Sandeep in 19 days. They begin together, but Vivek leaves 2 days before completion. Find the total number of days taken to finish the job.",
+    "options": [
+      "10 24/47 days",
+      "12 6/47 days",
+      "11 15/47 days",
+      "14 6/47 days"
+    ],
+    "answer": "12 6/47 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Leaves Before Completion (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Pretend Vivek stays for those extra 2 days → total work = 1 + 2/28 = 15/14.\n• Total days = (15/14) ÷ (1/28 + 1/19) = 12 6/47 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12 6/47 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Worker Joins After x Days",
+    "question": "Kiran can build a module in 15 days and Akshay in 10 days. Kiran starts alone and Akshay joins after 8 days. In how many total days is the module completed?",
+    "options": [
+      "10 4/5 days",
+      "2 4/5 days",
+      "6 days",
+      "11 4/5 days"
+    ],
+    "answer": "10 4/5 days",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Worker Joins After x Days (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• In 8 days, Kiran finishes 8/15 = 8/15. Remaining = 7/15.\n• Together time = 7/15 ÷ (1/15 + 1/10) = 2 4/5 days.\n• Total days = 8 + 2 4/5 = 10 4/5 days.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10 4/5 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Alternate Days (2 Workers)",
+    "question": "Nisha can finish a piece of work in 13 days and Bhavna in 18 days. They work on alternate days, with Bhavna starting on day 1. In how many days will the work be completed?",
+    "options": [
+      "15 13/18 days",
+      "15 2/9 days",
+      "15 3/31 days",
+      "14 17/18 days"
+    ],
+    "answer": "15 2/9 days",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Alternate Days (2 Workers) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 2-day cycle work = 1/13 + 1/18 = 31/234.\n• After 7 full cycles (14 days), work done = 217/234, remaining = 17/234.\n• Simulating day by day from day 15 (Bhavna's turn): finishes in 15 2/9 days.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15 2/9 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Men OR Women → AND",
+    "question": "If 12 men or 7 women can complete a job in 31 days, in how many days will 6 men and 7 women together complete it?",
+    "options": [
+      "24 2/3 days",
+      "22 2/3 days",
+      "20 2/3 days",
+      "28 8/13 days"
+    ],
+    "answer": "20 2/3 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Men OR Women → AND (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• 1 man's rate = 1/(12×31); 1 woman's rate = 1/(7×31).\n• Combined rate of 6 men and 7 women = 6/(372) + 7/(217) = 3/62.\n• Time required = 20 2/3 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20 2/3 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "MDH with Hours & Work Units",
+    "question": "If 11 workers working 7 hours a day finish 1100 units in 18 days, how many days will 18 workers working 7 hours a day take to finish 1200 units?",
+    "options": [
+      "15 days",
+      "9 days",
+      "10.1 days",
+      "12 days"
+    ],
+    "answer": "12 days",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — MDH with Hours & Work Units (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• M1·D1·H1 ÷ W1 = M2·D2·H2 ÷ W2.\n• (11×18×7) ÷ 1100 = (18×D2×7) ÷ 1200 ⇒ D2 = 12 days.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Pairwise Rates (A+B, B+C, C+A)",
+    "question": "Kavya & Dev finish a work in 15 days, Dev & Ritu in 20 days, and Ritu & Kavya in 12 days. In how many days can Kavya alone finish it?",
+    "options": [
+      "60 days",
+      "30 days",
+      "20 days",
+      "10 days"
+    ],
+    "answer": "20 days",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Pairwise Rates (A+B, B+C, C+A) (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• (Kavya+Dev+Ritu)'s rate = 1/10.\n• Kavya's rate = (Kavya+Dev+Ritu) − (Dev+Ritu) = 1/10 − 1/20 = 1/20.\n• So Kavya alone takes 20 days.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20 days). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  },
+  {
+    "id": "time-work-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "medium",
+    "subtopic": "Wages for Partial Work",
+    "question": "Ankit can finish a contract in 19 days and Shreya in 13 days for ₹11,020. Ankit works for 6 days and leaves; Shreya completes the remaining work alone. What is Ankit's share of the wage?",
+    "options": [
+      "₹5,510",
+      "₹3,480",
+      "₹4,439",
+      "₹7,540"
+    ],
+    "answer": "₹3,480",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Time & Work — Wages for Partial Work (Medium). Take total work = LCM of individual day counts so every efficiency is a whole number, then combine rates as workers join or leave.\nStep 2: Step-by-Step Solution\n• Wages are paid strictly proportional to work DONE (not days worked).\n• Ankit's work = 6/19.\n• Ankit's share = 6/19 × ₹11,020 = ₹3,480.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹3,480). Confirm sum of (each worker's rate × days worked) equals the assumed total work.\nStep 4: Shortcut & Common Mistake\nRates add directly (1/A + 1/B), never days. Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂ for group scaling. Pitfall: averaging day counts instead of adding rates."
+  }
+]

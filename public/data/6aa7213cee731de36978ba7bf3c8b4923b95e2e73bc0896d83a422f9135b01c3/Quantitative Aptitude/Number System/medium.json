@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "number-system-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 72)",
+    "question": "If the 6-digit number 27x17y is completely divisible by 72, find the value of x + y.",
+    "options": [
+      "10",
+      "11",
+      "9",
+      "12"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 72) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 72 = 8 × 9 (co-prime).\n• Checking last digits for divisibility by 8 and digit-sum/alternating-sum for 9 uniquely yields x = 4, y = 6 (number = 274,176).\n• Thus x + y = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are there at the end of 313! ?",
+    "options": [
+      "77",
+      "76",
+      "62",
+      "75"
+    ],
+    "answer": "76",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count factors of 5 in 313!: ⌊313/5⌋=62 + ⌊313/25⌋=12 + ⌊313/125⌋=2 = 76.\nStep 3: Check & Final Answer\nCorrect choice: Option B (76). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "How many even positive factors does 1590 have?",
+    "options": [
+      "8",
+      "9",
+      "16",
+      "7"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 1590 = 2 × 3 × 5 × 53.\n• Total factors = 16, odd factors = 8.\n• Even factors = 1 × 8 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 7²⁷ is divided by 8.",
+    "options": [
+      "0",
+      "7",
+      "1",
+      "2"
+    ],
+    "answer": "7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 7 ≡ −1 (mod 8).\n• Using cyclicity / negative remainder, 7²⁷ mod 8 = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Tiles)",
+    "question": "A rectangular floor measures 264 cm by 180 cm. What is the minimum number of identical square tiles required to pave it completely?",
+    "options": [
+      "315",
+      "330",
+      "12",
+      "352"
+    ],
+    "answer": "330",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Tiles) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Largest square tile side = HCF(264, 180) = 12 cm.\n• Minimum number of tiles = (264 × 180) ÷ (12²) = 22 × 15 = 330.\nStep 3: Check & Final Answer\nCorrect choice: Option B (330). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the decimal number 963 into octal (base 8).",
+    "options": [
+      "(1703)₈",
+      "(1704)₈",
+      "(1705)₈",
+      "(1702)₈"
+    ],
+    "answer": "(1703)₈",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Repeatedly divide 963 by 8 and read remainders bottom-to-top to get (1703)₈.\nStep 3: Check & Final Answer\nCorrect choice: Option A ((1703)₈). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of all multiples of 13 between 135 and 522 (inclusive).",
+    "options": [
+      "9425",
+      "10088",
+      "9945",
+      "9613"
+    ],
+    "answer": "9945",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Multiples range from 143 to 520 (count = 30).\n• Sum = (30/2) × (143 + 520) = 9,945.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9945). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 13³⁶ × 29⁸⁹ × 77³⁸.",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": "1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 13³⁶→1, 29⁸⁹→9, 77³⁸→9.\n• Product: (1×9×9) mod 10 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 370 are divisible by 3 or 11?",
+    "options": [
+      "144",
+      "146",
+      "145",
+      "156"
+    ],
+    "answer": "145",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion: ⌊370/3⌋ + ⌊370/11⌋ − ⌊370/33⌋ = 123 + 33 − 11 = 145.\nStep 3: Check & Final Answer\nCorrect choice: Option C (145). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 4, 3, and 5, it leaves remainders 2, 2, and 4. If the order of divisors is reversed (5, 3, 4), find the sum of the new remainders.",
+    "options": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Least number = ((4×3+2)×4+2) = 58.\n• Dividing 58 successively by 5, 3, 4 yields remainders 3, 2, 3; sum = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 88)",
+    "question": "If the 6-digit number 62x62y is completely divisible by 88, find the value of 2x + y.",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": "12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 88) (Medium). Check only the last 3 digits of each number; the whole number is divisible by 8 if and only if those last 3 digits divide evenly by 8.\nStep 2: Step-by-Step Solution\n• 88 = 8 × 11 (co-prime).\n• Checking last digits for divisibility by 8 and digit-sum/alternating-sum for 11 uniquely yields x = 4, y = 4 (number = 624,624).\n• Thus 2x + y = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nShortcut: if the hundreds digit is even, just check the last 2 digits ÷ 8; if odd, add 4 to the last 2 digits. Pitfall: checking only the last 2 digits (that is the rule for 4)."
+  },
+  {
+    "id": "number-system-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are there at the end of 421! ?",
+    "options": [
+      "102",
+      "104",
+      "103",
+      "84"
+    ],
+    "answer": "103",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count factors of 5 in 421!: ⌊421/5⌋=84 + ⌊421/25⌋=16 + ⌊421/125⌋=3 = 103.\nStep 3: Check & Final Answer\nCorrect choice: Option C (103). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all odd positive factors of 1858.",
+    "options": [
+      "930",
+      "1859",
+      "929",
+      "2790"
+    ],
+    "answer": "930",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 1858 = 2 × 929.\n• Sum of odd factors equals σ(929) = 930.\nStep 3: Check & Final Answer\nCorrect choice: Option A (930). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 3⁹⁷ is divided by 80.",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 3 ≡ 3 (mod 80).\n• Using cyclicity / negative remainder, 3⁹⁷ mod 80 = 3.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Same Remainder)",
+    "question": "Find the least positive number greater than 18 that leaves a remainder of 5 when divided by 8, 12, 18.",
+    "options": [
+      "149",
+      "72",
+      "77",
+      "67"
+    ],
+    "answer": "77",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Same Remainder) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• The required least number is LCM(8, 12, 18) + 5 = 72 + 5 = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option C (77). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the binary number (11101011)₂ into decimal (base 10).",
+    "options": [
+      "235",
+      "236",
+      "237",
+      "234"
+    ],
+    "answer": "235",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Expand (11101011)₂ by powers of 2 to get decimal 235.\nStep 3: Check & Final Answer\nCorrect choice: Option A (235). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the 16th term of the AP: 13, 24, 35, …",
+    "options": [
+      "178",
+      "167",
+      "189",
+      "228"
+    ],
+    "answer": "178",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• tₙ = a + (n − 1)d = 13 + (16 − 1) × 11 = 178.\nStep 3: Check & Final Answer\nCorrect choice: Option A (178). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 36⁶⁵ + 71²¹ + 37⁶³.",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "0",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 36⁶⁵→6, 71²¹→1, 37⁶³→3.\n• Sum: (6+1+3) mod 10 = 0.\nStep 3: Check & Final Answer\nCorrect choice: Option C (0). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 679 are divisible by 6 but NOT by 9?",
+    "options": [
+      "113",
+      "77",
+      "76",
+      "75"
+    ],
+    "answer": "76",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count divisible by 6 = 113; divisible by both (LCM 18) = 37.\n• Required = 113 − 37 = 76.\nStep 3: Check & Final Answer\nCorrect choice: Option C (76). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 4, 7, and 3, it leaves remainders 2, 6, and 2. If the order of divisors is reversed (3, 7, 4), find the sum of the new remainders.",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": "10",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Least number = ((2×7+6)×4+2) = 82.\n• Dividing 82 successively by 3, 7, 4 yields remainders 1, 6, 3; sum = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 99)",
+    "question": "If the 6-digit number 86x44y is completely divisible by 99, find the value of 2x + y.",
+    "options": [
+      "20",
+      "19",
+      "21",
+      "22"
+    ],
+    "answer": "20",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 99) (Medium). Sum all digits of each option; a number is divisible by 9 if and only if its digit sum is a multiple of 9.\nStep 2: Step-by-Step Solution\n• 99 = 9 × 11 (co-prime).\n• Checking last digits for divisibility by 9 and digit-sum/alternating-sum for 11 uniquely yields x = 6, y = 8 (number = 866,448).\n• Thus 2x + y = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option A (20). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nCast out 9s mentally (drop 9 or pairs summing to 9) to check 6-digit numbers in 2 seconds. Pitfall: applying the rule for 3 (only ÷3) instead of ÷9."
+  },
+  {
+    "id": "number-system-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are there at the end of 117! ?",
+    "options": [
+      "27",
+      "26",
+      "28",
+      "23"
+    ],
+    "answer": "27",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count factors of 5 in 117!: ⌊117/5⌋=23 + ⌊117/25⌋=4 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all positive factors of 946.",
+    "options": [
+      "2530",
+      "638",
+      "1583",
+      "1584"
+    ],
+    "answer": "1584",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 946 = 2 × 11 × 43. σ(946) = ((2²−1)/(2−1)) × ((11²−1)/(11−1)) × ((43²−1)/(43−1)) = 1,584.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1584). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 36¹⁰⁷ is divided by 35.",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 36 ≡ 1 (mod 35).\n• Using cyclicity / negative remainder, 36¹⁰⁷ mod 35 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Bells)",
+    "question": "Three signal bells at a Kolkata transit hub ring at intervals of 20, 30, 40 seconds. If they ring together at 9:00 AM, how many times do they ring together in the next 180 minutes (including 9:00 AM)?",
+    "options": [
+      "92",
+      "91",
+      "93",
+      "90"
+    ],
+    "answer": "91",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Bells) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• LCM(20, 30, 40) = 120 seconds.\n• In 180 min (10800 s), they toll together 90 times after t=0, plus once at the start = 91 times.\nStep 3: Check & Final Answer\nCorrect choice: Option B (91). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the octal number (2464)₈ into decimal (base 10).",
+    "options": [
+      "1333",
+      "1332",
+      "1331",
+      "1340"
+    ],
+    "answer": "1332",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Expand (2464)₈ by powers of 8 to get decimal 1332.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1332). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of the first 34 terms of the AP: 11, 15, 19, …",
+    "options": [
+      "2431",
+      "2618",
+      "2629",
+      "2614"
+    ],
+    "answer": "2618",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Sₙ = (n/2)[2a + (n − 1)d] = (34/2)[22 + 132] = 2,618.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2618). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 43⁴³ + 28⁷⁸ + 73⁸⁷.",
+    "options": [
+      "8",
+      "0",
+      "1",
+      "9"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 43⁴³→7, 28⁷⁸→4, 73⁸⁷→7.\n• Sum: (7+4+7) mod 10 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 571 are divisible by 8 but NOT by 4?",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "71"
+    ],
+    "answer": "0",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count divisible by 8 = 71; divisible by both (LCM 8) = 71.\n• Required = 71 − 71 = 0.\nStep 3: Check & Final Answer\nCorrect choice: Option C (0). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 5, 4, and 3, it leaves remainders 3, 3, and 2. If the order of divisors is reversed (3, 4, 5), find the sum of the new remainders.",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Least number = ((2×4+3)×5+3) = 58.\n• Dividing 58 successively by 3, 4, 5 yields remainders 1, 3, 4; sum = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 88)",
+    "question": "If the 6-digit number 22x55y is completely divisible by 88, find the value of 2x + y.",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 88) (Medium). Check only the last 3 digits of each number; the whole number is divisible by 8 if and only if those last 3 digits divide evenly by 8.\nStep 2: Step-by-Step Solution\n• 88 = 8 × 11 (co-prime).\n• Checking last digits for divisibility by 8 and digit-sum/alternating-sum for 11 uniquely yields x = 2, y = 2 (number = 222,552).\n• Thus 2x + y = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nShortcut: if the hundreds digit is even, just check the last 2 digits ÷ 8; if odd, add 4 to the last 2 digits. Pitfall: checking only the last 2 digits (that is the rule for 4)."
+  },
+  {
+    "id": "number-system-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are at the end of 25! × 36! ?",
+    "options": [
+      "14",
+      "15",
+      "7",
+      "48"
+    ],
+    "answer": "14",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Trailing zeros in 25! = 6 and in 36! = 8.\n• In their product, zeros add: 6 + 8 = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option A (14). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all positive factors of 1092.",
+    "options": [
+      "3135",
+      "2044",
+      "3136",
+      "4228"
+    ],
+    "answer": "3136",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 1092 = 2² × 3 × 7 × 13. σ(1092) = ((2³−1)/(2−1)) × ((3²−1)/(3−1)) × ((7²−1)/(7−1)) × ((13²−1)/(13−1)) = 3,136.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3136). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 38⁸³ is divided by 39.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "38"
+    ],
+    "answer": "38",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 38 ≡ −1 (mod 39).\n• Using cyclicity / negative remainder, 38⁸³ mod 39 = 38.\nStep 3: Check & Final Answer\nCorrect choice: Option D (38). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Same Remainder)",
+    "question": "Find the least positive number greater than 18 that leaves a remainder of 6 when divided by 8, 12, 18.",
+    "options": [
+      "78",
+      "66",
+      "72",
+      "150"
+    ],
+    "answer": "78",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Same Remainder) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• The required least number is LCM(8, 12, 18) + 6 = 72 + 6 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option A (78). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the decimal number 2247 into hexadecimal (base 16).",
+    "options": [
+      "(8C7)₁₆",
+      "(8C9)₁₆",
+      "(8C6)₁₆",
+      "(8C8)₁₆"
+    ],
+    "answer": "(8C7)₁₆",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Repeatedly divide 2247 by 16 and read remainders bottom-to-top to get (8C7)₁₆.\nStep 3: Check & Final Answer\nCorrect choice: Option A ((8C7)₁₆). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the 29th term of the AP: 10, 16, 22, …",
+    "options": [
+      "203",
+      "172",
+      "178",
+      "184"
+    ],
+    "answer": "178",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• tₙ = a + (n − 1)d = 10 + (29 − 1) × 6 = 178.\nStep 3: Check & Final Answer\nCorrect choice: Option C (178). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 97⁶⁶ × 57⁶⁶ × 16⁶⁵.",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 97⁶⁶→9, 57⁶⁶→9, 16⁶⁵→6.\n• Product: (9×9×6) mod 10 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 361 are divisible by 5 or 9?",
+    "options": [
+      "103",
+      "112",
+      "105",
+      "104"
+    ],
+    "answer": "104",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion: ⌊361/5⌋ + ⌊361/9⌋ − ⌊361/45⌋ = 72 + 40 − 8 = 104.\nStep 3: Check & Final Answer\nCorrect choice: Option D (104). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 5, 3, and 4, it leaves remainders 2, 1, and 1. If the order of divisors is reversed (4, 3, 5), find the sum of the new remainders.",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Least number = ((1×3+1)×5+2) = 22.\n• Dividing 22 successively by 4, 3, 5 yields remainders 2, 2, 1; sum = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 72)",
+    "question": "If the 6-digit number 35x91y is completely divisible by 72, find the value of 2x + y.",
+    "options": [
+      "17",
+      "16",
+      "15",
+      "18"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 72) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 72 = 8 × 9 (co-prime).\n• Checking last digits for divisibility by 8 and digit-sum/alternating-sum for 9 uniquely yields x = 7, y = 2 (number = 357,912).\n• Thus 2x + y = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are at the end of 105! × 54! ?",
+    "options": [
+      "37",
+      "38",
+      "300",
+      "18"
+    ],
+    "answer": "37",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Trailing zeros in 105! = 25 and in 54! = 12.\n• In their product, zeros add: 25 + 12 = 37.\nStep 3: Check & Final Answer\nCorrect choice: Option A (37). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all odd positive factors of 2110.",
+    "options": [
+      "3816",
+      "1272",
+      "1271",
+      "2327"
+    ],
+    "answer": "1272",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 2110 = 2 × 5 × 211.\n• Sum of odd factors equals σ(1055) = 1,272.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1272). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 2¹⁰⁵ is divided by 33.",
+    "options": [
+      "32",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": "32",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 2 ≡ 2 (mod 33).\n• Using cyclicity / negative remainder, 2¹⁰⁵ mod 33 = 32.\nStep 3: Check & Final Answer\nCorrect choice: Option A (32). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Tiles)",
+    "question": "A rectangular floor measures 805 cm by 280 cm. What is the minimum number of identical square tiles required to pave it completely?",
+    "options": [
+      "35",
+      "176",
+      "207",
+      "184"
+    ],
+    "answer": "184",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Tiles) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Largest square tile side = HCF(805, 280) = 35 cm.\n• Minimum number of tiles = (805 × 280) ÷ (35²) = 23 × 8 = 184.\nStep 3: Check & Final Answer\nCorrect choice: Option D (184). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the decimal number 764 into hexadecimal (base 16).",
+    "options": [
+      "(2FE)₁₆",
+      "(2FB)₁₆",
+      "(2FD)₁₆",
+      "(2FC)₁₆"
+    ],
+    "answer": "(2FC)₁₆",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Repeatedly divide 764 by 16 and read remainders bottom-to-top to get (2FC)₁₆.\nStep 3: Check & Final Answer\nCorrect choice: Option D ((2FC)₁₆). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the 23th term of the AP: 11, 21, 31, …",
+    "options": [
+      "221",
+      "231",
+      "241",
+      "206"
+    ],
+    "answer": "231",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• tₙ = a + (n − 1)d = 11 + (23 − 1) × 10 = 231.\nStep 3: Check & Final Answer\nCorrect choice: Option B (231). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 69⁶¹ + 82²¹ + 27⁴¹.",
+    "options": [
+      "9",
+      "8",
+      "1",
+      "0"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 69⁶¹→9, 82²¹→2, 27⁴¹→7.\n• Sum: (9+2+7) mod 10 = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 541 are divisible by 9 or 11?",
+    "options": [
+      "105",
+      "104",
+      "103",
+      "109"
+    ],
+    "answer": "104",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion: ⌊541/9⌋ + ⌊541/11⌋ − ⌊541/99⌋ = 60 + 49 − 5 = 104.\nStep 3: Check & Final Answer\nCorrect choice: Option B (104). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 4, 3, and 7, it leaves remainders 2, 1, and 3 respectively. Find the least such positive number.",
+    "options": [
+      "42",
+      "41",
+      "43",
+      "126"
+    ],
+    "answer": "42",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Work backwards with final quotient 0: ((0×7+3)×3+1)×4+2 = (3×3+1)×4+2 = 10×4+2 = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option A (42). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 99)",
+    "question": "If the 6-digit number 44x82y is completely divisible by 99, find the value of 2x + y.",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "13"
+    ],
+    "answer": "11",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 99) (Medium). Sum all digits of each option; a number is divisible by 9 if and only if its digit sum is a multiple of 9.\nStep 2: Step-by-Step Solution\n• 99 = 9 × 11 (co-prime).\n• Checking last digits for divisibility by 9 and digit-sum/alternating-sum for 11 uniquely yields x = 2, y = 7 (number = 442,827).\n• Thus 2x + y = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nCast out 9s mentally (drop 9 or pairs summing to 9) to check 6-digit numbers in 2 seconds. Pitfall: applying the rule for 3 (only ÷3) instead of ÷9."
+  },
+  {
+    "id": "number-system-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are at the end of 118! × 38! ?",
+    "options": [
+      "216",
+      "24",
+      "36",
+      "35"
+    ],
+    "answer": "35",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Trailing zeros in 118! = 27 and in 38! = 8.\n• In their product, zeros add: 27 + 8 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option D (35). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all odd positive factors of 252.",
+    "options": [
+      "728",
+      "167",
+      "104",
+      "103"
+    ],
+    "answer": "104",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 252 = 2² × 3² × 7.\n• Sum of odd factors equals σ(63) = 104.\nStep 3: Check & Final Answer\nCorrect choice: Option C (104). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 5⁴⁴ is divided by 26.",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 5 ≡ 5 (mod 26).\n• Using cyclicity / negative remainder, 5⁴⁴ mod 26 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Same Remainder)",
+    "question": "Find the least positive number greater than 20 that leaves a remainder of 4 when divided by 12, 16, 20.",
+    "options": [
+      "244",
+      "240",
+      "484",
+      "236"
+    ],
+    "answer": "244",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Same Remainder) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• The required least number is LCM(12, 16, 20) + 4 = 240 + 4 = 244.\nStep 3: Check & Final Answer\nCorrect choice: Option A (244). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the octal number (3333)₈ into decimal (base 10).",
+    "options": [
+      "1755",
+      "1763",
+      "1756",
+      "1754"
+    ],
+    "answer": "1755",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Expand (3333)₈ by powers of 8 to get decimal 1755.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1755). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of the first 35 terms of the AP: 23, 31, 39, …",
+    "options": [
+      "5588",
+      "5162",
+      "5557",
+      "5565"
+    ],
+    "answer": "5565",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Sₙ = (n/2)[2a + (n − 1)d] = (35/2)[46 + 272] = 5,565.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5565). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 48⁷² + 58¹⁸ + 72⁶⁸.",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": "6",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 48⁷²→6, 58¹⁸→4, 72⁶⁸→6.\n• Sum: (6+4+6) mod 10 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 1,179 are divisible by 9 but NOT by 11?",
+    "options": [
+      "131",
+      "119",
+      "120",
+      "121"
+    ],
+    "answer": "120",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count divisible by 9 = 131; divisible by both (LCM 99) = 11.\n• Required = 131 − 11 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 6, 4, and 5, it leaves remainders 1, 2, and 4 respectively. Find the least such positive number.",
+    "options": [
+      "109",
+      "108",
+      "229",
+      "110"
+    ],
+    "answer": "109",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Work backwards with final quotient 0: ((0×5+4)×4+2)×6+1 = (4×4+2)×6+1 = 18×6+1 = 109.\nStep 3: Check & Final Answer\nCorrect choice: Option A (109). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 99)",
+    "question": "If the 6-digit number 58x39y is completely divisible by 99, find the value of 2x + y.",
+    "options": [
+      "16",
+      "17",
+      "15",
+      "14"
+    ],
+    "answer": "15",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 99) (Medium). Sum all digits of each option; a number is divisible by 9 if and only if its digit sum is a multiple of 9.\nStep 2: Step-by-Step Solution\n• 99 = 9 × 11 (co-prime).\n• Checking last digits for divisibility by 9 and digit-sum/alternating-sum for 11 uniquely yields x = 4, y = 7 (number = 584,397).\n• Thus 2x + y = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nCast out 9s mentally (drop 9 or pairs summing to 9) to check 6-digit numbers in 2 seconds. Pitfall: applying the rule for 3 (only ÷3) instead of ÷9."
+  },
+  {
+    "id": "number-system-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are there at the end of 154! ?",
+    "options": [
+      "30",
+      "36",
+      "37",
+      "38"
+    ],
+    "answer": "37",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count factors of 5 in 154!: ⌊154/5⌋=30 + ⌊154/25⌋=6 + ⌊154/125⌋=1 = 37.\nStep 3: Check & Final Answer\nCorrect choice: Option C (37). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all odd positive factors of 2194.",
+    "options": [
+      "3294",
+      "1097",
+      "1098",
+      "2195"
+    ],
+    "answer": "1098",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 2194 = 2 × 1097.\n• Sum of odd factors equals σ(1097) = 1,098.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1098). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 39⁸⁵ is divided by 38.",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 39 ≡ 1 (mod 38).\n• Using cyclicity / negative remainder, 39⁸⁵ mod 38 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Bells)",
+    "question": "Three signal bells at a Chennai transit hub ring at intervals of 16, 24, 30 seconds. If they ring together at 9:00 AM, how many times do they ring together in the next 120 minutes (including 9:00 AM)?",
+    "options": [
+      "31",
+      "32",
+      "33",
+      "30"
+    ],
+    "answer": "31",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Bells) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• LCM(16, 24, 30) = 240 seconds.\n• In 120 min (7200 s), they toll together 30 times after t=0, plus once at the start = 31 times.\nStep 3: Check & Final Answer\nCorrect choice: Option A (31). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the decimal number 1608 into hexadecimal (base 16).",
+    "options": [
+      "(648)₁₆",
+      "(647)₁₆",
+      "(649)₁₆",
+      "(64A)₁₆"
+    ],
+    "answer": "(648)₁₆",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Repeatedly divide 1608 by 16 and read remainders bottom-to-top to get (648)₁₆.\nStep 3: Check & Final Answer\nCorrect choice: Option A ((648)₁₆). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of all multiples of 15 between 122 and 365 (inclusive).",
+    "options": [
+      "3600",
+      "3960",
+      "3712",
+      "4095"
+    ],
+    "answer": "3960",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Multiples range from 135 to 360 (count = 16).\n• Sum = (16/2) × (135 + 360) = 3,960.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3960). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 62⁸⁰ + 38⁸⁰ + 21⁶³.",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 62⁸⁰→6, 38⁸⁰→6, 21⁶³→1.\n• Sum: (6+6+1) mod 10 = 3.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 373 are divisible by 6 or 9?",
+    "options": [
+      "103",
+      "83",
+      "84",
+      "82"
+    ],
+    "answer": "83",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion: ⌊373/6⌋ + ⌊373/9⌋ − ⌊373/18⌋ = 62 + 41 − 20 = 83.\nStep 3: Check & Final Answer\nCorrect choice: Option B (83). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 4, 3, and 7, it leaves remainders 3, 2, and 6 respectively. Find the least such positive number.",
+    "options": [
+      "83",
+      "84",
+      "167",
+      "82"
+    ],
+    "answer": "83",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Work backwards with final quotient 0: ((0×7+6)×3+2)×4+3 = (6×3+2)×4+3 = 20×4+3 = 83.\nStep 3: Check & Final Answer\nCorrect choice: Option A (83). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 99)",
+    "question": "If the 6-digit number 95x87y is completely divisible by 99, find the value of 2x + y.",
+    "options": [
+      "10",
+      "8",
+      "11",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 99) (Medium). Sum all digits of each option; a number is divisible by 9 if and only if its digit sum is a multiple of 9.\nStep 2: Step-by-Step Solution\n• 99 = 9 × 11 (co-prime).\n• Checking last digits for divisibility by 9 and digit-sum/alternating-sum for 11 uniquely yields x = 2, y = 5 (number = 952,875).\n• Thus 2x + y = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nCast out 9s mentally (drop 9 or pairs summing to 9) to check 6-digit numbers in 2 seconds. Pitfall: applying the rule for 3 (only ÷3) instead of ÷9."
+  },
+  {
+    "id": "number-system-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are at the end of 50! × 111! ?",
+    "options": [
+      "39",
+      "38",
+      "19",
+      "312"
+    ],
+    "answer": "38",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Trailing zeros in 50! = 12 and in 111! = 26.\n• In their product, zeros add: 12 + 26 = 38.\nStep 3: Check & Final Answer\nCorrect choice: Option B (38). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all positive factors of 726.",
+    "options": [
+      "1596",
+      "2322",
+      "870",
+      "1595"
+    ],
+    "answer": "1596",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 726 = 2 × 3 × 11². σ(726) = ((2²−1)/(2−1)) × ((3²−1)/(3−1)) × ((11³−1)/(11−1)) = 1,596.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1596). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 2⁶¹ is divided by 31.",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": "2",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 2 ≡ 2 (mod 31).\n• Using cyclicity / negative remainder, 2⁶¹ mod 31 = 2.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Same Remainder)",
+    "question": "Find the least positive number greater than 28 that leaves a remainder of 10 when divided by 14, 21, 28.",
+    "options": [
+      "94",
+      "178",
+      "74",
+      "84"
+    ],
+    "answer": "94",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Same Remainder) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• The required least number is LCM(14, 21, 28) + 10 = 84 + 10 = 94.\nStep 3: Check & Final Answer\nCorrect choice: Option A (94). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the decimal number 212 into binary (base 2).",
+    "options": [
+      "(11010100)₂",
+      "(11010101)₂",
+      "(11010110)₂",
+      "(11010011)₂"
+    ],
+    "answer": "(11010100)₂",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Repeatedly divide 212 by 2 and read remainders bottom-to-top to get (11010100)₂.\nStep 3: Check & Final Answer\nCorrect choice: Option A ((11010100)₂). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of all multiples of 14 between 72 and 496 (inclusive).",
+    "options": [
+      "8120",
+      "8323",
+      "8694",
+      "8610"
+    ],
+    "answer": "8610",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Multiples range from 84 to 490 (count = 30).\n• Sum = (30/2) × (84 + 490) = 8,610.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8610). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 58⁷¹ + 77⁸⁷ + 93²⁶.",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 58⁷¹→2, 77⁸⁷→3, 93²⁶→9.\n• Sum: (2+3+9) mod 10 = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 1,044 are divisible by 3 or 8?",
+    "options": [
+      "478",
+      "435",
+      "434",
+      "436"
+    ],
+    "answer": "435",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion: ⌊1044/3⌋ + ⌊1044/8⌋ − ⌊1044/24⌋ = 348 + 130 − 43 = 435.\nStep 3: Check & Final Answer\nCorrect choice: Option B (435). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 7, 3, and 4, it leaves remainders 3, 2, and 3 respectively. Find the least such positive number.",
+    "options": [
+      "80",
+      "79",
+      "164",
+      "81"
+    ],
+    "answer": "80",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Work backwards with final quotient 0: ((0×4+3)×3+2)×7+3 = (3×3+2)×7+3 = 11×7+3 = 80.\nStep 3: Check & Final Answer\nCorrect choice: Option A (80). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 88)",
+    "question": "If the 6-digit number 81x67y is completely divisible by 88, find the value of x + y.",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "answer": "7",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 88) (Medium). Check only the last 3 digits of each number; the whole number is divisible by 8 if and only if those last 3 digits divide evenly by 8.\nStep 2: Step-by-Step Solution\n• 88 = 8 × 11 (co-prime).\n• Checking last digits for divisibility by 8 and digit-sum/alternating-sum for 11 uniquely yields x = 5, y = 2 (number = 815,672).\n• Thus x + y = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option C (7). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nShortcut: if the hundreds digit is even, just check the last 2 digits ÷ 8; if odd, add 4 to the last 2 digits. Pitfall: checking only the last 2 digits (that is the rule for 4)."
+  },
+  {
+    "id": "number-system-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are there at the end of 111! ?",
+    "options": [
+      "22",
+      "27",
+      "26",
+      "25"
+    ],
+    "answer": "26",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count factors of 5 in 111!: ⌊111/5⌋=22 + ⌊111/25⌋=4 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option C (26). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all positive factors of 2094.",
+    "options": [
+      "2106",
+      "4199",
+      "4200",
+      "6294"
+    ],
+    "answer": "4200",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 2094 = 2 × 3 × 349. σ(2094) = ((2²−1)/(2−1)) × ((3²−1)/(3−1)) × ((349²−1)/(349−1)) = 4,200.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4200). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 25⁷⁰ is divided by 26.",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 25 ≡ −1 (mod 26).\n• Using cyclicity / negative remainder, 25⁷⁰ mod 26 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Tiles)",
+    "question": "A rectangular floor measures 690 cm by 540 cm. What is the minimum number of identical square tiles required to pave it completely?",
+    "options": [
+      "414",
+      "437",
+      "30",
+      "396"
+    ],
+    "answer": "414",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Tiles) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Largest square tile side = HCF(690, 540) = 30 cm.\n• Minimum number of tiles = (690 × 540) ÷ (30²) = 23 × 18 = 414.\nStep 3: Check & Final Answer\nCorrect choice: Option A (414). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the binary number (1001010)₂ into decimal (base 10).",
+    "options": [
+      "74",
+      "75",
+      "73",
+      "76"
+    ],
+    "answer": "74",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Expand (1001010)₂ by powers of 2 to get decimal 74.\nStep 3: Check & Final Answer\nCorrect choice: Option A (74). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of the first 34 terms of the AP: 12, 16, 20, …",
+    "options": [
+      "2664",
+      "2648",
+      "2652",
+      "2448"
+    ],
+    "answer": "2652",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Sₙ = (n/2)[2a + (n − 1)d] = (34/2)[24 + 132] = 2,652.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2652). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 38⁴² + 53⁶⁶ + 73⁷⁶.",
+    "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 38⁴²→4, 53⁶⁶→9, 73⁷⁶→1.\n• Sum: (4+9+1) mod 10 = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 866 are divisible by 8 but NOT by 11?",
+    "options": [
+      "108",
+      "100",
+      "99",
+      "98"
+    ],
+    "answer": "99",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count divisible by 8 = 108; divisible by both (LCM 88) = 9.\n• Required = 108 − 9 = 99.\nStep 3: Check & Final Answer\nCorrect choice: Option C (99). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 7, 3, and 4, it leaves remainders 4, 2, and 1. If the order of divisors is reversed (4, 3, 7), find the sum of the new remainders.",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Least number = ((1×3+2)×7+4) = 39.\n• Dividing 39 successively by 4, 3, 7 yields remainders 3, 0, 3; sum = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Missing Digits (Divisibility by 99)",
+    "question": "If the 6-digit number 28x77y is completely divisible by 99, find the value of 2x + y.",
+    "options": [
+      "22",
+      "20",
+      "23",
+      "21"
+    ],
+    "answer": "21",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Missing Digits (Divisibility by 99) (Medium). Sum all digits of each option; a number is divisible by 9 if and only if its digit sum is a multiple of 9.\nStep 2: Step-by-Step Solution\n• 99 = 9 × 11 (co-prime).\n• Checking last digits for divisibility by 9 and digit-sum/alternating-sum for 11 uniquely yields x = 9, y = 3 (number = 289,773).\n• Thus 2x + y = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option D (21). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nCast out 9s mentally (drop 9 or pairs summing to 9) to check 6-digit numbers in 2 seconds. Pitfall: applying the rule for 3 (only ÷3) instead of ÷9."
+  },
+  {
+    "id": "number-system-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Trailing Zeros in n!",
+    "question": "How many trailing zeros are there at the end of 275! ?",
+    "options": [
+      "55",
+      "68",
+      "67",
+      "69"
+    ],
+    "answer": "68",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Trailing Zeros in n! (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Count factors of 5 in 275!: ⌊275/5⌋=55 + ⌊275/25⌋=11 + ⌊275/125⌋=2 = 68.\nStep 3: Check & Final Answer\nCorrect choice: Option B (68). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Odd/Even & Sum of Factors",
+    "question": "Find the sum of all positive factors of 1178.",
+    "options": [
+      "3098",
+      "742",
+      "1919",
+      "1920"
+    ],
+    "answer": "1920",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Odd/Even & Sum of Factors (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• 1178 = 2 × 19 × 31. σ(1178) = ((2²−1)/(2−1)) × ((19²−1)/(19−1)) × ((31²−1)/(31−1)) = 1,920.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1920). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Remainder Theorem (Cyclicity)",
+    "question": "Find the remainder when 18⁹² is divided by 19.",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Remainder Theorem (Cyclicity) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Note 18 ≡ −1 (mod 19).\n• Using cyclicity / negative remainder, 18⁹² mod 19 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "HCF/LCM Word Problem (Same Remainder)",
+    "question": "Find the least positive number greater than 15 that leaves a remainder of 8 when divided by 10, 12, 15.",
+    "options": [
+      "68",
+      "128",
+      "60",
+      "52"
+    ],
+    "answer": "68",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — HCF/LCM Word Problem (Same Remainder) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• The required least number is LCM(10, 12, 15) + 8 = 60 + 8 = 68.\nStep 3: Check & Final Answer\nCorrect choice: Option A (68). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Number Base Conversion",
+    "question": "Convert the hexadecimal number (9A3)₁₆ into decimal (base 10).",
+    "options": [
+      "2467",
+      "2466",
+      "2483",
+      "2468"
+    ],
+    "answer": "2467",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Number Base Conversion (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Expand (9A3)₁₆ by powers of 16 to get decimal 2467.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2467). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Arithmetic Progression",
+    "question": "Find the sum of all multiples of 9 between 65 and 278 (inclusive).",
+    "options": [
+      "3663",
+      "3933",
+      "4005",
+      "3762"
+    ],
+    "answer": "3933",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Arithmetic Progression (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Multiples range from 72 to 270 (count = 23).\n• Sum = (23/2) × (72 + 270) = 3,933.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3933). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Unit Digit of Products/Sums",
+    "question": "Find the units digit of 48⁷⁷ + 52⁷³ + 57⁸⁰.",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Unit Digit of Products/Sums (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Units digits: 48⁷⁷→8, 52⁷³→2, 57⁸⁰→1.\n• Sum: (8+2+1) mod 10 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Divisibility Counting (Inclusion-Exclusion)",
+    "question": "How many positive integers from 1 to 623 are divisible by 7 or 5?",
+    "options": [
+      "213",
+      "195",
+      "196",
+      "197"
+    ],
+    "answer": "196",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Divisibility Counting (Inclusion-Exclusion) (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• By inclusion-exclusion: ⌊623/7⌋ + ⌊623/5⌋ − ⌊623/35⌋ = 89 + 124 − 17 = 196.\nStep 3: Check & Final Answer\nCorrect choice: Option C (196). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  },
+  {
+    "id": "number-system-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "medium",
+    "subtopic": "Successive Division",
+    "question": "When a number is successively divided by 6, 4, and 3, it leaves remainders 4, 2, and 1. If the order of divisors is reversed (3, 4, 6), find the sum of the new remainders.",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number System — Successive Division (Medium). Select the right number-theory rule: divisibility test, GCD/LCM identity, unit-digit cycle, modular remainder, or prime factorization.\nStep 2: Step-by-Step Solution\n• Least number = ((1×4+2)×6+4) = 40.\n• Dividing 40 successively by 3, 4, 6 yields remainders 1, 1, 3; sum = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5). Cross-check with the rule on your chosen option and confirm competing options fail the condition.\nStep 4: Shortcut & Common Mistake\nUse prime factorization for factors/LCM/HCF and mod-4 cycles for unit digits. Pitfall: forgetting zero/negative remainders or century edge cases."
+  }
+]

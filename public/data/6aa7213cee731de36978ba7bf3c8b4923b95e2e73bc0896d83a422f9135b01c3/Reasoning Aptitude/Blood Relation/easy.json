@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "blood-relation-easy-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Sameer is the brother of Sakshi. Nandini is the daughter of Sakshi. Vivek is the son of Sameer. How is Sameer related to Nandini?",
+    "options": [
+      "Brother-in-law",
+      "Maternal Grandfather",
+      "Brother",
+      "Maternal Uncle"
+    ],
+    "answer": "Maternal Uncle",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Sameer is the brother of Sakshi.\n  – Nandini is the daughter of Sakshi.\n  – Vivek is the son of Sameer.\n  – Tracing the family tree directly, Sameer is the Maternal Uncle of Nandini.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Maternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Pointing to a woman, Ritesh said, \"She is the wife of my sister's father.\" How is the woman related to Ritesh?",
+    "options": [
+      "Sister",
+      "Paternal Aunt",
+      "Maternal Aunt",
+      "Mother"
+    ],
+    "answer": "Mother",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Ritesh's sister's father is Vikram, and his wife is Anjali.\n• Therefore, the person is Ritesh's Mother.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Mother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A × B' means 'A is the mother of B';\n'A # B' means 'A is the wife of B';\n'A ÷ B' means 'A is the husband of B';\n'A % B' means 'A is the father of B'.\nThen in the expression 'S × T × U × V', how is S related to V?",
+    "options": [
+      "Paternal Grandmother",
+      "Mother-in-law",
+      "Great-grandmother",
+      "Maternal Grandmother"
+    ],
+    "answer": "Great-grandmother",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'S × T × U × V' using the given rules: S is the mother of T; T is the mother of U; U is the mother of V.\n• Combining these links, S is the Great-grandmother of V.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Great-grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Ankit is the father of Tushar. Sneha is the sister of Tushar. Bhavna is married to Tushar. Ankit is married to Radhika. How is Ankit related to Bhavna?",
+    "options": [
+      "Paternal Uncle",
+      "Brother-in-law",
+      "Father-in-law",
+      "Paternal Grandfather"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Ankit (M) and Radhika (F) are a married couple with sons Tushar and daughters Sneha; Bhavna is married to Tushar.\n• Hence, Ankit is the Father-in-law of Bhavna.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Sakshi is the daughter of Amit. Aishwarya is the mother of Sakshi. Sakshi is the mother of Nisha. How is Nisha related to Aishwarya?",
+    "options": [
+      "Granddaughter",
+      "Great-granddaughter",
+      "Daughter-in-law",
+      "Niece"
+    ],
+    "answer": "Granddaughter",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Aishwarya to Nisha: Sakshi is the daughter of Amit.\n• Aishwarya is the mother of Sakshi.\n• Sakshi is the mother of Nisha.\n• Watch the question direction — we need what Nisha is to Aishwarya, which is Granddaughter.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Granddaughter). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Chetan is the son of Suresh. Tanya is the daughter of Sneha. Suresh is the brother of Sneha. How is Chetan related to Tanya?",
+    "options": [
+      "Niece",
+      "Nephew",
+      "Cousin",
+      "Brother"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Chetan is the son of Suresh.\n  – Tanya is the daughter of Sneha.\n  – Suresh is the brother of Sneha.\n  – Tracing the family tree directly, Chetan is the Cousin of Tanya.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a man, Prachi said, \"He is the only brother of my mother's husband.\" How is that man related to Prachi?",
+    "options": [
+      "Father",
+      "Paternal Uncle",
+      "Paternal Grandfather",
+      "Brother-in-law"
+    ],
+    "answer": "Paternal Uncle",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Prachi's mother's husband is Suresh (Prachi's father), whose brother is Amit.\n• Therefore, the person is Prachi's Paternal Uncle.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Paternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A % B' means 'A is the husband of B';\n'A & B' means 'A is the brother of B';\n'A × B' means 'A is the mother of B';\n'A + B' means 'A is the sister of B'.\nThen in the expression 'P & Q + R × S', how is P related to S?",
+    "options": [
+      "Maternal Uncle",
+      "Father",
+      "Maternal Grandfather",
+      "Paternal Uncle"
+    ],
+    "answer": "Maternal Uncle",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P & Q + R × S' using the given rules: P is the brother of Q; Q is the sister of R; R is the mother of S.\n• Combining these links, P is the Maternal Uncle of S.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Maternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Tushar is married to Mansi. Pallavi is married to Siddharth. Shruti is the daughter of Mansi. Tushar is the father of Siddharth. Divya is the sister of Siddharth. How is Pallavi related to Mansi?",
+    "options": [
+      "Mother-in-law",
+      "Sister-in-law",
+      "Daughter-in-law",
+      "Niece"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Tushar (M) and Mansi (F) are a married couple with sons Siddharth and daughters Divya, Shruti; Pallavi is married to Siddharth.\n• Hence, Pallavi is the Daughter-in-law of Mansi.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Tushar is the brother of Mohit. Mohit is the father of Nandini. Nandini is a girl. How is Nandini related to Tushar?",
+    "options": [
+      "Granddaughter",
+      "Niece",
+      "Daughter",
+      "Nephew"
+    ],
+    "answer": "Niece",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Tushar to Nandini: Tushar is the brother of Mohit.\n• Mohit is the father of Nandini.\n• Nandini is a girl.\n• Watch the question direction — we need what Nandini is to Tushar, which is Niece.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Niece). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Vikram is the brother of Chetan. Vivek is the father of Vikram. Vikram is the father of Swati. How is Chetan related to Swati?",
+    "options": [
+      "Father",
+      "Brother-in-law",
+      "Paternal Grandfather",
+      "Paternal Uncle"
+    ],
+    "answer": "Paternal Uncle",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Vikram is the brother of Chetan.\n  – Vivek is the father of Vikram.\n  – Vikram is the father of Swati.\n  – Tracing the family tree directly, Chetan is the Paternal Uncle of Swati.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Pointing to a woman, Tanvi said, \"She is the wife of my brother's father.\" How is the woman related to Tanvi?",
+    "options": [
+      "Daughter",
+      "Maternal Aunt",
+      "Mother",
+      "Mother-in-law"
+    ],
+    "answer": "Mother",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Tanvi's brother's father is Tarun, and his wife is Radhika.\n• Therefore, the person is Tanvi's Mother.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Mother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A − B' means 'A is the brother of B';\n'A × B' means 'A is the wife of B';\n'A + B' means 'A is the mother of B';\n'A & B' means 'A is the father of B'.\nThen in the expression 'A − B × C & D', how is A related to D?",
+    "options": [
+      "Maternal Grandfather",
+      "Brother-in-law",
+      "Maternal Uncle",
+      "Paternal Uncle"
+    ],
+    "answer": "Maternal Uncle",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A − B × C & D' using the given rules: A is the brother of B; C is the wife of C; C is the father of D.\n• Combining these links, A is the Maternal Uncle of D.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Maternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Vikram is the father of Kunal. Vikram is married to Aishwarya. Tanya is the daughter of Aishwarya. Pallavi is the sister of Kunal. How is Vikram related to Pallavi?",
+    "options": [
+      "Father-in-law",
+      "Grandfather",
+      "Father",
+      "Paternal Uncle"
+    ],
+    "answer": "Father",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Vikram (M) and Aishwarya (F) are a married couple with sons Kunal and daughters Pallavi, Tanya.\n• Hence, Vikram is the Father of Pallavi.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Father). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Dev is the husband of Mansi. Mansi is the daughter of Sneha. Gaurav is the husband of Sneha. How is Gaurav related to Dev?",
+    "options": [
+      "Father-in-law",
+      "Paternal Uncle",
+      "Brother-in-law",
+      "Paternal Grandfather"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Dev to Gaurav: Dev is the husband of Mansi.\n• Mansi is the daughter of Sneha.\n• Gaurav is the husband of Sneha.\n• Watch the question direction — we need what Gaurav is to Dev, which is Father-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Rajesh is the father of Varun. Rajesh is the brother of Isha. Isha is the daughter of Dev. How is Isha related to Varun?",
+    "options": [
+      "Mother",
+      "Paternal Grandmother",
+      "Sister",
+      "Paternal Aunt"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Rajesh is the father of Varun.\n  – Rajesh is the brother of Isha.\n  – Isha is the daughter of Dev.\n  – Tracing the family tree directly, Isha is the Paternal Aunt of Varun.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a woman, Prachi said, \"She is the wife of my brother's father.\" How is the woman related to Prachi?",
+    "options": [
+      "Paternal Aunt",
+      "Mother",
+      "Sister",
+      "Mother-in-law"
+    ],
+    "answer": "Mother",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Prachi's brother's father is Amit, and his wife is Meera.\n• Therefore, the person is Prachi's Mother.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Mother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A × B' means 'A is the father of B';\n'A − B' means 'A is the husband of B';\n'A & B' means 'A is the wife of B';\n'A ÷ B' means 'A is the brother of B'.\nThen in the expression 'A & B × C & D', how is A related to D?",
+    "options": [
+      "Paternal Aunt",
+      "Sister-in-law",
+      "Mother-in-law",
+      "Mother"
+    ],
+    "answer": "Mother-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A & B × C & D' using the given rules: A is the wife of B; C is the father of C; C is the wife of D.\n• Combining these links, A is the Mother-in-law of D.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Mother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Akshay is married to Nandini. Yash is married to Komal. Karthik is the brother of Ritesh. Nandini is the sister of Ritesh. Yash is the father of Ritesh. How is Akshay related to Yash?",
+    "options": [
+      "Son-in-law",
+      "Nephew",
+      "Son",
+      "Brother-in-law"
+    ],
+    "answer": "Son-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Yash (M) and Komal (F) are a married couple with sons Ritesh, Karthik and daughters Nandini; Akshay is married to Nandini.\n• Hence, Akshay is the Son-in-law of Yash.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Son-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Ishaan is the brother of Nitin. Nitin is the father of Pankaj. Pankaj is a boy. How is Pankaj related to Ishaan?",
+    "options": [
+      "Son",
+      "Brother",
+      "Nephew",
+      "Cousin"
+    ],
+    "answer": "Nephew",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Ishaan to Pankaj: Ishaan is the brother of Nitin.\n• Nitin is the father of Pankaj.\n• Pankaj is a boy.\n• Watch the question direction — we need what Pankaj is to Ishaan, which is Nephew.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Nephew). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Tanya is the daughter of Pranav. Vivek is the father of Deepak. Vivek is the brother of Tanya. How is Tanya related to Deepak?",
+    "options": [
+      "Sister-in-law",
+      "Sister",
+      "Paternal Aunt",
+      "Paternal Grandmother"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Tanya is the daughter of Pranav.\n  – Vivek is the father of Deepak.\n  – Vivek is the brother of Tanya.\n  – Tracing the family tree directly, Tanya is the Paternal Aunt of Deepak.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a girl, Aditi said, \"She is the daughter of the only daughter of my paternal grandmother.\" How is that girl related to Aditi?",
+    "options": [
+      "Cousin",
+      "Sister",
+      "Brother",
+      "Nephew"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only daughter of Aditi's paternal grandmother is Aditi's paternal aunt Prachi; her daughter is Ritu.\n• Therefore, the person is Aditi's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A & B' means 'A is the sister of B';\n'A ÷ B' means 'A is the husband of B';\n'A − B' means 'A is the wife of B';\n'A @ B' means 'A is the mother of B'.\nThen in the expression 'A & B @ C & D', how is A related to D?",
+    "options": [
+      "Sister-in-law",
+      "Maternal Aunt",
+      "Mother",
+      "Maternal Grandmother"
+    ],
+    "answer": "Maternal Aunt",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A & B @ C & D' using the given rules: A is the sister of B; C is the mother of C; C is the sister of D.\n• Combining these links, A is the Maternal Aunt of D.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Maternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Nitin is married to Pallavi. Riya is the sister of Abhishek. Nitin is the father of Abhishek. Kunal is the brother of Abhishek. Divya is married to Abhishek. Nandini is the daughter of Pallavi. How is Divya related to Pallavi?",
+    "options": [
+      "Niece",
+      "Granddaughter",
+      "Sister-in-law",
+      "Daughter-in-law"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Nitin (M) and Pallavi (F) are a married couple with sons Abhishek, Kunal and daughters Riya, Nandini; Divya is married to Abhishek.\n• Hence, Divya is the Daughter-in-law of Pallavi.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Ankit is the husband of Sonal. Sonal is the daughter of Simran. Siddharth is the husband of Simran. How is Siddharth related to Ankit?",
+    "options": [
+      "Brother-in-law",
+      "Father",
+      "Father-in-law",
+      "Maternal Uncle"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Ankit to Siddharth: Ankit is the husband of Sonal.\n• Sonal is the daughter of Simran.\n• Siddharth is the husband of Simran.\n• Watch the question direction — we need what Siddharth is to Ankit, which is Father-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Shreya is the daughter of Rohan. Tarun is the father of Harsh. Tarun is the brother of Shreya. How is Shreya related to Harsh?",
+    "options": [
+      "Mother",
+      "Sister",
+      "Maternal Aunt",
+      "Paternal Aunt"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Shreya is the daughter of Rohan.\n  – Tarun is the father of Harsh.\n  – Tarun is the brother of Shreya.\n  – Tracing the family tree directly, Shreya is the Paternal Aunt of Harsh.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Pointing to a photograph of a girl, Kunal said, \"She is the daughter of my mother's only brother.\" How is the person in the photograph related to Kunal?",
+    "options": [
+      "Brother",
+      "Cousin",
+      "Sister",
+      "Niece"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Kunal's mother's only brother is Chetan, and Divya is Chetan's daughter.\n• Therefore, the person is Kunal's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A ÷ B' means 'A is the sister of B';\n'A × B' means 'A is the father of B';\n'A & B' means 'A is the husband of B';\n'A + B' means 'A is the wife of B'.\nThen in the expression 'S × T × U ÷ V', how is S related to V?",
+    "options": [
+      "Maternal Grandfather",
+      "Paternal Uncle",
+      "Father-in-law",
+      "Paternal Grandfather"
+    ],
+    "answer": "Paternal Grandfather",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'S × T × U ÷ V' using the given rules: S is the father of T; T is the father of U; U is the sister of V.\n• Combining these links, S is the Paternal Grandfather of V.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Grandfather). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Deepak is the brother of Mohit. Chetan is the father of Mohit. Meera is the daughter of Kriti. Chetan is married to Kriti. Nisha is the sister of Mohit. Tushar is married to Nisha. How is Tushar related to Chetan?",
+    "options": [
+      "Son-in-law",
+      "Father-in-law",
+      "Grandson",
+      "Son"
+    ],
+    "answer": "Son-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Chetan (M) and Kriti (F) are a married couple with sons Mohit, Deepak and daughters Nisha, Meera; Tushar is married to Nisha.\n• Hence, Tushar is the Son-in-law of Chetan.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Son-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Suresh is the father of Aditya. Tanvi is the daughter of Simran. Simran is the wife of Aditya. How is Simran related to Bhavna?",
+    "options": [
+      "Granddaughter",
+      "Daughter",
+      "Daughter-in-law",
+      "Niece"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Bhavna to Simran: Suresh is the father of Aditya.\n• Tanvi is the daughter of Simran.\n• Simran is the wife of Aditya.\n• Watch the question direction — we need what Simran is to Bhavna, which is Daughter-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Ishaan is the father of Rajesh. Neha is the wife of Rajesh. Rajesh is the brother of Chetan. How is Chetan related to Neha?",
+    "options": [
+      "Brother-in-law",
+      "Cousin",
+      "Maternal Uncle",
+      "Father-in-law"
+    ],
+    "answer": "Brother-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Ishaan is the father of Rajesh.\n  – Neha is the wife of Rajesh.\n  – Rajesh is the brother of Chetan.\n  – Tracing the family tree directly, Chetan is the Brother-in-law of Neha.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Brother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a photograph of a girl, Ankit said, \"She is the daughter of my father's only brother.\" How is the person in the photograph related to Ankit?",
+    "options": [
+      "Nephew",
+      "Sister",
+      "Brother-in-law",
+      "Cousin"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Ankit's father's only brother is Sameer, and Sneha is Sameer's daughter.\n• Therefore, the person is Ankit's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A @ B' means 'A is the husband of B';\n'A % B' means 'A is the sister of B';\n'A ÷ B' means 'A is the mother of B';\n'A − B' means 'A is the father of B'.\nThen in the expression 'K @ L ÷ M @ N', how is K related to N?",
+    "options": [
+      "Father-in-law",
+      "Maternal Uncle",
+      "Paternal Uncle",
+      "Paternal Grandfather"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'K @ L ÷ M @ N' using the given rules: K is the husband of L; L is the mother of M; M is the husband of N.\n• Combining these links, K is the Father-in-law of N.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Kavya is married to Akshay. Tanvi is the sister of Akshay. Arjun is the father of Akshay. Arjun is married to Isha. Shruti is the daughter of Isha. How is Kavya related to Tanvi?",
+    "options": [
+      "Cousin",
+      "Paternal Aunt",
+      "Sister-in-law",
+      "Daughter-in-law"
+    ],
+    "answer": "Sister-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Arjun (M) and Isha (F) are a married couple with sons Akshay and daughters Tanvi, Shruti; Kavya is married to Akshay.\n• Hence, Kavya is the Sister-in-law of Tanvi.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Sister-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Isha is the daughter of Nitin. Isha is the mother of Ritu. Anjali is the mother of Isha. How is Nitin related to Ritu?",
+    "options": [
+      "Maternal Uncle",
+      "Maternal Grandfather",
+      "Father-in-law",
+      "Great-grandfather"
+    ],
+    "answer": "Maternal Grandfather",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Ritu to Nitin: Isha is the daughter of Nitin.\n• Isha is the mother of Ritu.\n• Anjali is the mother of Isha.\n• Watch the question direction — we need what Nitin is to Ritu, which is Maternal Grandfather.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Maternal Grandfather). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Vivek is the brother of Deepak. Shruti is the wife of Vivek. Rajesh is the father of Vivek. How is Rajesh related to Shruti?",
+    "options": [
+      "Paternal Uncle",
+      "Brother-in-law",
+      "Maternal Uncle",
+      "Father-in-law"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Vivek is the brother of Deepak.\n  – Shruti is the wife of Vivek.\n  – Rajesh is the father of Vivek.\n  – Tracing the family tree directly, Rajesh is the Father-in-law of Shruti.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a photograph of a boy, Deepak said, \"He is the son of my mother's only brother.\" How is the person in the photograph related to Deepak?",
+    "options": [
+      "Niece",
+      "Brother",
+      "Cousin",
+      "Nephew"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Deepak's mother's only brother is Arjun, and Tushar is Arjun's son.\n• Therefore, the person is Deepak's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A + B' means 'A is the mother of B';\n'A ÷ B' means 'A is the father of B';\n'A & B' means 'A is the wife of B';\n'A − B' means 'A is the sister of B'.\nThen in the expression 'P + Q ÷ R − S', how is P related to S?",
+    "options": [
+      "Paternal Aunt",
+      "Maternal Grandmother",
+      "Paternal Grandmother",
+      "Great-grandmother"
+    ],
+    "answer": "Paternal Grandmother",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P + Q ÷ R − S' using the given rules: P is the mother of Q; Q is the father of R; R is the sister of S.\n• Combining these links, P is the Paternal Grandmother of S.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Paternal Grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Ankit is married to Pallavi. Nitin is the father of Arjun. Nitin is married to Bhavna. Pallavi is the sister of Arjun. How is Ankit related to Arjun?",
+    "options": [
+      "Son-in-law",
+      "Father-in-law",
+      "Paternal Uncle",
+      "Brother-in-law"
+    ],
+    "answer": "Brother-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Nitin (M) and Bhavna (F) are a married couple with sons Arjun and daughters Pallavi; Ankit is married to Pallavi.\n• Hence, Ankit is the Brother-in-law of Arjun.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Brother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Sneha is the daughter of Kriti. Tushar is the father of Ankit. Kriti is the wife of Ankit. How is Kriti related to Mansi?",
+    "options": [
+      "Daughter",
+      "Daughter-in-law",
+      "Granddaughter",
+      "Sister-in-law"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Mansi to Kriti: Sneha is the daughter of Kriti.\n• Tushar is the father of Ankit.\n• Kriti is the wife of Ankit.\n• Watch the question direction — we need what Kriti is to Mansi, which is Daughter-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Rajesh is the father of Suresh. Suresh is the brother of Mohit. Suresh is the father of Anjali. How is Mohit related to Anjali?",
+    "options": [
+      "Father",
+      "Paternal Grandfather",
+      "Paternal Uncle",
+      "Brother"
+    ],
+    "answer": "Paternal Uncle",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Rajesh is the father of Suresh.\n  – Suresh is the brother of Mohit.\n  – Suresh is the father of Anjali.\n  – Tracing the family tree directly, Mohit is the Paternal Uncle of Anjali.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Paternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a man, Riya said, \"He is the only brother of my mother's husband.\" How is that man related to Riya?",
+    "options": [
+      "Maternal Uncle",
+      "Brother-in-law",
+      "Paternal Uncle",
+      "Father"
+    ],
+    "answer": "Paternal Uncle",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Riya's mother's husband is Nikhil (Riya's father), whose brother is Vikram.\n• Therefore, the person is Riya's Paternal Uncle.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Paternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A # B' means 'A is the brother of B';\n'A ÷ B' means 'A is the sister of B';\n'A @ B' means 'A is the mother of B';\n'A × B' means 'A is the father of B'.\nThen in the expression 'P ÷ Q @ R # S', how is P related to S?",
+    "options": [
+      "Paternal Aunt",
+      "Sister-in-law",
+      "Maternal Aunt",
+      "Sister"
+    ],
+    "answer": "Maternal Aunt",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P ÷ Q @ R # S' using the given rules: P is the sister of Q; Q is the mother of R; R is the brother of S.\n• Combining these links, P is the Maternal Aunt of S.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Maternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Vaishali is the sister of Tejas. Nikhil is married to Ritu. Sneha is the daughter of Ritu. Ritesh is married to Vaishali. Nikhil is the father of Tejas. How is Nikhil related to Ritesh?",
+    "options": [
+      "Brother-in-law",
+      "Paternal Uncle",
+      "Paternal Grandfather",
+      "Father-in-law"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Nikhil (M) and Ritu (F) are a married couple with sons Tejas and daughters Vaishali, Sneha; Ritesh is married to Vaishali.\n• Hence, Nikhil is the Father-in-law of Ritesh.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Saurabh is the brother of Dhruv. Abhishek is a boy. Dhruv is the father of Abhishek. How is Abhishek related to Saurabh?",
+    "options": [
+      "Son",
+      "Niece",
+      "Cousin",
+      "Nephew"
+    ],
+    "answer": "Nephew",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Saurabh to Abhishek: Saurabh is the brother of Dhruv.\n• Abhishek is a boy.\n• Dhruv is the father of Abhishek.\n• Watch the question direction — we need what Abhishek is to Saurabh, which is Nephew.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Nephew). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Vikram is the brother of Tarun. Nitin is the father of Vikram. Riya is the wife of Vikram. How is Nitin related to Riya?",
+    "options": [
+      "Father-in-law",
+      "Paternal Grandfather",
+      "Paternal Uncle",
+      "Brother-in-law"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Vikram is the brother of Tarun.\n  – Nitin is the father of Vikram.\n  – Riya is the wife of Vikram.\n  – Tracing the family tree directly, Nitin is the Father-in-law of Riya.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a girl, Shreya said, \"She is the daughter of the only son of my mother.\" How is the girl related to Shreya?",
+    "options": [
+      "Niece",
+      "Daughter",
+      "Cousin",
+      "Granddaughter"
+    ],
+    "answer": "Niece",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only son of Shreya's mother is Rajesh.\n• Therefore, the person is Shreya's Niece.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Niece). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A − B' means 'A is the brother of B';\n'A & B' means 'A is the mother of B';\n'A ÷ B' means 'A is the father of B';\n'A @ B' means 'A is the wife of B'.\nThen in the expression 'P & Q ÷ R ÷ S', how is P related to S?",
+    "options": [
+      "Paternal Aunt",
+      "Great-grandmother",
+      "Paternal Grandmother",
+      "Maternal Grandmother"
+    ],
+    "answer": "Great-grandmother",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P & Q ÷ R ÷ S' using the given rules: P is the mother of Q; Q is the father of R; R is the father of S.\n• Combining these links, P is the Great-grandmother of S.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Great-grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Komal is the daughter of Meera. Suresh is the father of Ritesh. Ishaan is the brother of Ritesh. Suresh is married to Meera. Pooja is married to Ritesh. Priya is the sister of Ritesh. How is Suresh related to Pooja?",
+    "options": [
+      "Father-in-law",
+      "Brother-in-law",
+      "Father",
+      "Maternal Uncle"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Suresh (M) and Meera (F) are a married couple with sons Ritesh, Ishaan and daughters Priya, Komal; Pooja is married to Ritesh.\n• Hence, Suresh is the Father-in-law of Pooja.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Riya is the mother of Radhika. Radhika is the daughter of Ankit. Radhika is the mother of Vikram. How is Ankit related to Vikram?",
+    "options": [
+      "Maternal Grandfather",
+      "Maternal Uncle",
+      "Father",
+      "Great-grandfather"
+    ],
+    "answer": "Maternal Grandfather",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Vikram to Ankit: Riya is the mother of Radhika.\n• Radhika is the daughter of Ankit.\n• Radhika is the mother of Vikram.\n• Watch the question direction — we need what Ankit is to Vikram, which is Maternal Grandfather.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Maternal Grandfather). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Sameer is the brother of Nisha. Nisha is the daughter of Tarun. Sameer is the father of Tejas. How is Tejas related to Tarun?",
+    "options": [
+      "Great-grandson",
+      "Grandson",
+      "Cousin",
+      "Son-in-law"
+    ],
+    "answer": "Grandson",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Sameer is the brother of Nisha.\n  – Nisha is the daughter of Tarun.\n  – Sameer is the father of Tejas.\n  – Tracing the family tree directly, Tejas is the Grandson of Tarun.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Grandson). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a lady, Shreya said, \"She is the only sister of my grandfather's only son.\" How is the lady related to Shreya?",
+    "options": [
+      "Maternal Aunt",
+      "Paternal Grandmother",
+      "Sister",
+      "Paternal Aunt"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Shreya's grandfather's only son is Shreya's father Sandeep, and his sister is Komal.\n• Therefore, the person is Shreya's Paternal Aunt.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A # B' means 'A is the husband of B';\n'A ÷ B' means 'A is the wife of B';\n'A − B' means 'A is the brother of B';\n'A × B' means 'A is the sister of B'.\nThen in the expression 'P × Q × R − S', how is P related to S?",
+    "options": [
+      "Sister",
+      "Maternal Aunt",
+      "Sister-in-law",
+      "Daughter"
+    ],
+    "answer": "Sister",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P × Q × R − S' using the given rules: P is the sister of Q; Q is the sister of R; R is the brother of S.\n• Combining these links, P is the Sister of S.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Sister). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Sameer is the father of Abhishek. Yash is the brother of Abhishek. Meera is the daughter of Ananya. Nisha is the sister of Abhishek. Sameer is married to Ananya. Pallavi is married to Abhishek. How is Sameer related to Pallavi?",
+    "options": [
+      "Maternal Uncle",
+      "Brother-in-law",
+      "Father-in-law",
+      "Father"
+    ],
+    "answer": "Father-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Sameer (M) and Ananya (F) are a married couple with sons Abhishek, Yash and daughters Nisha, Meera; Pallavi is married to Abhishek.\n• Hence, Sameer is the Father-in-law of Pallavi.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Father-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Tarun is the husband of Shreya. Kriti is the daughter of Shreya. Chetan is the husband of Kriti. How is Chetan related to Shreya?",
+    "options": [
+      "Brother-in-law",
+      "Son",
+      "Grandson",
+      "Son-in-law"
+    ],
+    "answer": "Son-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Shreya to Chetan: Tarun is the husband of Shreya.\n• Kriti is the daughter of Shreya.\n• Chetan is the husband of Kriti.\n• Watch the question direction — we need what Chetan is to Shreya, which is Son-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Son-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Aarav is the father of Rahul. Pooja is the wife of Rahul. Rahul is the brother of Amit. How is Pooja related to Amit?",
+    "options": [
+      "Sister-in-law",
+      "Maternal Aunt",
+      "Daughter-in-law",
+      "Cousin"
+    ],
+    "answer": "Sister-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Aarav is the father of Rahul.\n  – Pooja is the wife of Rahul.\n  – Rahul is the brother of Amit.\n  – Tracing the family tree directly, Pooja is the Sister-in-law of Amit.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Sister-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a boy, Ritesh said, \"He is the son of the only son of my mother.\" How is the boy related to Ritesh?",
+    "options": [
+      "Son",
+      "Brother",
+      "Grandson",
+      "Son-in-law"
+    ],
+    "answer": "Son",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only son of Ritesh's mother is Ritesh.\n• Therefore, the person is Ritesh's Son.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Son). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A % B' means 'A is the husband of B';\n'A − B' means 'A is the brother of B';\n'A # B' means 'A is the sister of B';\n'A @ B' means 'A is the father of B'.\nThen in the expression 'A # B # C @ D', how is A related to D?",
+    "options": [
+      "Maternal Aunt",
+      "Sister-in-law",
+      "Paternal Grandmother",
+      "Paternal Aunt"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A # B # C @ D' using the given rules: A is the sister of B; C is the sister of C; C is the father of D.\n• Combining these links, A is the Paternal Aunt of D.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Rajesh is the father of Dev. Aishwarya is the sister of Dev. Rajesh is married to Isha. Kunal is married to Aishwarya. How is Isha related to Kunal?",
+    "options": [
+      "Sister-in-law",
+      "Mother-in-law",
+      "Paternal Aunt",
+      "Paternal Grandmother"
+    ],
+    "answer": "Mother-in-law",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Rajesh (M) and Isha (F) are a married couple with sons Dev and daughters Aishwarya; Kunal is married to Aishwarya.\n• Hence, Isha is the Mother-in-law of Kunal.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Mother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Ankit is the brother of Deepak. Deepak is the father of Dev. Dev is a boy. How is Dev related to Ankit?",
+    "options": [
+      "Niece",
+      "Grandson",
+      "Son",
+      "Nephew"
+    ],
+    "answer": "Nephew",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Ankit to Dev: Ankit is the brother of Deepak.\n• Deepak is the father of Dev.\n• Dev is a boy.\n• Watch the question direction — we need what Dev is to Ankit, which is Nephew.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Nephew). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Ankit is the father of Komal. Ankit is the brother of Tarun. Harsh is the father of Ankit. How is Komal related to Tarun?",
+    "options": [
+      "Granddaughter",
+      "Niece",
+      "Daughter",
+      "Cousin"
+    ],
+    "answer": "Niece",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Ankit is the father of Komal.\n  – Ankit is the brother of Tarun.\n  – Harsh is the father of Ankit.\n  – Tracing the family tree directly, Komal is the Niece of Tarun.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Niece). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Pointing to a girl, Nitin said, \"She is the daughter of the only daughter of my paternal grandmother.\" How is that girl related to Nitin?",
+    "options": [
+      "Cousin",
+      "Sister",
+      "Nephew",
+      "Niece"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only daughter of Nitin's paternal grandmother is Nitin's paternal aunt Sakshi; her daughter is Radhika.\n• Therefore, the person is Nitin's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A + B' means 'A is the husband of B';\n'A & B' means 'A is the wife of B';\n'A ÷ B' means 'A is the brother of B';\n'A @ B' means 'A is the mother of B'.\nThen in the expression 'S ÷ T ÷ U & V', how is S related to V?",
+    "options": [
+      "Brother-in-law",
+      "Cousin",
+      "Father-in-law",
+      "Maternal Uncle"
+    ],
+    "answer": "Brother-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'S ÷ T ÷ U & V' using the given rules: S is the brother of T; T is the brother of U; U is the wife of V.\n• Combining these links, S is the Brother-in-law of V.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Brother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Prachi is the daughter of Mansi. Pallavi is the sister of Pranav. Rohan is married to Mansi. Rohan is the father of Pranav. How is Rohan related to Pallavi?",
+    "options": [
+      "Paternal Uncle",
+      "Father",
+      "Father-in-law",
+      "Son"
+    ],
+    "answer": "Father",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Rohan (M) and Mansi (F) are a married couple with sons Pranav and daughters Pallavi, Prachi.\n• Hence, Rohan is the Father of Pallavi.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Father). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Yash is the husband of Meera. Dhruv is the husband of Shreya. Meera is the daughter of Shreya. How is Shreya related to Yash?",
+    "options": [
+      "Mother-in-law",
+      "Paternal Grandmother",
+      "Paternal Aunt",
+      "Maternal Aunt"
+    ],
+    "answer": "Mother-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Yash to Shreya: Yash is the husband of Meera.\n• Dhruv is the husband of Shreya.\n• Meera is the daughter of Shreya.\n• Watch the question direction — we need what Shreya is to Yash, which is Mother-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Mother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Aarav is the brother of Aishwarya. Aarav is the father of Siddharth. Aishwarya is the daughter of Manish. How is Aishwarya related to Siddharth?",
+    "options": [
+      "Paternal Aunt",
+      "Paternal Grandmother",
+      "Sister",
+      "Mother"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Aarav is the brother of Aishwarya.\n  – Aarav is the father of Siddharth.\n  – Aishwarya is the daughter of Manish.\n  – Tracing the family tree directly, Aishwarya is the Paternal Aunt of Siddharth.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a photograph of a girl, Rohan said, \"She is the daughter of my father's only sister.\" How is the person in the photograph related to Rohan?",
+    "options": [
+      "Cousin",
+      "Brother",
+      "Sister",
+      "Niece"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Rohan's father's only sister is Kriti, and Priya is Kriti's daughter.\n• Therefore, the person is Rohan's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A + B' means 'A is the wife of B';\n'A @ B' means 'A is the husband of B';\n'A × B' means 'A is the brother of B';\n'A − B' means 'A is the mother of B'.\nThen in the expression 'K × L − M × N', how is K related to N?",
+    "options": [
+      "Brother",
+      "Brother-in-law",
+      "Paternal Uncle",
+      "Maternal Uncle"
+    ],
+    "answer": "Maternal Uncle",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'K × L − M × N' using the given rules: K is the brother of L; L is the mother of M; M is the brother of N.\n• Combining these links, K is the Maternal Uncle of N.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Maternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Ishaan is married to Mansi. Prachi is the sister of Vikram. Ishaan is the father of Vikram. Harsh is married to Prachi. Riya is the daughter of Mansi. How is Harsh related to Mansi?",
+    "options": [
+      "Grandson",
+      "Nephew",
+      "Son",
+      "Son-in-law"
+    ],
+    "answer": "Son-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Ishaan (M) and Mansi (F) are a married couple with sons Vikram and daughters Prachi, Riya; Harsh is married to Prachi.\n• Hence, Harsh is the Son-in-law of Mansi.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Son-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Kriti is the daughter of Nitin. Kriti is the mother of Riya. Bhavna is the mother of Kriti. How is Bhavna related to Riya?",
+    "options": [
+      "Maternal Grandmother",
+      "Paternal Grandmother",
+      "Mother",
+      "Mother-in-law"
+    ],
+    "answer": "Maternal Grandmother",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Riya to Bhavna: Kriti is the daughter of Nitin.\n• Kriti is the mother of Riya.\n• Bhavna is the mother of Kriti.\n• Watch the question direction — we need what Bhavna is to Riya, which is Maternal Grandmother.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Maternal Grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Vaishali is the sister of Dhruv. Radhika is the mother of Vaishali. Vaishali is the mother of Anjali. How is Radhika related to Anjali?",
+    "options": [
+      "Maternal Grandmother",
+      "Great-grandmother",
+      "Mother-in-law",
+      "Paternal Grandmother"
+    ],
+    "answer": "Maternal Grandmother",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Vaishali is the sister of Dhruv.\n  – Radhika is the mother of Vaishali.\n  – Vaishali is the mother of Anjali.\n  – Tracing the family tree directly, Radhika is the Maternal Grandmother of Anjali.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Maternal Grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a lady, Rohan said, \"She is the only sister of my grandfather's only son.\" How is the lady related to Rohan?",
+    "options": [
+      "Paternal Aunt",
+      "Mother",
+      "Maternal Aunt",
+      "Paternal Grandmother"
+    ],
+    "answer": "Paternal Aunt",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Rohan's grandfather's only son is Rohan's father Omkar, and his sister is Pallavi.\n• Therefore, the person is Rohan's Paternal Aunt.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Paternal Aunt). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A @ B' means 'A is the mother of B';\n'A # B' means 'A is the sister of B';\n'A ÷ B' means 'A is the father of B';\n'A × B' means 'A is the husband of B'.\nThen in the expression 'A ÷ B @ C ÷ D', how is A related to D?",
+    "options": [
+      "Paternal Grandfather",
+      "Father-in-law",
+      "Paternal Uncle",
+      "Great-grandfather"
+    ],
+    "answer": "Great-grandfather",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A ÷ B @ C ÷ D' using the given rules: A is the father of B; C is the mother of C; C is the father of D.\n• Combining these links, A is the Great-grandfather of D.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Great-grandfather). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Varun is the brother of Rahul. Pankaj is married to Divya. Kavya is married to Rahul. Pankaj is the father of Rahul. Kriti is the sister of Rahul. How is Kavya related to Kriti?",
+    "options": [
+      "Sister-in-law",
+      "Paternal Aunt",
+      "Cousin",
+      "Maternal Aunt"
+    ],
+    "answer": "Sister-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Pankaj (M) and Divya (F) are a married couple with sons Rahul, Varun and daughters Kriti; Kavya is married to Rahul.\n• Hence, Kavya is the Sister-in-law of Kriti.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Sister-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Pranav is the brother of Harsh. Aishwarya is a girl. Harsh is the father of Aishwarya. How is Aishwarya related to Pranav?",
+    "options": [
+      "Cousin",
+      "Sister",
+      "Granddaughter",
+      "Niece"
+    ],
+    "answer": "Niece",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Pranav to Aishwarya: Pranav is the brother of Harsh.\n• Aishwarya is a girl.\n• Harsh is the father of Aishwarya.\n• Watch the question direction — we need what Aishwarya is to Pranav, which is Niece.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Niece). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Pallavi is the mother of Vaishali. Vaishali is the mother of Harsh. Vaishali is the sister of Tejas. How is Pallavi related to Harsh?",
+    "options": [
+      "Maternal Aunt",
+      "Great-grandmother",
+      "Mother",
+      "Maternal Grandmother"
+    ],
+    "answer": "Maternal Grandmother",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Pallavi is the mother of Vaishali.\n  – Vaishali is the mother of Harsh.\n  – Vaishali is the sister of Tejas.\n  – Tracing the family tree directly, Pallavi is the Maternal Grandmother of Harsh.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Maternal Grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Pointing to a photograph of a girl, Riya said, \"She is the daughter of my mother's only brother.\" How is the person in the photograph related to Riya?",
+    "options": [
+      "Brother-in-law",
+      "Nephew",
+      "Cousin",
+      "Sister"
+    ],
+    "answer": "Cousin",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Riya's mother's only brother is Rohan, and Anjali is Rohan's daughter.\n• Therefore, the person is Riya's Cousin.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Cousin). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A @ B' means 'A is the husband of B';\n'A + B' means 'A is the wife of B';\n'A % B' means 'A is the mother of B';\n'A ÷ B' means 'A is the sister of B'.\nThen in the expression 'A % B ÷ C % D', how is A related to D?",
+    "options": [
+      "Great-grandmother",
+      "Maternal Aunt",
+      "Mother",
+      "Maternal Grandmother"
+    ],
+    "answer": "Maternal Grandmother",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A % B ÷ C % D' using the given rules: A is the mother of B; C is the sister of C; C is the mother of D.\n• Combining these links, A is the Maternal Grandmother of D.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Maternal Grandmother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Shreya is the daughter of Riya. Amit is married to Riya. Mohit is married to Shruti. Tushar is the brother of Vikram. Shruti is the sister of Vikram. Amit is the father of Vikram. How is Mohit related to Riya?",
+    "options": [
+      "Son",
+      "Nephew",
+      "Son-in-law",
+      "Father-in-law"
+    ],
+    "answer": "Son-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Amit (M) and Riya (F) are a married couple with sons Vikram, Tushar and daughters Shruti, Shreya; Mohit is married to Shruti.\n• Hence, Mohit is the Son-in-law of Riya.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Son-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Meera is the mother of Suresh. Shruti is the mother of Meera. Meera is the daughter of Yash. How is Suresh related to Yash?",
+    "options": [
+      "Grandson",
+      "Son",
+      "Cousin",
+      "Nephew"
+    ],
+    "answer": "Grandson",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Yash to Suresh: Meera is the mother of Suresh.\n• Shruti is the mother of Meera.\n• Meera is the daughter of Yash.\n• Watch the question direction — we need what Suresh is to Yash, which is Grandson.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Grandson). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Rahul is the brother of Yash. Varun is the father of Rahul. Rahul is the father of Tanya. How is Varun related to Tanya?",
+    "options": [
+      "Maternal Grandfather",
+      "Father-in-law",
+      "Paternal Uncle",
+      "Paternal Grandfather"
+    ],
+    "answer": "Paternal Grandfather",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Rahul is the brother of Yash.\n  – Varun is the father of Rahul.\n  – Rahul is the father of Tanya.\n  – Tracing the family tree directly, Varun is the Paternal Grandfather of Tanya.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Paternal Grandfather). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Looking at a girl, Saurabh said, \"She is the daughter of the only son of my mother.\" How is the girl related to Saurabh?",
+    "options": [
+      "Niece",
+      "Daughter-in-law",
+      "Granddaughter",
+      "Daughter"
+    ],
+    "answer": "Daughter",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only son of Saurabh's mother is Saurabh.\n• Therefore, the person is Saurabh's Daughter.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Daughter). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A @ B' means 'A is the brother of B';\n'A ÷ B' means 'A is the mother of B';\n'A & B' means 'A is the sister of B';\n'A # B' means 'A is the husband of B'.\nThen in the expression 'A ÷ B @ C & D', how is A related to D?",
+    "options": [
+      "Mother",
+      "Sister",
+      "Daughter",
+      "Maternal Aunt"
+    ],
+    "answer": "Mother",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A ÷ B @ C & D' using the given rules: A is the mother of B; C is the brother of C; C is the sister of D.\n• Combining these links, A is the Mother of D.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Mother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Saurabh is the brother of Varun. Akshay is the father of Varun. Yash is married to Aditi. Aditi is the sister of Varun. Akshay is married to Neha. Radhika is the daughter of Neha. How is Yash related to Varun?",
+    "options": [
+      "Son-in-law",
+      "Cousin",
+      "Brother-in-law",
+      "Paternal Uncle"
+    ],
+    "answer": "Brother-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Akshay (M) and Neha (F) are a married couple with sons Varun, Saurabh and daughters Aditi, Radhika; Yash is married to Aditi.\n• Hence, Yash is the Brother-in-law of Varun.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Brother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Nikhil is the brother of Rajesh. Swati is a girl. Rajesh is the father of Swati. How is Swati related to Nikhil?",
+    "options": [
+      "Granddaughter",
+      "Sister",
+      "Niece",
+      "Nephew"
+    ],
+    "answer": "Niece",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Nikhil to Swati: Nikhil is the brother of Rajesh.\n• Swati is a girl.\n• Rajesh is the father of Swati.\n• Watch the question direction — we need what Swati is to Nikhil, which is Niece.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Niece). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Gaurav is the father of Sameer. Sameer is the father of Aditi. Sameer is the brother of Mohit. How is Aditi related to Gaurav?",
+    "options": [
+      "Niece",
+      "Daughter-in-law",
+      "Great-granddaughter",
+      "Granddaughter"
+    ],
+    "answer": "Granddaughter",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Gaurav is the father of Sameer.\n  – Sameer is the father of Aditi.\n  – Sameer is the brother of Mohit.\n  – Tracing the family tree directly, Aditi is the Granddaughter of Gaurav.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Granddaughter). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Pointing to a woman, Tanvi said, \"She is the wife of my sister's father.\" How is the woman related to Tanvi?",
+    "options": [
+      "Mother",
+      "Daughter",
+      "Paternal Aunt",
+      "Mother-in-law"
+    ],
+    "answer": "Mother",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: Tanvi's sister's father is Yash, and his wife is Simran.\n• Therefore, the person is Tanvi's Mother.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Mother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A + B' means 'A is the husband of B';\n'A − B' means 'A is the mother of B';\n'A % B' means 'A is the sister of B';\n'A ÷ B' means 'A is the father of B'.\nThen in the expression 'P − Q % R % S', how is P related to S?",
+    "options": [
+      "Mother",
+      "Maternal Aunt",
+      "Daughter",
+      "Sister"
+    ],
+    "answer": "Mother",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P − Q % R % S' using the given rules: P is the mother of Q; Q is the sister of R; R is the sister of S.\n• Combining these links, P is the Mother of S.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Mother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Sandeep is married to Kavya. Pankaj is married to Radhika. Pankaj is the father of Rajesh. Kavya is the sister of Rajesh. How is Radhika related to Sandeep?",
+    "options": [
+      "Mother",
+      "Paternal Grandmother",
+      "Paternal Aunt",
+      "Mother-in-law"
+    ],
+    "answer": "Mother-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Pankaj (M) and Radhika (F) are a married couple with sons Rajesh and daughters Kavya; Sandeep is married to Kavya.\n• Hence, Radhika is the Mother-in-law of Sandeep.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Mother-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Bhavna is the daughter of Aditi. Omkar is the father of Vivek. Aditi is the wife of Vivek. How is Aditi related to Sakshi?",
+    "options": [
+      "Daughter",
+      "Daughter-in-law",
+      "Niece",
+      "Sister-in-law"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Sakshi to Aditi: Bhavna is the daughter of Aditi.\n• Omkar is the father of Vivek.\n• Aditi is the wife of Vivek.\n• Watch the question direction — we need what Aditi is to Sakshi, which is Daughter-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Sameer is the father of Neha. Sameer is the brother of Ishaan. Deepak is the father of Sameer. How is Ishaan related to Neha?",
+    "options": [
+      "Maternal Uncle",
+      "Brother-in-law",
+      "Paternal Uncle",
+      "Father"
+    ],
+    "answer": "Paternal Uncle",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Sameer is the father of Neha.\n  – Sameer is the brother of Ishaan.\n  – Deepak is the father of Sameer.\n  – Tracing the family tree directly, Ishaan is the Paternal Uncle of Neha.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Paternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a man, Deepak said, \"He is the only son of my maternal grandfather.\" How is the man related to Deepak?",
+    "options": [
+      "Maternal Grandfather",
+      "Maternal Uncle",
+      "Brother",
+      "Brother-in-law"
+    ],
+    "answer": "Maternal Uncle",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only son of Deepak's maternal grandfather is Deepak's mother's brother Ankit.\n• Therefore, the person is Deepak's Maternal Uncle.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Maternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A % B' means 'A is the father of B';\n'A @ B' means 'A is the mother of B';\n'A # B' means 'A is the husband of B';\n'A × B' means 'A is the wife of B'.\nThen in the expression 'A % B % C @ D', how is A related to D?",
+    "options": [
+      "Paternal Grandfather",
+      "Paternal Uncle",
+      "Maternal Grandfather",
+      "Great-grandfather"
+    ],
+    "answer": "Great-grandfather",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'A % B % C @ D' using the given rules: A is the father of B; C is the father of C; C is the mother of D.\n• Combining these links, A is the Great-grandfather of D.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Great-grandfather). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Akshay is the brother of Kunal. Vivek is the father of Kunal. Ananya is married to Kunal. Vivek is married to Kriti. Simran is the sister of Kunal. Komal is the daughter of Kriti. How is Ananya related to Kriti?",
+    "options": [
+      "Granddaughter",
+      "Daughter-in-law",
+      "Niece",
+      "Daughter"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Vivek (M) and Kriti (F) are a married couple with sons Kunal, Akshay and daughters Simran, Komal; Ananya is married to Kunal.\n• Hence, Ananya is the Daughter-in-law of Kriti.\nStep 3: Check & Final Answer\nCorrect choice: Option B (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Tanya is the daughter of Divya. Divya is the wife of Aditya. Rohan is the father of Aditya. How is Divya related to Prachi?",
+    "options": [
+      "Daughter-in-law",
+      "Daughter",
+      "Sister-in-law",
+      "Mother-in-law"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Prachi to Divya: Tanya is the daughter of Divya.\n• Divya is the wife of Aditya.\n• Rohan is the father of Aditya.\n• Watch the question direction — we need what Divya is to Prachi, which is Daughter-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Nisha is the mother of Shreya. Shreya is the sister of Chetan. Shreya is the mother of Yash. How is Yash related to Chetan?",
+    "options": [
+      "Nephew",
+      "Brother",
+      "Niece",
+      "Cousin"
+    ],
+    "answer": "Nephew",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Stated relations:\n  – Nisha is the mother of Shreya.\n  – Shreya is the sister of Chetan.\n  – Shreya is the mother of Yash.\n  – Tracing the family tree directly, Yash is the Nephew of Chetan.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Nephew). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Pointing / Introduction",
+    "question": "Introducing a man, Shruti said, \"He is the only son of my maternal grandfather.\" How is the man related to Shruti?",
+    "options": [
+      "Maternal Uncle",
+      "Maternal Grandfather",
+      "Brother-in-law",
+      "Paternal Uncle"
+    ],
+    "answer": "Maternal Uncle",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Pointing / Introduction (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Break down the statement step by step: the only son of Shruti's maternal grandfather is Shruti's mother's brother Arjun.\n• Therefore, the person is Shruti's Maternal Uncle.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Maternal Uncle). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Coded Blood Relation (Basic)",
+    "question": "If 'A ÷ B' means 'A is the wife of B';\n'A % B' means 'A is the brother of B';\n'A & B' means 'A is the husband of B';\n'A − B' means 'A is the father of B'.\nThen in the expression 'P ÷ Q % R % S', how is P related to S?",
+    "options": [
+      "Mother-in-law",
+      "Cousin",
+      "Maternal Aunt",
+      "Sister-in-law"
+    ],
+    "answer": "Sister-in-law",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Coded Blood Relation (Basic) (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Decode 'P ÷ Q % R % S' using the given rules: P is the wife of Q; Q is the brother of R; R is the brother of S.\n• Combining these links, P is the Sister-in-law of S.\nStep 3: Check & Final Answer\nCorrect choice: Option D (Sister-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Basic Family Tree",
+    "question": "In a family: Nikhil is married to Prachi. Mansi is the daughter of Prachi. Nikhil is the father of Vikram. Aishwarya is the sister of Vikram. Aditya is the brother of Vikram. How is Vikram related to Aishwarya?",
+    "options": [
+      "Brother",
+      "Brother-in-law",
+      "Cousin",
+      "Father"
+    ],
+    "answer": "Brother",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Basic Family Tree (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Building the two-generation tree from the clues: Nikhil (M) and Prachi (F) are a married couple with sons Vikram, Aditya and daughters Aishwarya, Mansi.\n• Hence, Vikram is the Brother of Aishwarya.\nStep 3: Check & Final Answer\nCorrect choice: Option A (Brother). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  },
+  {
+    "id": "blood-relation-easy-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Blood Relation",
+    "difficulty": "easy",
+    "subtopic": "Direct Relation Chain",
+    "question": "Ananya is the wife of Tushar. Shreya is the daughter of Ananya. Chetan is the father of Tushar. How is Ananya related to Chetan?",
+    "options": [
+      "Sister-in-law",
+      "Niece",
+      "Daughter-in-law",
+      "Mother-in-law"
+    ],
+    "answer": "Daughter-in-law",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Blood Relation — Direct Relation Chain (Easy). Sketch a clean generation tree (parents above, siblings same row, spouses linked, M/F marked explicitly) and trace from the anchor person outward.\nStep 2: Step-by-Step Solution\n• Tracing carefully from Chetan to Ananya: Ananya is the wife of Tushar.\n• Shreya is the daughter of Ananya.\n• Chetan is the father of Tushar.\n• Watch the question direction — we need what Ananya is to Chetan, which is Daughter-in-law.\nStep 3: Check & Final Answer\nCorrect choice: Option C (Daughter-in-law). Walk back along the finished tree and confirm every required gender is explicitly forced by the clues.\nStep 4: Shortcut & Common Mistake\nFor 'pointing to' prompts, decode backward from 'my'. Pitfall: assuming gender from a person's name instead of stated relations."
+  }
+]

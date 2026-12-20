@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "perm-comb-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'UNIQUE' be arranged so that all the vowels always come together?",
+    "options": [
+      "6",
+      "360",
+      "288",
+      "72"
+    ],
+    "answer": "72",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'UNIQUE' has 4 vowels (U, I, U, E) and 2 consonants.\n• Treating the vowel block as 1 unit gives 3 units arranged in 6 ways; the vowels arrange internally in 12 ways.\n• Total = 6 × 12 = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option D (72). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'SECURITY' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "4320",
+      "2400",
+      "14400",
+      "36000"
+    ],
+    "answer": "14400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 5 consonants first in 5! = 120 ways.\n• This creates 6 gaps.\n• Place the 3 vowels in P(6, 3) = 120 ways.\n• Total = 120 × 120 = 14400.\n• Expanded calculation: P(6, 3) = 6 × 5 × 4 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (14400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'SHIFT' are listed in alphabetical (dictionary) order, what is the rank of 'SHIFT'?",
+    "options": [
+      "40",
+      "82",
+      "81",
+      "80"
+    ],
+    "answer": "81",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: F H I S T.\n• Counting words lexicographically before 'SHIFT' gives 80 words, so the rank of 'SHIFT' is 80 + 1 = 81.\nStep 3: Check & Final Answer\nCorrect choice: Option C (81). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many distinct ways can 9 differently colored beads be strung together to form a necklace (rotations and reflections considered identical)?",
+    "options": [
+      "181440",
+      "40320",
+      "362880",
+      "20160"
+    ],
+    "answer": "20160",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• For a necklace, clockwise and anticlockwise orders are identical: (9 - 1)!/2 = 40320/2 = 20160.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20160). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From 7 developers and 5 designers, in how many ways can a team of 5 be formed with at most 1 designer(s)?",
+    "options": [
+      "792",
+      "217",
+      "596",
+      "196"
+    ],
+    "answer": "196",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(5,0)×C(7,5)=21 + C(5,1)×C(7,4)=175 = 196.\n• Expanded calculation: C(7, 5) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option D (196). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 7 players is to be selected from 12 shortlisted candidates. In how many ways can this be done if Kavya and Ritu must always be included and Kunal must always be excluded?",
+    "options": [
+      "36",
+      "330",
+      "252",
+      "126"
+    ],
+    "answer": "126",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 2 included and remove 1 excluded: choose 5 more from the remaining 9 candidates.\n• Ways = C(9, 5) = 126.\n• Expanded calculation: C(9, 5) = (9 × 8 × 7 × 6) ÷ (4 × 3 × 2 × 1) = 3024 ÷ 24 = 126.\nStep 3: Check & Final Answer\nCorrect choice: Option D (126). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Divisibility by 2",
+    "question": "How many 3-digit numbers divisible by 2 can be formed using the digits {0, 3, 4, 7, 8, 9} if repetition of digits is allowed?",
+    "options": [
+      "90",
+      "94",
+      "86",
+      "96"
+    ],
+    "answer": "90",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Divisibility by 2 (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• A number is divisible by 2 when the last digit must be even (and the leading digit is non-zero).\n• Exact count of valid 3-digit numbers = 90.\nStep 3: Check & Final Answer\nCorrect choice: Option A (90). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "There are 9 points in a plane, out of which 3 are collinear (no other three are collinear). How many distinct straight lines can be drawn by joining pairs of these points?",
+    "options": [
+      "33",
+      "35",
+      "36",
+      "34"
+    ],
+    "answer": "34",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Lines = C(9, 2) - C(3, 2) + 1 = 36 - 3 + 1 = 34.\n• Expanded calculation: C(9, 2) = (9 × 8) ÷ (2 × 1) = 72 ÷ 2 = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option D (34). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "In how many ways can 17 identical notebooks be distributed among 4 students so that each student receives at least 2 notebooks?",
+    "options": [
+      "1140",
+      "56",
+      "220",
+      "560"
+    ],
+    "answer": "220",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Give 2 notebooks to each first (17 - 8 = 9 left).\n• Distribute remaining freely: C(9 + 4 - 1, 4 - 1) = C(12, 3) = 220.\n• Expanded calculation: C(12, 3) = (12 × 11 × 10) ÷ (3 × 2 × 1) = 1320 ÷ 6 = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option C (220). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 4 boys and 4 girls be seated in a row so that boys and girls sit alternately?",
+    "options": [
+      "1152",
+      "288",
+      "40320",
+      "576"
+    ],
+    "answer": "1152",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Pattern can be BGBG... or GBGB...\n• (2 ways).\n• Arrange boys in 4! and girls in 4!.\n• Total = 2 × 4! × 4! = 1152.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1152). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'SUBJECT' begin with a vowel and end with a consonant?",
+    "options": [
+      "3840",
+      "2400",
+      "240",
+      "1200"
+    ],
+    "answer": "1200",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• First letter: 2 vowel choices; last letter: 5 consonant choices; middle 5 letters in 5! ways.\n• Total = 1200.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1200). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "A quiz has 6 multiple-choice questions, each having 3 options. A candidate may answer or skip each question. In how many ways can the candidate attempt at least one question?",
+    "options": [
+      "729",
+      "4095",
+      "4096",
+      "4092"
+    ],
+    "answer": "4095",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each question has 4 states (pick one of 3 options, or skip).\n• Excluding skipping all: (4)^6 - 1 = 4095.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4095). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'PROFILE' be arranged so that all the vowels always come together?",
+    "options": [
+      "5040",
+      "720",
+      "120",
+      "4320"
+    ],
+    "answer": "720",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'PROFILE' has 3 vowels (O, I, E) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 120 ways; the vowels arrange internally in 6 ways.\n• Total = 120 × 6 = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option B (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'MAJORITY' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "36000",
+      "2400",
+      "14400",
+      "4320"
+    ],
+    "answer": "14400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 5 consonants first in 5! = 120 ways.\n• This creates 6 gaps.\n• Place the 3 vowels in P(6, 3) = 120 ways.\n• Total = 120 × 120 = 14400.\n• Expanded calculation: P(6, 3) = 6 × 5 × 4 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (14400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'BYTE' are listed in alphabetical (dictionary) order, what is the rank of 'BYTE'?",
+    "options": [
+      "19",
+      "7",
+      "5",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: B E T Y.\n• Counting words lexicographically before 'BYTE' gives 5 words, so the rank of 'BYTE' is 5 + 1 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many ways can 7 friends be seated around a round table if Priya and Dhruv must always sit next to each other?",
+    "options": [
+      "720",
+      "240",
+      "120",
+      "1440"
+    ],
+    "answer": "240",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Treat (Priya, Dhruv) as 1 unit → 6 units in a circle = (5)! = 120 ways, × 2! internal swaps = 240.\nStep 3: Check & Final Answer\nCorrect choice: Option B (240). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 8 men and 5 women, a committee of 4 members is to be formed. In how many ways can this be done so that there are at least 2 women?",
+    "options": [
+      "350",
+      "715",
+      "435",
+      "365"
+    ],
+    "answer": "365",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(5,2)×C(8,2)=280 + C(5,3)×C(8,1)=80 + C(5,4)×C(8,0)=5 = 365.\n• Expanded calculation: C(5, 2) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option D (365). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 6 players is to be selected from 13 shortlisted candidates. In how many ways can this be done if Nikhil must always be included and Kunal must always be excluded?",
+    "options": [
+      "924",
+      "792",
+      "1716",
+      "462"
+    ],
+    "answer": "462",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 1 included and remove 1 excluded: choose 5 more from the remaining 11 candidates.\n• Ways = C(11, 5) = 462.\n• Expanded calculation: C(11, 5) = (11 × 10 × 9 × 8 × 7) ÷ (5 × 4 × 3 × 2 × 1) = 55440 ÷ 120 = 462.\nStep 3: Check & Final Answer\nCorrect choice: Option D (462). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "Out of 11 points in a plane, exactly 5 points lie on a single straight line (no other three are collinear). How many distinct triangles can be formed using these points as vertices?",
+    "options": [
+      "156",
+      "155",
+      "165",
+      "20"
+    ],
+    "answer": "155",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Triangles = C(11, 3) - C(5, 3) = 165 - 10 = 155.\n• Expanded calculation: C(11, 3) = (11 × 10 × 9) ÷ (3 × 2 × 1) = 990 ÷ 6 = 165.\nStep 3: Check & Final Answer\nCorrect choice: Option B (155). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "In how many ways can 17 identical notebooks be distributed among 5 students so that each student receives at least 2 notebooks?",
+    "options": [
+      "1820",
+      "15",
+      "5985",
+      "330"
+    ],
+    "answer": "330",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Give 2 notebooks to each first (17 - 10 = 7 left).\n• Distribute remaining freely: C(7 + 5 - 1, 5 - 1) = C(11, 4) = 330.\n• Expanded calculation: C(11, 4) = (11 × 10 × 9 × 8) ÷ (4 × 3 × 2 × 1) = 7920 ÷ 24 = 330.\nStep 3: Check & Final Answer\nCorrect choice: Option D (330). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 4 boys and 3 girls stand in a row so that no two girls stand next to each other?",
+    "options": [
+      "4320",
+      "240",
+      "1440",
+      "720"
+    ],
+    "answer": "1440",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 boys in 4! = 24 ways, creating 5 gaps.\n• Place the 3 girls in P(5, 3) = 60 ways.\n• Total = 1440.\n• Expanded calculation: P(5, 3) = 5 × 4 × 3 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1440). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'SURFACE' begin with a vowel and end with a consonant?",
+    "options": [
+      "2880",
+      "1440",
+      "3600",
+      "360"
+    ],
+    "answer": "1440",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• First letter: 3 vowel choices; last letter: 4 consonant choices; middle 5 letters in 5! ways.\n• Total = 1440.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1440). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Kunal has 6 books on a desk. In how many ways can Kunal select at least 2 books to carry?",
+    "options": [
+      "64",
+      "57",
+      "58",
+      "63"
+    ],
+    "answer": "57",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total subsets = 2^6; subtract empty set (1) and singletons (6): 2^6 - 1 - 6 = 57.\nStep 3: Check & Final Answer\nCorrect choice: Option B (57). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'SUMMARY' be arranged so that all the vowels always come together?",
+    "options": [
+      "360",
+      "1800",
+      "2520",
+      "720"
+    ],
+    "answer": "720",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'SUMMARY' has 2 vowels (U, A) and 5 consonants.\n• Treating the vowel block as 1 unit gives 6 units arranged in 360 ways; the vowels arrange internally in 2 ways.\n• Total = 360 × 2 = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option D (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'ISOLATED' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "120",
+      "37440",
+      "2880",
+      "40320"
+    ],
+    "answer": "2880",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 consonants first in 4! = 24 ways.\n• This creates 5 gaps.\n• Place the 4 vowels in P(5, 4) = 120 ways.\n• Total = 24 × 120 = 2880.\n• Expanded calculation: P(5, 4) = 5 × 4 × 3 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2880). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many ways can 9 different keys be arranged on a circular keyring (flipping allowed)?",
+    "options": [
+      "5040",
+      "181440",
+      "20160",
+      "40320"
+    ],
+    "answer": "20160",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since a keyring can be flipped, distinct arrangements = (9 - 1)!/2 = 20160.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20160). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 5 men and 4 women, a committee of 6 members is to be formed. In how many ways can this be done so that there are at least 2 women?",
+    "options": [
+      "4",
+      "80",
+      "84",
+      "74"
+    ],
+    "answer": "80",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(4,2)×C(5,4)=30 + C(4,3)×C(5,3)=40 + C(4,4)×C(5,2)=10 = 80.\n• Expanded calculation: C(4, 2) = (4 × 3) ÷ (2 × 1) = 12 ÷ 2 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (80). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 5 players is to be selected from 10 shortlisted candidates. In how many ways can this be done if Bhavna and Abhishek must always be included and Gaurav must always be excluded?",
+    "options": [
+      "21",
+      "35",
+      "56",
+      "126"
+    ],
+    "answer": "35",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 2 included and remove 1 excluded: choose 3 more from the remaining 7 candidates.\n• Ways = C(7, 3) = 35.\n• Expanded calculation: C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "Find the number of positive integer solutions to x₁ + x₂ + ... + x_5 = 11 (i.e., each variable ≥ 1).",
+    "options": [
+      "210",
+      "252",
+      "462",
+      "1365"
+    ],
+    "answer": "210",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Positive solutions = C(11 - 1, 5 - 1) = C(10, 4) = 210.\n• Expanded calculation: C(10, 4) = (10 × 9 × 8 × 7) ÷ (4 × 3 × 2 × 1) = 5040 ÷ 24 = 210.\nStep 3: Check & Final Answer\nCorrect choice: Option A (210). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 6 boys and 5 girls be seated in a row so that no two boys sit adjacent to each other?",
+    "options": [
+      "172800",
+      "14400",
+      "17280",
+      "86400"
+    ],
+    "answer": "86400",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Only alternating arrangement B G B ...\n• G B works: arrange boys in 6! and girls in 5!.\n• Total = 6! × 5! = 86400.\nStep 3: Check & Final Answer\nCorrect choice: Option D (86400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'DAUGHTER' begin with a vowel and end with a consonant?",
+    "options": [
+      "10800",
+      "29520",
+      "21600",
+      "2160"
+    ],
+    "answer": "10800",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• First letter: 3 vowel choices; last letter: 5 consonant choices; middle 6 letters in 6! ways.\n• Total = 10800.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10800). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Riya has 7 close friends. In how many ways can Riya invite one or more of them to a dinner party?",
+    "options": [
+      "126",
+      "21",
+      "128",
+      "127"
+    ],
+    "answer": "127",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each friend can be invited or not (2 choices each), excluding inviting zero friends: 2^7 - 1 = 127.\nStep 3: Check & Final Answer\nCorrect choice: Option D (127). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'PICTURE' be arranged so that all the vowels always come together?",
+    "options": [
+      "120",
+      "720",
+      "4320",
+      "5040"
+    ],
+    "answer": "720",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'PICTURE' has 3 vowels (I, U, E) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 120 ways; the vowels arrange internally in 6 ways.\n• Total = 120 × 6 = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option B (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'TRAIN' are listed in alphabetical (dictionary) order, what is the rank of 'TRAIN'?",
+    "options": [
+      "115",
+      "6",
+      "116",
+      "114"
+    ],
+    "answer": "115",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: A I N R T.\n• Counting words lexicographically before 'TRAIN' gives 114 words, so the rank of 'TRAIN' is 114 + 1 = 115.\nStep 3: Check & Final Answer\nCorrect choice: Option A (115). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many ways can 7 different keys be arranged on a circular keyring (flipping allowed)?",
+    "options": [
+      "720",
+      "360",
+      "2520",
+      "120"
+    ],
+    "answer": "360",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since a keyring can be flipped, distinct arrangements = (7 - 1)!/2 = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option B (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 6 men and 4 women, a committee of 6 members is to be formed. In how many ways can this be done so that there are at least 3 women?",
+    "options": [
+      "96",
+      "95",
+      "115",
+      "210"
+    ],
+    "answer": "95",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(4,3)×C(6,3)=80 + C(4,4)×C(6,2)=15 = 95.\n• Expanded calculation: C(4, 3) = (4) ÷ (1) = 4 ÷ 1 = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (95). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 6 players is to be selected from 11 shortlisted candidates. In how many ways can this be done if Pooja must always be included and Sonal and Divya must always be excluded?",
+    "options": [
+      "84",
+      "252",
+      "28",
+      "56"
+    ],
+    "answer": "56",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 1 included and remove 2 excluded: choose 5 more from the remaining 8 candidates.\n• Ways = C(8, 5) = 56.\n• Expanded calculation: C(8, 5) = (8 × 7 × 6) ÷ (3 × 2 × 1) = 336 ÷ 6 = 56.\nStep 3: Check & Final Answer\nCorrect choice: Option D (56). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Divisibility by 2",
+    "question": "How many 3-digit numbers divisible by 2 can be formed using the digits {0, 1, 4, 7, 8, 9} if repetition of digits is allowed?",
+    "options": [
+      "86",
+      "94",
+      "90",
+      "96"
+    ],
+    "answer": "90",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Divisibility by 2 (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• A number is divisible by 2 when the last digit must be even (and the leading digit is non-zero).\n• Exact count of valid 3-digit numbers = 90.\nStep 3: Check & Final Answer\nCorrect choice: Option C (90). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "Out of 15 points in a plane, exactly 4 points lie on a single straight line (no other three are collinear). How many distinct triangles can be formed using these points as vertices?",
+    "options": [
+      "455",
+      "452",
+      "451",
+      "165"
+    ],
+    "answer": "451",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Triangles = C(15, 3) - C(4, 3) = 455 - 4 = 451.\n• Expanded calculation: C(15, 3) = (15 × 14 × 13) ÷ (3 × 2 × 1) = 2730 ÷ 6 = 455.\nStep 3: Check & Final Answer\nCorrect choice: Option C (451). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "In how many ways can 21 identical notebooks be distributed among 4 students so that each student receives at least 3 notebooks?",
+    "options": [
+      "56",
+      "1140",
+      "220",
+      "2024"
+    ],
+    "answer": "220",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Give 3 notebooks to each first (21 - 12 = 9 left).\n• Distribute remaining freely: C(9 + 4 - 1, 4 - 1) = C(12, 3) = 220.\n• Expanded calculation: C(12, 3) = (12 × 11 × 10) ÷ (3 × 2 × 1) = 1320 ÷ 6 = 220.\nStep 3: Check & Final Answer\nCorrect choice: Option C (220). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 5 boys and 4 girls be seated in a row so that no two boys sit adjacent to each other?",
+    "options": [
+      "720",
+      "576",
+      "2880",
+      "5760"
+    ],
+    "answer": "2880",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Only alternating arrangement B G B ...\n• G B works: arrange boys in 5! and girls in 4!.\n• Total = 5! × 4! = 2880.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2880). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'FORMULA' begin with a vowel and end with a consonant?",
+    "options": [
+      "1440",
+      "3600",
+      "360",
+      "2880"
+    ],
+    "answer": "1440",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• First letter: 3 vowel choices; last letter: 4 consonant choices; middle 5 letters in 5! ways.\n• Total = 1440.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1440). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "A quiz has 7 multiple-choice questions, each having 3 options. A candidate may answer or skip each question. In how many ways can the candidate attempt at least one question?",
+    "options": [
+      "16383",
+      "2187",
+      "16384",
+      "16380"
+    ],
+    "answer": "16383",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each question has 4 states (pick one of 3 options, or skip).\n• Excluding skipping all: (4)^7 - 1 = 16383.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16383). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'INTEGER' be arranged so that all the vowels always come together?",
+    "options": [
+      "2520",
+      "120",
+      "360",
+      "2160"
+    ],
+    "answer": "360",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'INTEGER' has 3 vowels (I, E, E) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 120 ways; the vowels arrange internally in 3 ways.\n• Total = 120 × 3 = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option C (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'COMPUTE' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "720",
+      "4320",
+      "1440",
+      "240"
+    ],
+    "answer": "1440",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 consonants first in 4! = 24 ways.\n• This creates 5 gaps.\n• Place the 3 vowels in P(5, 3) = 60 ways.\n• Total = 24 × 60 = 1440.\n• Expanded calculation: P(5, 3) = 5 × 4 × 3 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1440). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'LOGIC' are listed in alphabetical (dictionary) order, what is the rank of 'LOGIC'?",
+    "options": [
+      "27",
+      "93",
+      "94",
+      "95"
+    ],
+    "answer": "94",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: C G I L O.\n• Counting words lexicographically before 'LOGIC' gives 93 words, so the rank of 'LOGIC' is 93 + 1 = 94.\nStep 3: Check & Final Answer\nCorrect choice: Option C (94). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 8 men and 5 women, a committee of 5 members is to be formed. In how many ways can this be done so that there are at least 3 women?",
+    "options": [
+      "321",
+      "1287",
+      "377",
+      "966"
+    ],
+    "answer": "321",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(5,3)×C(8,2)=280 + C(5,4)×C(8,1)=40 + C(5,5)×C(8,0)=1 = 321.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option A (321). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 7 players is to be selected from 10 shortlisted candidates. In how many ways can this be done if Varun must always be included and Akshay must always be excluded?",
+    "options": [
+      "36",
+      "28",
+      "84",
+      "8"
+    ],
+    "answer": "28",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 1 included and remove 1 excluded: choose 6 more from the remaining 8 candidates.\n• Ways = C(8, 6) = 28.\n• Expanded calculation: C(8, 6) = (8 × 7) ÷ (2 × 1) = 56 ÷ 2 = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option B (28). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Divisibility by 5",
+    "question": "How many 3-digit numbers divisible by 5 can be formed using the digits {5, 6, 8, 9} if repetition of digits is not allowed?",
+    "options": [
+      "6",
+      "12",
+      "2",
+      "10"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Divisibility by 5 (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• A number is divisible by 5 when the last digit must be 0 or 5 (and the leading digit is non-zero).\n• Exact count of valid 3-digit numbers = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "Out of 14 points in a plane, exactly 7 points lie on a single straight line (no other three are collinear). How many distinct triangles can be formed using these points as vertices?",
+    "options": [
+      "35",
+      "364",
+      "330",
+      "329"
+    ],
+    "answer": "329",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Triangles = C(14, 3) - C(7, 3) = 364 - 35 = 329.\n• Expanded calculation: C(14, 3) = (14 × 13 × 12) ÷ (3 × 2 × 1) = 2184 ÷ 6 = 364.\nStep 3: Check & Final Answer\nCorrect choice: Option D (329). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "Find the number of positive integer solutions to x₁ + x₂ + ... + x_3 = 9 (i.e., each variable ≥ 1).",
+    "options": [
+      "56",
+      "55",
+      "28",
+      "84"
+    ],
+    "answer": "28",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Positive solutions = C(9 - 1, 3 - 1) = C(8, 2) = 28.\n• Expanded calculation: C(8, 2) = (8 × 7) ÷ (2 × 1) = 56 ÷ 2 = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option C (28). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 4 boys and 4 girls stand in a row so that no two girls stand next to each other?",
+    "options": [
+      "5760",
+      "120",
+      "37440",
+      "2880"
+    ],
+    "answer": "2880",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 boys in 4! = 24 ways, creating 5 gaps.\n• Place the 4 girls in P(5, 4) = 120 ways.\n• Total = 2880.\n• Expanded calculation: P(5, 4) = 5 × 4 × 3 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2880). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'EQUATION' start and end with a vowel?",
+    "options": [
+      "14400",
+      "3600",
+      "28800",
+      "25920"
+    ],
+    "answer": "14400",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Choose start & end vowels in P(5, 2) = 20 ways; arrange the remaining 6 letters in 6! ways.\n• Total = 14400.\n• Expanded calculation: P(5, 2) = 5 × 4 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option A (14400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Vaishali has 9 close friends. In how many ways can Vaishali invite one or more of them to a dinner party?",
+    "options": [
+      "510",
+      "36",
+      "512",
+      "511"
+    ],
+    "answer": "511",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each friend can be invited or not (2 choices each), excluding inviting zero friends: 2^9 - 1 = 511.\nStep 3: Check & Final Answer\nCorrect choice: Option D (511). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'MIDDLE' be arranged so that all the vowels always come together?",
+    "options": [
+      "120",
+      "240",
+      "60",
+      "360"
+    ],
+    "answer": "120",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'MIDDLE' has 2 vowels (I, E) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 60 ways; the vowels arrange internally in 2 ways.\n• Total = 60 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'SUBJECT' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "3600",
+      "5040",
+      "1440",
+      "1800"
+    ],
+    "answer": "3600",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 5 consonants first in 5! = 120 ways.\n• This creates 6 gaps.\n• Place the 2 vowels in P(6, 2) = 30 ways.\n• Total = 120 × 30 = 3600.\n• Expanded calculation: P(6, 2) = 6 × 5 = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3600). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'HOST' are listed in alphabetical (dictionary) order, what is the rank of 'HOST'?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "24"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: H O S T.\n• Counting words lexicographically before 'HOST' gives 0 words, so the rank of 'HOST' is 0 + 1 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many distinct ways can 7 differently colored beads be strung together to form a necklace (rotations and reflections considered identical)?",
+    "options": [
+      "720",
+      "5040",
+      "2520",
+      "360"
+    ],
+    "answer": "360",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• For a necklace, clockwise and anticlockwise orders are identical: (7 - 1)!/2 = 720/2 = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option D (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 5 men and 6 women, a committee of 4 members is to be formed. In how many ways can this be done so that there are at least 3 women?",
+    "options": [
+      "120",
+      "215",
+      "330",
+      "115"
+    ],
+    "answer": "115",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(6,3)×C(5,1)=100 + C(6,4)×C(5,0)=15 = 115.\n• Expanded calculation: C(6, 3) = (6 × 5 × 4) ÷ (3 × 2 × 1) = 120 ÷ 6 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option D (115). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 6 players is to be selected from 15 shortlisted candidates. In how many ways can this be done if Chetan must always be included and Tanvi and Mansi must always be excluded?",
+    "options": [
+      "792",
+      "924",
+      "2002",
+      "1716"
+    ],
+    "answer": "792",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 1 included and remove 2 excluded: choose 5 more from the remaining 12 candidates.\n• Ways = C(12, 5) = 792.\n• Expanded calculation: C(12, 5) = (12 × 11 × 10 × 9 × 8) ÷ (5 × 4 × 3 × 2 × 1) = 95040 ÷ 120 = 792.\nStep 3: Check & Final Answer\nCorrect choice: Option A (792). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Divisibility by 5",
+    "question": "How many 3-digit numbers divisible by 5 can be formed using the digits {1, 2, 3, 4, 5} if repetition of digits is not allowed?",
+    "options": [
+      "12",
+      "18",
+      "8",
+      "16"
+    ],
+    "answer": "12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Divisibility by 5 (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• A number is divisible by 5 when the last digit must be 0 or 5 (and the leading digit is non-zero).\n• Exact count of valid 3-digit numbers = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "Out of 10 points in a plane, exactly 3 points lie on a single straight line (no other three are collinear). How many distinct triangles can be formed using these points as vertices?",
+    "options": [
+      "119",
+      "120",
+      "35",
+      "122"
+    ],
+    "answer": "119",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Triangles = C(10, 3) - C(3, 3) = 120 - 1 = 119.\n• Expanded calculation: C(10, 3) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 720 ÷ 6 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (119). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "Find the number of positive integer solutions to x₁ + x₂ + ... + x_5 = 17 (i.e., each variable ≥ 1).",
+    "options": [
+      "6188",
+      "5985",
+      "1820",
+      "4368"
+    ],
+    "answer": "1820",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Positive solutions = C(17 - 1, 5 - 1) = C(16, 4) = 1820.\n• Expanded calculation: C(16, 4) = (16 × 15 × 14 × 13) ÷ (4 × 3 × 2 × 1) = 43680 ÷ 24 = 1820.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1820). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'POINTER' start and end with a vowel?",
+    "options": [
+      "720",
+      "4320",
+      "1440",
+      "360"
+    ],
+    "answer": "720",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Choose start & end vowels in P(3, 2) = 6 ways; arrange the remaining 5 letters in 5! ways.\n• Total = 720.\n• Expanded calculation: P(3, 2) = 3 × 2 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Tejas has 8 close friends. In how many ways can Tejas invite one or more of them to a dinner party?",
+    "options": [
+      "255",
+      "256",
+      "28",
+      "254"
+    ],
+    "answer": "255",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each friend can be invited or not (2 choices each), excluding inviting zero friends: 2^8 - 1 = 255.\nStep 3: Check & Final Answer\nCorrect choice: Option A (255). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'TOGGLE' be arranged so that all the vowels always come together?",
+    "options": [
+      "360",
+      "60",
+      "240",
+      "120"
+    ],
+    "answer": "120",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'TOGGLE' has 2 vowels (O, E) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 60 ways; the vowels arrange internally in 2 ways.\n• Total = 60 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option D (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'JOURNEY' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "1440",
+      "720",
+      "4320",
+      "240"
+    ],
+    "answer": "1440",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 consonants first in 4! = 24 ways.\n• This creates 5 gaps.\n• Place the 3 vowels in P(5, 3) = 60 ways.\n• Total = 24 × 60 = 1440.\n• Expanded calculation: P(5, 3) = 5 × 4 × 3 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1440). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'PLANT' are listed in alphabetical (dictionary) order, what is the rank of 'PLANT'?",
+    "options": [
+      "80",
+      "79",
+      "78",
+      "42"
+    ],
+    "answer": "79",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: A L N P T.\n• Counting words lexicographically before 'PLANT' gives 78 words, so the rank of 'PLANT' is 78 + 1 = 79.\nStep 3: Check & Final Answer\nCorrect choice: Option B (79). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many ways can 6 different keys be arranged on a circular keyring (flipping allowed)?",
+    "options": [
+      "60",
+      "24",
+      "360",
+      "120"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since a keyring can be flipped, distinct arrangements = (6 - 1)!/2 = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option A (60). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From 5 developers and 6 designers, in how many ways can a team of 6 be formed with at most 2 designer(s)?",
+    "options": [
+      "81",
+      "462",
+      "381",
+      "66"
+    ],
+    "answer": "81",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(6,1)×C(5,5)=6 + C(6,2)×C(5,4)=75 = 81.\n• Expanded calculation: C(6, 1) = (6) ÷ (1) = 6 ÷ 1 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (81). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 6 players is to be selected from 10 shortlisted candidates. In how many ways can this be done if Tushar and Neha must always be included and Siddharth and Komal must always be excluded?",
+    "options": [
+      "15",
+      "70",
+      "1",
+      "28"
+    ],
+    "answer": "15",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 2 included and remove 2 excluded: choose 4 more from the remaining 6 candidates.\n• Ways = C(6, 4) = 15.\n• Expanded calculation: C(6, 4) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Divisibility by 4",
+    "question": "How many 3-digit numbers divisible by 4 can be formed using the digits {4, 5, 6, 7, 8} if repetition of digits is not allowed?",
+    "options": [
+      "14",
+      "22",
+      "24",
+      "18"
+    ],
+    "answer": "18",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Divisibility by 4 (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• A number is divisible by 4 when the last two digits must form a multiple of 4 (and the leading digit is non-zero).\n• Exact count of valid 3-digit numbers = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option D (18). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "There are 9 points in a plane, out of which 4 are collinear (no other three are collinear). How many distinct straight lines can be drawn by joining pairs of these points?",
+    "options": [
+      "31",
+      "32",
+      "36",
+      "30"
+    ],
+    "answer": "31",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Lines = C(9, 2) - C(4, 2) + 1 = 36 - 6 + 1 = 31.\n• Expanded calculation: C(9, 2) = (9 × 8) ÷ (2 × 1) = 72 ÷ 2 = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option A (31). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "In how many ways can 19 identical notebooks be distributed among 5 students so that each student receives at least 2 notebooks?",
+    "options": [
+      "70",
+      "3060",
+      "8855",
+      "715"
+    ],
+    "answer": "715",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Give 2 notebooks to each first (19 - 10 = 9 left).\n• Distribute remaining freely: C(9 + 5 - 1, 5 - 1) = C(13, 4) = 715.\n• Expanded calculation: C(13, 4) = (13 × 12 × 11 × 10) ÷ (4 × 3 × 2 × 1) = 17160 ÷ 24 = 715.\nStep 3: Check & Final Answer\nCorrect choice: Option D (715). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 6 boys and 4 girls stand in a row so that no two girls stand next to each other?",
+    "options": [
+      "3507840",
+      "120960",
+      "604800",
+      "25200"
+    ],
+    "answer": "604800",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 6 boys in 6! = 720 ways, creating 7 gaps.\n• Place the 4 girls in P(7, 4) = 840 ways.\n• Total = 604800.\n• Expanded calculation: P(7, 4) = 7 × 6 × 5 × 4 = 840.\nStep 3: Check & Final Answer\nCorrect choice: Option C (604800). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'CLUSTER' start and end with a consonant?",
+    "options": [
+      "240",
+      "2400",
+      "4800",
+      "2640"
+    ],
+    "answer": "2400",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Choose start & end consonants in P(5, 2) = 20 ways; arrange middle 5 letters in 5! ways.\n• Total = 2400.\n• Expanded calculation: P(5, 2) = 5 × 4 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Varun has 6 close friends. In how many ways can Varun invite one or more of them to a dinner party?",
+    "options": [
+      "63",
+      "15",
+      "64",
+      "62"
+    ],
+    "answer": "63",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each friend can be invited or not (2 choices each), excluding inviting zero friends: 2^6 - 1 = 63.\nStep 3: Check & Final Answer\nCorrect choice: Option A (63). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'RELATION' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "2880",
+      "40320",
+      "120",
+      "37440"
+    ],
+    "answer": "2880",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 consonants first in 4! = 24 ways.\n• This creates 5 gaps.\n• Place the 4 vowels in P(5, 4) = 120 ways.\n• Total = 24 × 120 = 2880.\n• Expanded calculation: P(5, 4) = 5 × 4 × 3 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2880). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many distinct ways can 8 differently colored beads be strung together to form a necklace (rotations and reflections considered identical)?",
+    "options": [
+      "5040",
+      "20160",
+      "2520",
+      "40320"
+    ],
+    "answer": "2520",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• For a necklace, clockwise and anticlockwise orders are identical: (8 - 1)!/2 = 5040/2 = 2520.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2520). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From 7 developers and 4 designers, in how many ways can a team of 4 be formed with at most 1 designer(s)?",
+    "options": [
+      "175",
+      "330",
+      "155",
+      "210"
+    ],
+    "answer": "175",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(4,0)×C(7,4)=35 + C(4,1)×C(7,3)=140 = 175.\n• Expanded calculation: C(7, 4) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option A (175). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 4 players is to be selected from 14 shortlisted candidates. In how many ways can this be done if Shruti must always be included and Sneha and Vivek must always be excluded?",
+    "options": [
+      "286",
+      "330",
+      "495",
+      "165"
+    ],
+    "answer": "165",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 1 included and remove 2 excluded: choose 3 more from the remaining 11 candidates.\n• Ways = C(11, 3) = 165.\n• Expanded calculation: C(11, 3) = (11 × 10 × 9) ÷ (3 × 2 × 1) = 990 ÷ 6 = 165.\nStep 3: Check & Final Answer\nCorrect choice: Option D (165). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "There are 9 points in a plane, out of which 5 are collinear (no other three are collinear). How many distinct straight lines can be drawn by joining pairs of these points?",
+    "options": [
+      "28",
+      "36",
+      "27",
+      "26"
+    ],
+    "answer": "27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Lines = C(9, 2) - C(5, 2) + 1 = 36 - 10 + 1 = 27.\n• Expanded calculation: C(9, 2) = (9 × 8) ÷ (2 × 1) = 72 ÷ 2 = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "In how many ways can 21 identical notebooks be distributed among 5 students so that each student receives at least 3 notebooks?",
+    "options": [
+      "210",
+      "5",
+      "4845",
+      "12650"
+    ],
+    "answer": "210",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Give 3 notebooks to each first (21 - 15 = 6 left).\n• Distribute remaining freely: C(6 + 5 - 1, 5 - 1) = C(10, 4) = 210.\n• Expanded calculation: C(10, 4) = (10 × 9 × 8 × 7) ÷ (4 × 3 × 2 × 1) = 5040 ÷ 24 = 210.\nStep 3: Check & Final Answer\nCorrect choice: Option A (210). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'MINUTES' start and end with a consonant?",
+    "options": [
+      "2880",
+      "360",
+      "3600",
+      "1440"
+    ],
+    "answer": "1440",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Choose start & end consonants in P(4, 2) = 12 ways; arrange middle 5 letters in 5! ways.\n• Total = 1440.\n• Expanded calculation: P(4, 2) = 4 × 3 = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1440). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Ananya has 8 close friends. In how many ways can Ananya invite one or more of them to a dinner party?",
+    "options": [
+      "256",
+      "255",
+      "28",
+      "254"
+    ],
+    "answer": "255",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each friend can be invited or not (2 choices each), excluding inviting zero friends: 2^8 - 1 = 255.\nStep 3: Check & Final Answer\nCorrect choice: Option B (255). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'SELECT' be arranged so that all the vowels always come together?",
+    "options": [
+      "240",
+      "120",
+      "360",
+      "135"
+    ],
+    "answer": "120",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'SELECT' has 2 vowels (E, E) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 120 ways; the vowels arrange internally in 1 ways.\n• Total = 120 × 1 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option B (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'HTML' are listed in alphabetical (dictionary) order, what is the rank of 'HTML'?",
+    "options": [
+      "5",
+      "19",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: H L M T.\n• Counting words lexicographically before 'HTML' gives 5 words, so the rank of 'HTML' is 5 + 1 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (6). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Circular Permutation",
+    "question": "In how many ways can 5 friends be seated around a round table if Prachi and Ananya must always sit next to each other?",
+    "options": [
+      "24",
+      "12",
+      "6",
+      "48"
+    ],
+    "answer": "12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Circular Permutation (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Treat (Prachi, Ananya) as 1 unit → 4 units in a circle = (3)! = 6 ways, × 2! internal swaps = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 7 men and 7 women, a committee of 5 members is to be formed. In how many ways can this be done so that there are at least 3 women?",
+    "options": [
+      "1022",
+      "2002",
+      "1001",
+      "966"
+    ],
+    "answer": "1001",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(7,3)×C(7,2)=735 + C(7,4)×C(7,1)=245 + C(7,5)×C(7,0)=21 = 1001.\n• Expanded calculation: C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1001). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Inclusion/Exclusion Selection",
+    "question": "A squad of 5 players is to be selected from 13 shortlisted candidates. In how many ways can this be done if Pankaj must always be included and Tarun must always be excluded?",
+    "options": [
+      "792",
+      "330",
+      "462",
+      "495"
+    ],
+    "answer": "330",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Inclusion/Exclusion Selection (Medium). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Fix 1 included and remove 1 excluded: choose 4 more from the remaining 11 candidates.\n• Ways = C(11, 4) = 330.\n• Expanded calculation: C(11, 4) = (11 × 10 × 9 × 8) ÷ (4 × 3 × 2 × 1) = 7920 ÷ 24 = 330.\nStep 3: Check & Final Answer\nCorrect choice: Option B (330). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Divisibility by 4",
+    "question": "How many 4-digit numbers divisible by 4 can be formed using the digits {0, 1, 4, 5, 7} if repetition of digits is not allowed?",
+    "options": [
+      "8",
+      "16",
+      "18",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Divisibility by 4 (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• A number is divisible by 4 when the last two digits must form a multiple of 4 (and the leading digit is non-zero).\n• Exact count of valid 4-digit numbers = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Points, Lines & Triangles",
+    "question": "There are 16 points in a plane, out of which 5 are collinear (no other three are collinear). How many distinct straight lines can be drawn by joining pairs of these points?",
+    "options": [
+      "112",
+      "120",
+      "110",
+      "111"
+    ],
+    "answer": "111",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Points, Lines & Triangles (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Lines = C(16, 2) - C(5, 2) + 1 = 120 - 10 + 1 = 111.\n• Expanded calculation: C(16, 2) = (16 × 15) ÷ (2 × 1) = 240 ÷ 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option D (111). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Stars & Bars",
+    "question": "Find the number of positive integer solutions to x₁ + x₂ + ... + x_4 = 9 (i.e., each variable ≥ 1).",
+    "options": [
+      "126",
+      "70",
+      "220",
+      "56"
+    ],
+    "answer": "56",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Stars & Bars (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Positive solutions = C(9 - 1, 4 - 1) = C(8, 3) = 56.\n• Expanded calculation: C(8, 3) = (8 × 7 × 6) ÷ (3 × 2 × 1) = 336 ÷ 6 = 56.\nStep 3: Check & Final Answer\nCorrect choice: Option D (56). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Alternating / Gap Seating",
+    "question": "In how many ways can 3 boys and 3 girls be seated in a row so that boys and girls sit alternately?",
+    "options": [
+      "720",
+      "36",
+      "72",
+      "18"
+    ],
+    "answer": "72",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Alternating / Gap Seating (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Pattern can be BGBG... or GBGB...\n• (2 ways).\n• Arrange boys in 3! and girls in 3!.\n• Total = 2 × 3! × 3! = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option C (72). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Restricted Word Ends",
+    "question": "How many distinct arrangements of the letters of 'CLUSTER' begin with a vowel and end with a consonant?",
+    "options": [
+      "3840",
+      "2400",
+      "1200",
+      "240"
+    ],
+    "answer": "1200",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Restricted Word Ends (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• First letter: 2 vowel choices; last letter: 5 consonant choices; middle 5 letters in 5! ways.\n• Total = 1200.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1200). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Subsets & Attempts",
+    "question": "Priya has 10 books on a desk. In how many ways can Priya select at least 2 books to carry?",
+    "options": [
+      "1014",
+      "1024",
+      "1013",
+      "1023"
+    ],
+    "answer": "1013",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Subsets & Attempts (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total subsets = 2^10; subtract empty set (1) and singletons (10): 2^10 - 1 - 10 = 1013.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1013). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Always Together",
+    "question": "In how many ways can the letters of the word 'NUMERAL' be arranged so that all the vowels always come together?",
+    "options": [
+      "120",
+      "720",
+      "5040",
+      "4320"
+    ],
+    "answer": "720",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Always Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'NUMERAL' has 3 vowels (U, E, A) and 4 consonants.\n• Treating the vowel block as 1 unit gives 5 units arranged in 120 ways; the vowels arrange internally in 6 ways.\n• Total = 120 × 6 = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option B (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Vowels Never Together",
+    "question": "In how many ways can the letters of the word 'QUESTION' be arranged so that no two vowels are adjacent?",
+    "options": [
+      "120",
+      "2880",
+      "40320",
+      "37440"
+    ],
+    "answer": "2880",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Vowels Never Together (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Arrange the 4 consonants first in 4! = 24 ways.\n• This creates 5 gaps.\n• Place the 4 vowels in P(5, 4) = 120 ways.\n• Total = 24 × 120 = 2880.\n• Expanded calculation: P(5, 4) = 5 × 4 × 3 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2880). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Dictionary Rank",
+    "question": "If all distinct arrangements of the letters of the word 'TASK' are listed in alphabetical (dictionary) order, what is the rank of 'TASK'?",
+    "options": [
+      "21",
+      "20",
+      "19",
+      "5"
+    ],
+    "answer": "20",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Dictionary Rank (Medium). Sort all letters alphabetically, then scan left to right counting valid words starting with each smaller unused letter (dividing by remaining duplicate factorials k!).\nStep 2: Step-by-Step Solution\n• Sorted letters: A K S T.\n• Counting words lexicographically before 'TASK' gives 19 words, so the rank of 'TASK' is 19 + 1 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option B (20). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nRemember to add +1 at the end because dictionary rank counts the word itself after all preceding words. Pitfall: forgetting to decrement repeated-letter counts after locking a character."
+  },
+  {
+    "id": "perm-comb-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "medium",
+    "subtopic": "Constrained Committee",
+    "question": "From a group of 6 men and 7 women, a committee of 4 members is to be formed. In how many ways can this be done so that there are at least 3 women?",
+    "options": [
+      "245",
+      "260",
+      "470",
+      "715"
+    ],
+    "answer": "245",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Constrained Committee (Medium). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Sum valid cases: C(7,3)×C(6,1)=210 + C(7,4)×C(6,0)=35 = 245.\n• Expanded calculation: C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option A (245). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "perm-comb-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinations (nCr)",
+    "question": "From 15 elective courses, in how many ways can a candidate choose 3 courses?",
+    "options": [
+      "105",
+      "455",
+      "364",
+      "2730"
+    ],
+    "answer": "455",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinations (nCr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• C(15, 3) = 15! / (3! × 12!) = 455.\n• Expanded calculation: C(15, 3) = (15 × 14 × 13) ÷ (3 × 2 × 1) = 2730 ÷ 6 = 455.\nStep 3: Check & Final Answer\nCorrect choice: Option B (455). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 4 out of 6 candidates be seated in 4 distinct chairs in a row?",
+    "options": [
+      "360",
+      "24",
+      "1296",
+      "15"
+    ],
+    "answer": "360",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of linear arrangements = P(6, 4) = 6 × 5 × 4 × 3 = 360.\n• Expanded calculation: P(6, 4) = 6 × 5 × 4 × 3 = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option A (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'CONFIG'?",
+    "options": [
+      "360",
+      "720",
+      "120",
+      "756"
+    ],
+    "answer": "720",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'CONFIG' has 6 distinct letters.\n• Total arrangements = 6! = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option B (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'BLOOM' be arranged?",
+    "options": [
+      "30",
+      "120",
+      "60",
+      "24"
+    ],
+    "answer": "60",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'BLOOM' has 5 letters where O appears 2 times.\n• Distinct arrangements = 5! / (2!) = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 5 developers and 5 testers, in how many ways can a project team of 3 developers and 2 testers be selected?",
+    "options": [
+      "20",
+      "252",
+      "100",
+      "600"
+    ],
+    "answer": "100",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(5, 3) × C(5, 2) = 10 × 10 = 100.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (100). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a alumni dinner, there are 28 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "406",
+      "378",
+      "350",
+      "756"
+    ],
+    "answer": "378",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(28, 2) = 28 × 27 / 2 = 378.\n• Expanded calculation: C(28, 2) = (28 × 27) ÷ (2 × 1) = 756 ÷ 2 = 378.\nStep 3: Check & Final Answer\nCorrect choice: Option B (378). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "A convex polygon has 35 diagonals. How many sides does it have?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": "10",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• n(n - 3)/2 = 35 ⇒ n(n - 3) = 70.\n• Since 10 × 7 = 70, the polygon has 10 sides.\nStep 3: Check & Final Answer\nCorrect choice: Option C (10). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "A quiz has 6 multiple-choice questions, each with 3 options. In how many ways can all questions be answered?",
+    "options": [
+      "18",
+      "729",
+      "243",
+      "216"
+    ],
+    "answer": "729",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each question has 3 choices, so total ways = 3^6 = 729.\nStep 3: Check & Final Answer\nCorrect choice: Option B (729). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 4-digit numbers can be formed using the digits {0, 2, 4, 5, 7, 8} without repetition?",
+    "options": [
+      "306",
+      "300",
+      "294",
+      "360"
+    ],
+    "answer": "300",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 4-digit arrangements from {0, 2, 4, 5, 7, 8} with no leading zero and no repeated digit gives exactly 300 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option B (300). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Signals & Flags",
+    "question": "Given 5 flags of different colors, how many different signals can be made if each signal uses at least one flag (arranged vertically)?",
+    "options": [
+      "325",
+      "31",
+      "120",
+      "320"
+    ],
+    "answer": "325",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Signals & Flags (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total signals = P(5,1)=5 + P(5,2)=20 + P(5,3)=60 + P(5,4)=120 + P(5,5)=120 = 325.\n• Expanded calculation: P(5, 1) = 5 = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (325). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a double round-robin cricket league with 11 teams, each team plays every other team twice (home and away). How many league matches are played?",
+    "options": [
+      "99",
+      "55",
+      "110",
+      "121"
+    ],
+    "answer": "110",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = 2 × C(11, 2) = 11 × 10 = 110.\n• Expanded calculation: C(11, 2) = (11 × 10) ÷ (2 × 1) = 110 ÷ 2 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option C (110). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If P(n, 2) = 110, what is the value of n?",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "13"
+    ],
+    "answer": "11",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• P(n, 2) = n(n - 1) = 110.\n• Since 11 × 10 = 110, n = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinations (nCr)",
+    "question": "Evaluate the value of C(7, 3) (i.e., 7C3).",
+    "options": [
+      "20",
+      "35",
+      "21",
+      "210"
+    ],
+    "answer": "35",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinations (nCr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• C(7, 3) = 7! / (3! × 4!) = 35.\n• Expanded calculation: C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option B (35). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 4 students stand in a single queue for a CDAC interview?",
+    "options": [
+      "12",
+      "24",
+      "6",
+      "120"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 4 distinct items can be arranged in a row in 4! = 24 ways.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'MASTER'?",
+    "options": [
+      "360",
+      "756",
+      "120",
+      "720"
+    ],
+    "answer": "720",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'MASTER' has 6 distinct letters.\n• Total arrangements = 6! = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option D (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'MIDDLE' be arranged?",
+    "options": [
+      "120",
+      "360",
+      "720",
+      "180"
+    ],
+    "answer": "360",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'MIDDLE' has 6 letters where D appears 2 times.\n• Distinct arrangements = 6! / (2!) = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option B (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 8 red balls and 7 blue balls, in how many ways can a sample of 2 red balls and 2 blue balls be selected?",
+    "options": [
+      "1176",
+      "588",
+      "1365",
+      "49"
+    ],
+    "answer": "588",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(8, 2) × C(7, 2) = 28 × 21 = 588.\n• Expanded calculation: C(8, 2) = (8 × 7) ÷ (2 × 1) = 56 ÷ 2 = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option B (588). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a conference, there are 31 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "496",
+      "434",
+      "465",
+      "930"
+    ],
+    "answer": "465",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(31, 2) = 31 × 30 / 2 = 465.\nStep 3: Check & Final Answer\nCorrect choice: Option C (465). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "A convex polygon has 119 diagonals. How many sides does it have?",
+    "options": [
+      "16",
+      "19",
+      "17",
+      "18"
+    ],
+    "answer": "17",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• n(n - 3)/2 = 119 ⇒ n(n - 3) = 238.\n• Since 17 × 14 = 238, the polygon has 17 sides.\nStep 3: Check & Final Answer\nCorrect choice: Option C (17). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "There are 3 bus routes from Lucknow to Chennai, 4 trains from Chennai to Kochi, and 3 flights from Kochi to Hyderabad. In how many ways can a traveler go from Lucknow to Hyderabad via Chennai and Kochi?",
+    "options": [
+      "24",
+      "40",
+      "36",
+      "10"
+    ],
+    "answer": "36",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total routes = 3 × 4 × 3 = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option C (36). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 4-digit odd numbers can be formed using the digits {0, 1, 2, 5, 6, 7, 9} without repetition?",
+    "options": [
+      "406",
+      "840",
+      "400",
+      "720"
+    ],
+    "answer": "400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 4-digit odd arrangements from {0, 1, 2, 5, 6, 7, 9} with no leading zero and no repeated digit gives exactly 400 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option C (400). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Signals & Flags",
+    "question": "Given 4 flags of different colors, how many different signals can be made if each signal uses at least one flag (arranged vertically)?",
+    "options": [
+      "60",
+      "15",
+      "24",
+      "64"
+    ],
+    "answer": "64",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Signals & Flags (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total signals = P(4,1)=4 + P(4,2)=12 + P(4,3)=24 + P(4,4)=24 = 64.\n• Expanded calculation: P(4, 1) = 4 = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option D (64). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a single round-robin coding tournament with 18 colleges, every college plays every other college once. How many total matches are scheduled?",
+    "options": [
+      "171",
+      "153",
+      "135",
+      "306"
+    ],
+    "answer": "153",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = C(18, 2) = 18 × 17 / 2 = 153.\n• Expanded calculation: C(18, 2) = (18 × 17) ÷ (2 × 1) = 306 ÷ 2 = 153.\nStep 3: Check & Final Answer\nCorrect choice: Option B (153). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 11) = C(n, 17), find the value of n.",
+    "options": [
+      "17",
+      "22",
+      "29",
+      "28"
+    ],
+    "answer": "28",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 11 + 17 = 28.\nStep 3: Check & Final Answer\nCorrect choice: Option D (28). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinations (nCr)",
+    "question": "From 9 elective courses, in how many ways can a candidate choose 4 courses?",
+    "options": [
+      "3024",
+      "126",
+      "70",
+      "84"
+    ],
+    "answer": "126",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinations (nCr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• C(9, 4) = 9! / (4! × 5!) = 126.\n• Expanded calculation: C(9, 4) = (9 × 8 × 7 × 6) ÷ (4 × 3 × 2 × 1) = 3024 ÷ 24 = 126.\nStep 3: Check & Final Answer\nCorrect choice: Option B (126). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many ways can 7 students including Tarun be arranged in a row if Tarun always occupies the first position?",
+    "options": [
+      "1440",
+      "120",
+      "720",
+      "5040"
+    ],
+    "answer": "720",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Fixing Tarun in the first position leaves 6 students to arrange in (6)! = 720 ways.\nStep 3: Check & Final Answer\nCorrect choice: Option C (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'FILTER'?",
+    "options": [
+      "756",
+      "120",
+      "360",
+      "720"
+    ],
+    "answer": "720",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'FILTER' has 6 distinct letters.\n• Total arrangements = 6! = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option D (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'COMMAND' be arranged?",
+    "options": [
+      "1260",
+      "720",
+      "5040",
+      "2520"
+    ],
+    "answer": "2520",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'COMMAND' has 7 letters where M appears 2 times.\n• Distinct arrangements = 7! / (2!) = 2520.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2520). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 5 men and 5 women, in how many ways can a hiring panel of 3 men and 2 women be selected?",
+    "options": [
+      "20",
+      "600",
+      "100",
+      "252"
+    ],
+    "answer": "100",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(5, 3) × C(5, 2) = 10 × 10 = 100.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (100). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At the end of a workshop, every pair of attendees shook hands once, resulting in 36 total handshakes. How many attendees were present?",
+    "options": [
+      "8",
+      "11",
+      "9",
+      "10"
+    ],
+    "answer": "9",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• n(n - 1)/2 = 36 ⇒ n(n - 1) = 72.\n• Since 9 × 8 = 72, n = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "How many diagonals does a convex polygon with 9 sides have?",
+    "options": [
+      "31",
+      "36",
+      "27",
+      "54"
+    ],
+    "answer": "27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of diagonals = n(n - 3)/2 = 9 × 6 / 2 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "There are 6 bus routes from Ahmedabad to Pune, 3 trains from Pune to Bengaluru, and 4 flights from Bengaluru to Kochi. In how many ways can a traveler go from Ahmedabad to Kochi via Pune and Bengaluru?",
+    "options": [
+      "72",
+      "30",
+      "13",
+      "75"
+    ],
+    "answer": "72",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total routes = 6 × 3 × 4 = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option A (72). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 4-digit even numbers can be formed using the digits {1, 2, 4, 5, 6, 8, 9} without repetition?",
+    "options": [
+      "840",
+      "486",
+      "720",
+      "480"
+    ],
+    "answer": "480",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 4-digit even arrangements from {1, 2, 4, 5, 6, 8, 9} with no leading zero and no repeated digit gives exactly 480 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option D (480). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Signals & Flags",
+    "question": "How many different signals can be generated by hoisting 3 flags in a vertical row, chosen from 6 differently colored flags?",
+    "options": [
+      "216",
+      "120",
+      "20",
+      "6"
+    ],
+    "answer": "120",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Signals & Flags (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Order matters, so total signals = P(6, 3) = 120.\n• Expanded calculation: P(6, 3) = 6 × 5 × 4 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option B (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a single round-robin coding tournament with 6 colleges, every college plays every other college once. How many total matches are scheduled?",
+    "options": [
+      "21",
+      "9",
+      "30",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = C(6, 2) = 6 × 5 / 2 = 15.\n• Expanded calculation: C(6, 2) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 12) = C(n, 15), find the value of n.",
+    "options": [
+      "28",
+      "15",
+      "27",
+      "24"
+    ],
+    "answer": "27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 12 + 15 = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (27). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Permutations (nPr)",
+    "question": "In how many ways can a President, Vice-President, and Secretary be chosen from 11 members?",
+    "options": [
+      "165",
+      "1001",
+      "990",
+      "979"
+    ],
+    "answer": "990",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Permutations (nPr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• P(11, 3) = 11! / (11 - 3)! = 11 × 10 × 9 = 990.\n• Expanded calculation: P(11, 3) = 11 × 10 × 9 = 990.\nStep 3: Check & Final Answer\nCorrect choice: Option C (990). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 8 finalists are seated in a row of 8 numbered chairs?",
+    "options": [
+      "56",
+      "40320",
+      "40328",
+      "5040"
+    ],
+    "answer": "40320",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 8 distinct items can be arranged in a row in 8! = 40320 ways.\nStep 3: Check & Final Answer\nCorrect choice: Option B (40320). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'FLOW'?",
+    "options": [
+      "24",
+      "6",
+      "256",
+      "12"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'FLOW' has 4 distinct letters.\n• Total arrangements = 4! = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'COOKIE' be arranged?",
+    "options": [
+      "360",
+      "720",
+      "180",
+      "120"
+    ],
+    "answer": "360",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'COOKIE' has 6 letters where O appears 2 times.\n• Distinct arrangements = 6! / (2!) = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option A (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 4 boys and 8 girls, in how many ways can a debate committee of 2 boys and 3 girls be selected?",
+    "options": [
+      "792",
+      "62",
+      "672",
+      "336"
+    ],
+    "answer": "336",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(4, 2) × C(8, 3) = 6 × 56 = 336.\n• Expanded calculation: C(4, 2) = (4 × 3) ÷ (2 × 1) = 12 ÷ 2 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (336). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a networking meet, there are 34 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "595",
+      "527",
+      "1122",
+      "561"
+    ],
+    "answer": "561",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(34, 2) = 34 × 33 / 2 = 561.\nStep 3: Check & Final Answer\nCorrect choice: Option D (561). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "Vikram has 8 shirts, 7 pairs of trousers, and 3 pairs of shoes. In how many different ways can Vikram pick one outfit (one of each)?",
+    "options": [
+      "59",
+      "168",
+      "18",
+      "176"
+    ],
+    "answer": "168",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By the multiplication principle, total outfits = 8 × 7 × 3 = 168.\nStep 3: Check & Final Answer\nCorrect choice: Option B (168). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 3-digit numbers can be formed using the digits {1, 3, 4, 5, 6, 7, 9} without repetition?",
+    "options": [
+      "204",
+      "180",
+      "216",
+      "210"
+    ],
+    "answer": "210",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 3-digit arrangements from {1, 3, 4, 5, 6, 7, 9} with no leading zero and no repeated digit gives exactly 210 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option D (210). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Signals & Flags",
+    "question": "How many different signals can be generated by hoisting 4 flags in a vertical row, chosen from 5 differently colored flags?",
+    "options": [
+      "120",
+      "24",
+      "5",
+      "625"
+    ],
+    "answer": "120",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Signals & Flags (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Order matters, so total signals = P(5, 4) = 120.\n• Expanded calculation: P(5, 4) = 5 × 4 × 3 × 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a single round-robin coding tournament with 7 colleges, every college plays every other college once. How many total matches are scheduled?",
+    "options": [
+      "42",
+      "28",
+      "21",
+      "14"
+    ],
+    "answer": "21",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = C(7, 2) = 7 × 6 / 2 = 21.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option C (21). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 6) = C(n, 9), find the value of n.",
+    "options": [
+      "12",
+      "15",
+      "16",
+      "9"
+    ],
+    "answer": "15",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 6 + 9 = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Permutations (nPr)",
+    "question": "In how many ways can 4 distinct prizes (1st to 4th) be awarded among 8 finalists?",
+    "options": [
+      "1688",
+      "1680",
+      "1672",
+      "70"
+    ],
+    "answer": "1680",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Permutations (nPr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• P(8, 4) = 8! / (8 - 4)! = 8 × 7 × 6 × 5 = 1680.\n• Expanded calculation: P(8, 4) = 8 × 7 × 6 × 5 = 1680.\nStep 3: Check & Final Answer\nCorrect choice: Option B (1680). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 3 out of 9 candidates be seated in 3 distinct chairs in a row?",
+    "options": [
+      "84",
+      "6",
+      "729",
+      "504"
+    ],
+    "answer": "504",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of linear arrangements = P(9, 3) = 9 × 8 × 7 = 504.\n• Expanded calculation: P(9, 3) = 9 × 8 × 7 = 504.\nStep 3: Check & Final Answer\nCorrect choice: Option D (504). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'BRAIN'?",
+    "options": [
+      "60",
+      "3125",
+      "24",
+      "120"
+    ],
+    "answer": "120",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'BRAIN' has 5 distinct letters.\n• Total arrangements = 5! = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option D (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'CURRENT' be arranged?",
+    "options": [
+      "720",
+      "5040",
+      "2520",
+      "1260"
+    ],
+    "answer": "2520",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'CURRENT' has 7 letters where R appears 2 times.\n• Distinct arrangements = 7! / (2!) = 2520.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2520). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 5 men and 4 women, in how many ways can a hiring panel of 3 men and 3 women be selected?",
+    "options": [
+      "84",
+      "240",
+      "40",
+      "14"
+    ],
+    "answer": "40",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(5, 3) × C(4, 3) = 10 × 4 = 40.\n• Expanded calculation: C(5, 3) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (40). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a conference, there are 22 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "209",
+      "253",
+      "462",
+      "231"
+    ],
+    "answer": "231",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(22, 2) = 22 × 21 / 2 = 231.\n• Expanded calculation: C(22, 2) = (22 × 21) ÷ (2 × 1) = 462 ÷ 2 = 231.\nStep 3: Check & Final Answer\nCorrect choice: Option D (231). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "How many diagonals does a convex polygon with 8 sides have?",
+    "options": [
+      "24",
+      "40",
+      "28",
+      "20"
+    ],
+    "answer": "20",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of diagonals = n(n - 3)/2 = 8 × 5 / 2 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "There are 4 bus routes from Mumbai to Bengaluru, 7 trains from Bengaluru to Kochi, and 2 flights from Kochi to Lucknow. In how many ways can a traveler go from Mumbai to Lucknow via Bengaluru and Kochi?",
+    "options": [
+      "13",
+      "42",
+      "63",
+      "56"
+    ],
+    "answer": "56",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total routes = 4 × 7 × 2 = 56.\nStep 3: Check & Final Answer\nCorrect choice: Option D (56). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 3-digit numbers can be formed using the digits {0, 1, 3, 5, 9} without repetition?",
+    "options": [
+      "60",
+      "48",
+      "42",
+      "54"
+    ],
+    "answer": "48",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 3-digit arrangements from {0, 1, 3, 5, 9} with no leading zero and no repeated digit gives exactly 48 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option B (48). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a single round-robin coding tournament with 15 colleges, every college plays every other college once. How many total matches are scheduled?",
+    "options": [
+      "120",
+      "105",
+      "90",
+      "210"
+    ],
+    "answer": "105",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = C(15, 2) = 15 × 14 / 2 = 105.\n• Expanded calculation: C(15, 2) = (15 × 14) ÷ (2 × 1) = 210 ÷ 2 = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option B (105). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 11) = C(n, 12), find the value of n.",
+    "options": [
+      "12",
+      "22",
+      "24",
+      "23"
+    ],
+    "answer": "23",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 11 + 12 = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option D (23). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinations (nCr)",
+    "question": "In how many ways can a study group of 2 students be selected from a batch of 6 students?",
+    "options": [
+      "30",
+      "10",
+      "6",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinations (nCr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• C(6, 2) = 6! / (2! × 4!) = 15.\n• Expanded calculation: C(6, 2) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'PENCIL'?",
+    "options": [
+      "360",
+      "756",
+      "720",
+      "120"
+    ],
+    "answer": "720",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'PENCIL' has 6 distinct letters.\n• Total arrangements = 6! = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option C (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'LEVEL' be arranged?",
+    "options": [
+      "120",
+      "15",
+      "30",
+      "60"
+    ],
+    "answer": "30",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'LEVEL' has 5 letters where E appears 2 times, L appears 2 times.\n• Distinct arrangements = 5! / (2! × 2!) = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option C (30). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 4 developers and 7 testers, in how many ways can a project team of 2 developers and 2 testers be selected?",
+    "options": [
+      "330",
+      "126",
+      "252",
+      "27"
+    ],
+    "answer": "126",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(4, 2) × C(7, 2) = 6 × 21 = 126.\n• Expanded calculation: C(4, 2) = (4 × 3) ÷ (2 × 1) = 12 ÷ 2 = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (126). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a networking meet, there are 12 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "54",
+      "78",
+      "66",
+      "132"
+    ],
+    "answer": "66",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(12, 2) = 12 × 11 / 2 = 66.\n• Expanded calculation: C(12, 2) = (12 × 11) ÷ (2 × 1) = 132 ÷ 2 = 66.\nStep 3: Check & Final Answer\nCorrect choice: Option C (66). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "How many diagonals does a convex polygon with 18 sides have?",
+    "options": [
+      "144",
+      "153",
+      "135",
+      "270"
+    ],
+    "answer": "135",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of diagonals = n(n - 3)/2 = 18 × 15 / 2 = 135.\nStep 3: Check & Final Answer\nCorrect choice: Option C (135). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "There are 7 bus routes from Indore to Hyderabad, 6 trains from Hyderabad to Kolkata, and 2 flights from Kolkata to Kochi. In how many ways can a traveler go from Indore to Kochi via Hyderabad and Kolkata?",
+    "options": [
+      "54",
+      "15",
+      "84",
+      "90"
+    ],
+    "answer": "84",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total routes = 7 × 6 × 2 = 84.\nStep 3: Check & Final Answer\nCorrect choice: Option C (84). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 3-digit numbers can be formed using the digits {0, 1, 3, 4, 5, 9} without repetition?",
+    "options": [
+      "106",
+      "94",
+      "120",
+      "100"
+    ],
+    "answer": "100",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 3-digit arrangements from {0, 1, 3, 4, 5, 9} with no leading zero and no repeated digit gives exactly 100 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option D (100). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Signals & Flags",
+    "question": "Given 3 flags of different colors, how many different signals can be made if each signal uses at least one flag (arranged vertically)?",
+    "options": [
+      "15",
+      "6",
+      "12",
+      "7"
+    ],
+    "answer": "15",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Signals & Flags (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total signals = P(3,1)=3 + P(3,2)=6 + P(3,3)=6 = 15.\n• Expanded calculation: P(3, 1) = 3 = 3.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a single round-robin coding tournament with 10 colleges, every college plays every other college once. How many total matches are scheduled?",
+    "options": [
+      "45",
+      "35",
+      "90",
+      "55"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = C(10, 2) = 10 × 9 / 2 = 45.\n• Expanded calculation: C(10, 2) = (10 × 9) ÷ (2 × 1) = 90 ÷ 2 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option A (45). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 11) = C(n, 19), find the value of n.",
+    "options": [
+      "30",
+      "22",
+      "31",
+      "19"
+    ],
+    "answer": "30",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 11 + 19 = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option A (30). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinations (nCr)",
+    "question": "Evaluate the value of C(7, 5) (i.e., 7C5).",
+    "options": [
+      "35",
+      "21",
+      "6",
+      "2520"
+    ],
+    "answer": "21",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinations (nCr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• C(7, 5) = 7! / (5! × 2!) = 21.\n• Expanded calculation: C(7, 5) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option B (21). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 6 students stand in a single queue for a CDAC interview?",
+    "options": [
+      "720",
+      "120",
+      "30",
+      "5040"
+    ],
+    "answer": "720",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 6 distinct items can be arranged in a row in 6! = 720 ways.\nStep 3: Check & Final Answer\nCorrect choice: Option A (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'GRID'?",
+    "options": [
+      "24",
+      "12",
+      "256",
+      "6"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'GRID' has 4 distinct letters.\n• Total arrangements = 4! = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'SPEED' be arranged?",
+    "options": [
+      "24",
+      "60",
+      "120",
+      "30"
+    ],
+    "answer": "60",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'SPEED' has 5 letters where E appears 2 times.\n• Distinct arrangements = 5! / (2!) = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option B (60). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 7 men and 4 women, in how many ways can a hiring panel of 3 men and 3 women be selected?",
+    "options": [
+      "840",
+      "140",
+      "462",
+      "39"
+    ],
+    "answer": "140",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(7, 3) × C(4, 3) = 35 × 4 = 140.\n• Expanded calculation: C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option B (140). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a CDAC orientation, there are 29 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "435",
+      "406",
+      "377",
+      "812"
+    ],
+    "answer": "406",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(29, 2) = 29 × 28 / 2 = 406.\n• Expanded calculation: C(29, 2) = (29 × 28) ÷ (2 × 1) = 812 ÷ 2 = 406.\nStep 3: Check & Final Answer\nCorrect choice: Option B (406). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "How many diagonals does a convex polygon with 20 sides have?",
+    "options": [
+      "170",
+      "190",
+      "340",
+      "180"
+    ],
+    "answer": "170",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of diagonals = n(n - 3)/2 = 20 × 17 / 2 = 170.\nStep 3: Check & Final Answer\nCorrect choice: Option A (170). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "How many 3-digit PIN codes can be created using 8 non-zero digits if repetition is allowed?",
+    "options": [
+      "336",
+      "504",
+      "24",
+      "512"
+    ],
+    "answer": "512",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Each of the 3 positions has 8 choices, so total = 8^3 = 512.\nStep 3: Check & Final Answer\nCorrect choice: Option D (512). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 4-digit odd numbers can be formed using the digits {4, 5, 6, 7, 8} without repetition?",
+    "options": [
+      "54",
+      "96",
+      "120",
+      "48"
+    ],
+    "answer": "48",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 4-digit odd arrangements from {4, 5, 6, 7, 8} with no leading zero and no repeated digit gives exactly 48 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option D (48). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Signals & Flags",
+    "question": "How many different signals can be generated by hoisting 2 flags in a vertical row, chosen from 7 differently colored flags?",
+    "options": [
+      "49",
+      "21",
+      "42",
+      "2"
+    ],
+    "answer": "42",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Signals & Flags (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Order matters, so total signals = P(7, 2) = 42.\n• Expanded calculation: P(7, 2) = 7 × 6 = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option C (42). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a single round-robin coding tournament with 16 colleges, every college plays every other college once. How many total matches are scheduled?",
+    "options": [
+      "136",
+      "104",
+      "120",
+      "240"
+    ],
+    "answer": "120",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = C(16, 2) = 16 × 15 / 2 = 120.\n• Expanded calculation: C(16, 2) = (16 × 15) ÷ (2 × 1) = 240 ÷ 2 = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 6) = C(n, 13), find the value of n.",
+    "options": [
+      "13",
+      "20",
+      "12",
+      "19"
+    ],
+    "answer": "19",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 6 + 13 = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinations (nCr)",
+    "question": "Evaluate the value of C(12, 2) (i.e., 12C2).",
+    "options": [
+      "132",
+      "12",
+      "55",
+      "66"
+    ],
+    "answer": "66",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinations (nCr) (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• C(12, 2) = 12! / (2! × 10!) = 66.\n• Expanded calculation: C(12, 2) = (12 × 11) ÷ (2 × 1) = 132 ÷ 2 = 66.\nStep 3: Check & Final Answer\nCorrect choice: Option D (66). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 5 finalists are seated in a row of 5 numbered chairs?",
+    "options": [
+      "24",
+      "720",
+      "20",
+      "120"
+    ],
+    "answer": "120",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 5 distinct items can be arranged in a row in 5! = 120 ways.\nStep 3: Check & Final Answer\nCorrect choice: Option D (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'PLAN'?",
+    "options": [
+      "24",
+      "256",
+      "12",
+      "6"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'PLAN' has 4 distinct letters.\n• Total arrangements = 4! = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'MEMORY' be arranged?",
+    "options": [
+      "180",
+      "360",
+      "120",
+      "720"
+    ],
+    "answer": "360",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'MEMORY' has 6 letters where M appears 2 times.\n• Distinct arrangements = 6! / (2!) = 360.\nStep 3: Check & Final Answer\nCorrect choice: Option B (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 4 boys and 6 girls, in how many ways can a debate committee of 3 boys and 3 girls be selected?",
+    "options": [
+      "480",
+      "80",
+      "210",
+      "24"
+    ],
+    "answer": "80",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(4, 3) × C(6, 3) = 4 × 20 = 80.\n• Expanded calculation: C(4, 3) = (4) ÷ (1) = 4 ÷ 1 = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (80). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a tech summit, there are 11 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "55",
+      "66",
+      "110",
+      "44"
+    ],
+    "answer": "55",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(11, 2) = 11 × 10 / 2 = 55.\n• Expanded calculation: C(11, 2) = (11 × 10) ÷ (2 × 1) = 110 ÷ 2 = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option A (55). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Polygon Diagonals",
+    "question": "How many diagonals does a convex polygon with 10 sides have?",
+    "options": [
+      "35",
+      "70",
+      "40",
+      "45"
+    ],
+    "answer": "35",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Polygon Diagonals (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Number of diagonals = n(n - 3)/2 = 10 × 7 / 2 = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "There are 4 bus routes from Delhi to Lucknow, 3 trains from Lucknow to Bengaluru, and 2 flights from Bengaluru to Hyderabad. In how many ways can a traveler go from Delhi to Hyderabad via Lucknow and Bengaluru?",
+    "options": [
+      "24",
+      "9",
+      "27",
+      "18"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total routes = 4 × 3 × 2 = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 3-digit numbers can be formed using the digits {1, 2, 3, 5, 6, 8, 9} without repetition?",
+    "options": [
+      "210",
+      "204",
+      "180",
+      "216"
+    ],
+    "answer": "210",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 3-digit arrangements from {1, 2, 3, 5, 6, 8, 9} with no leading zero and no repeated digit gives exactly 210 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option A (210). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Linear Arrangement",
+    "question": "In how many different ways can 7 finalists are seated in a row of 7 numbered chairs?",
+    "options": [
+      "40320",
+      "720",
+      "5040",
+      "42"
+    ],
+    "answer": "5040",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Linear Arrangement (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 7 distinct items can be arranged in a row in 7! = 5040 ways.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5040). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'SHARP'?",
+    "options": [
+      "3125",
+      "24",
+      "120",
+      "60"
+    ],
+    "answer": "120",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'SHARP' has 5 distinct letters.\n• Total arrangements = 5! = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Anagrams with Repetition",
+    "question": "In how many distinct ways can the letters of the word 'CLOCK' be arranged?",
+    "options": [
+      "30",
+      "120",
+      "60",
+      "24"
+    ],
+    "answer": "60",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Anagrams with Repetition (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• 'CLOCK' has 5 letters where C appears 2 times.\n• Distinct arrangements = 5! / (2!) = 60.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Committee Selection",
+    "question": "From 7 men and 7 women, in how many ways can a hiring panel of 2 men and 3 women be selected?",
+    "options": [
+      "2002",
+      "735",
+      "56",
+      "1470"
+    ],
+    "answer": "735",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Committee Selection (Easy). Track each stage in sequence: Total voters → Votes cast → Valid votes → Winner − Runner-up margin. Keep each % tied to its stated pool.\nStep 2: Step-by-Step Solution\n• Ways = C(7, 2) × C(7, 3) = 21 × 35 = 735.\n• Expanded calculation: C(7, 2) = (7 × 6) ÷ (2 × 1) = 42 ÷ 2 = 21.\nStep 3: Check & Final Answer\nCorrect choice: Option B (735). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nChain fractions backwards from the absolute vote margin to reach total voters cleanly. Pitfall: applying valid-vote % directly to total registered voters."
+  },
+  {
+    "id": "perm-comb-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Handshakes",
+    "question": "At a alumni dinner, there are 10 participants. If every participant shakes hands with every other participant exactly once, how many handshakes take place?",
+    "options": [
+      "90",
+      "55",
+      "35",
+      "45"
+    ],
+    "answer": "45",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Handshakes (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total handshakes = C(10, 2) = 10 × 9 / 2 = 45.\n• Expanded calculation: C(10, 2) = (10 × 9) ÷ (2 × 1) = 90 ÷ 2 = 45.\nStep 3: Check & Final Answer\nCorrect choice: Option D (45). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Counting Principle",
+    "question": "Meera has 6 shirts, 3 pairs of trousers, and 4 pairs of shoes. In how many different ways can Meera pick one outfit (one of each)?",
+    "options": [
+      "72",
+      "78",
+      "22",
+      "13"
+    ],
+    "answer": "72",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Counting Principle (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• By the multiplication principle, total outfits = 6 × 3 × 4 = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option A (72). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Forming Numbers",
+    "question": "How many 4-digit even numbers can be formed using the digits {1, 3, 4, 6, 7, 8, 9} without repetition?",
+    "options": [
+      "720",
+      "840",
+      "366",
+      "360"
+    ],
+    "answer": "360",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Forming Numbers (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Counting valid 4-digit even arrangements from {1, 3, 4, 6, 7, 8, 9} with no leading zero and no repeated digit gives exactly 360 numbers.\nStep 3: Check & Final Answer\nCorrect choice: Option D (360). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "League Matches",
+    "question": "In a double round-robin cricket league with 13 teams, each team plays every other team twice (home and away). How many league matches are played?",
+    "options": [
+      "169",
+      "78",
+      "156",
+      "143"
+    ],
+    "answer": "156",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — League Matches (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Total matches = 2 × C(13, 2) = 13 × 12 = 156.\n• Expanded calculation: C(13, 2) = (13 × 12) ÷ (2 × 1) = 156 ÷ 2 = 78.\nStep 3: Check & Final Answer\nCorrect choice: Option C (156). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Combinatorial Equations",
+    "question": "If C(n, 6) = C(n, 10), find the value of n.",
+    "options": [
+      "12",
+      "16",
+      "10",
+      "17"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Combinatorial Equations (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• Since C(n, a) = C(n, b) with a ≠ b implies n = a + b, we get n = 6 + 10 = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  },
+  {
+    "id": "perm-comb-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Permutation & Combination",
+    "difficulty": "easy",
+    "subtopic": "Word Arrangements",
+    "question": "How many distinct words (with or without meaning) can be formed using all the letters of the word 'TRAVEL'?",
+    "options": [
+      "756",
+      "360",
+      "720",
+      "120"
+    ],
+    "answer": "720",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Permutation & Combination — Word Arrangements (Easy). First decide whether order matters: Permutation P(n, r) for arrangements/ranks, Combination C(n, r) for selections/groups; divide by k! for identical repeats.\nStep 2: Step-by-Step Solution\n• The word 'TRAVEL' has 6 distinct letters.\n• Total arrangements = 6! = 720.\nStep 3: Check & Final Answer\nCorrect choice: Option C (720). Check that your answer is a positive integer within logical bounds (0 ≤ C(n,r) ≤ P(n,r) ≤ n!).\nStep 4: Shortcut & Common Mistake\nUse the string method for 'together' and Total − Together (or gap method) for 'never together'. Pitfall: confusing selection with arrangement."
+  }
+]

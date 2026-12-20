@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "number-puzzle-easy-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  5 |  8 |  ? ]\n[  6 |  3 | 12 ]\n[  9 | 10 |  2 ]",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "9"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every row sums to 21.\n• Subtracting the other two entries in the '?' row gives 8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  4 |  5 |  2 ]\n[ 11 |  ? | 10 ]\n[ 44 | 30 | 20 ]",
+    "options": [
+      "6",
+      "9",
+      "4",
+      "8"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every column, the 1st and 2nd entries combine as (1st × 2nd = 3rd).\n• Hence '?' = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 7, Left = 4, Right = 3 → Center = 33\nTriangle 2: Top = 5, Left = 9, Right = 4 → Center = 56\nTriangle 3: Top = 3, Left = 4, Right = 6 → Center = ?\nFind '?'.",
+    "options": [
+      "42",
+      "40",
+      "46",
+      "44"
+    ],
+    "answer": "42",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = (a + b) × c.\n• For Triangle 3, '?' = 42.\nStep 3: Check & Final Answer\nCorrect choice: Option A (42). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the sum of the two blocks directly beneath it. Find '?':\n    [ 31 ]\n  [ ? | 13 ]\n[ 13 | 5 | 8 ]",
+    "options": [
+      "21",
+      "16",
+      "18",
+      "20"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 31, middle = [18, 13], base = [13, 5, 8].\n• Thus '?' = 18.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n53 − 2★ = 28",
+    "options": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": "5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 2★ = 53 − 28 = 25, so ★ = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Diagonal sums are equal in this 2×2 square. Find '?':\n[ 24 |  ? ]\n[  7 | 22 ]",
+    "options": [
+      "38",
+      "41",
+      "39",
+      "40"
+    ],
+    "answer": "39",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Diagonal sum = 46.\n• Therefore '?' = 39.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(10, 100), (11, 121), (7, 49), (8, ?)\nFind '?'.",
+    "options": [
+      "62",
+      "66",
+      "68",
+      "64"
+    ],
+    "answer": "64",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector equals the square of the number.\n• Thus for 8, '?' = 64.\nStep 3: Check & Final Answer\nCorrect choice: Option D (64). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(9, 12) → 30\n(12, 3) → 27\n(3, 5) → ?",
+    "options": [
+      "15",
+      "11",
+      "13",
+      "9"
+    ],
+    "answer": "11",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (2 × first) + second.\n• For (3, 5), '?' = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[  5 |  ? | 11 ]\n[ 14 | 17 | 20 ]\n[ 23 | 26 | 29 ]",
+    "options": [
+      "8",
+      "10",
+      "17",
+      "5"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +3 left-to-right, and each column increases by +9 top-to-bottom.\n• Hence '?' = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[ 13 |  3 | 15 ] = 31\n[ 13 |  9 |  8 ] = 30\n[  ? |  3 | 11 ] = 23\n  35   15   34   (col sums)",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 3 sums to 23 (and column 1 sums to 35), giving '?' = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  3 |  9 |  5 ]\n[  3 |  6 |  ? ]\n[ 14 |  5 |  2 ]",
+    "options": [
+      "14",
+      "13",
+      "15",
+      "12"
+    ],
+    "answer": "13",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every column sums to 20.\n• Subtracting the other two entries in the '?' column gives 13.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[   8 |   2 |   ? ]\n[   5 |   7 |  35 ]\n[  11 |  11 | 121 ]",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "19"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every row, the 1st and 2nd entries combine as (1st × 2nd = 3rd).\n• Hence '?' = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 12, Left = 6, Right = 13 → Center = 31\nTriangle 2: Top = 8, Left = 14, Right = 11 → Center = 33\nTriangle 3: Top = 3, Left = 18, Right = 3 → Center = ?\nFind '?'.",
+    "options": [
+      "28",
+      "26",
+      "24",
+      "22"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = a + b + c.\n• For Triangle 3, '?' = 24.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the product of the two blocks directly beneath it. Find '?':\n    [ ? ]\n  [ 6 | 9 ]\n[ 2 | 3 | 3 ]",
+    "options": [
+      "57",
+      "56",
+      "54",
+      "52"
+    ],
+    "answer": "54",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 54, middle = [6, 9], base = [2, 3, 3].\n• Thus '?' = 54.\nStep 3: Check & Final Answer\nCorrect choice: Option C (54). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n3★ + 33 = 68",
+    "options": [
+      "7",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 3★ = 68 − 33 = 35, so ★ = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Find the missing output '?' using the same diagonal rule:\nSquare 1: [ 6 | 3 ] / [ 2 | 9 ] → 48\nSquare 2: [ 10 | 2 ] / [ 3 | 10 ] → 94\nSquare 3: [ 10 | 2 ] / [ 4 | 8 ] → ?",
+    "options": [
+      "69",
+      "77",
+      "75",
+      "72"
+    ],
+    "answer": "72",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (Top-Left × Bottom-Right) − (Top-Right × Bottom-Left).\n• Square 3: (10×8) − (2×4) = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option D (72). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(11, 13), (3, 21), (17, 7), (10, ?)\nFind '?'.",
+    "options": [
+      "16",
+      "14",
+      "18",
+      "12"
+    ],
+    "answer": "14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sectors sum to 24.\n• Thus for 10, '?' = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(9, 9) → 27\n(9, 6) → 24\n(5, 9) → ?",
+    "options": [
+      "23",
+      "21",
+      "17",
+      "19"
+    ],
+    "answer": "19",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (2 × first) + second.\n• For (5, 9), '?' = 19.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[ 15 |  ? | 31 ]\n[ 18 | 26 | 34 ]\n[ 21 | 29 | 37 ]",
+    "options": [
+      "26",
+      "25",
+      "15",
+      "23"
+    ],
+    "answer": "23",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +8 left-to-right, and each column increases by +3 top-to-bottom.\n• Hence '?' = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option D (23). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  4 |  2 |  ? ] = 18\n[ 13 |  2 | 10 ] = 25\n[ 12 | 14 | 13 ] = 39\n  29   18   35   (col sums)",
+    "options": [
+      "13",
+      "14",
+      "11",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 1 sums to 18 (and column 3 sums to 35), giving '?' = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option D (12). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  9 |  8 |  9 ]\n[  6 | 14 | 10 ]\n[ 12 |  ? |  8 ]",
+    "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "answer": "5",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every column sums to 27.\n• Subtracting the other two entries in the '?' column gives 5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[ 16 |  7 | 23 ]\n[ 18 |  5 | 23 ]\n[ 21 |  ? | 27 ]",
+    "options": [
+      "9",
+      "8",
+      "4",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every row, the 1st and 2nd entries combine as (1st + 2nd = 3rd).\n• Hence '?' = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 4, Left = 8, Right = 3 → Center = 48\nTriangle 2: Top = 14, Left = 4, Right = 3 → Center = 84\nTriangle 3: Top = 10, Left = 5, Right = 3 → Center = ?\nFind '?'.",
+    "options": [
+      "73",
+      "75",
+      "79",
+      "77"
+    ],
+    "answer": "75",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = (a × b × c) ÷ 2.\n• For Triangle 3, '?' = 75.\nStep 3: Check & Final Answer\nCorrect choice: Option B (75). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the sum of the two blocks directly beneath it. Find '?':\n    [ 37 ]\n  [ 15 | ? ]\n[ 5 | 10 | 12 ]",
+    "options": [
+      "24",
+      "22",
+      "25",
+      "20"
+    ],
+    "answer": "22",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 37, middle = [15, 22], base = [5, 10, 12].\n• Thus '?' = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option B (22). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n4★ + 38 = 81",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 4★ = 81 − 38 = 43, so ★ = 3.\nStep 3: Check & Final Answer\nCorrect choice: Option B (3). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Diagonal sums are equal in this 2×2 square. Find '?':\n[ 23 |  3 ]\n[  ? |  9 ]",
+    "options": [
+      "29",
+      "31",
+      "30",
+      "28"
+    ],
+    "answer": "29",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Diagonal sum = 32.\n• Therefore '?' = 29.\nStep 3: Check & Final Answer\nCorrect choice: Option A (29). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(5, 25), (4, 16), (7, 49), (12, ?)\nFind '?'.",
+    "options": [
+      "144",
+      "148",
+      "142",
+      "146"
+    ],
+    "answer": "144",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector equals the square of the number.\n• Thus for 12, '?' = 144.\nStep 3: Check & Final Answer\nCorrect choice: Option A (144). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(6, 3) → 9\n(4, 5) → 11\n(6, 3) → ?",
+    "options": [
+      "9",
+      "13",
+      "7",
+      "11"
+    ],
+    "answer": "9",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (first × second) − 9.\n• For (6, 3), '?' = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[  8 |  ? | 16 ]\n[ 16 | 20 | 24 ]\n[ 24 | 28 | 32 ]",
+    "options": [
+      "8",
+      "12",
+      "20",
+      "14"
+    ],
+    "answer": "12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +4 left-to-right, and each column increases by +8 top-to-bottom.\n• Hence '?' = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[ 10 |  7 |  2 ] = 19\n[  5 |  ? |  7 ] = 26\n[  3 | 13 |  2 ] = 18\n  18   34   11   (col sums)",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "15"
+    ],
+    "answer": "14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 2 sums to 26 (and column 2 sums to 34), giving '?' = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  7 |  5 | 12 ]\n[  7 |  ? | 12 ]\n[  4 | 10 | 10 ]",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every row sums to 24.\n• Subtracting the other two entries in the '?' row gives 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[ 19 |  9 | 28 ]\n[ 10 | 13 | 23 ]\n[  ? | 12 | 35 ]",
+    "options": [
+      "23",
+      "25",
+      "21",
+      "26"
+    ],
+    "answer": "23",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every row, the 1st and 2nd entries combine as (1st + 2nd = 3rd).\n• Hence '?' = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option A (23). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 14, Left = 5, Right = 4 → Center = 140\nTriangle 2: Top = 12, Left = 3, Right = 6 → Center = 108\nTriangle 3: Top = 12, Left = 5, Right = 5 → Center = ?\nFind '?'.",
+    "options": [
+      "150",
+      "148",
+      "152",
+      "154"
+    ],
+    "answer": "150",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = (a × b × c) ÷ 2.\n• For Triangle 3, '?' = 150.\nStep 3: Check & Final Answer\nCorrect choice: Option A (150). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the product of the two blocks directly beneath it. Find '?':\n    [ ? ]\n  [ 12 | 9 ]\n[ 4 | 3 | 3 ]",
+    "options": [
+      "111",
+      "110",
+      "106",
+      "108"
+    ],
+    "answer": "108",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 108, middle = [12, 9], base = [4, 3, 3].\n• Thus '?' = 108.\nStep 3: Check & Final Answer\nCorrect choice: Option D (108). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n73 − 4★ = 26",
+    "options": [
+      "9",
+      "8",
+      "6",
+      "7"
+    ],
+    "answer": "7",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 4★ = 73 − 26 = 47, so ★ = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Diagonal sums are equal in this 2×2 square. Find '?':\n[  ? | 14 ]\n[ 14 | 13 ]",
+    "options": [
+      "15",
+      "17",
+      "14",
+      "16"
+    ],
+    "answer": "15",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Diagonal sum = 28.\n• Therefore '?' = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option A (15). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(16, 52), (13, 43), (3, 13), (17, ?)\nFind '?'.",
+    "options": [
+      "59",
+      "57",
+      "53",
+      "55"
+    ],
+    "answer": "55",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector = (3 × number) + 4.\n• Thus for 17, '?' = 55.\nStep 3: Check & Final Answer\nCorrect choice: Option D (55). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(9, 7) → 54\n(7, 6) → 33\n(3, 6) → ?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (first × second) − 9.\n• For (3, 6), '?' = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[  ? | 12 | 15 ]\n[ 11 | 14 | 17 ]\n[ 13 | 16 | 19 ]",
+    "options": [
+      "7",
+      "6",
+      "11",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +3 left-to-right, and each column increases by +2 top-to-bottom.\n• Hence '?' = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  5 | 11 | 10 ] = 26\n[ 15 |  7 | 15 ] = 37\n[ 14 | 15 |  ? ] = 34\n  34   33   30   (col sums)",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "answer": "5",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 3 sums to 34 (and column 3 sums to 30), giving '?' = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[ 12 | 11 |  7 ]\n[  9 |  2 | 19 ]\n[  9 |  ? |  7 ]",
+    "options": [
+      "16",
+      "15",
+      "13",
+      "14"
+    ],
+    "answer": "14",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every row sums to 30.\n• Subtracting the other two entries in the '?' row gives 14.\nStep 3: Check & Final Answer\nCorrect choice: Option D (14). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  8 | 19 |  ? ]\n[  5 | 10 | 15 ]\n[ 18 |  7 | 25 ]",
+    "options": [
+      "27",
+      "30",
+      "29",
+      "25"
+    ],
+    "answer": "27",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every row, the 1st and 2nd entries combine as (1st + 2nd = 3rd).\n• Hence '?' = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option A (27). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 11, Left = 18, Right = 4 → Center = 33\nTriangle 2: Top = 10, Left = 17, Right = 6 → Center = 33\nTriangle 3: Top = 18, Left = 8, Right = 9 → Center = ?\nFind '?'.",
+    "options": [
+      "33",
+      "37",
+      "39",
+      "35"
+    ],
+    "answer": "35",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = a + b + c.\n• For Triangle 3, '?' = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option D (35). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the sum of the two blocks directly beneath it. Find '?':\n    [ 60 ]\n  [ 25 | ? ]\n[ 8 | 17 | 18 ]",
+    "options": [
+      "35",
+      "38",
+      "37",
+      "33"
+    ],
+    "answer": "35",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 60, middle = [25, 35], base = [8, 17, 18].\n• Thus '?' = 35.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n3★ + 23 = 57",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 3★ = 57 − 23 = 34, so ★ = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option B (4). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Diagonal sums are equal in this 2×2 square. Find '?':\n[  9 | 15 ]\n[  ? | 10 ]",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Diagonal sum = 19.\n• Therefore '?' = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(15, 52), (8, 31), (17, 58), (6, ?)\nFind '?'.",
+    "options": [
+      "27",
+      "29",
+      "23",
+      "25"
+    ],
+    "answer": "25",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector = (3 × number) + 7.\n• Thus for 6, '?' = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(6, 6) → 18\n(7, 7) → 21\n(11, 8) → ?",
+    "options": [
+      "28",
+      "32",
+      "34",
+      "30"
+    ],
+    "answer": "30",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (2 × first) + second.\n• For (11, 8), '?' = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option D (30). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[  4 | 11 | 18 ]\n[  ? | 19 | 26 ]\n[ 20 | 27 | 34 ]",
+    "options": [
+      "14",
+      "5",
+      "12",
+      "20"
+    ],
+    "answer": "12",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +7 left-to-right, and each column increases by +8 top-to-bottom.\n• Hence '?' = 12.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  8 | 13 | 11 ] = 32\n[ 13 |  ? |  6 ] = 25\n[  3 |  7 |  9 ] = 19\n  24   26   26   (col sums)",
+    "options": [
+      "6",
+      "5",
+      "8",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 2 sums to 25 (and column 2 sums to 26), giving '?' = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  9 |  2 | 16 ]\n[  ? | 22 |  2 ]\n[  9 |  4 | 14 ]",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every row sums to 27.\n• Subtracting the other two entries in the '?' row gives 3.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  5 |  9 | 14 ]\n[ 16 |  ? | 38 ]\n[ 21 | 12 | 33 ]",
+    "options": [
+      "25",
+      "22",
+      "20",
+      "24"
+    ],
+    "answer": "22",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every row, the 1st and 2nd entries combine as (1st + 2nd = 3rd).\n• Hence '?' = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option B (22). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 8, Left = 6, Right = 3 → Center = 72\nTriangle 2: Top = 8, Left = 7, Right = 6 → Center = 168\nTriangle 3: Top = 14, Left = 4, Right = 3 → Center = ?\nFind '?'.",
+    "options": [
+      "82",
+      "86",
+      "84",
+      "88"
+    ],
+    "answer": "84",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = (a × b × c) ÷ 2.\n• For Triangle 3, '?' = 84.\nStep 3: Check & Final Answer\nCorrect choice: Option C (84). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the product of the two blocks directly beneath it. Find '?':\n    [ 18 ]\n  [ ? | 3 ]\n[ 2 | 3 | 1 ]",
+    "options": [
+      "8",
+      "4",
+      "9",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 18, middle = [6, 3], base = [2, 3, 1].\n• Thus '?' = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n69 − 2★ = 40",
+    "options": [
+      "8",
+      "11",
+      "10",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 2★ = 69 − 40 = 29, so ★ = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Find the missing output '?' using the same diagonal rule:\nSquare 1: [ 10 | 2 ] / [ 6 | 4 ] → 28\nSquare 2: [ 7 | 2 ] / [ 5 | 10 ] → 60\nSquare 3: [ 7 | 2 ] / [ 3 | 10 ] → ?",
+    "options": [
+      "67",
+      "61",
+      "64",
+      "69"
+    ],
+    "answer": "64",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (Top-Left × Bottom-Right) − (Top-Right × Bottom-Left).\n• Square 3: (7×10) − (2×3) = 64.\nStep 3: Check & Final Answer\nCorrect choice: Option C (64). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(8, 30), (4, 18), (17, 57), (3, ?)\nFind '?'.",
+    "options": [
+      "19",
+      "13",
+      "15",
+      "17"
+    ],
+    "answer": "15",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector = (3 × number) + 6.\n• Thus for 3, '?' = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(8, 10) → 72\n(10, 10) → 92\n(6, 7) → ?",
+    "options": [
+      "32",
+      "38",
+      "34",
+      "36"
+    ],
+    "answer": "34",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (first × second) − 8.\n• For (6, 7), '?' = 34.\nStep 3: Check & Final Answer\nCorrect choice: Option C (34). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[ 12 |  ? | 16 ]\n[ 18 | 20 | 22 ]\n[ 24 | 26 | 28 ]",
+    "options": [
+      "16",
+      "14",
+      "20",
+      "12"
+    ],
+    "answer": "14",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +2 left-to-right, and each column increases by +6 top-to-bottom.\n• Hence '?' = 14.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  9 | 13 |  5 ] = 27\n[  ? |  3 |  4 ] = 18\n[  6 |  8 | 12 ] = 26\n  26   24   21   (col sums)",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "11"
+    ],
+    "answer": "11",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 2 sums to 18 (and column 1 sums to 26), giving '?' = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  ? | 10 |  9 ]\n[ 22 |  4 |  4 ]\n[ 21 | 31 | 32 ]",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every column sums to 45.\n• Subtracting the other two entries in the '?' column gives 2.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  10 |  11 |   5 ]\n[   ? |  10 |  11 ]\n[  40 | 110 |  55 ]",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "7"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every column, the 1st and 2nd entries combine as (1st × 2nd = 3rd).\n• Hence '?' = 4.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 8, Left = 5, Right = 4 → Center = 80\nTriangle 2: Top = 10, Left = 6, Right = 2 → Center = 60\nTriangle 3: Top = 8, Left = 5, Right = 6 → Center = ?\nFind '?'.",
+    "options": [
+      "120",
+      "118",
+      "122",
+      "124"
+    ],
+    "answer": "120",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = (a × b × c) ÷ 2.\n• For Triangle 3, '?' = 120.\nStep 3: Check & Final Answer\nCorrect choice: Option A (120). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the product of the two blocks directly beneath it. Find '?':\n    [ 10 ]\n  [ 2 | ? ]\n[ 2 | 1 | 5 ]",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "7"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 10, middle = [2, 5], base = [2, 1, 5].\n• Thus '?' = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Diagonal sums are equal in this 2×2 square. Find '?':\n[  7 | 14 ]\n[ 13 |  ? ]",
+    "options": [
+      "22",
+      "21",
+      "20",
+      "19"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Diagonal sum = 27.\n• Therefore '?' = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(28, 6), (15, 19), (23, 11), (5, ?)\nFind '?'.",
+    "options": [
+      "29",
+      "33",
+      "31",
+      "27"
+    ],
+    "answer": "29",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sectors sum to 34.\n• Thus for 5, '?' = 29.\nStep 3: Check & Final Answer\nCorrect choice: Option A (29). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(8, 6) → 44\n(5, 5) → 21\n(4, 3) → ?",
+    "options": [
+      "6",
+      "12",
+      "8",
+      "10"
+    ],
+    "answer": "8",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (first × second) − 4.\n• For (4, 3), '?' = 8.\nStep 3: Check & Final Answer\nCorrect choice: Option C (8). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  2 |  ? | 15 ] = 22\n[  7 | 12 | 10 ] = 29\n[  3 | 11 | 11 ] = 25\n  12   28   36   (col sums)",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 1 sums to 22 (and column 2 sums to 28), giving '?' = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  7 | 15 | 11 ]\n[ 10 |  7 |  8 ]\n[  ? | 11 | 14 ]",
+    "options": [
+      "17",
+      "18",
+      "16",
+      "15"
+    ],
+    "answer": "16",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every column sums to 33.\n• Subtracting the other two entries in the '?' column gives 16.\nStep 3: Check & Final Answer\nCorrect choice: Option C (16). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[ 18 | 15 |  ? ]\n[ 13 | 17 |  4 ]\n[ 31 | 32 | 10 ]",
+    "options": [
+      "8",
+      "9",
+      "4",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every column, the 1st and 2nd entries combine as (1st + 2nd = 3rd).\n• Hence '?' = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 4, Left = 2, Right = 6 → Center = 24\nTriangle 2: Top = 6, Left = 7, Right = 6 → Center = 126\nTriangle 3: Top = 10, Left = 7, Right = 3 → Center = ?\nFind '?'.",
+    "options": [
+      "103",
+      "107",
+      "109",
+      "105"
+    ],
+    "answer": "105",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = (a × b × c) ÷ 2.\n• For Triangle 3, '?' = 105.\nStep 3: Check & Final Answer\nCorrect choice: Option D (105). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the sum of the two blocks directly beneath it. Find '?':\n    [ 26 ]\n  [ ? | 10 ]\n[ 13 | 3 | 7 ]",
+    "options": [
+      "16",
+      "19",
+      "14",
+      "18"
+    ],
+    "answer": "16",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 26, middle = [16, 10], base = [13, 3, 7].\n• Thus '?' = 16.\nStep 3: Check & Final Answer\nCorrect choice: Option A (16). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n5★ + 17 = 76",
+    "options": [
+      "9",
+      "8",
+      "11",
+      "10"
+    ],
+    "answer": "9",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 5★ = 76 − 17 = 59, so ★ = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Find the missing output '?' using the same diagonal rule:\nSquare 1: [ 7 | 5 ] / [ 6 | 10 ] → 40\nSquare 2: [ 10 | 5 ] / [ 4 | 12 ] → 100\nSquare 3: [ 11 | 4 ] / [ 2 | 4 ] → ?",
+    "options": [
+      "41",
+      "33",
+      "39",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (Top-Left × Bottom-Right) − (Top-Right × Bottom-Left).\n• Square 3: (11×4) − (4×2) = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option D (36). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(11, 121), (4, 16), (5, 25), (12, ?)\nFind '?'.",
+    "options": [
+      "144",
+      "142",
+      "146",
+      "148"
+    ],
+    "answer": "144",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector equals the square of the number.\n• Thus for 12, '?' = 144.\nStep 3: Check & Final Answer\nCorrect choice: Option A (144). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(10, 9) → 82\n(5, 3) → 7\n(8, 6) → ?",
+    "options": [
+      "38",
+      "44",
+      "42",
+      "40"
+    ],
+    "answer": "40",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (first × second) − 8.\n• For (8, 6), '?' = 40.\nStep 3: Check & Final Answer\nCorrect choice: Option D (40). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  5 |  2 |  4 ] = 11\n[ 15 | 10 |  3 ] = 28\n[  9 |  6 |  ? ] = 20\n  29   18   12   (col sums)",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": "5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 3 sums to 20 (and column 3 sums to 12), giving '?' = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  4 |  3 | 24 ]\n[  6 |  ? |  7 ]\n[  5 |  7 | 19 ]",
+    "options": [
+      "20",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every row sums to 31.\n• Subtracting the other two entries in the '?' row gives 18.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  6 |  7 | 11 ]\n[  ? |  7 |  9 ]\n[ 42 | 49 | 99 ]",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "10"
+    ],
+    "answer": "7",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every column, the 1st and 2nd entries combine as (1st × 2nd = 3rd).\n• Hence '?' = 7.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 12, Left = 13, Right = 18 → Center = 43\nTriangle 2: Top = 12, Left = 7, Right = 8 → Center = 27\nTriangle 3: Top = 11, Left = 3, Right = 13 → Center = ?\nFind '?'.",
+    "options": [
+      "31",
+      "29",
+      "25",
+      "27"
+    ],
+    "answer": "27",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = a + b + c.\n• For Triangle 3, '?' = 27.\nStep 3: Check & Final Answer\nCorrect choice: Option D (27). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n2★ + 18 = 47",
+    "options": [
+      "11",
+      "10",
+      "9",
+      "8"
+    ],
+    "answer": "9",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 2★ = 47 − 18 = 29, so ★ = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Find the missing output '?' using the same diagonal rule:\nSquare 1: [ 7 | 6 ] / [ 3 | 6 ] → 24\nSquare 2: [ 12 | 2 ] / [ 3 | 8 ] → 90\nSquare 3: [ 5 | 5 ] / [ 5 | 9 ] → ?",
+    "options": [
+      "25",
+      "23",
+      "20",
+      "17"
+    ],
+    "answer": "20",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (Top-Left × Bottom-Right) − (Top-Right × Bottom-Left).\n• Square 3: (5×9) − (5×5) = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option C (20). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(19, 35), (7, 47), (30, 24), (44, ?)\nFind '?'.",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "14"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sectors sum to 54.\n• Thus for 44, '?' = 10.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(7, 8) → 22\n(12, 12) → 36\n(12, 7) → ?",
+    "options": [
+      "29",
+      "31",
+      "33",
+      "35"
+    ],
+    "answer": "31",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (2 × first) + second.\n• For (12, 7), '?' = 31.\nStep 3: Check & Final Answer\nCorrect choice: Option B (31). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[ 11 | 16 | 21 ]\n[ 14 | 19 | 24 ]\n[ 17 |  ? | 27 ]",
+    "options": [
+      "25",
+      "24",
+      "17",
+      "22"
+    ],
+    "answer": "22",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +5 left-to-right, and each column increases by +3 top-to-bottom.\n• Hence '?' = 22.\nStep 3: Check & Final Answer\nCorrect choice: Option D (22). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[  7 | 11 |  ? ] = 33\n[ 15 | 11 | 11 ] = 37\n[ 14 |  7 |  4 ] = 25\n  36   29   30   (col sums)",
+    "options": [
+      "17",
+      "16",
+      "15",
+      "14"
+    ],
+    "answer": "15",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 1 sums to 33 (and column 3 sums to 30), giving '?' = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[  ? | 16 |  8 ]\n[  5 | 17 | 11 ]\n[ 21 |  9 | 23 ]",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "15"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every column sums to 42.\n• Subtracting the other two entries in the '?' column gives 16.\nStep 3: Check & Final Answer\nCorrect choice: Option B (16). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  6 |  9 |  9 ]\n[  2 |  3 |  8 ]\n[ 12 | 27 |  ? ]",
+    "options": [
+      "75",
+      "74",
+      "72",
+      "70"
+    ],
+    "answer": "72",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every column, the 1st and 2nd entries combine as (1st × 2nd = 3rd).\n• Hence '?' = 72.\nStep 3: Check & Final Answer\nCorrect choice: Option C (72). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 5, Left = 7, Right = 12 → Center = 24\nTriangle 2: Top = 17, Left = 16, Right = 17 → Center = 50\nTriangle 3: Top = 15, Left = 5, Right = 5 → Center = ?\nFind '?'.",
+    "options": [
+      "29",
+      "27",
+      "23",
+      "25"
+    ],
+    "answer": "25",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = a + b + c.\n• For Triangle 3, '?' = 25.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the sum of the two blocks directly beneath it. Find '?':\n    [ ? ]\n  [ 23 | 15 ]\n[ 12 | 11 | 4 ]",
+    "options": [
+      "36",
+      "41",
+      "40",
+      "38"
+    ],
+    "answer": "38",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 38, middle = [23, 15], base = [12, 11, 4].\n• Thus '?' = 38.\nStep 3: Check & Final Answer\nCorrect choice: Option D (38). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Missing Digit Arithmetic",
+    "question": "Find the single digit represented by ★:\n4★ + 38 = 83",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": "5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Missing Digit Arithmetic (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• 4★ = 83 − 38 = 45, so ★ = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "2×2 Cross Square Puzzle",
+    "question": "Find the missing output '?' using the same diagonal rule:\nSquare 1: [ 11 | 2 ] / [ 5 | 6 ] → 56\nSquare 2: [ 6 | 6 ] / [ 4 | 11 ] → 42\nSquare 3: [ 5 | 4 ] / [ 3 | 7 ] → ?",
+    "options": [
+      "23",
+      "20",
+      "26",
+      "28"
+    ],
+    "answer": "23",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 2×2 Cross Square Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (Top-Left × Bottom-Right) − (Top-Right × Bottom-Left).\n• Square 3: (5×7) − (4×3) = 23.\nStep 3: Check & Final Answer\nCorrect choice: Option A (23). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Wheel Opposite Sectors",
+    "question": "An 8-sector number wheel has these opposite pairs (a, b):\n(7, 49), (9, 81), (6, 36), (10, ?)\nFind '?'.",
+    "options": [
+      "102",
+      "98",
+      "100",
+      "104"
+    ],
+    "answer": "100",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Wheel Opposite Sectors (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Opposite sector equals the square of the number.\n• Thus for 10, '?' = 100.\nStep 3: Check & Final Answer\nCorrect choice: Option C (100). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Number Triad Pattern",
+    "question": "Follow the same rule to find '?':\n(7, 3) → 17\n(5, 5) → 15\n(5, 3) → ?",
+    "options": [
+      "15",
+      "13",
+      "17",
+      "11"
+    ],
+    "answer": "13",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Number Triad Pattern (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: (2 × first) + second.\n• For (5, 3), '?' = 13.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Steps",
+    "question": "Find the missing number '?' in the grid:\n[  ? |  8 | 11 ]\n[ 10 | 13 | 16 ]\n[ 15 | 18 | 21 ]",
+    "options": [
+      "7",
+      "5",
+      "10",
+      "2"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Steps (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Each row increases by +3 left-to-right, and each column increases by +5 top-to-bottom.\n• Hence '?' = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Grid Row & Column Totals",
+    "question": "Find the value of '?' using the row and column sums:\n[ 11 |  ? |  4 ] = 26\n[  5 |  9 | 11 ] = 25\n[ 11 |  8 | 11 ] = 30\n  27   28   26   (col sums)",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "10"
+    ],
+    "answer": "11",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Grid Row & Column Totals (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Row 1 sums to 26 (and column 2 sums to 28), giving '?' = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option A (11). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "number-puzzle-easy-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Constant Sum",
+    "question": "Find the missing number '?' in the matrix:\n[ 19 |  3 | 21 ]\n[ 10 | 27 |  6 ]\n[  ? | 27 |  8 ]",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Constant Sum (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Every row sums to 43.\n• Subtracting the other two entries in the '?' row gives 8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "3×3 Matrix Row/Column Rule",
+    "question": "Find the missing number '?' in the matrix:\n[  6 | 16 | 22 ]\n[ 18 |  ? | 24 ]\n[ 19 | 11 | 30 ]",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "8"
+    ],
+    "answer": "6",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — 3×3 Matrix Row/Column Rule (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• In every row, the 1st and 2nd entries combine as (1st + 2nd = 3rd).\n• Hence '?' = 6.\nStep 3: Check & Final Answer\nCorrect choice: Option B (6). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Triangle Center Puzzle",
+    "question": "Each triangle follows the same rule from its three corner numbers to its center:\nTriangle 1: Top = 13, Left = 11, Right = 3 → Center = 27\nTriangle 2: Top = 4, Left = 10, Right = 7 → Center = 21\nTriangle 3: Top = 14, Left = 9, Right = 17 → Center = ?\nFind '?'.",
+    "options": [
+      "40",
+      "38",
+      "44",
+      "42"
+    ],
+    "answer": "40",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Triangle Center Puzzle (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Rule: Center = a + b + c.\n• For Triangle 3, '?' = 40.\nStep 3: Check & Final Answer\nCorrect choice: Option A (40). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  },
+  {
+    "id": "number-puzzle-easy-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Number Puzzle",
+    "difficulty": "easy",
+    "subtopic": "Simple Number Pyramid",
+    "question": "In this number pyramid, each upper block equals the product of the two blocks directly beneath it. Find '?':\n    [ 375 ]\n  [ 15 | 25 ]\n[ 3 | ? | 5 ]",
+    "options": [
+      "3",
+      "7",
+      "5",
+      "8"
+    ],
+    "answer": "5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Number Puzzle — Simple Number Pyramid (Easy). Test rows, columns, and symmetric outer-to-inner pairs for a single consistent rule: sum, difference, product, squares, or linear blend.\nStep 2: Step-by-Step Solution\n• Applying the rule layer by layer gives top = 375, middle = [15, 25], base = [3, 5, 5].\n• Thus '?' = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (5). Confirm your candidate rule matches EVERY complete row/column/diagram before solving for '?'.\nStep 4: Shortcut & Common Mistake\nCheck simple sum/product first, then squares/cubes and pairwise differences. Pitfall: stopping at a coincidence that fits only one row."
+  }
+]

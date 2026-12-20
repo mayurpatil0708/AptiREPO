@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "mixture-alligation-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of pulses costing ₹47/kg and ₹94/kg so that the resulting mixture costs ₹58/kg?",
+    "options": [
+      "11 : 36",
+      "37 : 11",
+      "1 : 2",
+      "36 : 11"
+    ],
+    "answer": "36 : 11",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (94 − 58) : (58 − 47) = 36 : 11.\nStep 3: Check & Final Answer\nCorrect choice: Option D (36 : 11). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Adding Water to Change Ratio",
+    "question": "A 54-litre mixture contains milk and water in the ratio 2 : 1. How many litres of water must be added so that the new ratio of milk to water becomes 2 : 3?",
+    "options": [
+      "54",
+      "36",
+      "6",
+      "18"
+    ],
+    "answer": "36",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Water to Change Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk = (2/3) × 54 = 36 L; Water = 18 L.\n• To reach 2 : 3 with milk unchanged, water needed = 54 L.\n• Water to add = 54 − 18 = 36 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (36). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 33 students, the average score of boys is 54 and that of girls is 60. If the overall class average is 58, how many boys are in the class?",
+    "options": [
+      "1",
+      "11",
+      "16",
+      "22"
+    ],
+    "answer": "11",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |60 − 58| : |58 − 54| = 2 : 4 = 1 : 2.\n• Number of boys = (1/3) × 33 = 11.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 1 : 1 and 3 : 5 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "3 : 5",
+      "9 : 7",
+      "2 : 3",
+      "7 : 9"
+    ],
+    "answer": "7 : 9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 1/2 + 3/8 = 14/16.\n• Water fraction = 1/2 + 5/8 = 18/16.\n• New ratio Milk : Water = 14 : 18 = 7 : 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7 : 9). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "By mixing water with pure milk and selling at cost price, a vendor earns 10% profit. Find the ratio of milk to water in the mixture.",
+    "options": [
+      "1 : 10",
+      "10 : 1",
+      "1 : 11",
+      "10 : 11"
+    ],
+    "answer": "10 : 1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Water : Milk = 10 : 100 = 1 : 10 ⇒ Milk : Water = 10 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹77/kg must be mixed with 16 kg of rice costing ₹41/kg so that the mixture is worth ₹53/kg?",
+    "options": [
+      "1",
+      "16",
+      "32",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (77 − 53) : (53 − 41) = 2 : 1.\n• Since 2 parts = 16 kg, 1 part = 8 kg ⇒ Dearer = 1 × 8 = 8 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (8). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 60 litres of a milk-water mixture in the ratio 3 : 2. If 45 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "10",
+      "24",
+      "9",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 3 : 2.\n• Remaining mixture = 60 − 45 = 15 L.\n• Water left = (2/5) × 15 = 6 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (6). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 27% alcohol solution be mixed with a 67% alcohol solution to obtain a 53% alcohol solution?",
+    "options": [
+      "27 : 67",
+      "7 : 13",
+      "8 : 13",
+      "13 : 7"
+    ],
+    "answer": "7 : 13",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (67 − 53) : (53 − 27) = 14 : 26 = 7 : 13.\nStep 3: Check & Final Answer\nCorrect choice: Option B (7 : 13). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of wheat costing ₹53/kg and ₹77/kg so that the resulting mixture costs ₹74/kg?",
+    "options": [
+      "1 : 7",
+      "53 : 77",
+      "2 : 7",
+      "7 : 1"
+    ],
+    "answer": "1 : 7",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (77 − 74) : (74 − 53) = 3 : 21 = 1 : 7.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1 : 7). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Adding Water to Change Ratio",
+    "question": "A 42-litre mixture contains milk and water in the ratio 5 : 2. How many litres of water must be added so that the new ratio of milk to water becomes 5 : 3?",
+    "options": [
+      "6",
+      "18",
+      "12",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Water to Change Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk = (5/7) × 42 = 30 L; Water = 12 L.\n• To reach 5 : 3 with milk unchanged, water needed = 18 L.\n• Water to add = 18 − 12 = 6 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (6). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 1 : 1 and 3 : 2 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "4 : 3",
+      "11 : 9",
+      "9 : 11",
+      "3 : 2"
+    ],
+    "answer": "11 : 9",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 1/2 + 3/5 = 11/10.\n• Water fraction = 1/2 + 2/5 = 9/10.\n• New ratio Milk : Water = 11 : 9.\nStep 3: Check & Final Answer\nCorrect choice: Option B (11 : 9). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "By mixing water with pure milk and selling at cost price, a vendor earns 15% profit. Find the ratio of milk to water in the mixture.",
+    "options": [
+      "3 : 23",
+      "3 : 20",
+      "20 : 23",
+      "20 : 3"
+    ],
+    "answer": "20 : 3",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Water : Milk = 15 : 100 = 3 : 20 ⇒ Milk : Water = 20 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20 : 3). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹89/kg must be mixed with 56 kg of rice costing ₹50/kg so that the mixture is worth ₹75/kg?",
+    "options": [
+      "100",
+      "96",
+      "31.36",
+      "104"
+    ],
+    "answer": "100",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (89 − 75) : (75 − 50) = 14 : 25.\n• Since 14 parts = 56 kg, 1 part = 4 kg ⇒ Dearer = 25 × 4 = 100 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (100). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 117 litres of a milk-water mixture in the ratio 7 : 2. If 9 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "26",
+      "84",
+      "24",
+      "82"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 7 : 2.\n• Remaining mixture = 117 − 9 = 108 L.\n• Water left = (2/9) × 108 = 24 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 21% alcohol solution be mixed with a 54% alcohol solution to obtain a 43% alcohol solution?",
+    "options": [
+      "7 : 18",
+      "2 : 1",
+      "1 : 2",
+      "1 : 1"
+    ],
+    "answer": "1 : 2",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (54 − 43) : (43 − 21) = 11 : 22 = 1 : 2.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1 : 2). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of tea costing ₹42/kg and ₹85/kg so that the resulting mixture costs ₹54/kg?",
+    "options": [
+      "31 : 12",
+      "12 : 31",
+      "8 : 3",
+      "42 : 85"
+    ],
+    "answer": "31 : 12",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (85 − 54) : (54 − 42) = 31 : 12.\nStep 3: Check & Final Answer\nCorrect choice: Option A (31 : 12). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Diluting Pure Milk",
+    "question": "If 8 litres of water is mixed into 32 litres of pure milk, find the percentage of milk in the mixture.",
+    "options": [
+      "75%",
+      "20%",
+      "80%",
+      "79%"
+    ],
+    "answer": "80%",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Diluting Pure Milk (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total mixture = 32 + 8 = 40 L.\n• Milk % = (32/40) × 100 = 80%.\nStep 3: Check & Final Answer\nCorrect choice: Option C (80%). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 39 students, the average score of boys is 72 and that of girls is 66. If the overall class average is 70, how many boys are in the class?",
+    "options": [
+      "26",
+      "39",
+      "13",
+      "19"
+    ],
+    "answer": "26",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |66 − 70| : |70 − 72| = 4 : 2 = 2 : 1.\n• Number of boys = (2/3) × 39 = 26.\nStep 3: Check & Final Answer\nCorrect choice: Option A (26). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 7 : 1 and 7 : 6 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "2 : 1",
+      "49 : 6",
+      "61 : 147",
+      "147 : 61"
+    ],
+    "answer": "147 : 61",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 7/8 + 7/13 = 147/104.\n• Water fraction = 1/8 + 6/13 = 61/104.\n• New ratio Milk : Water = 147 : 61.\nStep 3: Check & Final Answer\nCorrect choice: Option D (147 : 61). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "By mixing water with pure milk and selling at cost price, a vendor earns 50% profit. Find the ratio of milk to water in the mixture.",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 3",
+      "2 : 3"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Water : Milk = 50 : 100 = 1 : 2 ⇒ Milk : Water = 2 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of tea costing ₹85/kg must be mixed with 176 kg of tea costing ₹57/kg so that the mixture is worth ₹63/kg?",
+    "options": [
+      "32",
+      "645.33",
+      "64",
+      "48"
+    ],
+    "answer": "48",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (85 − 63) : (63 − 57) = 11 : 3.\n• Since 11 parts = 176 kg, 1 part = 16 kg ⇒ Dearer = 3 × 16 = 48 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (48). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Average Cost of Blend",
+    "question": "A shopkeeper mixes 15 kg of rice at ₹77/kg with 9 kg of another variety at ₹31/kg. What is the cost price per kg of the mixture?",
+    "options": [
+      "₹62.75",
+      "₹54",
+      "₹59.75",
+      "₹48.25"
+    ],
+    "answer": "₹59.75",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Average Cost of Blend (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total cost = (15×77) + (9×31) = 1434.\n• Total weight = 24 kg ⇒ Cost/kg = 1434 ÷ 24 = ₹59.75.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹59.75). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 91 litres of a milk-water mixture in the ratio 6 : 1. If 70 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "13",
+      "18",
+      "3",
+      "8"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 6 : 1.\n• Remaining mixture = 91 − 70 = 21 L.\n• Water left = (1/7) × 21 = 3 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 26% acid solution be mixed with a 69% acid solution to obtain a 57% acid solution?",
+    "options": [
+      "26 : 69",
+      "12 : 31",
+      "13 : 31",
+      "31 : 12"
+    ],
+    "answer": "12 : 31",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (69 − 57) : (57 − 26) = 12 : 31.\nStep 3: Check & Final Answer\nCorrect choice: Option B (12 : 31). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of pulses costing ₹32/kg and ₹55/kg so that the resulting mixture costs ₹45/kg?",
+    "options": [
+      "10 : 13",
+      "13 : 10",
+      "32 : 55",
+      "11 : 13"
+    ],
+    "answer": "10 : 13",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (55 − 45) : (45 − 32) = 10 : 13.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10 : 13). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Adding Water to Change Ratio",
+    "question": "A 135-litre mixture contains milk and water in the ratio 5 : 4. How many litres of water must be added so that the new ratio of milk to water becomes 5 : 8?",
+    "options": [
+      "75",
+      "120",
+      "60",
+      "36"
+    ],
+    "answer": "60",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Water to Change Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk = (5/9) × 135 = 75 L; Water = 60 L.\n• To reach 5 : 8 with milk unchanged, water needed = 120 L.\n• Water to add = 120 − 60 = 60 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (60). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Diluting Pure Milk",
+    "question": "4 litres of water is poured into 20 litres of pure milk. What is the ratio of milk to water in the mixture?",
+    "options": [
+      "1 : 5",
+      "6 : 1",
+      "5 : 6",
+      "5 : 1"
+    ],
+    "answer": "5 : 1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Diluting Pure Milk (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk : Water = 20 : 4 = 5 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 1 : 3 and 7 : 4 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "49 : 39",
+      "39 : 49",
+      "7 : 12",
+      "8 : 7"
+    ],
+    "answer": "39 : 49",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 1/4 + 7/11 = 39/44.\n• Water fraction = 3/4 + 4/11 = 49/44.\n• New ratio Milk : Water = 39 : 49.\nStep 3: Check & Final Answer\nCorrect choice: Option B (39 : 49). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "By mixing water with pure milk and selling at cost price, a vendor earns 40% profit. Find the ratio of milk to water in the mixture.",
+    "options": [
+      "2 : 5",
+      "2 : 7",
+      "5 : 7",
+      "5 : 2"
+    ],
+    "answer": "5 : 2",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Water : Milk = 40 : 100 = 2 : 5 ⇒ Milk : Water = 5 : 2.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 : 2). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹86/kg must be mixed with 112 kg of rice costing ₹53/kg so that the mixture is worth ₹58/kg?",
+    "options": [
+      "20",
+      "627.2",
+      "24",
+      "16"
+    ],
+    "answer": "20",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (86 − 58) : (58 − 53) = 28 : 5.\n• Since 28 parts = 112 kg, 1 part = 4 kg ⇒ Dearer = 5 × 4 = 20 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (20). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 49 litres of a milk-water mixture in the ratio 4 : 3. If 21 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "7",
+      "16",
+      "12",
+      "21"
+    ],
+    "answer": "12",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 4 : 3.\n• Remaining mixture = 49 − 21 = 28 L.\n• Water left = (3/7) × 28 = 12 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (12). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 45% acid solution be mixed with a 78% acid solution to obtain a 55% acid solution?",
+    "options": [
+      "15 : 26",
+      "12 : 5",
+      "23 : 10",
+      "10 : 23"
+    ],
+    "answer": "23 : 10",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (78 − 55) : (55 − 45) = 23 : 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (23 : 10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of sugar costing ₹24/kg and ₹67/kg so that the resulting mixture costs ₹36/kg?",
+    "options": [
+      "12 : 31",
+      "31 : 12",
+      "24 : 67",
+      "8 : 3"
+    ],
+    "answer": "31 : 12",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (67 − 36) : (36 − 24) = 31 : 12.\nStep 3: Check & Final Answer\nCorrect choice: Option B (31 : 12). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Adding Water to Change Ratio",
+    "question": "A 77-litre mixture contains milk and water in the ratio 6 : 1. How many litres of water must be added so that the new ratio of milk to water becomes 6 : 5?",
+    "options": [
+      "44",
+      "28",
+      "55",
+      "33"
+    ],
+    "answer": "44",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Water to Change Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk = (6/7) × 77 = 66 L; Water = 11 L.\n• To reach 6 : 5 with milk unchanged, water needed = 55 L.\n• Water to add = 55 − 11 = 44 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (44). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 187 students, the average score of boys is 65 and that of girls is 48. If the overall class average is 55, how many boys are in the class?",
+    "options": [
+      "110",
+      "93",
+      "77",
+      "88"
+    ],
+    "answer": "77",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |48 − 55| : |55 − 65| = 7 : 10.\n• Number of boys = (7/17) × 187 = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option C (77). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 1 : 5 and 4 : 1 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "5 : 6",
+      "29 : 31",
+      "4 : 5",
+      "31 : 29"
+    ],
+    "answer": "29 : 31",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 1/6 + 4/5 = 29/30.\n• Water fraction = 5/6 + 1/5 = 31/30.\n• New ratio Milk : Water = 29 : 31.\nStep 3: Check & Final Answer\nCorrect choice: Option B (29 : 31). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "A milkman adds free water to pure milk and sells the mixture at cost price, thereby gaining 25% profit. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "1 : 4",
+      "1 : 5",
+      "4 : 1",
+      "4 : 5"
+    ],
+    "answer": "1 : 4",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Profit comes entirely from water added.\n• Water : Milk = Profit% : 100 = 25 : 100 = 1 : 4.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1 : 4). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of sugar costing ₹100/kg must be mixed with 148 kg of sugar costing ₹56/kg so that the mixture is worth ₹63/kg?",
+    "options": [
+      "28",
+      "782.29",
+      "24",
+      "32"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (100 − 63) : (63 − 56) = 37 : 7.\n• Since 37 parts = 148 kg, 1 part = 4 kg ⇒ Dearer = 7 × 4 = 28 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option A (28). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Average Cost of Blend",
+    "question": "A shopkeeper mixes 8 kg of rice at ₹52/kg with 12 kg of another variety at ₹85/kg. What is the cost price per kg of the mixture?",
+    "options": [
+      "₹71.8",
+      "₹68.5",
+      "₹74.8",
+      "₹65.2"
+    ],
+    "answer": "₹71.8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Average Cost of Blend (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total cost = (8×52) + (12×85) = 1436.\n• Total weight = 20 kg ⇒ Cost/kg = 1436 ÷ 20 = ₹71.8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹71.8). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 100 litres of a milk-water mixture in the ratio 7 : 3. If 70 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "9",
+      "21",
+      "30",
+      "13"
+    ],
+    "answer": "9",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 7 : 3.\n• Remaining mixture = 100 − 70 = 30 L.\n• Water left = (3/10) × 30 = 9 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (9). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of tea costing ₹33/kg and ₹69/kg so that the resulting mixture costs ₹45/kg?",
+    "options": [
+      "2 : 1",
+      "3 : 1",
+      "11 : 23",
+      "1 : 2"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (69 − 45) : (45 − 33) = 24 : 12 = 2 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (2 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 110 students, the average score of boys is 69 and that of girls is 59. If the overall class average is 66, how many boys are in the class?",
+    "options": [
+      "33",
+      "88",
+      "55",
+      "77"
+    ],
+    "answer": "77",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |59 − 66| : |66 − 69| = 7 : 3.\n• Number of boys = (7/10) × 110 = 77.\nStep 3: Check & Final Answer\nCorrect choice: Option D (77). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of tea costing ₹95/kg must be mixed with 45 kg of tea costing ₹51/kg so that the mixture is worth ₹62/kg?",
+    "options": [
+      "1",
+      "15",
+      "30",
+      "135"
+    ],
+    "answer": "15",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (95 − 62) : (62 − 51) = 3 : 1.\n• Since 3 parts = 45 kg, 1 part = 15 kg ⇒ Dearer = 1 × 15 = 15 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Average Cost of Blend",
+    "question": "A shopkeeper mixes 14 kg of dal at ₹62/kg with 6 kg of another variety at ₹38/kg. What is the cost price per kg of the mixture?",
+    "options": [
+      "₹54.8",
+      "₹45.2",
+      "₹57.8",
+      "₹50"
+    ],
+    "answer": "₹54.8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Average Cost of Blend (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total cost = (14×62) + (6×38) = 1096.\n• Total weight = 20 kg ⇒ Cost/kg = 1096 ÷ 20 = ₹54.8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹54.8). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 154 litres of a milk-water mixture in the ratio 7 : 4. If 99 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "24",
+      "20",
+      "56",
+      "35"
+    ],
+    "answer": "20",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 7 : 4.\n• Remaining mixture = 154 − 99 = 55 L.\n• Water left = (4/11) × 55 = 20 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (20). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 41% alcohol solution be mixed with a 67% alcohol solution to obtain a 48% alcohol solution?",
+    "options": [
+      "20 : 7",
+      "41 : 67",
+      "19 : 7",
+      "7 : 19"
+    ],
+    "answer": "19 : 7",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (67 − 48) : (48 − 41) = 19 : 7.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19 : 7). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of wheat costing ₹30/kg and ₹75/kg so that the resulting mixture costs ₹52/kg?",
+    "options": [
+      "2 : 5",
+      "22 : 23",
+      "23 : 22",
+      "12 : 11"
+    ],
+    "answer": "23 : 22",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (75 − 52) : (52 − 30) = 23 : 22.\nStep 3: Check & Final Answer\nCorrect choice: Option C (23 : 22). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Diluting Pure Milk",
+    "question": "12 litres of water is poured into 12 litres of pure milk. What is the ratio of milk to water in the mixture?",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 3",
+      "1 : 1"
+    ],
+    "answer": "1 : 1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Diluting Pure Milk (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk : Water = 12 : 12 = 1 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 190 students, the average score of boys is 56 and that of girls is 75. If the overall class average is 73, how many boys are in the class?",
+    "options": [
+      "30",
+      "170",
+      "95",
+      "20"
+    ],
+    "answer": "20",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |75 − 73| : |73 − 56| = 2 : 17.\n• Number of boys = (2/19) × 190 = 20.\nStep 3: Check & Final Answer\nCorrect choice: Option D (20). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 6 : 1 and 2 : 1 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "4 : 1",
+      "12 : 1",
+      "5 : 16",
+      "16 : 5"
+    ],
+    "answer": "16 : 5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 6/7 + 2/3 = 32/21.\n• Water fraction = 1/7 + 1/3 = 10/21.\n• New ratio Milk : Water = 32 : 10 = 16 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (16 : 5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "A milkman adds free water to pure milk and sells the mixture at cost price, thereby gaining 50% profit. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "1 : 3",
+      "2 : 1",
+      "1 : 2",
+      "2 : 3"
+    ],
+    "answer": "1 : 2",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Profit comes entirely from water added.\n• Water : Milk = Profit% : 100 = 50 : 100 = 1 : 2.\nStep 3: Check & Final Answer\nCorrect choice: Option C (1 : 2). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of tea costing ₹79/kg must be mixed with 126 kg of tea costing ₹38/kg so that the mixture is worth ₹61/kg?",
+    "options": [
+      "98.61",
+      "154",
+      "168",
+      "161"
+    ],
+    "answer": "161",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (79 − 61) : (61 − 38) = 18 : 23.\n• Since 18 parts = 126 kg, 1 part = 7 kg ⇒ Dearer = 23 × 7 = 161 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (161). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 64 litres of a milk-water mixture in the ratio 5 : 3. If 40 litres of the mixture is drawn out, how many litres of milk remain in the can?",
+    "options": [
+      "19",
+      "40",
+      "9",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 5 : 3.\n• Remaining mixture = 64 − 40 = 24 L.\n• Milk left = (5/8) × 24 = 15 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 19% acid solution be mixed with a 40% acid solution to obtain a 26% acid solution?",
+    "options": [
+      "19 : 40",
+      "3 : 1",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (40 − 26) : (26 − 19) = 14 : 7 = 2 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option C (2 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of rice costing ₹54/kg and ₹83/kg so that the resulting mixture costs ₹78/kg?",
+    "options": [
+      "1 : 4",
+      "5 : 24",
+      "54 : 83",
+      "24 : 5"
+    ],
+    "answer": "5 : 24",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (83 − 78) : (78 − 54) = 5 : 24.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5 : 24). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Diluting Pure Milk",
+    "question": "If 4 litres of water is mixed into 16 litres of pure milk, find the percentage of milk in the mixture.",
+    "options": [
+      "20%",
+      "80%",
+      "75%",
+      "78%"
+    ],
+    "answer": "80%",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Diluting Pure Milk (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total mixture = 16 + 4 = 20 L.\n• Milk % = (16/20) × 100 = 80%.\nStep 3: Check & Final Answer\nCorrect choice: Option B (80%). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of sugar costing ₹72/kg must be mixed with 44 kg of sugar costing ₹39/kg so that the mixture is worth ₹60/kg?",
+    "options": [
+      "66",
+      "25.14",
+      "88",
+      "77"
+    ],
+    "answer": "77",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (72 − 60) : (60 − 39) = 4 : 7.\n• Since 4 parts = 44 kg, 1 part = 11 kg ⇒ Dearer = 7 × 11 = 77 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (77). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 54 litres of a milk-water mixture in the ratio 5 : 1. If 30 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "9",
+      "20",
+      "4",
+      "15"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 5 : 1.\n• Remaining mixture = 54 − 30 = 24 L.\n• Water left = (1/6) × 24 = 4 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 25% acid solution be mixed with a 69% acid solution to obtain a 31% acid solution?",
+    "options": [
+      "19 : 3",
+      "20 : 3",
+      "3 : 19",
+      "25 : 69"
+    ],
+    "answer": "19 : 3",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (69 − 31) : (31 − 25) = 38 : 6 = 19 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option A (19 : 3). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of rice costing ₹27/kg and ₹46/kg so that the resulting mixture costs ₹37/kg?",
+    "options": [
+      "10 : 9",
+      "9 : 10",
+      "1 : 1",
+      "27 : 46"
+    ],
+    "answer": "9 : 10",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (46 − 37) : (37 − 27) = 9 : 10.\nStep 3: Check & Final Answer\nCorrect choice: Option B (9 : 10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 110 students, the average score of boys is 76 and that of girls is 66. If the overall class average is 69, how many boys are in the class?",
+    "options": [
+      "33",
+      "55",
+      "44",
+      "77"
+    ],
+    "answer": "33",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |66 − 69| : |69 − 76| = 3 : 7.\n• Number of boys = (3/10) × 110 = 33.\nStep 3: Check & Final Answer\nCorrect choice: Option A (33). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 1 : 1 and 1 : 6 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "19 : 9",
+      "2 : 7",
+      "9 : 19",
+      "1 : 6"
+    ],
+    "answer": "9 : 19",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 1/2 + 1/7 = 9/14.\n• Water fraction = 1/2 + 6/7 = 19/14.\n• New ratio Milk : Water = 9 : 19.\nStep 3: Check & Final Answer\nCorrect choice: Option C (9 : 19). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "A milkman adds free water to pure milk and sells the mixture at cost price, thereby gaining 20% profit. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "1 : 6",
+      "5 : 6",
+      "5 : 1",
+      "1 : 5"
+    ],
+    "answer": "1 : 5",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Profit comes entirely from water added.\n• Water : Milk = Profit% : 100 = 20 : 100 = 1 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1 : 5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of sugar costing ₹70/kg must be mixed with 112 kg of sugar costing ₹25/kg so that the mixture is worth ₹54/kg?",
+    "options": [
+      "210",
+      "203",
+      "196",
+      "61.79"
+    ],
+    "answer": "203",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (70 − 54) : (54 − 25) = 16 : 29.\n• Since 16 parts = 112 kg, 1 part = 7 kg ⇒ Dearer = 29 × 7 = 203 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (203). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Average Cost of Blend",
+    "question": "A shopkeeper mixes 17 kg of rice at ₹79/kg with 8 kg of another variety at ₹65/kg. What is the cost price per kg of the mixture?",
+    "options": [
+      "₹74.52",
+      "₹77.52",
+      "₹72",
+      "₹69.48"
+    ],
+    "answer": "₹74.52",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Average Cost of Blend (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total cost = (17×79) + (8×65) = 1863.\n• Total weight = 25 kg ⇒ Cost/kg = 1863 ÷ 25 = ₹74.52.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹74.52). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 84 litres of a milk-water mixture in the ratio 5 : 2. If 56 litres of the mixture is drawn out, how many litres of milk remain in the can?",
+    "options": [
+      "60",
+      "20",
+      "4",
+      "8"
+    ],
+    "answer": "20",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 5 : 2.\n• Remaining mixture = 84 − 56 = 28 L.\n• Milk left = (5/7) × 28 = 20 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (20). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 10% salt solution be mixed with a 31% salt solution to obtain a 20% salt solution?",
+    "options": [
+      "10 : 11",
+      "6 : 5",
+      "11 : 10",
+      "10 : 31"
+    ],
+    "answer": "11 : 10",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (31 − 20) : (20 − 10) = 11 : 10.\nStep 3: Check & Final Answer\nCorrect choice: Option C (11 : 10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of sugar costing ₹56/kg and ₹82/kg so that the resulting mixture costs ₹68/kg?",
+    "options": [
+      "7 : 6",
+      "6 : 7",
+      "28 : 41",
+      "4 : 3"
+    ],
+    "answer": "7 : 6",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (82 − 68) : (68 − 56) = 14 : 12 = 7 : 6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7 : 6). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 6 : 5 and 1 : 3 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "35 : 53",
+      "2 : 5",
+      "53 : 35",
+      "7 : 8"
+    ],
+    "answer": "35 : 53",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 6/11 + 1/4 = 35/44.\n• Water fraction = 5/11 + 3/4 = 53/44.\n• New ratio Milk : Water = 35 : 53.\nStep 3: Check & Final Answer\nCorrect choice: Option A (35 : 53). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "A milkman adds free water to pure milk and sells the mixture at cost price, thereby gaining 30% profit. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "3 : 13",
+      "10 : 3",
+      "10 : 13",
+      "3 : 10"
+    ],
+    "answer": "3 : 10",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Profit comes entirely from water added.\n• Water : Milk = Profit% : 100 = 30 : 100 = 3 : 10.\nStep 3: Check & Final Answer\nCorrect choice: Option D (3 : 10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹72/kg must be mixed with 55 kg of rice costing ₹55/kg so that the mixture is worth ₹67/kg?",
+    "options": [
+      "22.92",
+      "121",
+      "143",
+      "132"
+    ],
+    "answer": "132",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (72 − 67) : (67 − 55) = 5 : 12.\n• Since 5 parts = 55 kg, 1 part = 11 kg ⇒ Dearer = 12 × 11 = 132 kg.\n• Neighbor-sum check: 12 × 10 = 120, plus 12 = 132 (units digit stays 2).\nStep 3: Check & Final Answer\nCorrect choice: Option D (132). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 50 litres of a milk-water mixture in the ratio 3 : 2. If 25 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "answer": "10",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 3 : 2.\n• Remaining mixture = 50 − 25 = 25 L.\n• Water left = (2/5) × 25 = 10 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 45% salt solution be mixed with an 80% salt solution to obtain a 76% salt solution?",
+    "options": [
+      "5 : 31",
+      "31 : 4",
+      "4 : 31",
+      "9 : 16"
+    ],
+    "answer": "4 : 31",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (80 − 76) : (76 − 45) = 4 : 31.\nStep 3: Check & Final Answer\nCorrect choice: Option C (4 : 31). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of pulses costing ₹59/kg and ₹105/kg so that the resulting mixture costs ₹69/kg?",
+    "options": [
+      "5 : 18",
+      "19 : 5",
+      "18 : 5",
+      "59 : 105"
+    ],
+    "answer": "18 : 5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (105 − 69) : (69 − 59) = 36 : 10 = 18 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18 : 5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 110 students, the average score of boys is 59 and that of girls is 48. If the overall class average is 51, how many boys are in the class?",
+    "options": [
+      "30",
+      "80",
+      "40",
+      "55"
+    ],
+    "answer": "30",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |48 − 51| : |51 − 59| = 3 : 8.\n• Number of boys = (3/11) × 110 = 30.\nStep 3: Check & Final Answer\nCorrect choice: Option A (30). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 7 : 1 and 2 : 1 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "37 : 11",
+      "9 : 2",
+      "11 : 37",
+      "14 : 1"
+    ],
+    "answer": "37 : 11",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 7/8 + 2/3 = 37/24.\n• Water fraction = 1/8 + 1/3 = 11/24.\n• New ratio Milk : Water = 37 : 11.\nStep 3: Check & Final Answer\nCorrect choice: Option A (37 : 11). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "A milkman adds free water to pure milk and sells the mixture at cost price, thereby gaining 40% profit. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "5 : 7",
+      "2 : 5",
+      "5 : 2",
+      "2 : 7"
+    ],
+    "answer": "2 : 5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Profit comes entirely from water added.\n• Water : Milk = Profit% : 100 = 40 : 100 = 2 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 : 5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹54/kg must be mixed with 15 kg of rice costing ₹35/kg so that the mixture is worth ₹49/kg?",
+    "options": [
+      "39",
+      "42",
+      "5.36",
+      "45"
+    ],
+    "answer": "42",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (54 − 49) : (49 − 35) = 5 : 14.\n• Since 5 parts = 15 kg, 1 part = 3 kg ⇒ Dearer = 14 × 3 = 42 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (42). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 140 litres of a milk-water mixture in the ratio 7 : 3. If 60 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "38",
+      "42",
+      "24",
+      "56"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 7 : 3.\n• Remaining mixture = 140 − 60 = 80 L.\n• Water left = (3/10) × 80 = 24 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 13% acid solution be mixed with a 37% acid solution to obtain a 30% acid solution?",
+    "options": [
+      "7 : 17",
+      "13 : 37",
+      "17 : 7",
+      "8 : 17"
+    ],
+    "answer": "7 : 17",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (37 − 30) : (30 − 13) = 7 : 17.\nStep 3: Check & Final Answer\nCorrect choice: Option A (7 : 17). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of wheat costing ₹59/kg and ₹102/kg so that the resulting mixture costs ₹85/kg?",
+    "options": [
+      "9 : 13",
+      "26 : 17",
+      "59 : 102",
+      "17 : 26"
+    ],
+    "answer": "17 : 26",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (102 − 85) : (85 − 59) = 17 : 26.\nStep 3: Check & Final Answer\nCorrect choice: Option D (17 : 26). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 154 students, the average score of boys is 70 and that of girls is 48. If the overall class average is 55, how many boys are in the class?",
+    "options": [
+      "56",
+      "105",
+      "49",
+      "77"
+    ],
+    "answer": "49",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |48 − 55| : |55 − 70| = 7 : 15.\n• Number of boys = (7/22) × 154 = 49.\nStep 3: Check & Final Answer\nCorrect choice: Option C (49). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 7 : 5 and 1 : 3 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "7 : 15",
+      "7 : 5",
+      "1 : 1",
+      "5 : 7"
+    ],
+    "answer": "5 : 7",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 7/12 + 1/4 = 40/48.\n• Water fraction = 5/12 + 3/4 = 56/48.\n• New ratio Milk : Water = 40 : 56 = 5 : 7.\nStep 3: Check & Final Answer\nCorrect choice: Option D (5 : 7). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹64/kg must be mixed with 72 kg of rice costing ₹33/kg so that the mixture is worth ₹56/kg?",
+    "options": [
+      "198",
+      "207",
+      "25.04",
+      "216"
+    ],
+    "answer": "207",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (64 − 56) : (56 − 33) = 8 : 23.\n• Since 8 parts = 72 kg, 1 part = 9 kg ⇒ Dearer = 23 × 9 = 207 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (207). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 99 litres of a milk-water mixture in the ratio 7 : 4. If 44 litres of the mixture is drawn out, how many litres of milk remain in the can?",
+    "options": [
+      "19",
+      "20",
+      "63",
+      "35"
+    ],
+    "answer": "35",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 7 : 4.\n• Remaining mixture = 99 − 44 = 55 L.\n• Milk left = (7/11) × 55 = 35 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (35). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 12% salt solution be mixed with a 32% salt solution to obtain a 17% salt solution?",
+    "options": [
+      "3 : 1",
+      "3 : 8",
+      "4 : 1",
+      "1 : 3"
+    ],
+    "answer": "3 : 1",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (32 − 17) : (17 − 12) = 15 : 5 = 3 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of pulses costing ₹30/kg and ₹73/kg so that the resulting mixture costs ₹59/kg?",
+    "options": [
+      "15 : 29",
+      "14 : 29",
+      "30 : 73",
+      "29 : 14"
+    ],
+    "answer": "14 : 29",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (73 − 59) : (59 − 30) = 14 : 29.\nStep 3: Check & Final Answer\nCorrect choice: Option B (14 : 29). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Diluting Pure Milk",
+    "question": "10 litres of water is added to 30 litres of pure milk. What percentage of the resulting mixture is water?",
+    "options": [
+      "30%",
+      "75%",
+      "33.33%",
+      "25%"
+    ],
+    "answer": "25%",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Diluting Pure Milk (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Total mixture = 30 + 10 = 40 L.\n• Water % = (10/40) × 100 = 25%.\nStep 3: Check & Final Answer\nCorrect choice: Option D (25%). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Alligation on Class Averages",
+    "question": "In a class of 20 students, the average score of boys is 82 and that of girls is 62. If the overall class average is 77, how many boys are in the class?",
+    "options": [
+      "5",
+      "15",
+      "20",
+      "10"
+    ],
+    "answer": "15",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Class Averages (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Boys : Girls = |62 − 77| : |77 − 82| = 15 : 5 = 3 : 1.\n• Number of boys = (3/4) × 20 = 15.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Mixing Equal-Volume Vessels",
+    "question": "Two vessels of equal capacity contain milk and water in the ratios 7 : 2 and 1 : 1 respectively. If both are poured into a third vessel, what is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "23 : 13",
+      "13 : 23",
+      "8 : 3",
+      "7 : 2"
+    ],
+    "answer": "23 : 13",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Equal-Volume Vessels (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk fraction = 7/9 + 1/2 = 23/18.\n• Water fraction = 2/9 + 1/2 = 13/18.\n• New ratio Milk : Water = 23 : 13.\nStep 3: Check & Final Answer\nCorrect choice: Option A (23 : 13). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of tea costing ₹71/kg must be mixed with 208 kg of tea costing ₹31/kg so that the mixture is worth ₹58/kg?",
+    "options": [
+      "100.15",
+      "448",
+      "416",
+      "432"
+    ],
+    "answer": "432",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (71 − 58) : (58 − 31) = 13 : 27.\n• Since 13 parts = 208 kg, 1 part = 16 kg ⇒ Dearer = 27 × 16 = 432 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option D (432). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 84 litres of a milk-water mixture in the ratio 2 : 5. If 7 litres of the mixture is drawn out, how many litres of milk remain in the can?",
+    "options": [
+      "55",
+      "22",
+      "24",
+      "17"
+    ],
+    "answer": "22",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 2 : 5.\n• Remaining mixture = 84 − 7 = 77 L.\n• Milk left = (2/7) × 77 = 22 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (22). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 27% acid solution be mixed with a 58% acid solution to obtain a 53% acid solution?",
+    "options": [
+      "27 : 58",
+      "5 : 26",
+      "3 : 13",
+      "26 : 5"
+    ],
+    "answer": "5 : 26",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (58 − 53) : (53 − 27) = 5 : 26.\nStep 3: Check & Final Answer\nCorrect choice: Option B (5 : 26). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of sugar costing ₹29/kg and ₹71/kg so that the resulting mixture costs ₹54/kg?",
+    "options": [
+      "29 : 71",
+      "17 : 25",
+      "18 : 25",
+      "25 : 17"
+    ],
+    "answer": "17 : 25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (71 − 54) : (54 − 29) = 17 : 25.\nStep 3: Check & Final Answer\nCorrect choice: Option B (17 : 25). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Adding Water to Change Ratio",
+    "question": "A 60-litre mixture contains milk and water in the ratio 7 : 5. How many litres of water must be added so that the new ratio of milk to water becomes 7 : 8?",
+    "options": [
+      "36",
+      "15",
+      "40",
+      "20"
+    ],
+    "answer": "15",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Water to Change Ratio (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk = (7/12) × 60 = 35 L; Water = 25 L.\n• To reach 7 : 8 with milk unchanged, water needed = 40 L.\n• Water to add = 40 − 25 = 15 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (15). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Water-Milk Profit at CP",
+    "question": "A milkman adds free water to pure milk and sells the mixture at cost price, thereby gaining 10% profit. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "10 : 11",
+      "1 : 11",
+      "10 : 1",
+      "1 : 10"
+    ],
+    "answer": "1 : 10",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Water-Milk Profit at CP (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Profit comes entirely from water added.\n• Water : Milk = Profit% : 100 = 10 : 100 = 1 : 10.\nStep 3: Check & Final Answer\nCorrect choice: Option D (1 : 10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Quantity Needed via Alligation",
+    "question": "How many kg of rice costing ₹55/kg must be mixed with 17 kg of rice costing ₹25/kg so that the mixture is worth ₹49/kg?",
+    "options": [
+      "4.25",
+      "68",
+      "85",
+      "51"
+    ],
+    "answer": "68",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Quantity Needed via Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation, Cheaper : Dearer = (55 − 49) : (49 − 25) = 1 : 4.\n• Since 1 parts = 17 kg, 1 part = 17 kg ⇒ Dearer = 4 × 17 = 68 kg.\nStep 3: Check & Final Answer\nCorrect choice: Option B (68). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Drawing Mixture (Ratio Preserved)",
+    "question": "A can holds 96 litres of a milk-water mixture in the ratio 5 : 1. If 18 litres of the mixture is drawn out, how many litres of water remain in the can?",
+    "options": [
+      "16",
+      "65",
+      "13",
+      "62"
+    ],
+    "answer": "13",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Drawing Mixture (Ratio Preserved) (Easy). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Drawing mixture keeps the ratio unchanged at 5 : 1.\n• Remaining mixture = 96 − 18 = 78 L.\n• Water left = (1/6) × 78 = 13 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (13). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Percentage Solution Alligation",
+    "question": "In what ratio should a 28% acid solution be mixed with a 62% acid solution to obtain a 46% acid solution?",
+    "options": [
+      "14 : 31",
+      "8 : 9",
+      "9 : 8",
+      "1 : 1"
+    ],
+    "answer": "8 : 9",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Percentage Solution Alligation (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By alligation: (62 − 46) : (46 − 28) = 16 : 18 = 8 : 9.\nStep 3: Check & Final Answer\nCorrect choice: Option B (8 : 9). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "easy",
+    "subtopic": "Basic Alligation Rule",
+    "question": "In what ratio must a grocer mix two varieties of sugar costing ₹56/kg and ₹93/kg so that the resulting mixture costs ₹81/kg?",
+    "options": [
+      "12 : 25",
+      "13 : 25",
+      "25 : 12",
+      "56 : 93"
+    ],
+    "answer": "12 : 25",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Basic Alligation Rule (Easy). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• By the rule of alligation:\n• Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper) = (93 − 81) : (81 − 56) = 12 : 25.\nStep 3: Check & Final Answer\nCorrect choice: Option A (12 : 25). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  }
+]

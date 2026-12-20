@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "mixture-alligation-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 2 : 3 are completely filled with milk-water mixtures in the ratios 2 : 3 and 6 : 1 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "22 : 13",
+      "22 : 9",
+      "118 : 57",
+      "57 : 118"
+    ],
+    "answer": "118 : 57",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 2×(2/5) + 3×(6/7) = 118/35.\n• Water = 2×(3/5) + 3×(1/7) = 57/35.\n• Final ratio Milk : Water = 118 : 57.\nStep 3: Check & Final Answer\nCorrect choice: Option C (118 : 57). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 90 litres of pure milk. 9 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "72",
+      "72.9",
+      "81.9",
+      "81"
+    ],
+    "answer": "72.9",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 90 × (81/90)² = 90 × 81/100 = 72.9 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (72.9). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 1. When 30 litres of milk and 3 litres of water are added, the ratio becomes 7 : 2. Find the initial total volume (in litres).",
+    "options": [
+      "72",
+      "26",
+      "39",
+      "13"
+    ],
+    "answer": "39",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 30) / (1k + 3) = 7 / 2 ⇒ k = 13.\n• Initial volume = (2 + 1) × 13 = 39 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (39). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 3 : 5, 1 : 1, and 2 : 5. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "66 : 103",
+      "65 : 103",
+      "6 : 11",
+      "103 : 65"
+    ],
+    "answer": "65 : 103",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 3/8 + 1/2 + 2/7 = 65/56.\n• Water parts = 5/8 + 1/2 + 5/7 = 103/56.\n• Ratio Milk : Water = 65 : 103.\nStep 3: Check & Final Answer\nCorrect choice: Option B (65 : 103). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 252 litres of milk and water in the ratio 3 : 1. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 2 : 1?",
+    "options": [
+      "28",
+      "224",
+      "31",
+      "25"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 3/4 to 2/3.\n• Fraction replaced = 1 − (2/3 ÷ 3/4) = 1/9.\n• Volume to replace = 1/9 × 252 = 28 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (28). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 3 : 2 are completely filled with milk-water mixtures in the ratios 5 : 6 and 7 : 6 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "366 : 349",
+      "349 : 366",
+      "29 : 30",
+      "71 : 72"
+    ],
+    "answer": "349 : 366",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 3×(5/11) + 2×(7/13) = 349/143.\n• Water = 3×(6/11) + 2×(6/13) = 366/143.\n• Final ratio Milk : Water = 349 : 366.\nStep 3: Check & Final Answer\nCorrect choice: Option B (349 : 366). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 3 : 2. When 14 litres of milk and 5 litres of water are added, the ratio becomes 2 : 1. Find the initial total volume (in litres).",
+    "options": [
+      "8",
+      "20",
+      "39",
+      "12"
+    ],
+    "answer": "20",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (3k + 14) / (2k + 5) = 2 / 1 ⇒ k = 4.\n• Initial volume = (3 + 2) × 4 = 20 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (20). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 2 : 1, 2 : 5, and 1 : 2. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "3 : 4",
+      "5 : 8",
+      "1 : 1",
+      "4 : 3"
+    ],
+    "answer": "3 : 4",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 2/3 + 2/7 + 1/3 = 9/7.\n• Water parts = 1/3 + 5/7 + 2/3 = 12/7.\n• Ratio Milk : Water = 3 : 4.\nStep 3: Check & Final Answer\nCorrect choice: Option A (3 : 4). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "48 litres of a salt solution contains 8% salt. How many litres of water must be evaporated so that the remaining solution contains 30% salt?",
+    "options": [
+      "39.2",
+      "12.8",
+      "35.2",
+      "10.56"
+    ],
+    "answer": "35.2",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Salt quantity remains constant = 8% of 48 = 3.84 L.\n• Final volume needed = 3.84 × 100 ÷ 30 = 12.8 L.\n• Water evaporated = 48 − 12.8 = 35.2 L.\n• Mental-math split: 1% of 48 = 0.48, so 8% = 8 × 0.48 = 3.84.\nStep 3: Check & Final Answer\nCorrect choice: Option C (35.2). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹16,000 is lent out in two parts, one at 7% p.a. and the other at 17% p.a. simple interest. If the total annual interest earned is ₹2,480, how much was lent at 7%?",
+    "options": [
+      "₹13,600",
+      "₹8,000",
+      "₹3,200",
+      "₹2,400"
+    ],
+    "answer": "₹2,400",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (2480 ÷ 16000) × 100 = 15.5%.\n• Alligation ratio (Part at 7% : Part at 17%) = (17 − 15.5) : (15.5 − 7) = 3 : 17.\n• Amount at 7% = (3/20) × ₹16,000 = ₹2,400.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹2,400). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 20 litres of pure milk. 5 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "10",
+      "15",
+      "16.25",
+      "11.25"
+    ],
+    "answer": "11.25",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 20 × (15/20)² = 20 × 9/16 = 11.25 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (11.25). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 1 : 2. When 27 litres of milk and 9 litres of water are added, the ratio becomes 7 : 5. Find the initial total volume (in litres).",
+    "options": [
+      "16",
+      "24",
+      "8",
+      "60"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (1k + 27) / (2k + 9) = 7 / 5 ⇒ k = 8.\n• Initial volume = (1 + 2) × 8 = 24 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (24). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 1 : 5, 2 : 1, and 1 : 3. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "4 : 9",
+      "13 : 23",
+      "14 : 23",
+      "23 : 13"
+    ],
+    "answer": "13 : 23",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 1/6 + 2/3 + 1/4 = 13/12.\n• Water parts = 5/6 + 1/3 + 3/4 = 23/12.\n• Ratio Milk : Water = 13 : 23.\nStep 3: Check & Final Answer\nCorrect choice: Option B (13 : 23). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A commuter travels 282 km in 8 hours, partly by bus at 27 km/h and partly by train at 49 km/h. What distance (in km) was travelled by bus?",
+    "options": [
+      "135",
+      "162",
+      "147",
+      "141"
+    ],
+    "answer": "135",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Average speed = 282 ÷ 8 = 35.25 km/h.\n• Time ratio (Bus : Train) = (49 − 35.25) : (35.25 − 27) = 5 : 3.\n• Bus time = 5 hrs ⇒ Bus distance = 5 × 27 = 135 km.\nStep 3: Check & Final Answer\nCorrect choice: Option A (135). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 4 : 5 are completely filled with milk-water mixtures in the ratios 7 : 3 and 7 : 4 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "147 : 73",
+      "166 : 329",
+      "63 : 32",
+      "329 : 166"
+    ],
+    "answer": "329 : 166",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 4×(7/10) + 5×(7/11) = 658/110.\n• Water = 4×(3/10) + 5×(4/11) = 332/110.\n• Final ratio Milk : Water = 329 : 166.\nStep 3: Check & Final Answer\nCorrect choice: Option D (329 : 166). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 36 litres of pure milk. 6 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "31",
+      "24",
+      "25",
+      "30"
+    ],
+    "answer": "25",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 36 × (30/36)² = 36 × 25/36 = 25 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (25). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 1. When 2 litres of milk and 6 litres of water are added, the ratio becomes 3 : 2. Find the initial total volume (in litres).",
+    "options": [
+      "14",
+      "42",
+      "28",
+      "50"
+    ],
+    "answer": "42",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 2) / (1k + 6) = 3 / 2 ⇒ k = 14.\n• Initial volume = (2 + 1) × 14 = 42 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (42). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 1 : 1, 2 : 1, and 2 : 3. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "1 : 1",
+      "43 : 47",
+      "48 : 43",
+      "47 : 43"
+    ],
+    "answer": "47 : 43",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 1/2 + 2/3 + 2/5 = 47/30.\n• Water parts = 1/2 + 1/3 + 3/5 = 43/30.\n• Ratio Milk : Water = 47 : 43.\nStep 3: Check & Final Answer\nCorrect choice: Option D (47 : 43). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "20 litres of a sugar solution contains 5% sugar. How many litres of water must be evaporated so that the remaining solution contains 10% sugar?",
+    "options": [
+      "10",
+      "9",
+      "14",
+      "1"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sugar quantity remains constant = 5% of 20 = 1 L.\n• Final volume needed = 1 × 100 ÷ 10 = 10 L.\n• Water evaporated = 20 − 10 = 10 L.\n• Mental-math split: 1% of 20 = 0.2, so 5% = 5 × 0.2 = 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (10). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 1680 litres of milk and water in the ratio 7 : 1. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 2 : 3?",
+    "options": [
+      "909",
+      "915",
+      "768",
+      "912"
+    ],
+    "answer": "912",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 7/8 to 2/5.\n• Fraction replaced = 1 − (2/5 ÷ 7/8) = 19/35.\n• Volume to replace = 19/35 × 1680 = 912 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (912). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹2,800 is lent out in two parts, one at 7% p.a. and the other at 14% p.a. simple interest. If the total annual interest earned is ₹294, how much was lent at 7%?",
+    "options": [
+      "₹1,450",
+      "₹2,800",
+      "₹1,400",
+      "₹1,350"
+    ],
+    "answer": "₹1,400",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (294 ÷ 2800) × 100 = 10.5%.\n• Alligation ratio (Part at 7% : Part at 14%) = (14 − 10.5) : (10.5 − 7) = 1 : 1.\n• Amount at 7% = (1/2) × ₹2,800 = ₹1,400.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹1,400). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Fresh & Dry Fruit (Pulp Invariant)",
+    "question": "Fresh fruit contains 80% water and dry fruit contains 20% water. How many kg of fresh fruit are required to produce 31 kg of dry fruit?",
+    "options": [
+      "119",
+      "114",
+      "124",
+      "134"
+    ],
+    "answer": "124",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Fresh & Dry Fruit (Pulp Invariant) (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Equating pulp: 20% of Fresh = 80% of 31.\n• Fresh weight = (80 × 31) ÷ 20 = 124 kg.\n• Mental-math split: 10% of 31 = 3.1, so 80% = 8 × 3.1 = 24.8.\nStep 3: Check & Final Answer\nCorrect choice: Option C (124). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 3 : 2 are completely filled with milk-water mixtures in the ratios 4 : 5 and 1 : 1 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "14 : 17",
+      "8 : 7",
+      "17 : 19",
+      "7 : 8"
+    ],
+    "answer": "7 : 8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 3×(4/9) + 2×(1/2) = 42/18.\n• Water = 3×(5/9) + 2×(1/2) = 48/18.\n• Final ratio Milk : Water = 7 : 8.\nStep 3: Check & Final Answer\nCorrect choice: Option D (7 : 8). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Ratio for Target Mixture Ratio",
+    "question": "Vessel A contains milk and water in the ratio 4 : 5, and Vessel B contains them in the ratio 5 : 2. In what ratio should mixtures from A and B be mixed to get a new mixture with milk to water in the ratio 1 : 1?",
+    "options": [
+      "7 : 27",
+      "27 : 7",
+      "27 : 8",
+      "4 : 1"
+    ],
+    "answer": "27 : 7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Ratio for Target Mixture Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fractions: A = 4/9, B = 5/7, Target = 1/2.\n• By alligation: A : B = (5/7 − 1/2) : (1/2 − 4/9) = 3/14 : 1/18 = 27 : 7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (27 : 7). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 28 litres of pure milk. 7 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "14",
+      "21",
+      "15.75",
+      "22.75"
+    ],
+    "answer": "15.75",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 28 × (21/28)² = 28 × 9/16 = 15.75 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (15.75). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 1. When 16 litres of milk and 18 litres of water are added, the ratio becomes 4 : 3. Find the initial total volume (in litres).",
+    "options": [
+      "36",
+      "24",
+      "12",
+      "70"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 16) / (1k + 18) = 4 / 3 ⇒ k = 12.\n• Initial volume = (2 + 1) × 12 = 36 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (36). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 3 : 1, 4 : 1, and 5 : 1. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "37 : 143",
+      "4 : 1",
+      "143 : 37",
+      "144 : 37"
+    ],
+    "answer": "143 : 37",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 3/4 + 4/5 + 5/6 = 143/60.\n• Water parts = 1/4 + 1/5 + 1/6 = 37/60.\n• Ratio Milk : Water = 143 : 37.\nStep 3: Check & Final Answer\nCorrect choice: Option C (143 : 37). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 3520 litres of milk and water in the ratio 8 : 3. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 1 : 4?",
+    "options": [
+      "2549",
+      "2555",
+      "968",
+      "2552"
+    ],
+    "answer": "2552",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 8/11 to 1/5.\n• Fraction replaced = 1 − (1/5 ÷ 8/11) = 29/40.\n• Volume to replace = 29/40 × 3520 = 2552 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2552). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹11,000 is lent out in two parts, one at 9% p.a. and the other at 19% p.a. simple interest. If the total annual interest earned is ₹1,430, how much was lent at 9%?",
+    "options": [
+      "₹8,800",
+      "₹6,600",
+      "₹5,500",
+      "₹4,400"
+    ],
+    "answer": "₹6,600",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (1430 ÷ 11000) × 100 = 13%.\n• Alligation ratio (Part at 9% : Part at 19%) = (19 − 13) : (13 − 9) = 3 : 2.\n• Amount at 9% = (3/5) × ₹11,000 = ₹6,600.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹6,600). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Fresh & Dry Fruit (Pulp Invariant)",
+    "question": "Fresh fruit contains 70% water and dry fruit contains 10% water. How many kg of fresh fruit are required to produce 46 kg of dry fruit?",
+    "options": [
+      "148",
+      "128",
+      "322",
+      "138"
+    ],
+    "answer": "138",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Fresh & Dry Fruit (Pulp Invariant) (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Equating pulp: 30% of Fresh = 90% of 46.\n• Fresh weight = (90 × 46) ÷ 30 = 138 kg.\n• Mental-math split: 10% of 46 = 4.6, so 90% = 9 × 4.6 = 41.4.\nStep 3: Check & Final Answer\nCorrect choice: Option D (138). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 1 : 2 are completely filled with milk-water mixtures in the ratios 5 : 1 and 7 : 1 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "41 : 7",
+      "5 : 31",
+      "31 : 5",
+      "19 : 3"
+    ],
+    "answer": "31 : 5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 1×(5/6) + 2×(7/8) = 124/48.\n• Water = 1×(1/6) + 2×(1/8) = 20/48.\n• Final ratio Milk : Water = 31 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (31 : 5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 64 litres of pure milk. 8 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "49",
+      "48",
+      "57",
+      "56"
+    ],
+    "answer": "49",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 64 × (56/64)² = 64 × 49/64 = 49 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (49). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation with SP & Profit%",
+    "question": "In what ratio must rice at ₹27/kg be mixed with rice at ₹54/kg so that selling the mixture at ₹54/kg yields a profit of 50%?",
+    "options": [
+      "4 : 1",
+      "2 : 1",
+      "1 : 2",
+      "3 : 1"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation with SP & Profit% (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• First find mean cost price: CP = SP × 100 / (100 + 50) = 54 × 100 ÷ 150 = ₹36/kg.\n• By alligation: (54 − 36) : (36 − 27) = 2 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "100 litres of a salt solution contains 5% salt. How many litres of water must be evaporated so that the remaining solution contains 25% salt?",
+    "options": [
+      "80",
+      "20",
+      "84",
+      "78"
+    ],
+    "answer": "80",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Salt quantity remains constant = 5% of 100 = 5 L.\n• Final volume needed = 5 × 100 ÷ 25 = 20 L.\n• Water evaporated = 100 − 20 = 80 L.\n• Mental-math split: 1% of 100 = 1, so 5% = 5 × 1 = 5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (80). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 3080 litres of milk and water in the ratio 7 : 4. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 1 : 4?",
+    "options": [
+      "968",
+      "2112",
+      "2109",
+      "2115"
+    ],
+    "answer": "2112",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 7/11 to 1/5.\n• Fraction replaced = 1 − (1/5 ÷ 7/11) = 24/35.\n• Volume to replace = 24/35 × 3080 = 2112 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2112). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹11,200 is lent out in two parts, one at 8% p.a. and the other at 15% p.a. simple interest. If the total annual interest earned is ₹1,568, how much was lent at 8%?",
+    "options": [
+      "₹9,600",
+      "₹3,200",
+      "₹5,600",
+      "₹1,600"
+    ],
+    "answer": "₹1,600",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (1568 ÷ 11200) × 100 = 14%.\n• Alligation ratio (Part at 8% : Part at 15%) = (15 − 14) : (14 − 8) = 1 : 6.\n• Amount at 8% = (1/7) × ₹11,200 = ₹1,600.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹1,600). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 5 : 6 are completely filled with milk-water mixtures in the ratios 4 : 5 and 1 : 3 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "25 : 47",
+      "67 : 131",
+      "26 : 43",
+      "131 : 67"
+    ],
+    "answer": "67 : 131",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 5×(4/9) + 6×(1/4) = 134/36.\n• Water = 5×(5/9) + 6×(3/4) = 262/36.\n• Final ratio Milk : Water = 67 : 131.\nStep 3: Check & Final Answer\nCorrect choice: Option B (67 : 131). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 150 litres of pure milk. 15 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "135",
+      "136.5",
+      "121.5",
+      "120"
+    ],
+    "answer": "121.5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 150 × (135/150)² = 150 × 81/100 = 121.5 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (121.5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 5. When 5 litres of milk and 9 litres of water are added, the ratio becomes 3 : 7. Find the initial total volume (in litres).",
+    "options": [
+      "40",
+      "70",
+      "16",
+      "56"
+    ],
+    "answer": "56",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 5) / (5k + 9) = 3 / 7 ⇒ k = 8.\n• Initial volume = (2 + 5) × 8 = 56 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (56). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 1 : 1, 5 : 2, and 2 : 3. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "114 : 97",
+      "4 : 3",
+      "113 : 97",
+      "97 : 113"
+    ],
+    "answer": "113 : 97",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 1/2 + 5/7 + 2/5 = 113/70.\n• Water parts = 1/2 + 2/7 + 3/5 = 97/70.\n• Ratio Milk : Water = 113 : 97.\nStep 3: Check & Final Answer\nCorrect choice: Option C (113 : 97). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "90 litres of a sugar solution contains 15% sugar. How many litres of water must be evaporated so that the remaining solution contains 25% sugar?",
+    "options": [
+      "36",
+      "40",
+      "54",
+      "9"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sugar quantity remains constant = 15% of 90 = 13.5 L.\n• Final volume needed = 13.5 × 100 ÷ 25 = 54 L.\n• Water evaporated = 90 − 54 = 36 L.\n• Mental-math split: 1% of 90 = 0.9, so 15% = 15 × 0.9 = 13.5.\nStep 3: Check & Final Answer\nCorrect choice: Option A (36). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹9,000 is lent out in two parts, one at 7% p.a. and the other at 17% p.a. simple interest. If the total annual interest earned is ₹990, how much was lent at 7%?",
+    "options": [
+      "₹3,600",
+      "₹7,200",
+      "₹4,500",
+      "₹5,400"
+    ],
+    "answer": "₹5,400",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (990 ÷ 9000) × 100 = 11%.\n• Alligation ratio (Part at 7% : Part at 17%) = (17 − 11) : (11 − 7) = 3 : 2.\n• Amount at 7% = (3/5) × ₹9,000 = ₹5,400.\nStep 3: Check & Final Answer\nCorrect choice: Option D (₹5,400). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Fresh & Dry Fruit (Pulp Invariant)",
+    "question": "Fresh grapes contain 85% water while dry grapes contain 10% water. How many kg of dry grapes can be obtained from 240 kg of fresh grapes?",
+    "options": [
+      "45",
+      "35",
+      "60",
+      "40"
+    ],
+    "answer": "40",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Fresh & Dry Fruit (Pulp Invariant) (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Solid pulp stays constant: 15% of 240 = 90% of Dry.\n• Dry weight = (15 × 240) ÷ 90 = 40 kg.\n• Mental-math split: 1% of 240 = 2.4, so 15% = 15 × 2.4 = 36.\nStep 3: Check & Final Answer\nCorrect choice: Option D (40). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 2 : 5 are completely filled with milk-water mixtures in the ratios 1 : 1 and 3 : 4 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "17 : 22",
+      "22 : 27",
+      "13 : 15",
+      "27 : 22"
+    ],
+    "answer": "22 : 27",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 2×(1/2) + 5×(3/7) = 44/14.\n• Water = 2×(1/2) + 5×(4/7) = 54/14.\n• Final ratio Milk : Water = 22 : 27.\nStep 3: Check & Final Answer\nCorrect choice: Option B (22 : 27). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Ratio for Target Mixture Ratio",
+    "question": "Vessel A contains milk and water in the ratio 1 : 3, and Vessel B contains them in the ratio 1 : 1. In what ratio should mixtures from A and B be mixed to get a new mixture with milk to water in the ratio 4 : 5?",
+    "options": [
+      "1 : 4",
+      "2 : 7",
+      "7 : 2",
+      "3 : 7"
+    ],
+    "answer": "2 : 7",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Ratio for Target Mixture Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fractions: A = 1/4, B = 1/2, Target = 4/9.\n• By alligation: A : B = (1/2 − 4/9) : (4/9 − 1/4) = 1/18 : 7/36 = 2 : 7.\nStep 3: Check & Final Answer\nCorrect choice: Option B (2 : 7). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 30 litres of pure milk. 6 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "25.2",
+      "18",
+      "19.2",
+      "24"
+    ],
+    "answer": "19.2",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 30 × (24/30)² = 30 × 16/25 = 19.2 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (19.2). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 3. When 15 litres of milk and 27 litres of water are added, the ratio becomes 3 : 5. Find the initial total volume (in litres).",
+    "options": [
+      "18",
+      "30",
+      "12",
+      "72"
+    ],
+    "answer": "30",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 15) / (3k + 27) = 3 / 5 ⇒ k = 6.\n• Initial volume = (2 + 3) × 6 = 30 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (30). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "30 litres of a salt solution contains 12% salt. How many litres of water must be evaporated so that the remaining solution contains 30% salt?",
+    "options": [
+      "18",
+      "12",
+      "22",
+      "5.4"
+    ],
+    "answer": "18",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Salt quantity remains constant = 12% of 30 = 3.6 L.\n• Final volume needed = 3.6 × 100 ÷ 30 = 12 L.\n• Water evaporated = 30 − 12 = 18 L.\n• Mental-math split: 1% of 30 = 0.3, so 12% = 12 × 0.3 = 3.6.\nStep 3: Check & Final Answer\nCorrect choice: Option A (18). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 3430 litres of milk and water in the ratio 7 : 3. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 4 : 3?",
+    "options": [
+      "630",
+      "2800",
+      "633",
+      "627"
+    ],
+    "answer": "630",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 7/10 to 4/7.\n• Fraction replaced = 1 − (4/7 ÷ 7/10) = 9/49.\n• Volume to replace = 9/49 × 3430 = 630 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (630). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 6 : 5 are completely filled with milk-water mixtures in the ratios 3 : 1 and 5 : 3 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "11 : 5",
+      "43 : 21",
+      "61 : 27",
+      "27 : 61"
+    ],
+    "answer": "61 : 27",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 6×(3/4) + 5×(5/8) = 244/32.\n• Water = 6×(1/4) + 5×(3/8) = 108/32.\n• Final ratio Milk : Water = 61 : 27.\nStep 3: Check & Final Answer\nCorrect choice: Option C (61 : 27). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 1. When 8 litres of milk and 10 litres of water are added, the ratio becomes 5 : 4. Find the initial total volume (in litres).",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "36"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 8) / (1k + 10) = 5 / 4 ⇒ k = 6.\n• Initial volume = (2 + 1) × 6 = 18 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (18). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 2 : 1, 1 : 5, and 3 : 1. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "17 : 19",
+      "6 : 7",
+      "20 : 17",
+      "19 : 17"
+    ],
+    "answer": "19 : 17",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 2/3 + 1/6 + 3/4 = 19/12.\n• Water parts = 1/3 + 5/6 + 1/4 = 17/12.\n• Ratio Milk : Water = 19 : 17.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19 : 17). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "90 litres of a sugar solution contains 10% sugar. How many litres of water must be evaporated so that the remaining solution contains 25% sugar?",
+    "options": [
+      "58",
+      "36",
+      "54",
+      "13.5"
+    ],
+    "answer": "54",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sugar quantity remains constant = 10% of 90 = 9 L.\n• Final volume needed = 9 × 100 ÷ 25 = 36 L.\n• Water evaporated = 90 − 36 = 54 L.\n• Mental-math split: 10% of 90 = 9, so 10% = 1 × 9 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option C (54). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹16,800 is lent out in two parts, one at 4% p.a. and the other at 8% p.a. simple interest. If the total annual interest earned is ₹840, how much was lent at 4%?",
+    "options": [
+      "₹16,800",
+      "₹4,200",
+      "₹12,600",
+      "₹8,400"
+    ],
+    "answer": "₹12,600",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (840 ÷ 16800) × 100 = 5%.\n• Alligation ratio (Part at 4% : Part at 8%) = (8 − 5) : (5 − 4) = 3 : 1.\n• Amount at 4% = (3/4) × ₹16,800 = ₹12,600.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹12,600). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 5 : 6 are completely filled with milk-water mixtures in the ratios 4 : 1 and 5 : 4 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "50 : 29",
+      "1 : 2",
+      "61 : 29",
+      "2 : 1"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 5×(4/5) + 6×(5/9) = 330/45.\n• Water = 5×(1/5) + 6×(4/9) = 165/45.\n• Final ratio Milk : Water = 2 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option D (2 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 80 litres of pure milk. 10 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "70",
+      "61.25",
+      "71.25",
+      "60"
+    ],
+    "answer": "61.25",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 80 × (70/80)² = 80 × 49/64 = 61.25 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (61.25). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 1. When 10 litres of milk and 3 litres of water are added, the ratio becomes 7 : 3. Find the initial total volume (in litres).",
+    "options": [
+      "40",
+      "27",
+      "9",
+      "18"
+    ],
+    "answer": "27",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 10) / (1k + 3) = 7 / 3 ⇒ k = 9.\n• Initial volume = (2 + 1) × 9 = 27 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (27). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 3 : 4, 1 : 2, and 5 : 4. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "9 : 10",
+      "83 : 106",
+      "42 : 53",
+      "106 : 83"
+    ],
+    "answer": "83 : 106",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 3/7 + 1/3 + 5/9 = 83/63.\n• Water parts = 4/7 + 2/3 + 4/9 = 106/63.\n• Ratio Milk : Water = 83 : 106.\nStep 3: Check & Final Answer\nCorrect choice: Option B (83 : 106). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 216 litres of milk and water in the ratio 3 : 1. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 1 : 2?",
+    "options": [
+      "117",
+      "123",
+      "120",
+      "96"
+    ],
+    "answer": "120",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 3/4 to 1/3.\n• Fraction replaced = 1 − (1/3 ÷ 3/4) = 5/9.\n• Volume to replace = 5/9 × 216 = 120 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (120). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 6 : 5 are completely filled with milk-water mixtures in the ratios 5 : 6 and 3 : 2 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "29 : 26",
+      "63 : 58",
+      "45 : 46",
+      "58 : 63"
+    ],
+    "answer": "63 : 58",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 6×(5/11) + 5×(3/5) = 315/55.\n• Water = 6×(6/11) + 5×(2/5) = 290/55.\n• Final ratio Milk : Water = 63 : 58.\nStep 3: Check & Final Answer\nCorrect choice: Option B (63 : 58). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 72 litres of pure milk. 12 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "62",
+      "48",
+      "50",
+      "60"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 72 × (60/72)² = 72 × 25/36 = 50 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (50). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 1 : 3. When 19 litres of milk and 8 litres of water are added, the ratio becomes 4 : 5. Find the initial total volume (in litres).",
+    "options": [
+      "36",
+      "63",
+      "9",
+      "27"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (1k + 19) / (3k + 8) = 4 / 5 ⇒ k = 9.\n• Initial volume = (1 + 3) × 9 = 36 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (36). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 3 : 5, 1 : 2, and 1 : 1. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "43 : 29",
+      "30 : 43",
+      "5 : 8",
+      "29 : 43"
+    ],
+    "answer": "29 : 43",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 3/8 + 1/3 + 1/2 = 29/24.\n• Water parts = 5/8 + 2/3 + 1/2 = 43/24.\n• Ratio Milk : Water = 29 : 43.\nStep 3: Check & Final Answer\nCorrect choice: Option D (29 : 43). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "20 litres of a salt solution contains 12% salt. How many litres of water must be evaporated so that the remaining solution contains 15% salt?",
+    "options": [
+      "4",
+      "0.6",
+      "8",
+      "16"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Salt quantity remains constant = 12% of 20 = 2.4 L.\n• Final volume needed = 2.4 × 100 ÷ 15 = 16 L.\n• Water evaporated = 20 − 16 = 4 L.\n• Mental-math split: 1% of 20 = 0.2, so 12% = 12 × 0.2 = 2.4.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹15,000 is lent out in two parts, one at 9% p.a. and the other at 14% p.a. simple interest. If the total annual interest earned is ₹1,950, how much was lent at 9%?",
+    "options": [
+      "₹12,000",
+      "₹3,000",
+      "₹6,000",
+      "₹7,500"
+    ],
+    "answer": "₹3,000",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (1950 ÷ 15000) × 100 = 13%.\n• Alligation ratio (Part at 9% : Part at 14%) = (14 − 13) : (13 − 9) = 1 : 4.\n• Amount at 9% = (1/5) × ₹15,000 = ₹3,000.\nStep 3: Check & Final Answer\nCorrect choice: Option B (₹3,000). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 90 litres of pure milk. 15 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "75",
+      "62.5",
+      "60",
+      "77.5"
+    ],
+    "answer": "62.5",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 90 × (75/90)² = 90 × 25/36 = 62.5 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (62.5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 5 : 3. When 23 litres of milk and 30 litres of water are added, the ratio becomes 7 : 6. Find the initial total volume (in litres).",
+    "options": [
+      "64",
+      "40",
+      "117",
+      "24"
+    ],
+    "answer": "64",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (5k + 23) / (3k + 30) = 7 / 6 ⇒ k = 8.\n• Initial volume = (5 + 3) × 8 = 64 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (64). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation with SP & Profit%",
+    "question": "In what ratio must tea at ₹61/kg be mixed with tea at ₹80/kg so that selling the mixture at ₹84/kg yields a profit of 20%?",
+    "options": [
+      "9 : 10",
+      "61 : 80",
+      "11 : 9",
+      "10 : 9"
+    ],
+    "answer": "10 : 9",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation with SP & Profit% (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• First find mean cost price: CP = SP × 100 / (100 + 20) = 84 × 100 ÷ 120 = ₹70/kg.\n• By alligation: (80 − 70) : (70 − 61) = 10 : 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (10 : 9). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 2 : 3, 1 : 1, and 3 : 2. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "1 : 1",
+      "3 : 1",
+      "2 : 1",
+      "1 : 4"
+    ],
+    "answer": "1 : 1",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 2/5 + 1/2 + 3/5 = 3/2.\n• Water parts = 3/5 + 1/2 + 2/5 = 3/2.\n• Ratio Milk : Water = 1 : 1.\nStep 3: Check & Final Answer\nCorrect choice: Option A (1 : 1). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 200 litres of milk and water in the ratio 4 : 1. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 1 : 1?",
+    "options": [
+      "72",
+      "75",
+      "78",
+      "125"
+    ],
+    "answer": "75",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 4/5 to 1/2.\n• Fraction replaced = 1 − (1/2 ÷ 4/5) = 3/8.\n• Volume to replace = 3/8 × 200 = 75 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (75). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 1 : 2 are completely filled with milk-water mixtures in the ratios 1 : 3 and 2 : 1 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "17 : 19",
+      "11 : 13",
+      "1 : 1",
+      "19 : 17"
+    ],
+    "answer": "19 : 17",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 1×(1/4) + 2×(2/3) = 19/12.\n• Water = 1×(3/4) + 2×(1/3) = 17/12.\n• Final ratio Milk : Water = 19 : 17.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19 : 17). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 100 litres of pure milk. 10 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "80",
+      "81",
+      "91",
+      "90"
+    ],
+    "answer": "81",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 100 × (90/100)² = 100 × 81/100 = 81 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (81). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 1 : 2. When 3 litres of milk and 14 litres of water are added, the ratio becomes 1 : 3. Find the initial total volume (in litres).",
+    "options": [
+      "10",
+      "5",
+      "32",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (1k + 3) / (2k + 14) = 1 / 3 ⇒ k = 5.\n• Initial volume = (1 + 2) × 5 = 15 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (15). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "48 litres of a sugar solution contains 10% sugar. How many litres of water must be evaporated so that the remaining solution contains 12% sugar?",
+    "options": [
+      "8",
+      "40",
+      "12",
+      "0.96"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sugar quantity remains constant = 10% of 48 = 4.8 L.\n• Final volume needed = 4.8 × 100 ÷ 12 = 40 L.\n• Water evaporated = 48 − 40 = 8 L.\n• Mental-math split: 10% of 48 = 4.8, so 10% = 1 × 4.8 = 4.8.\nStep 3: Check & Final Answer\nCorrect choice: Option A (8). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 352 litres of milk and water in the ratio 8 : 3. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 1 : 1?",
+    "options": [
+      "113",
+      "110",
+      "242",
+      "107"
+    ],
+    "answer": "110",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 8/11 to 1/2.\n• Fraction replaced = 1 − (1/2 ÷ 8/11) = 5/16.\n• Volume to replace = 5/16 × 352 = 110 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (110). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A commuter travels 282 km in 8 hours, partly by bus at 21 km/h and partly by train at 59 km/h. What distance (in km) was travelled by bus?",
+    "options": [
+      "126",
+      "105",
+      "177",
+      "141"
+    ],
+    "answer": "105",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Average speed = 282 ÷ 8 = 35.25 km/h.\n• Time ratio (Bus : Train) = (59 − 35.25) : (35.25 − 21) = 5 : 3.\n• Bus time = 5 hrs ⇒ Bus distance = 5 × 21 = 105 km.\nStep 3: Check & Final Answer\nCorrect choice: Option B (105). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Fresh & Dry Fruit (Pulp Invariant)",
+    "question": "Fresh fruit contains 70% water and dry fruit contains 10% water. How many kg of fresh fruit are required to produce 42 kg of dry fruit?",
+    "options": [
+      "294",
+      "126",
+      "116",
+      "136"
+    ],
+    "answer": "126",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Fresh & Dry Fruit (Pulp Invariant) (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Equating pulp: 30% of Fresh = 90% of 42.\n• Fresh weight = (90 × 42) ÷ 30 = 126 kg.\n• Mental-math split: 10% of 42 = 4.2, so 90% = 9 × 4.2 = 37.8.\nStep 3: Check & Final Answer\nCorrect choice: Option B (126). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Two-Step Repeated Replacement",
+    "question": "A container holds 44 litres of pure milk. 11 litres of milk is withdrawn and replaced with water. This operation is repeated once more. How many litres of milk remain in the container?",
+    "options": [
+      "24.75",
+      "35.75",
+      "22",
+      "33"
+    ],
+    "answer": "24.75",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Two-Step Repeated Replacement (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Using remaining = V × (1 − x/V)²:\n• Milk left = 44 × (33/44)² = 44 × 9/16 = 24.75 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (24.75). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 2 : 7. When 22 litres of milk and 8 litres of water are added, the ratio becomes 5 : 6. Find the initial total volume (in litres).",
+    "options": [
+      "8",
+      "36",
+      "28",
+      "66"
+    ],
+    "answer": "36",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (2k + 22) / (7k + 8) = 5 / 6 ⇒ k = 4.\n• Initial volume = (2 + 7) × 4 = 36 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (36). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 5 : 2, 1 : 1, and 3 : 4. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "24 : 19",
+      "23 : 19",
+      "9 : 7",
+      "19 : 23"
+    ],
+    "answer": "23 : 19",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 5/7 + 1/2 + 3/7 = 23/14.\n• Water parts = 2/7 + 1/2 + 4/7 = 19/14.\n• Ratio Milk : Water = 23 : 19.\nStep 3: Check & Final Answer\nCorrect choice: Option B (23 : 19). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 600 litres of milk and water in the ratio 5 : 1. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 1 : 4?",
+    "options": [
+      "459",
+      "456",
+      "453",
+      "144"
+    ],
+    "answer": "456",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 5/6 to 1/5.\n• Fraction replaced = 1 − (1/5 ÷ 5/6) = 19/25.\n• Volume to replace = 19/25 × 600 = 456 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (456). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹14,400 is lent out in two parts, one at 7% p.a. and the other at 16% p.a. simple interest. If the total annual interest earned is ₹1,872, how much was lent at 7%?",
+    "options": [
+      "₹7,200",
+      "₹5,000",
+      "₹4,800",
+      "₹9,600"
+    ],
+    "answer": "₹4,800",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (1872 ÷ 14400) × 100 = 13%.\n• Alligation ratio (Part at 7% : Part at 16%) = (16 − 13) : (13 − 7) = 1 : 2.\n• Amount at 7% = (1/3) × ₹14,400 = ₹4,800.\nStep 3: Check & Final Answer\nCorrect choice: Option C (₹4,800). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 4 : 5 are completely filled with milk-water mixtures in the ratios 2 : 1 and 1 : 1 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "7 : 5",
+      "13 : 9",
+      "31 : 23",
+      "23 : 31"
+    ],
+    "answer": "31 : 23",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 4×(2/3) + 5×(1/2) = 31/6.\n• Water = 4×(1/3) + 5×(1/2) = 23/6.\n• Final ratio Milk : Water = 31 : 23.\nStep 3: Check & Final Answer\nCorrect choice: Option C (31 : 23). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Ratio for Target Mixture Ratio",
+    "question": "Vessel A contains milk and water in the ratio 1 : 6, and Vessel B contains them in the ratio 5 : 2. In what ratio should mixtures from A and B be mixed to get a new mixture with milk to water in the ratio 1 : 1?",
+    "options": [
+      "5 : 3",
+      "1 : 2",
+      "3 : 5",
+      "4 : 5"
+    ],
+    "answer": "3 : 5",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Ratio for Target Mixture Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fractions: A = 1/7, B = 5/7, Target = 1/2.\n• By alligation: A : B = (5/7 − 1/2) : (1/2 − 1/7) = 3/14 : 5/14 = 3 : 5.\nStep 3: Check & Final Answer\nCorrect choice: Option C (3 : 5). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 5 : 4. When 10 litres of milk and 28 litres of water are added, the ratio becomes 5 : 6. Find the initial total volume (in litres).",
+    "options": [
+      "40",
+      "32",
+      "72",
+      "110"
+    ],
+    "answer": "72",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (5k + 10) / (4k + 28) = 5 / 6 ⇒ k = 8.\n• Initial volume = (5 + 4) × 8 = 72 L.\nStep 3: Check & Final Answer\nCorrect choice: Option C (72). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "48 litres of a sugar solution contains 8% sugar. How many litres of water must be evaporated so that the remaining solution contains 24% sugar?",
+    "options": [
+      "36",
+      "7.68",
+      "16",
+      "32"
+    ],
+    "answer": "32",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Sugar quantity remains constant = 8% of 48 = 3.84 L.\n• Final volume needed = 3.84 × 100 ÷ 24 = 16 L.\n• Water evaporated = 48 − 16 = 32 L.\n• Mental-math split: 1% of 48 = 0.48, so 8% = 8 × 0.48 = 3.84.\nStep 3: Check & Final Answer\nCorrect choice: Option D (32). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹3,600 is lent out in two parts, one at 4% p.a. and the other at 13% p.a. simple interest. If the total annual interest earned is ₹252, how much was lent at 4%?",
+    "options": [
+      "₹2,400",
+      "₹1,200",
+      "₹1,800",
+      "₹3,600"
+    ],
+    "answer": "₹2,400",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (252 ÷ 3600) × 100 = 7%.\n• Alligation ratio (Part at 4% : Part at 13%) = (13 − 7) : (7 − 4) = 2 : 1.\n• Amount at 4% = (2/3) × ₹3,600 = ₹2,400.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹2,400). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 5 : 6. When 11 litres of milk and 18 litres of water are added, the ratio becomes 3 : 4. Find the initial total volume (in litres).",
+    "options": [
+      "55",
+      "30",
+      "84",
+      "25"
+    ],
+    "answer": "55",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (5k + 11) / (6k + 18) = 3 / 4 ⇒ k = 5.\n• Initial volume = (5 + 6) × 5 = 55 L.\nStep 3: Check & Final Answer\nCorrect choice: Option A (55). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation with SP & Profit%",
+    "question": "In what ratio must coffee at ₹57/kg be mixed with coffee at ₹84/kg so that selling the mixture at ₹78/kg yields a profit of 20%?",
+    "options": [
+      "2 : 7",
+      "8 : 19",
+      "19 : 28",
+      "19 : 8"
+    ],
+    "answer": "19 : 8",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation with SP & Profit% (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• First find mean cost price: CP = SP × 100 / (100 + 20) = 78 × 100 ÷ 120 = ₹65/kg.\n• By alligation: (84 − 65) : (65 − 57) = 19 : 8.\nStep 3: Check & Final Answer\nCorrect choice: Option D (19 : 8). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing 3 Equal Vessels",
+    "question": "Three vessels of equal capacity contain milk and water in the ratios 1 : 5, 2 : 1, and 4 : 1. If all three are emptied into a single tank, what is the ratio of milk to water?",
+    "options": [
+      "49 : 41",
+      "1 : 1",
+      "50 : 41",
+      "41 : 49"
+    ],
+    "answer": "49 : 41",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing 3 Equal Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk parts = 1/6 + 2/3 + 4/5 = 49/30.\n• Water parts = 5/6 + 1/3 + 1/5 = 41/30.\n• Ratio Milk : Water = 49 : 41.\nStep 3: Check & Final Answer\nCorrect choice: Option A (49 : 41). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Evaporation of Water",
+    "question": "60 litres of a salt solution contains 15% salt. How many litres of water must be evaporated so that the remaining solution contains 30% salt?",
+    "options": [
+      "28",
+      "34",
+      "9",
+      "30"
+    ],
+    "answer": "30",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Evaporation of Water (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Salt quantity remains constant = 15% of 60 = 9 L.\n• Final volume needed = 9 × 100 ÷ 30 = 30 L.\n• Water evaporated = 60 − 30 = 30 L.\n• Mental-math split: 1% of 60 = 0.6, so 15% = 15 × 0.6 = 9.\nStep 3: Check & Final Answer\nCorrect choice: Option D (30). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 792 litres of milk and water in the ratio 8 : 3. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 2 : 1?",
+    "options": [
+      "63",
+      "66",
+      "69",
+      "726"
+    ],
+    "answer": "66",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 8/11 to 2/3.\n• Fraction replaced = 1 − (2/3 ÷ 8/11) = 1/12.\n• Volume to replace = 1/12 × 792 = 66 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (66). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Fresh & Dry Fruit (Pulp Invariant)",
+    "question": "Fresh grapes contain 60% water while dry grapes contain 10% water. How many kg of dry grapes can be obtained from 54 kg of fresh grapes?",
+    "options": [
+      "29",
+      "19",
+      "24",
+      "27"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Fresh & Dry Fruit (Pulp Invariant) (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Solid pulp stays constant: 40% of 54 = 90% of Dry.\n• Dry weight = (40 × 54) ÷ 90 = 24 kg.\n• Mental-math split: 10% of 54 = 5.4, so 40% = 4 × 5.4 = 21.6.\nStep 3: Check & Final Answer\nCorrect choice: Option C (24). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 1 : 3 are completely filled with milk-water mixtures in the ratios 4 : 3 and 7 : 4 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "191 : 117",
+      "5 : 3",
+      "93 : 61",
+      "117 : 191"
+    ],
+    "answer": "191 : 117",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 1×(4/7) + 3×(7/11) = 191/77.\n• Water = 1×(3/7) + 3×(4/11) = 117/77.\n• Final ratio Milk : Water = 191 : 117.\nStep 3: Check & Final Answer\nCorrect choice: Option A (191 : 117). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Adding Both Ingredients",
+    "question": "A mixture contains milk and water in the ratio 4 : 5. When 30 litres of milk and 5 litres of water are added, the ratio becomes 6 : 5. Find the initial total volume (in litres).",
+    "options": [
+      "60",
+      "108",
+      "48",
+      "143"
+    ],
+    "answer": "108",
+    "answerIndex": 1,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Adding Both Ingredients (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• (4k + 30) / (5k + 5) = 6 / 5 ⇒ k = 12.\n• Initial volume = (4 + 5) × 12 = 108 L.\nStep 3: Check & Final Answer\nCorrect choice: Option B (108). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation with SP & Profit%",
+    "question": "In what ratio must rice at ₹49/kg be mixed with rice at ₹72/kg so that selling the mixture at ₹77/kg yields a profit of 40%?",
+    "options": [
+      "49 : 72",
+      "3 : 1",
+      "6 : 17",
+      "17 : 6"
+    ],
+    "answer": "17 : 6",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation with SP & Profit% (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• First find mean cost price: CP = SP × 100 / (100 + 40) = 77 × 100 ÷ 140 = ₹55/kg.\n• By alligation: (72 − 55) : (55 − 49) = 17 : 6.\nStep 3: Check & Final Answer\nCorrect choice: Option D (17 : 6). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Replace Mixture to Hit Target Ratio",
+    "question": "A vessel holds 126 litres of milk and water in the ratio 5 : 2. How many litres of the mixture must be drawn off and replaced with pure water so that the ratio of milk to water becomes 5 : 4?",
+    "options": [
+      "25",
+      "98",
+      "31",
+      "28"
+    ],
+    "answer": "28",
+    "answerIndex": 3,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Replace Mixture to Hit Target Ratio (Medium). Lock onto the exact row, column, and unit in the table first, copy only the relevant entries, then perform the exact lookup/sum/difference/percentage.\nStep 2: Step-by-Step Solution\n• Milk fraction falls from 5/7 to 5/9.\n• Fraction replaced = 1 − (5/9 ÷ 5/7) = 2/9.\n• Volume to replace = 2/9 × 126 = 28 L.\nStep 3: Check & Final Answer\nCorrect choice: Option D (28). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nEstimate first by rounding entries to 2 significant digits to eliminate far-off options fast, then verify exact digits if options sit close. Pitfall: copying from a neighboring year or center row."
+  },
+  {
+    "id": "mixture-alligation-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Alligation on Interest / Speed",
+    "question": "A sum of ₹16,000 is lent out in two parts, one at 8% p.a. and the other at 14% p.a. simple interest. If the total annual interest earned is ₹1,520, how much was lent at 8%?",
+    "options": [
+      "₹12,000",
+      "₹16,000",
+      "₹4,000",
+      "₹8,000"
+    ],
+    "answer": "₹12,000",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Alligation on Interest / Speed (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Overall rate = (1520 ÷ 16000) × 100 = 9.5%.\n• Alligation ratio (Part at 8% : Part at 14%) = (14 − 9.5) : (9.5 − 8) = 3 : 1.\n• Amount at 8% = (3/4) × ₹16,000 = ₹12,000.\nStep 3: Check & Final Answer\nCorrect choice: Option A (₹12,000). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Fresh & Dry Fruit (Pulp Invariant)",
+    "question": "Fresh grapes contain 85% water while dry grapes contain 10% water. How many kg of dry grapes can be obtained from 342 kg of fresh grapes?",
+    "options": [
+      "57",
+      "52",
+      "62",
+      "85.5"
+    ],
+    "answer": "57",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Fresh & Dry Fruit (Pulp Invariant) (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Solid pulp stays constant: 15% of 342 = 90% of Dry.\n• Dry weight = (15 × 342) ÷ 90 = 57 kg.\n• Mental-math split: 1% of 342 = 3.42, so 15% = 15 × 3.42 = 51.3.\nStep 3: Check & Final Answer\nCorrect choice: Option A (57). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  },
+  {
+    "id": "mixture-alligation-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Mixture and Alligation",
+    "difficulty": "medium",
+    "subtopic": "Mixing Unequal-Volume Vessels",
+    "question": "Two vessels whose capacities are in the ratio 2 : 5 are completely filled with milk-water mixtures in the ratios 1 : 2 and 2 : 1 respectively. When poured together, what is the final ratio of milk to water?",
+    "options": [
+      "4 : 3",
+      "1 : 1",
+      "2 : 1",
+      "3 : 4"
+    ],
+    "answer": "4 : 3",
+    "answerIndex": 0,
+    "explanation": "Step 1: Approach & Concept\nType: Mixture and Alligation — Mixing Unequal-Volume Vessels (Medium). Apply the alligation cross (Cheaper : Dearer = |Dearer − Mean| : |Mean − Cheaper|) for weighted blends, or track the unchanged ingredient directly.\nStep 2: Step-by-Step Solution\n• Milk = 2×(1/3) + 5×(2/3) = 36/9.\n• Water = 2×(2/3) + 5×(1/3) = 27/9.\n• Final ratio Milk : Water = 4 : 3.\nStep 3: Check & Final Answer\nCorrect choice: Option A (4 : 3). Check that the mean lies strictly between the two original values and total volume balances.\nStep 4: Shortcut & Common Mistake\nWhen adding pure water or milk, fix the quantity of the OTHER component as constant. Pitfall: flipping the order of Cheaper : Dearer."
+  }
+]

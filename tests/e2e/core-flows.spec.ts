@@ -95,7 +95,7 @@ test.describe('core student flows', () => {
     await expect(page).toHaveURL(/#\/$/)
     await expect(page.getByRole('link', { name: /Resume practice/i })).toBeVisible()
     await expect(page.getByText(/Daily goal met/i)).toBeVisible()
-    await expect(page.getByRole('button', { name: /Study roadmap/i })).toBeVisible()
+    await expect(page.getByRole('button', { name: /View roadmap/i })).toBeVisible()
     await expect(page.getByText(/Practice by available time/i)).toBeVisible()
     await page.screenshot({ path: path.join(SHOTS_DIR, 'after_home_returning_desktop_1440.png'), fullPage: true })
 

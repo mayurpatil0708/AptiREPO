@@ -21,7 +21,8 @@ import {
   X,
 } from 'lucide-react'
 import { db } from '../store/db.ts'
-import { DEFAULT_SETTINGS, saveSettings } from '../store/preferences.ts'
+import { useSettings } from '../hooks/useSettings.ts'
+import { saveSettings } from '../store/preferences.ts'
 import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
 import type { UserSettings } from '../domain/models.ts'
 import { BrandMark } from '../components/BrandMark.tsx'
@@ -91,7 +92,7 @@ export function AppShell() {
   const [paletteOpen, setPaletteOpen] = useState(false)
   const location = useLocation()
   const auth = useAuth()
-  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
+  const settings = useSettings()
   const profile = useLiveQuery(() => db.profile.get('profile'), [], DEFAULT_PROFILE)
   const dueCount = useLiveQuery(async () => {
     const now = Date.now()
@@ -111,7 +112,7 @@ export function AppShell() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [])
 
-  const currentTheme = settings?.theme ?? 'system'
+  const currentTheme = settings.theme
   const collapsed = profile?.sidebarCollapsed ?? false
   const studentName = profile?.name?.trim() || auth?.user.name || 'Student'
   const initials = getInitials(studentName)

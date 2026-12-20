@@ -20,7 +20,7 @@ test.describe('server-side authentication and per-user isolation', () => {
     // Protected SPA routes must show ONLY LoginPage
     for (const route of ['/#/', '/#/topics', '/#/analytics', '/#/settings']) {
       await page.goto(route)
-      await expect(page.getByRole('heading', { name: /Sign in to continue/i })).toBeVisible()
+      await expect(page.getByRole('heading', { name: /Sign in/i })).toBeVisible()
       await expect(page.getByRole('navigation', { name: 'Main navigation' })).toHaveCount(0)
     }
 
@@ -69,7 +69,7 @@ test.describe('server-side authentication and per-user isolation', () => {
 
     // Sign out -> returns to Login and /data/manifest.json is blocked again
     await page.getByRole('button', { name: 'Sign out' }).first().click()
-    await expect(page.getByRole('heading', { name: /Sign in to continue/i })).toBeVisible()
+    await expect(page.getByRole('heading', { name: /Sign in/i })).toBeVisible()
     const lockedData = await page.request.get('/data/manifest.json')
     expect(lockedData.status()).toBe(401)
 

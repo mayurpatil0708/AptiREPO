@@ -18,7 +18,7 @@ import {
 import type { Confidence, Option } from '../domain/models.ts'
 import { MISTAKE_CATEGORIES, MISTAKE_META, type MistakeCategory } from '../domain/extended.ts'
 import { db } from '../store/db.ts'
-import { DEFAULT_SETTINGS } from '../store/preferences.ts'
+import { useSettings } from '../hooks/useSettings.ts'
 import { removeMistakeTag, saveMistakeTag } from '../store/profile.ts'
 import {
   checkPracticeItem,
@@ -53,8 +53,10 @@ export default function Practice() {
   const navigate = useNavigate()
   const { push } = useToast()
   const { session: loadedSession, snapshots, loading, missingSnapshots, error } = useSession(sessionId)
-  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
+  const settings = useSettings()
   const [session, setSession] = useState(loadedSession)
+  const navLockRef = useRef(false)
+  const cursorRef = useRef(0)
   const [saveStatus, setSaveStatus] = useState<'saved' | 'saving' | 'error'>('saved')
   const [announce, setAnnounce] = useState('')
   const [explanationOpen, setExplanationOpen] = useState(false)
@@ -88,6 +90,7 @@ export default function Practice() {
 
   const hasLease = useWriter(session?.id, Boolean(session && session.status !== 'submitted'))
   const cursor = session?.cursor ?? 0
+  cursorRef.current = cursor
   const item = session?.items[cursor]
   const snapKey = item ? `${item.ref.id}:${item.ref.sha256}` : ''
   const snapshot = snapKey ? snapshots.get(snapKey) : undefined
@@ -111,6 +114,7 @@ export default function Practice() {
 
   useEffect(() => {
     setExplanationOpen(false)
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' })
     headingRef.current?.focus({ preventScroll: true })
   }, [cursor])
 
@@ -152,7 +156,7 @@ export default function Practice() {
       if (session) updateSessionItem(session.id, cursor, {}, { alertFired: th }).catch(() => {})
     },
     session?.alertsFired,
-    settings?.timerAlerts ?? true,
+    settings.timerAlerts,
   )
 
   const handleSelectChoice = async (choice: Option) => {
@@ -204,21 +208,44 @@ export default function Practice() {
     }
   }
 
-  const goTo = async (nextIdx: number) => {
-    if (!session || nextIdx < 0 || nextIdx >= session.items.length) return
+  const goTo = async (nextIdx: number, viaSkip = false) => {
+    if (!session || navLockRef.current) return
+    const cur = cursorRef.current
+    if (nextIdx < 0 || nextIdx >= session.items.length) {
+      if (nextIdx >= session.items.length) {
+        setAnnounce('Last question reached. Check your answer or press Finish session.')
+      } else if (nextIdx < 0) {
+        setAnnounce('Already at the first question.')
+      }
+      return
+    }
+    const curItem = session.items[cur]
+    const leavingUncheckedDraft = Boolean(curItem && curItem.checkedAt === null && curItem.choice !== null && nextIdx > cur)
+    navLockRef.current = true
     setSaveStatus('saving')
     try {
       const next = await updateSessionItem(
         session.id,
-        cursor,
-        isLocked ? {} : { activeMs: getElapsed() },
+        cur,
+        curItem && curItem.checkedAt !== null ? {} : { activeMs: getElapsed() },
         { cursor: nextIdx },
       )
+      cursorRef.current = next.cursor
       setSession(next)
       setSaveStatus('saved')
       setNavOpen(false)
+      if (viaSkip || leavingUncheckedDraft) {
+        const msg = leavingUncheckedDraft
+          ? 'Moved ahead — unchecked selection saved as draft'
+          : 'Question skipped — you can return anytime'
+        setAnnounce(msg)
+      }
     } catch {
       setSaveStatus('error')
+      setAnnounce('Could not save progress. Please try again.')
+      push({ tone: 'danger', title: 'Could not save progress', description: 'Please try navigating again.' })
+    } finally {
+      navLockRef.current = false
     }
   }
 
@@ -264,13 +291,21 @@ export default function Practice() {
   }
 
   useShortcuts({
-    enabled: Boolean(settings?.shortcuts && session && !endOpen && !noteOpen && !helpOpen && !scratchOpen && !navOpen),
+    enabled: Boolean(settings.shortcuts && session && !endOpen && !noteOpen && !helpOpen && !scratchOpen && !navOpen),
     isEditable: !isLocked && hasLease,
     allowBookmark: true,
     allowExplanation: isLocked,
     onSelectOption: handleSelectChoice,
-    onNext: () => goTo(cursor + 1),
-    onPrev: () => goTo(cursor - 1),
+    onNext: () => {
+      if (cursorRef.current >= (session?.items.length ?? 0) - 1) {
+        setAnnounce('Last question reached. Check your answer or press Finish session.')
+        return
+      }
+      void goTo(cursorRef.current + 1, !isLocked)
+    },
+    onPrev: () => {
+      void goTo(cursorRef.current - 1)
+    },
     onToggleBookmark: handleBookmark,
     onToggleExplanation: () => setExplanationOpen(o => !o),
     onEscape: () => {
@@ -581,27 +616,49 @@ export default function Practice() {
 
       {/* Single Predictable Safe-Area-Aware Sticky Bottom Bar */}
       <div className="fixed bottom-0 inset-x-0 z-30 border-t border-[var(--line)] bg-[var(--surface)]/95 backdrop-blur-sm pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2.5 px-3.5 sm:px-6">
-        <div className="max-w-[70ch] mx-auto flex items-center justify-between gap-2.5">
+        <div className="max-w-[70ch] mx-auto flex items-center justify-between gap-2">
           <Button variant="secondary" disabled={cursor === 0} onClick={() => goTo(cursor - 1)} className="min-h-[46px] px-3 sm:px-4">
             <ChevronLeft size={16} aria-hidden="true" />
             <span className="hidden sm:inline">Previous</span>
-            <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>
+            {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>}
           </Button>
 
-          <span className="text-[13px] text-[var(--muted)] hidden md:inline tabular-nums">
-            <kbd className="kbd-pill">1</kbd>–<kbd className="kbd-pill">4</kbd> select · <kbd className="kbd-pill">E</kbd> explain
-          </span>
+          {settings.shortcuts && (
+            <span className="text-[13px] text-[var(--muted)] hidden md:inline tabular-nums">
+              <kbd className="kbd-pill">1</kbd>–<kbd className="kbd-pill">4</kbd> select · <kbd className="kbd-pill">E</kbd> explain
+            </span>
+          )}
 
           {!isLocked ? (
-            <Button
-              variant="primary"
-              className="brand-button border-0 min-h-[46px] flex-1 sm:flex-none px-5"
-              disabled={item.choice === null || !hasLease}
-              loading={checking}
-              onClick={handleCheck}
-            >
-              Check answer
-            </Button>
+            <div className="flex items-center gap-2 flex-1 sm:flex-none justify-end">
+              {!isLast ? (
+                <Button
+                  variant="ghost"
+                  className="min-h-[46px] px-3 text-[var(--muted)] hover:text-[var(--ink)]"
+                  onClick={() => goTo(cursor + 1, true)}
+                >
+                  <span>Skip</span>
+                  {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">N</kbd>}
+                </Button>
+              ) : (
+                <Button
+                  variant="ghost"
+                  className="min-h-[46px] px-3 text-[var(--muted)] hover:text-[var(--ink)]"
+                  onClick={() => setEndOpen(true)}
+                >
+                  Finish session
+                </Button>
+              )}
+              <Button
+                variant="primary"
+                className="brand-button border-0 min-h-[46px] flex-1 sm:flex-none px-5"
+                disabled={item.choice === null || !hasLease}
+                loading={checking}
+                onClick={handleCheck}
+              >
+                Check answer
+              </Button>
+            </div>
           ) : !isLast ? (
             <Button
               variant="primary"
@@ -609,7 +666,7 @@ export default function Practice() {
               onClick={() => goTo(cursor + 1)}
             >
               <span>Next</span>
-              <kbd className="kbd-pill !bg-white/20 !text-inherit !border-white/30 hidden lg:inline-flex">N</kbd>
+              {settings.shortcuts && <kbd className="kbd-pill !bg-white/20 !text-inherit !border-white/30 hidden lg:inline-flex">N</kbd>}
               <ChevronRight size={16} aria-hidden="true" />
             </Button>
           ) : (
@@ -630,21 +687,32 @@ export default function Practice() {
       </Dialog>
 
       {/* Keyboard Shortcuts Help */}
-      <Dialog open={helpOpen} title="Keyboard shortcuts" description="Single-key shortcuts pause while typing notes." onClose={() => setHelpOpen(false)}>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
-          {[
-            ['1 – 4 or A – D', 'Select option 1 to 4'],
-            ['N / P', 'Next / previous question'],
-            ['Shift + B', 'Toggle bookmark anytime'],
-            ['B (after check)', 'Toggle bookmark'],
-            ['E (after check)', 'Toggle explanation'],
-            ['Esc', 'Close open panel or dialog'],
-          ].map(([k, desc]) => (
-            <div key={k} className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-[var(--surface-alt)] border border-[var(--line)]">
-              <kbd className="kbd-pill">{k}</kbd>
-              <span className="text-[13px] text-[var(--muted)]">{desc}</span>
-            </div>
-          ))}
+      <Dialog open={helpOpen} title="Keyboard shortcuts" description="Single-key shortcuts pause while typing notes, searching, or using the scratchpad." onClose={() => setHelpOpen(false)}>
+        <div className="space-y-3">
+          {!settings.shortcuts && (
+            <Banner tone="info" title="Keyboard shortcuts are turned off">
+              Turn them back on anytime in{' '}
+              <Link to="/settings" onClick={() => setHelpOpen(false)} className="font-semibold text-[var(--action)] underline">
+                Settings
+              </Link>
+              .
+            </Banner>
+          )}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+            {[
+              ['1–4 / A–D', 'Select option 1 to 4'],
+              ['N / P (incl. Shift)', 'Next / previous question'],
+              ['Shift + B', 'Toggle bookmark anytime'],
+              ['B (after check)', 'Toggle bookmark'],
+              ['E (after check)', 'Toggle explanation'],
+              ['Esc', 'Close open panel or dialog'],
+            ].map(([k, desc]) => (
+              <div key={k} className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-[var(--surface-alt)] border border-[var(--line)]">
+                <kbd className="kbd-pill">{k}</kbd>
+                <span className="text-[13px] text-[var(--muted)]">{desc}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </Dialog>
 

@@ -633,7 +633,7 @@ export default function Analytics() {
           <div className="flex items-center gap-2">
             <AlertCircle size={18} className="text-[var(--warning)]" aria-hidden="true" />
             <div>
-              <h2 className="text-base font-bold text-[var(--ink)] m-0">Weakness diagnosis</h2>
+              <h2 className="text-base font-bold text-[var(--ink)] m-0">Where am I losing time &amp; accuracy?</h2>
               <p className="text-[13px] text-[var(--muted)] m-0">Selected window · requires 3+ answers per category</p>
             </div>
           </div>

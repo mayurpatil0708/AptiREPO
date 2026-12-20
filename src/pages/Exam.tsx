@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { useLiveQuery } from 'dexie-react-hooks'
 import {
   ChevronLeft,
   ChevronRight,
@@ -13,8 +12,7 @@ import {
   X,
 } from 'lucide-react'
 import type { Option, Section } from '../domain/models.ts'
-import { db } from '../store/db.ts'
-import { DEFAULT_SETTINGS } from '../store/preferences.ts'
+import { useSettings } from '../hooks/useSettings.ts'
 import { submitSession, updateSessionItem } from '../store/repository.ts'
 import { useSession } from '../hooks/useSession.ts'
 import { useActiveTime } from '../hooks/useActiveTime.ts'
@@ -37,8 +35,10 @@ export default function Exam() {
   const { sessionId } = useParams()
   const navigate = useNavigate()
   const { session: loadedSession, snapshots, loading, missingSnapshots, error } = useSession(sessionId)
-  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
+  const settings = useSettings()
   const [session, setSession] = useState(loadedSession)
+  const navLockRef = useRef(false)
+  const cursorRef = useRef(0)
   const [saveStatus, setSaveStatus] = useState<'saved' | 'saving' | 'error'>('saved')
   const [announce, setAnnounce] = useState('')
   const [tabWarnVisible, setTabWarnVisible] = useState(false)
@@ -85,6 +85,7 @@ export default function Exam() {
   }, [session, snapshots])
 
   const cursor = session?.cursor ?? 0
+  cursorRef.current = cursor
   const item = session?.items[cursor]
   const snapKey = item ? `${item.ref.id}:${item.ref.sha256}` : ''
   const prompt = snapKey ? prompts.get(snapKey) : undefined
@@ -92,6 +93,7 @@ export default function Exam() {
 
   useEffect(() => {
     if (prompt) lastSecIdxRef.current[prompt.section] = cursor
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' })
     headingRef.current?.focus({ preventScroll: true })
   }, [cursor, prompt])
 
@@ -151,7 +153,7 @@ export default function Exam() {
       }
     },
     session?.alertsFired,
-    settings?.timerAlerts ?? true,
+    settings.timerAlerts,
   )
 
   const handleSelectChoice = async (choice: Option) => {
@@ -192,15 +194,27 @@ export default function Exam() {
   }
 
   const goTo = async (idx: number) => {
-    if (!session || idx < 0 || idx >= session.items.length) return
+    if (!session || navLockRef.current) return
+    const cur = cursorRef.current
+    if (idx < 0 || idx >= session.items.length) {
+      if (idx >= session.items.length) {
+        setAnnounce('Last question reached. Select Review & submit when ready.')
+      }
+      return
+    }
+    navLockRef.current = true
     setSaveStatus('saving')
     try {
-      const next = await updateSessionItem(session.id, cursor, { activeMs: getElapsed() }, { cursor: idx })
+      const next = await updateSessionItem(session.id, cur, { activeMs: getElapsed() }, { cursor: idx })
+      cursorRef.current = next.cursor
       setSession(next)
       setSaveStatus('saved')
       setMobilePaletteOpen(false)
     } catch {
       setSaveStatus('error')
+      setAnnounce('Could not save your exam progress. Please try again.')
+    } finally {
+      navLockRef.current = false
     }
   }
 
@@ -291,13 +305,23 @@ export default function Exam() {
   }, [mobilePaletteOpen])
 
   useShortcuts({
-    enabled: Boolean(settings?.shortcuts && session && !submitOpen && !mobilePaletteOpen && !scratchOpen),
+    enabled: Boolean(settings.shortcuts && session && !submitOpen && !mobilePaletteOpen && !scratchOpen),
     isEditable: hasLease,
     allowBookmark: false,
     allowExplanation: false,
     onSelectOption: handleSelectChoice,
-    onNext: handleSaveAndNext,
-    onPrev: () => goTo(cursor - 1),
+    onNext: () => {
+      if (!session) return
+      // Keyboard N NEVER opens submit confirmation silently — stop cleanly at last question
+      if (cursorRef.current < session.items.length - 1) {
+        void goTo(cursorRef.current + 1)
+      } else {
+        setAnnounce('Last question reached. Select Review & submit when ready.')
+      }
+    },
+    onPrev: () => {
+      void goTo(cursorRef.current - 1)
+    },
     onEscape: () => {
       if (mobilePaletteOpen) setMobilePaletteOpen(false)
       else if (scratchOpen) setScratchOpen(false)
@@ -392,7 +416,7 @@ export default function Exam() {
     >
       <LiveRegion message={announce} assertive={urgentClock} />
 
-      <div className="space-y-4 pb-20">
+      <div className="space-y-4 pb-32">
         {/* Section Tabs */}
         <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Exam sections">
           {quantIndices.length > 0 && (
@@ -509,6 +533,7 @@ export default function Exam() {
               <div className="max-w-[1200px] mx-auto flex items-center justify-between gap-2">
                 <Button variant="secondary" disabled={cursor === 0} onClick={() => goTo(cursor - 1)} className="min-h-[44px]">
                   <ChevronLeft size={16} aria-hidden="true" /> <span className="hidden sm:inline">Previous</span>
+                  {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>}
                 </Button>
                 <div className="flex items-center gap-2">
                   <Button variant="secondary" disabled={!hasLease} onClick={handleMarkAndNext} className="min-h-[44px]">
@@ -516,7 +541,11 @@ export default function Exam() {
                   </Button>
                   <Button variant="primary" disabled={!hasLease} onClick={handleSaveAndNext} className="brand-button border-0 min-h-[44px]">
                     {cursor < session.items.length - 1 ? (
-                      <>Save &amp; next <ChevronRight size={16} aria-hidden="true" /></>
+                      <>
+                        <span>Save &amp; next</span>
+                        {settings.shortcuts && <kbd className="kbd-pill !bg-white/20 !text-inherit !border-white/30 hidden lg:inline-flex">N</kbd>}
+                        <ChevronRight size={16} aria-hidden="true" />
+                      </>
                     ) : (
                       'Review & submit'
                     )}

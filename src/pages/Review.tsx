@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowLeft, Bookmark, ChevronLeft, ChevronRight, Flag } from 'lucide-react'
 import { MISTAKE_CATEGORIES, MISTAKE_META, type MistakeCategory } from '../domain/extended.ts'
 import { db } from '../store/db.ts'
-import { DEFAULT_SETTINGS } from '../store/preferences.ts'
+import { useSettings } from '../hooks/useSettings.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
 import { useShortcuts } from '../hooks/useShortcuts.ts'
 import { toggleBookmark } from '../store/repository.ts'
@@ -37,7 +37,7 @@ export default function Review() {
     async () => (sessionId ? db.sessions.get(sessionId) : undefined),
     [sessionId],
   )
-  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
+  const settings = useSettings()
   const attempts = useLiveQuery(
     async () => (sessionId ? db.attempts.where('sessionId').equals(sessionId).sortBy('ordinal') : []),
     [sessionId],
@@ -105,18 +105,20 @@ export default function Review() {
   )
 
   useShortcuts({
-    enabled: Boolean(settings?.shortcuts) && !noteOpen && filteredIndices.length > 0,
+    enabled: Boolean(settings.shortcuts) && !noteOpen && filteredIndices.length > 0,
     isEditable: false,
     allowBookmark: Boolean(item && snapshot),
     allowExplanation: true,
     onNext: () => {
       if (pos < filteredIndices.length - 1 && session) {
         navigate(`/review/${session.id}/${pos + 2}?filter=${filter}`)
+        window.scrollTo({ top: 0, behavior: 'auto' })
       }
     },
     onPrev: () => {
       if (pos > 0 && session) {
         navigate(`/review/${session.id}/${pos}?filter=${filter}`)
+        window.scrollTo({ top: 0, behavior: 'auto' })
       }
     },
     onToggleBookmark: () => {
@@ -295,16 +297,26 @@ export default function Review() {
             <Button
               variant="secondary"
               disabled={pos === 0}
-              onClick={() => navigate(`/review/${session.id}/${pos}?filter=${filter}`)}
+              onClick={() => {
+                navigate(`/review/${session.id}/${pos}?filter=${filter}`)
+                window.scrollTo({ top: 0, behavior: 'auto' })
+              }}
             >
-              <ChevronLeft size={16} aria-hidden="true" /> Previous
+              <ChevronLeft size={16} aria-hidden="true" />
+              <span>Previous</span>
+              {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>}
             </Button>
             <Button
               variant="primary"
               disabled={pos >= filteredIndices.length - 1}
-              onClick={() => navigate(`/review/${session.id}/${pos + 2}?filter=${filter}`)}
+              onClick={() => {
+                navigate(`/review/${session.id}/${pos + 2}?filter=${filter}`)
+                window.scrollTo({ top: 0, behavior: 'auto' })
+              }}
             >
-              Next <ChevronRight size={16} aria-hidden="true" />
+              <span>Next</span>
+              {settings.shortcuts && <kbd className="kbd-pill !bg-white/20 !text-inherit !border-white/30 hidden lg:inline-flex">N</kbd>}
+              <ChevronRight size={16} aria-hidden="true" />
             </Button>
           </div>
 

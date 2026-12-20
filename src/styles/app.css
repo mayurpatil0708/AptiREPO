@@ -2,23 +2,24 @@
 
 :root,
 [data-theme="light"] {
-  /* Precision Geometry — warm white paper, very dark ink, cobalt & restrained mint */
-  --canvas: #f7f6f2;
+  /* Modern Mathematics Studio — paper #F6F7FB, ink navy #101C35, cobalt #3155E7 */
+  --canvas: #f6f7fb;
   --surface: #ffffff;
-  --surface-alt: #f0efe9;
+  --surface-alt: #eef1f8;
   --surface-elevated: #ffffff;
   --surface-glass: rgba(255, 255, 255, 0.94);
-  --ink: #111827;
-  --muted: #4b5563;
-  --line: #e4e2da;
-  --line-strong: #c9c6bc;
-  --control: #6b7280;
-  --grid-ink: rgba(17, 24, 39, 0.045);
-  --action: #1d4ed8;
-  --action-hover: #1e40af;
+  --ink: #101c35;
+  --muted: #475569;
+  --line: #e2e6f0;
+  --line-strong: #c8cfe0;
+  --control: #64748b;
+  --grid-ink: rgba(16, 28, 53, 0.055);
+  --action: #3155e7;
+  --action-hover: #2341c4;
   --action-soft: #eef2ff;
-  --action-glow: rgba(29, 78, 216, 0.14);
+  --action-glow: rgba(49, 85, 231, 0.16);
   --on-action: #ffffff;
+  --progress-accent: #3155e7;
   --indigo: #3730a3;
   --indigo-soft: #eef2ff;
   --violet: #4338ca;
@@ -30,13 +31,13 @@
   --warning-bg: #fffbeb;
   --review: #5b21b6;
   --review-bg: #f5f3ff;
-  --focus: #1d4ed8;
-  --brand-gradient: #1d4ed8;
-  --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
-  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.04), 0 2px 6px rgba(17, 24, 39, 0.03);
-  --shadow-md: 0 8px 24px -6px rgba(17, 24, 39, 0.12);
-  --shadow-primary: 0 2px 8px rgba(29, 78, 216, 0.22);
-  --heat-0: #eae9e2;
+  --focus: #3155e7;
+  --brand-gradient: #3155e7;
+  --shadow-xs: 0 1px 2px rgba(16, 28, 53, 0.04);
+  --shadow-sm: 0 1px 2px rgba(16, 28, 53, 0.05), 0 4px 12px -4px rgba(16, 28, 53, 0.06);
+  --shadow-md: 0 12px 28px -8px rgba(16, 28, 53, 0.14);
+  --shadow-primary: 0 2px 10px rgba(49, 85, 231, 0.24);
+  --heat-0: #e7ebf4;
   --heat-1: #d1fae5;
   --heat-2: #6ee7b7;
   --heat-3: #10b981;
@@ -47,41 +48,42 @@
 }
 
 [data-theme="dark"] {
-  /* Ink-blue surfaces with crisp edge contrast */
-  --canvas: #0a101d;
-  --surface: #121a2b;
-  --surface-alt: #1a2439;
-  --surface-elevated: #162034;
-  --surface-glass: rgba(18, 26, 43, 0.94);
-  --ink: #f3f5fa;
-  --muted: #a3b1c8;
-  --line: #27344e;
-  --line-strong: #394b6e;
+  /* Deep ink-navy surfaces with cobalt actions & crisp mint progress */
+  --canvas: #091021;
+  --surface: #111b30;
+  --surface-alt: #182540;
+  --surface-elevated: #15213a;
+  --surface-glass: rgba(17, 27, 48, 0.94);
+  --ink: #f1f5f9;
+  --muted: #a8b6cc;
+  --line: #243350;
+  --line-strong: #374a6e;
   --control: #8fa1be;
-  --grid-ink: rgba(148, 163, 184, 0.08);
-  --action: #5b8cff;
-  --action-hover: #7aa3ff;
-  --action-soft: rgba(59, 130, 246, 0.15);
-  --action-glow: rgba(91, 140, 255, 0.22);
-  --on-action: #0a101d;
+  --grid-ink: rgba(148, 163, 184, 0.09);
+  --action: #5c82ff;
+  --action-hover: #7c9bff;
+  --action-soft: rgba(92, 130, 255, 0.16);
+  --action-glow: rgba(92, 130, 255, 0.24);
+  --on-action: #091021;
+  --progress-accent: #34d399;
   --indigo: #a5b4fc;
   --indigo-soft: rgba(99, 102, 241, 0.16);
   --violet: #a5b4fc;
   --success: #34d399;
   --success-bg: rgba(16, 185, 129, 0.14);
   --danger: #fda4af;
-  --danger-bg: rgba(225, 29, 72, 0.15);
+  --danger-bg: rgba(225, 29, 72, 0.16);
   --warning: #fcd34d;
-  --warning-bg: rgba(217, 119, 6, 0.15);
+  --warning-bg: rgba(217, 119, 6, 0.16);
   --review: #c4b5fd;
   --review-bg: rgba(124, 58, 237, 0.16);
   --focus: #fde047;
-  --brand-gradient: #2563eb;
-  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.32);
-  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
-  --shadow-primary: 0 2px 10px rgba(37, 99, 235, 0.3);
-  --heat-0: #1a2439;
+  --brand-gradient: #3155e7;
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.36);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.48);
+  --shadow-primary: 0 2px 12px rgba(49, 85, 231, 0.35);
+  --heat-0: #182540;
   --heat-1: #064e3b;
   --heat-2: #047857;
   --heat-3: #10b981;
@@ -100,12 +102,13 @@
   --line: #ffffff;
   --line-strong: #ffffff;
   --control: #ffffff;
-  --grid-ink: rgba(255, 255, 255, 0.12);
+  --grid-ink: rgba(255, 255, 255, 0.14);
   --action: #ffff00;
   --action-hover: #fff176;
   --action-soft: #1d1d00;
   --action-glow: transparent;
   --on-action: #000000;
+  --progress-accent: #00ff80;
   --indigo: #00ffff;
   --indigo-soft: #002222;
   --violet: #00ffff;

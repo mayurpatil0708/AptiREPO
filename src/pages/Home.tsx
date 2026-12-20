@@ -489,17 +489,20 @@ export default function Home() {
   const topWeak = progress?.weakTopics[0] ?? null
   const primaryInsight = topWeak
     ? {
+        heading: 'Priority: Weak topic',
         text: `${topWeak.topicName} is at ${Math.round(topWeak.mastery)}% mastery across ${topWeak.n} solved.`,
         cta: 'Practice topic',
         to: `/topics/${topWeak.topicKey}`,
       }
     : dueRevisionTotal > 0
       ? {
+          heading: 'Priority: Due revision',
           text: `${dueRevisionTotal} missed ${dueRevisionTotal === 1 ? 'question is' : 'questions are'} due in spaced repetition.`,
           cta: 'Open revision',
           to: '/revision?tab=due',
         }
       : {
+          heading: 'Keep building coverage',
           text: `${totalDistinct.toLocaleString()} of ${manifest?.total.toLocaleString() ?? '—'} unique questions practiced so far.`,
           cta: 'Browse topics',
           to: '/topics',
@@ -513,18 +516,29 @@ export default function Home() {
 
   return (
     <div className="space-y-7">
-      {/* Compact Greeting & Goal Line */}
+      {/* Compact Greeting, Exam Countdown & Roadmap */}
       <header className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 pb-4 border-b border-[var(--line)]">
         <div className="space-y-0.5">
           <h1 className="text-2xl sm:text-[1.75rem] font-extrabold text-[var(--ink)] tracking-tight m-0">
             {greetingText}
           </h1>
-          <p className="text-[14px] text-[var(--muted)] tabular-nums m-0">
-            {goalMet
-              ? `${distinctToday} unique ${distinctToday === 1 ? 'question' : 'questions'} today · Daily goal met`
-              : `${distinctToday} of ${dailyGoal} today · ${goalRemaining} remaining`}
+          <p className="text-[14px] text-[var(--muted)] tabular-nums m-0 flex flex-wrap items-center gap-x-1.5 gap-y-1">
+            <span>
+              {goalMet
+                ? `${distinctToday} unique ${distinctToday === 1 ? 'question' : 'questions'} today · Daily goal met`
+                : `${distinctToday} of ${dailyGoal} today · ${goalRemaining} remaining`}
+            </span>
             {daysToExam !== null && daysToExam >= 0 && (
-              <> · {daysToExam === 0 ? 'Exam day' : `${daysToExam} days to exam`}</>
+              <span>· {daysToExam === 0 ? 'Exam day' : `${daysToExam} days to exam`}</span>
+            )}
+            {roadmap && (
+              <button
+                type="button"
+                onClick={() => setRoadmapOpen(true)}
+                className="font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 p-0 text-[14px]"
+              >
+                · View roadmap
+              </button>
             )}
           </p>
         </div>
@@ -554,7 +568,7 @@ export default function Home() {
                     {openSession.deadlineAt !== null ? 'Timed test in progress' : 'Continue where you left off'}
                   </p>
                   <h2 className="text-xl sm:text-2xl font-bold text-[var(--ink)] leading-snug m-0">
-                    Continue {openSession.label}
+                    Resume {openSession.label}
                   </h2>
                   <p className="text-[14px] text-[var(--muted)] m-0 tabular-nums">
                     Question {openSession.cursor + 1} of {openSession.items.length} ·{' '}
@@ -719,7 +733,73 @@ export default function Home() {
         </aside>
       </div>
 
-      {/* Quiet Weekly Trend & Single Actionable Insight */}
+      {/* Phase 5F: Available-time selector brought directly under Focus when no session is open */}
+      <section className="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
+        <div className="space-y-1 min-w-0">
+          <h2 className="text-[15px] font-bold text-[var(--ink)] m-0 flex items-center gap-2">
+            <Clock size={16} className="text-[var(--action)]" aria-hidden="true" />
+            Practice by available time
+          </h2>
+          <p className="text-[13px] text-[var(--muted)] m-0 tabular-nums">
+            Estimate: ~{paceEstimate.secPerQ} s/Q ({paceEstimate.source}). Balanced Quant &amp; Reasoning set.
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] p-0.5" role="group" aria-label="Available minutes">
+            {([5, 10, 15, 30] as const).map(mins => (
+              <button
+                key={mins}
+                type="button"
+                aria-pressed={timeMinutes === mins}
+                onClick={() => {
+                  setTimeMinutes(mins)
+                  setTimeCountOverride(null)
+                }}
+                className={`px-3 min-h-[44px] rounded-lg text-[13px] font-semibold tabular-nums cursor-pointer border-0 transition-colors ${
+                  timeMinutes === mins
+                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-[var(--shadow-sm)]'
+                    : 'bg-transparent text-[var(--muted)] hover:text-[var(--ink)]'
+                }`}
+              >
+                {mins}m
+              </button>
+            ))}
+          </div>
+          <label className="inline-flex items-center gap-1.5 text-[13px] text-[var(--muted)] tabular-nums">
+            <input
+              type="number"
+              aria-label="Question count for timed practice"
+              min={2}
+              max={40}
+              value={effectiveTimeCount}
+              onChange={e => {
+                const v = Math.floor(Number(e.target.value))
+                if (v >= 2 && v <= 40) setTimeCountOverride(v)
+              }}
+              className="w-16 min-h-[44px] px-2 rounded-lg border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] font-semibold text-center"
+            />
+            <span>Q</span>
+          </label>
+          <Button
+            size="sm"
+            variant={!openSession ? 'primary' : 'secondary'}
+            className="min-h-[44px]"
+            loading={busyTask === 'time-set'}
+            disabled={busyTask !== null || !manifest}
+            onClick={() =>
+              startBalancedSession(
+                effectiveTimeCount,
+                `${timeMinutes}-min focused set (${effectiveTimeCount} Q)`,
+                'time-set',
+              )
+            }
+          >
+            Start {effectiveTimeCount} Q
+          </Button>
+        </div>
+      </section>
+
+      {/* Quiet Weekly Trend & Specific Recommendation */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2 border-t border-[var(--line)]">
         <div className="lg:col-span-7 space-y-3 pt-4">
           <div className="flex items-baseline justify-between gap-3">
@@ -740,7 +820,7 @@ export default function Home() {
                         b.count === 0
                           ? 'bg-[var(--line)]'
                           : isToday
-                            ? 'bg-[var(--action)]'
+                            ? 'bg-[var(--progress-accent)]'
                             : 'bg-[var(--action)]/45'
                       }`}
                       style={{ height: `${pct}%` }}
@@ -758,7 +838,7 @@ export default function Home() {
 
         <div className="lg:col-span-5 pt-4 flex flex-col justify-between gap-4 lg:border-l lg:border-[var(--line)] lg:pl-6">
           <div className="space-y-1.5">
-            <h2 className="text-[15px] font-bold text-[var(--ink)] m-0">One useful focus</h2>
+            <h2 className="text-[15px] font-bold text-[var(--ink)] m-0">{primaryInsight.heading}</h2>
             <p className="text-[14px] text-[var(--muted)] m-0 leading-relaxed">{primaryInsight.text}</p>
             <Link
               to={primaryInsight.to}
@@ -781,85 +861,12 @@ export default function Home() {
             <Link to="/mock" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[36px]">
               Mock tests
             </Link>
-            {roadmap ? (
-              <button
-                type="button"
-                onClick={() => setRoadmapOpen(true)}
-                className="inline-flex items-center gap-1.5 font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 p-0 min-h-[36px]"
-              >
-                Study roadmap ({daysToExam}d left)
-              </button>
-            ) : (
+            {!roadmap && (
               <Link to="/settings" className="inline-flex items-center gap-1.5 font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[36px]">
                 Set exam date
               </Link>
             )}
           </div>
-        </div>
-      </section>
-
-      {/* Phase 5F: Smart Practice by Available Time */}
-      <section className="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
-        <div className="space-y-1 min-w-0">
-          <h2 className="text-[15px] font-bold text-[var(--ink)] m-0 flex items-center gap-2">
-            <Clock size={16} className="text-[var(--action)]" aria-hidden="true" />
-            Practice by available time
-          </h2>
-          <p className="text-[13px] text-[var(--muted)] m-0 tabular-nums">
-            Estimate: ~{paceEstimate.secPerQ} s/Q ({paceEstimate.source}). Balanced Quant &amp; Reasoning set.
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] p-0.5" role="group" aria-label="Available minutes">
-            {([5, 10, 15, 30] as const).map(mins => (
-              <button
-                key={mins}
-                type="button"
-                aria-pressed={timeMinutes === mins}
-                onClick={() => {
-                  setTimeMinutes(mins)
-                  setTimeCountOverride(null)
-                }}
-                className={`px-3 min-h-[38px] rounded-lg text-[13px] font-semibold tabular-nums cursor-pointer border-0 transition-colors ${
-                  timeMinutes === mins
-                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-[var(--shadow-sm)]'
-                    : 'bg-transparent text-[var(--muted)] hover:text-[var(--ink)]'
-                }`}
-              >
-                {mins}m
-              </button>
-            ))}
-          </div>
-          <label className="inline-flex items-center gap-1.5 text-[13px] text-[var(--muted)] tabular-nums">
-            <input
-              type="number"
-              aria-label="Question count for timed practice"
-              min={2}
-              max={40}
-              value={effectiveTimeCount}
-              onChange={e => {
-                const v = Math.floor(Number(e.target.value))
-                if (v >= 2 && v <= 40) setTimeCountOverride(v)
-              }}
-              className="w-16 min-h-[38px] px-2 rounded-lg border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] font-semibold text-center"
-            />
-            <span>Q</span>
-          </label>
-          <Button
-            size="sm"
-            variant="secondary"
-            loading={busyTask === 'time-set'}
-            disabled={busyTask !== null || !manifest}
-            onClick={() =>
-              startBalancedSession(
-                effectiveTimeCount,
-                `${timeMinutes}-min focused set (${effectiveTimeCount} Q)`,
-                'time-set',
-              )
-            }
-          >
-            Start set
-          </Button>
         </div>
       </section>
 

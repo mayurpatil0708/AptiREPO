@@ -5,6 +5,7 @@ import { PREP_GOAL_LABELS, type PrepGoal } from '../domain/extended.ts'
 import type { Difficulty } from '../domain/models.ts'
 import { useAuth } from '../app/auth.tsx'
 import { db } from '../store/db.ts'
+import { useSettings } from '../hooks/useSettings.ts'
 import { DEFAULT_SETTINGS, saveSettings } from '../store/preferences.ts'
 import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
@@ -18,7 +19,7 @@ export default function Settings() {
   const { manifest } = useCatalog()
   const { push } = useToast()
   const auth = useAuth()
-  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
+  const settings = useSettings()
   const profile = useLiveQuery(async () => (await db.profile.get('profile')) ?? null, [])
   const [storageInfo, setStorageInfo] = useState<string>('Checking…')
   const [nameDraft, setNameDraft] = useState('')
@@ -31,6 +32,18 @@ export default function Settings() {
     hard: String(DEFAULT_SETTINGS.targetsSec.hard),
   })
   const [goalError, setGoalError] = useState<string | null>(null)
+  const [toggleDrafts, setToggleDrafts] = useState<Partial<Record<'timerAlerts' | 'shortcuts' | 'reduceMotion', boolean>>>({})
+
+  const handleToggle = (key: 'timerAlerts' | 'shortcuts' | 'reduceMotion', val: boolean) => {
+    setToggleDrafts(prev => ({ ...prev, [key]: val }))
+    update({ [key]: val }).finally(() => {
+      setToggleDrafts(prev => {
+        const next = { ...prev }
+        delete next[key]
+        return next
+      })
+    })
+  }
 
   useEffect(() => {
     if (profile !== undefined && !nameSynced) {
@@ -41,20 +54,16 @@ export default function Settings() {
   }, [profile, nameSynced])
 
   useEffect(() => {
-    if (settings) {
-      setDailyDraft(String(settings.dailyGoal))
-    }
-  }, [settings?.dailyGoal])
+    setDailyDraft(String(settings.dailyGoal))
+  }, [settings.dailyGoal])
 
   useEffect(() => {
-    if (settings) {
-      setTargetDrafts({
-        easy: String(settings.targetsSec.easy),
-        medium: String(settings.targetsSec.medium),
-        hard: String(settings.targetsSec.hard),
-      })
-    }
-  }, [settings?.targetsSec.easy, settings?.targetsSec.medium, settings?.targetsSec.hard])
+    setTargetDrafts({
+      easy: String(settings.targetsSec.easy),
+      medium: String(settings.targetsSec.medium),
+      hard: String(settings.targetsSec.hard),
+    })
+  }, [settings.targetsSec.easy, settings.targetsSec.medium, settings.targetsSec.hard])
 
   useEffect(() => {
     if (profile) {
@@ -82,7 +91,7 @@ export default function Settings() {
     push({ tone: 'success', title: 'Profile updated' })
   }
 
-  const cur = settings ?? DEFAULT_SETTINGS
+  const cur = settings
   const prof = profile ?? DEFAULT_PROFILE
   const backupStale = !prof.lastBackupAt || Date.now() - prof.lastBackupAt > 14 * 86_400_000
 
@@ -355,15 +364,30 @@ export default function Settings() {
         <h2 className="text-base font-bold text-[var(--ink)] m-0">Accessibility & shortcuts</h2>
         <div className="space-y-2.5">
           <label className="flex items-center gap-3 text-sm cursor-pointer">
-            <input type="checkbox" checked={cur.timerAlerts} onChange={e => update({ timerAlerts: e.target.checked })} className="w-4 h-4 accent-[var(--action)]" />
+            <input
+              type="checkbox"
+              checked={toggleDrafts.timerAlerts ?? cur.timerAlerts}
+              onChange={e => handleToggle('timerAlerts', e.target.checked)}
+              className="w-4 h-4 accent-[var(--action)]"
+            />
             <span>Show 5-minute and 1-minute countdown alerts</span>
           </label>
           <label className="flex items-center gap-3 text-sm cursor-pointer">
-            <input type="checkbox" checked={cur.shortcuts} onChange={e => update({ shortcuts: e.target.checked })} className="w-4 h-4 accent-[var(--action)]" />
+            <input
+              type="checkbox"
+              checked={toggleDrafts.shortcuts ?? cur.shortcuts}
+              onChange={e => handleToggle('shortcuts', e.target.checked)}
+              className="w-4 h-4 accent-[var(--action)]"
+            />
             <span>Enable keyboard shortcuts while solving</span>
           </label>
           <label className="flex items-center gap-3 text-sm cursor-pointer">
-            <input type="checkbox" checked={cur.reduceMotion} onChange={e => update({ reduceMotion: e.target.checked })} className="w-4 h-4 accent-[var(--action)]" />
+            <input
+              type="checkbox"
+              checked={toggleDrafts.reduceMotion ?? cur.reduceMotion}
+              onChange={e => handleToggle('reduceMotion', e.target.checked)}
+              className="w-4 h-4 accent-[var(--action)]"
+            />
             <span>Reduce non-essential motion and animations</span>
           </label>
         </div>
@@ -371,7 +395,7 @@ export default function Settings() {
         <div className="pt-3 border-t border-[var(--line)] grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
           {[
             ['1–4 / A–D', 'Select option'],
-            ['N / P', 'Next / Previous'],
+            ['N / P (incl. Shift)', 'Next / Previous'],
             ['Shift + B', 'Bookmark anytime'],
             ['E', 'Toggle explanation'],
           ].map(([k, desc]) => (

@@ -7,6 +7,7 @@ import {
   ClipboardCheck,
   Contrast,
   Home,
+  LogOut,
   Menu,
   Monitor,
   Moon,
@@ -25,6 +26,7 @@ import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
 import type { UserSettings } from '../domain/models.ts'
 import { BrandMark } from '../components/BrandMark.tsx'
 import { CommandPalette } from '../components/CommandPalette.tsx'
+import { useAuth } from './auth.tsx'
 import { formatRelativeDay } from '../utils/dates.ts'
 
 interface NavItem {
@@ -88,6 +90,7 @@ export function AppShell() {
   const [mobileMenu, setMobileMenu] = useState(false)
   const [paletteOpen, setPaletteOpen] = useState(false)
   const location = useLocation()
+  const auth = useAuth()
   const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
   const profile = useLiveQuery(() => db.profile.get('profile'), [], DEFAULT_PROFILE)
   const dueCount = useLiveQuery(async () => {
@@ -110,8 +113,8 @@ export function AppShell() {
 
   const currentTheme = settings?.theme ?? 'system'
   const collapsed = profile?.sidebarCollapsed ?? false
-  const studentName = profile?.name?.trim() || 'Student'
-  const initials = getInitials(profile?.name || '')
+  const studentName = profile?.name?.trim() || auth?.user.name || 'Student'
+  const initials = getInitials(studentName)
 
   const cycleTheme = () => {
     const idx = THEME_CYCLE.indexOf(currentTheme)
@@ -279,6 +282,19 @@ export function AppShell() {
               </div>
             )}
           </NavLink>
+
+          {auth && (
+            <button
+              type="button"
+              onClick={() => auth.logout()}
+              aria-label={collapsed ? 'Sign out' : undefined}
+              title="Sign out"
+              className={`w-full min-h-[40px] ${collapsed ? 'px-0 justify-center' : 'px-3 justify-start gap-2.5'} rounded-xl border border-[var(--line)] bg-transparent hover:bg-[var(--danger-bg)] hover:border-[var(--danger)]/40 hover:text-[var(--danger)] text-[13px] font-semibold text-[var(--muted)] flex items-center cursor-pointer transition-colors`}
+            >
+              <LogOut size={16} aria-hidden="true" />
+              {!collapsed && <span>Sign out</span>}
+            </button>
+          )}
         </div>
       </aside>
 
@@ -363,6 +379,19 @@ export function AppShell() {
                 </NavLink>
               )
             })}
+            {auth && (
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenu(false)
+                  auth.logout()
+                }}
+                className="col-span-2 flex items-center justify-center gap-2 px-3 py-2.5 min-h-[44px] rounded-xl border border-[var(--line)] text-[14px] font-semibold text-[var(--danger)] hover:bg-[var(--danger-bg)] cursor-pointer bg-transparent"
+              >
+                <LogOut size={17} aria-hidden="true" />
+                <span>Sign out ({auth.user.name})</span>
+              </button>
+            )}
           </nav>
         )}
       </header>

@@ -1,11 +1,16 @@
 import { expect, test } from '@playwright/test'
 import fs from 'node:fs'
 import path from 'node:path'
+import { loginAs } from './auth-helper.ts'
 
 const SHOTS_DIR = '/home/sakshi/.gemini/antigravity/brain/8d12157c-2849-47a1-812b-4322bc890c37/scratch/e2e_screenshots'
 fs.mkdirSync(SHOTS_DIR, { recursive: true })
 
 test.describe('core student flows', () => {
+  test.beforeEach(async ({ page }) => {
+    await loginAs(page, 'mayur')
+  })
+
   test('first-time visitor, onboarding, balanced warm-up, command palette, and daily goal flow', async ({ page }) => {
     const consoleErrors: string[] = []
     page.on('console', msg => {

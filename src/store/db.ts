@@ -36,10 +36,17 @@ export interface OpenedFileRow {
   lastOpenedAt: number
 }
 
+let activeUserId: 'mayur' | 'sakshi' | null = null
+
+export function getActiveUserId(): 'mayur' | 'sakshi' | null {
+  return activeUserId
+}
+
 export function getAppScope(): string {
   const base = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/'
   const basePath = new URL(base, document.baseURI).pathname
-  return 'ccpp:' + encodeURIComponent(basePath)
+  const root = 'ccpp:' + encodeURIComponent(basePath)
+  return activeUserId ? `${root}:${activeUserId}` : root
 }
 
 export class CcppDatabase extends Dexie {
@@ -128,7 +135,19 @@ export class CcppDatabase extends Dexie {
   }
 }
 
-export const db = new CcppDatabase()
+export let db = new CcppDatabase()
+
+/** Switch the live IndexedDB binding to an isolated database for the authenticated user. */
+export function setActiveUserScope(userId: 'mayur' | 'sakshi' | null): void {
+  if (activeUserId === userId) return
+  try {
+    db.close()
+  } catch {
+    // ignore close errors when switching scopes
+  }
+  activeUserId = userId
+  db = new CcppDatabase(getAppScope())
+}
 
 export function getChannelName(): string {
   return getAppScope() + ':sync'

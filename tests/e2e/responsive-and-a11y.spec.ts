@@ -2,11 +2,16 @@ import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import fs from 'node:fs'
 import path from 'node:path'
+import { loginAs } from './auth-helper.ts'
 
 const SHOTS_DIR = '/home/sakshi/.gemini/antigravity/brain/8d12157c-2849-47a1-812b-4322bc890c37/scratch/e2e_screenshots'
 fs.mkdirSync(SHOTS_DIR, { recursive: true })
 
 test.describe('themes, invalid routes, overflow sweep, and accessibility', () => {
+  test.beforeEach(async ({ page }) => {
+    await loginAs(page, 'mayur')
+  })
+
   test('theme switching (light, dark, high contrast, system) and NotFound recovery', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 })
     await page.goto('/#/settings')

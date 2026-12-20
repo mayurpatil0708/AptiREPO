@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
+import { LogOut } from 'lucide-react'
 import { PREP_GOAL_LABELS, type PrepGoal } from '../domain/extended.ts'
 import type { Difficulty } from '../domain/models.ts'
+import { useAuth } from '../app/auth.tsx'
 import { db } from '../store/db.ts'
 import { DEFAULT_SETTINGS, saveSettings } from '../store/preferences.ts'
 import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
@@ -15,6 +17,7 @@ import { formatShortDate } from '../utils/dates.ts'
 export default function Settings() {
   const { manifest } = useCatalog()
   const { push } = useToast()
+  const auth = useAuth()
   const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
   const profile = useLiveQuery(async () => (await db.profile.get('profile')) ?? null, [])
   const [storageInfo, setStorageInfo] = useState<string>('Checking…')
@@ -117,18 +120,32 @@ export default function Settings() {
 
       {/* Student Profile */}
       <section className="surface-card p-5 sm:p-6 space-y-5">
-        <div className="flex items-center gap-4">
-          <span
-            className="w-14 h-14 rounded-2xl flex items-center justify-center text-lg font-extrabold text-white shrink-0"
-            style={{ background: 'var(--brand-gradient)' }}
-            aria-hidden="true"
-          >
-            {getInitials(nameDraft || prof.name)}
-          </span>
-          <div>
-            <h2 className="text-base font-bold text-[var(--ink)] m-0">Student profile</h2>
-            <p className="text-xs text-[var(--muted)] m-0">Used locally for personalized greetings and study planning.</p>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="flex items-center gap-4 min-w-0">
+            <span
+              className="w-14 h-14 rounded-2xl flex items-center justify-center text-lg font-extrabold text-white shrink-0"
+              style={{ background: 'var(--brand-gradient)' }}
+              aria-hidden="true"
+            >
+              {getInitials(nameDraft || prof.name || auth?.user.name || '')}
+            </span>
+            <div className="min-w-0">
+              <h2 className="text-base font-bold text-[var(--ink)] m-0">Student profile</h2>
+              <p className="text-xs text-[var(--muted)] m-0 truncate">
+                {auth ? `Signed in as ${auth.user.email} · isolated progress on this device.` : 'Used locally for personalized greetings and study planning.'}
+              </p>
+            </div>
           </div>
+          {auth && (
+            <button
+              type="button"
+              onClick={() => auth.logout()}
+              className="btn-touch inline-flex items-center gap-2 px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] hover:bg-[var(--danger-bg)] hover:border-[var(--danger)]/40 hover:text-[var(--danger)] text-sm font-semibold text-[var(--ink)] cursor-pointer transition-colors"
+            >
+              <LogOut size={16} aria-hidden="true" />
+              <span>Sign out</span>
+            </button>
+          )}
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

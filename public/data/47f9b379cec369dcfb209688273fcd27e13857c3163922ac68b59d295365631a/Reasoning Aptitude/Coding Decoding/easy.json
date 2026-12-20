@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "coding-decoding-easy-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'FOCUS' is written as 'JSGYW' and 'UPLOAD' is written as 'YTPSEH'. How is 'ONLINE' written in that code?",
+    "options": [
+      "SRPMRI",
+      "UTROTK",
+      "TSQNSJ",
+      "RQOLQH"
+    ],
+    "answer": "SRPMRI",
+    "answerIndex": 0,
+    "explanation": "Each letter is shifted by +4 positions cyclically (A–Z wrap-around). Check: FOCUS → JSGYW and UPLOAD → YTPSEH. Applying +4 to each letter of 'ONLINE': O→S, N→R, L→P, I→M, N→R, E→I. Thus 'ONLINE' is coded as 'SRPMRI'."
+  },
+  {
+    "id": "coding-decoding-easy-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'SECTOR' is coded as 'HVXGLI' and 'SKILL' is coded as 'HPROO'. How will 'TARGET' be coded in the same language?",
+    "options": [
+      "FYHSUF",
+      "GZITVG",
+      "GVTIZG",
+      "HAJUWH"
+    ],
+    "answer": "GZITVG",
+    "answerIndex": 1,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). T→G, A→Z, R→I, G→T, E→V, T→G. So 'TARGET' → 'GZITVG'."
+  },
+  {
+    "id": "coding-decoding-easy-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'PRIZE' is coded as 74 and 'RAIN' is coded as 42. What is the code for 'ENTRY'?",
+    "options": [
+      "83",
+      "81",
+      "84",
+      "82"
+    ],
+    "answer": "82",
+    "answerIndex": 3,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: PRIZE = 16 + 18 + 9 + 26 + 5 = 74; RAIN = 18 + 1 + 9 + 14 = 42. Therefore, ENTRY = E(5) + N(14) + T(20) + R(18) + Y(25) = 82."
+  },
+  {
+    "id": "coding-decoding-easy-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'TIGER' is written as '2097518' and 'PINK' is written as '1691411'. How is 'TODAY' written in that code?",
+    "options": [
+      "20154125",
+      "20155125",
+      "21154125",
+      "20144125"
+    ],
+    "answer": "20154125",
+    "answerIndex": 0,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'TODAY': T=20, O=15, D=4, A=1, Y=25, giving '20154125'."
+  },
+  {
+    "id": "coding-decoding-easy-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'scissors' is called 'ship', 'ship' is called 'watch', 'watch' is called 'dinner', and 'dinner' is called 'yellow', then what is the device used primarily to tell time on a wrist called?",
+    "options": [
+      "scissors",
+      "ship",
+      "dinner",
+      "watch"
+    ],
+    "answer": "dinner",
+    "answerIndex": 2,
+    "explanation": "The real-world answer (device used primarily to tell time on a wrist) is 'watch'. According to the substitution rule, 'watch' is called 'dinner'."
+  },
+  {
+    "id": "coding-decoding-easy-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'SAMPLE' is written as 'ELPMAS' and 'SILVER' is written as 'REVLIS'. How is 'FIGURE' written in that code?",
+    "options": [
+      "ERUGIF",
+      "EFIGUR",
+      "UREFIG",
+      "IFUGER"
+    ],
+    "answer": "ERUGIF",
+    "answerIndex": 0,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('SAMPLE') = 'ELPMAS', reverse('SILVER') = 'REVLIS'. Therefore, reverse('FIGURE') = 'ERUGIF'."
+  },
+  {
+    "id": "coding-decoding-easy-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'SHELF' is written as 'HSLEF' and 'CRAFT' is written as 'RCFAT'. How is 'PROBLEM' written in that code?",
+    "options": [
+      "MELBORP",
+      "BLEMPRO",
+      "PORLBME",
+      "RPBOELM"
+    ],
+    "answer": "RPBOELM",
+    "answerIndex": 3,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), ... (the last unmatched letter stays fixed). Check: 'SHELF' → 'HSLEF', 'CRAFT' → 'RCFAT'. Applying pairwise swap to 'PROBLEM' gives 'RPBOELM'."
+  },
+  {
+    "id": "coding-decoding-easy-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'SNOW' = 142 and 'SCENE' = 92 in a certain code language, what is the value of 'BREAD'?",
+    "options": [
+      "60",
+      "62",
+      "90",
+      "30"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: SNOW = 71 × 2 = 142; SCENE = 46 × 2 = 92. So BREAD = 30 × 2 = 60."
+  },
+  {
+    "id": "coding-decoding-easy-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'GLOBE' is written as 'HMPCF' and 'INSERT' is written as 'JOTFSU'. How is 'TOUCH' written in that code?",
+    "options": [
+      "WRXFK",
+      "SNTBG",
+      "VQWEJ",
+      "UPVDI"
+    ],
+    "answer": "UPVDI",
+    "answerIndex": 3,
+    "explanation": "Each letter is shifted by +1 positions cyclically (A–Z wrap-around). Check: GLOBE → HMPCF and INSERT → JOTFSU. Applying +1 to each letter of 'TOUCH': T→U, O→P, U→V, C→D, H→I. Thus 'TOUCH' is coded as 'UPVDI'."
+  },
+  {
+    "id": "coding-decoding-easy-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'NIGHT' is coded as 'MRTSG' and 'GLOBE' is coded as 'TOLYV'. How will 'BINARY' be coded in the same language?",
+    "options": [
+      "XQLYHA",
+      "BIZMRY",
+      "ZSNAJC",
+      "YRMZIB"
+    ],
+    "answer": "YRMZIB",
+    "answerIndex": 3,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). B→Y, I→R, N→M, A→Z, R→I, Y→B. So 'BINARY' → 'YRMZIB'."
+  },
+  {
+    "id": "coding-decoding-easy-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'ROSE' is coded as 57 and 'MASK' is coded as 44. What is the code for 'MARCH'?",
+    "options": [
+      "43",
+      "45",
+      "44",
+      "42"
+    ],
+    "answer": "43",
+    "answerIndex": 0,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: ROSE = 18 + 15 + 19 + 5 = 57; MASK = 13 + 1 + 19 + 11 = 44. Therefore, MARCH = M(13) + A(1) + R(18) + C(3) + H(8) = 43."
+  },
+  {
+    "id": "coding-decoding-easy-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'MINT' is written as '13-9-14-20' and 'PHONE' is written as '16-8-15-14-5'. How is 'REACH' written in that code?",
+    "options": [
+      "18-5-2-3-8",
+      "19-5-1-3-8",
+      "18-5-1-3-8",
+      "18-4-1-3-8"
+    ],
+    "answer": "18-5-1-3-8",
+    "answerIndex": 2,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) separated by hyphens. For 'REACH': R=18, E=5, A=1, C=3, H=8, giving '18-5-1-3-8'."
+  },
+  {
+    "id": "coding-decoding-easy-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'summer' is called 'milk', 'milk' is called 'eagle', 'eagle' is called 'lion', 'lion' is called 'tiger', and 'tiger' is called 'pen', then what is the animal known as the king of the jungle called?",
+    "options": [
+      "milk",
+      "eagle",
+      "tiger",
+      "summer"
+    ],
+    "answer": "tiger",
+    "answerIndex": 2,
+    "explanation": "The real-world answer (animal known as the king of the jungle) is 'lion'. According to the substitution rule, 'lion' is called 'tiger'."
+  },
+  {
+    "id": "coding-decoding-easy-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'PEOPLE' is written as 'ELPOEP' and 'CHANGE' is written as 'EGNAHC'. How is 'SUBJECT' written in that code?",
+    "options": [
+      "USJBCET",
+      "JECTSUB",
+      "TSUBJEC",
+      "TCEJBUS"
+    ],
+    "answer": "TCEJBUS",
+    "answerIndex": 3,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('PEOPLE') = 'ELPOEP', reverse('CHANGE') = 'EGNAHC'. Therefore, reverse('SUBJECT') = 'TCEJBUS'."
+  },
+  {
+    "id": "coding-decoding-easy-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'VOLUME' is written as 'OVULEM' and 'INSERT' is written as 'NIESTR'. How is 'PROTOCOL' written in that code?",
+    "options": [
+      "POROTOCL",
+      "OCOLPROT",
+      "RPTOCOLO",
+      "LOCOTORP"
+    ],
+    "answer": "RPTOCOLO",
+    "answerIndex": 2,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'VOLUME' → 'OVULEM', 'INSERT' → 'NIESTR'. Applying pairwise swap to 'PROTOCOL' gives 'RPTOCOLO'."
+  },
+  {
+    "id": "coding-decoding-easy-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'MASK' = 132 and 'STAR' = 174 in a certain code language, what is the value of 'PLANT'?",
+    "options": [
+      "189",
+      "252",
+      "192",
+      "63"
+    ],
+    "answer": "189",
+    "answerIndex": 0,
+    "explanation": "The code equals 3 × (sum of alphabetical positions, A=1..Z=26). Check: MASK = 44 × 3 = 132; STAR = 58 × 3 = 174. So PLANT = 63 × 3 = 189."
+  },
+  {
+    "id": "coding-decoding-easy-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'LIMIT' is written as 'HEIEP' and 'PRIDE' is written as 'LNEZA'. How is 'SPARK' written in that code?",
+    "options": [
+      "QNYPI",
+      "PMXOH",
+      "OLWNG",
+      "NKVMF"
+    ],
+    "answer": "OLWNG",
+    "answerIndex": 2,
+    "explanation": "Each letter is shifted by -4 positions cyclically (A–Z wrap-around). Check: LIMIT → HEIEP and PRIDE → LNEZA. Applying -4 to each letter of 'SPARK': S→O, P→L, A→W, R→N, K→G. Thus 'SPARK' is coded as 'OLWNG'."
+  },
+  {
+    "id": "coding-decoding-easy-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'FLOAT' is coded as 'UOLZG' and 'SPACE' is coded as 'HKZXV'. Which word is represented by the code 'ERIFH'?",
+    "options": [
+      "SURIV",
+      "WJSVT",
+      "UHQTR",
+      "VIRUS"
+    ],
+    "answer": "VIRUS",
+    "answerIndex": 3,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, C↔X, ..., where pos(code) = 27 − pos(letter). Since Atbash is self-inverse, applying it to 'ERIFH' gives 'VIRUS'."
+  },
+  {
+    "id": "coding-decoding-easy-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'CLEAN' is coded as 35 and 'ORDER' is coded as 60. What is the code for 'APPLE'?",
+    "options": [
+      "51",
+      "52",
+      "49",
+      "50"
+    ],
+    "answer": "50",
+    "answerIndex": 3,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: CLEAN = 3 + 12 + 5 + 1 + 14 = 35; ORDER = 15 + 18 + 4 + 5 + 18 = 60. Therefore, APPLE = A(1) + P(16) + P(16) + L(12) + E(5) = 50."
+  },
+  {
+    "id": "coding-decoding-easy-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'FLAME' is written as '6121135' and 'SOUTH' is written as '191521208'. How is 'LINUX' written in that code?",
+    "options": [
+      "139142124",
+      "129152124",
+      "128142124",
+      "129142124"
+    ],
+    "answer": "129142124",
+    "answerIndex": 3,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'LINUX': L=12, I=9, N=14, U=21, X=24, giving '129142124'."
+  },
+  {
+    "id": "coding-decoding-easy-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'milk' is called 'silver', 'silver' is called 'scissors', 'scissors' is called 'black', and 'black' is called 'heart', then what is the tool used to cut paper into two pieces called?",
+    "options": [
+      "black",
+      "scissors",
+      "milk",
+      "silver"
+    ],
+    "answer": "black",
+    "answerIndex": 0,
+    "explanation": "The real-world answer (tool used to cut paper into two pieces) is 'scissors'. According to the substitution rule, 'scissors' is called 'black'."
+  },
+  {
+    "id": "coding-decoding-easy-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'POINTER' is written as 'RETNIOP' and 'FINGER' is written as 'REGNIF'. How is 'SCREEN' written in that code?",
+    "options": [
+      "EENSCR",
+      "NEERCS",
+      "NSCREE",
+      "CSERNE"
+    ],
+    "answer": "NEERCS",
+    "answerIndex": 1,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('POINTER') = 'RETNIOP', reverse('FINGER') = 'REGNIF'. Therefore, reverse('SCREEN') = 'NEERCS'."
+  },
+  {
+    "id": "coding-decoding-easy-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'SUMMIT' is written as 'USMMTI' and 'LESSON' is written as 'ELSSNO'. How is 'WEAPON' written in that code?",
+    "options": [
+      "EWPANO",
+      "NOPAEW",
+      "PONWEA",
+      "WAEOPN"
+    ],
+    "answer": "EWPANO",
+    "answerIndex": 0,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'SUMMIT' → 'USMMTI', 'LESSON' → 'ELSSNO'. Applying pairwise swap to 'WEAPON' gives 'EWPANO'."
+  },
+  {
+    "id": "coding-decoding-easy-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'PLANT' = 126 and 'PAPER' = 112 in a certain code language, what is the value of 'EVENT'?",
+    "options": [
+      "132",
+      "198",
+      "66",
+      "134"
+    ],
+    "answer": "132",
+    "answerIndex": 0,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: PLANT = 63 × 2 = 126; PAPER = 56 × 2 = 112. So EVENT = 66 × 2 = 132."
+  },
+  {
+    "id": "coding-decoding-easy-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'TIGER' is written as 'WLJHU' and 'STREET' is written as 'VWUHHW'. How is 'REPLY' written in that code?",
+    "options": [
+      "VITPC",
+      "WJUQD",
+      "UHSOB",
+      "TGRNA"
+    ],
+    "answer": "UHSOB",
+    "answerIndex": 2,
+    "explanation": "Each letter is shifted by +3 positions cyclically (A–Z wrap-around). Check: TIGER → WLJHU and STREET → VWUHHW. Applying +3 to each letter of 'REPLY': R→U, E→H, P→S, L→O, Y→B. Thus 'REPLY' is coded as 'UHSOB'."
+  },
+  {
+    "id": "coding-decoding-easy-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'GRAPH' is coded as 'TIZKS' and 'ANSWER' is coded as 'ZMHDVI'. How will 'ERRORS' be coded in the same language?",
+    "options": [
+      "HILIIV",
+      "VIILIH",
+      "WJJMJI",
+      "UHHKHG"
+    ],
+    "answer": "VIILIH",
+    "answerIndex": 1,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). E→V, R→I, R→I, O→L, R→I, S→H. So 'ERRORS' → 'VIILIH'."
+  },
+  {
+    "id": "coding-decoding-easy-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'GRID' is coded as 38 and 'SPACE' is coded as 44. What is the code for 'REACH'?",
+    "options": [
+      "37",
+      "35",
+      "36",
+      "34"
+    ],
+    "answer": "35",
+    "answerIndex": 1,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: GRID = 7 + 18 + 9 + 4 = 38; SPACE = 19 + 16 + 1 + 3 + 5 = 44. Therefore, REACH = R(18) + E(5) + A(1) + C(3) + H(8) = 35."
+  },
+  {
+    "id": "coding-decoding-easy-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'STAMP' is written as '19-20-1-13-16' and 'WORTH' is written as '23-15-18-20-8'. How is 'LOGIC' written in that code?",
+    "options": [
+      "12-15-8-9-3",
+      "12-15-7-9-3",
+      "12-14-7-9-3",
+      "13-15-7-9-3"
+    ],
+    "answer": "12-15-7-9-3",
+    "answerIndex": 1,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) separated by hyphens. For 'LOGIC': L=12, O=15, G=7, I=9, C=3, giving '12-15-7-9-3'."
+  },
+  {
+    "id": "coding-decoding-easy-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'breakfast' is called 'monsoon', 'monsoon' is called 'clock', 'clock' is called 'sun', 'sun' is called 'leaf', and 'leaf' is called 'pencil', then what is the meal eaten first in the morning called?",
+    "options": [
+      "clock",
+      "monsoon",
+      "breakfast",
+      "sun"
+    ],
+    "answer": "monsoon",
+    "answerIndex": 1,
+    "explanation": "The real-world answer (meal eaten first in the morning) is 'breakfast'. According to the substitution rule, 'breakfast' is called 'monsoon'."
+  },
+  {
+    "id": "coding-decoding-easy-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'FOLDER' is written as 'REDLOF' and 'TRAVEL' is written as 'LEVART'. How is 'CIRCLE' written in that code?",
+    "options": [
+      "CLECIR",
+      "ECIRCL",
+      "ICCREL",
+      "ELCRIC"
+    ],
+    "answer": "ELCRIC",
+    "answerIndex": 3,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('FOLDER') = 'REDLOF', reverse('TRAVEL') = 'LEVART'. Therefore, reverse('CIRCLE') = 'ELCRIC'."
+  },
+  {
+    "id": "coding-decoding-easy-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'TITLE' is written as 'ITLTE' and 'SUPPORT' is written as 'USPPROT'. How is 'KEYWORD' written in that code?",
+    "options": [
+      "EKWYROD",
+      "DROWYEK",
+      "WORDKEY",
+      "KYEOWDR"
+    ],
+    "answer": "EKWYROD",
+    "answerIndex": 0,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), ... (the last unmatched letter stays fixed). Check: 'TITLE' → 'ITLTE', 'SUPPORT' → 'USPPROT'. Applying pairwise swap to 'KEYWORD' gives 'EKWYROD'."
+  },
+  {
+    "id": "coding-decoding-easy-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'SMALL' = 114 and 'SPARE' = 118 in a certain code language, what is the value of 'BRICK'?",
+    "options": [
+      "88",
+      "43",
+      "86",
+      "129"
+    ],
+    "answer": "86",
+    "answerIndex": 2,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: SMALL = 57 × 2 = 114; SPARE = 59 × 2 = 118. So BRICK = 43 × 2 = 86."
+  },
+  {
+    "id": "coding-decoding-easy-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'MENTOR' is written as 'KCLRMP' and 'NOTICE' is written as 'LMRGAC'. How is 'PLATE' written in that code?",
+    "options": [
+      "OKZSD",
+      "LHWPA",
+      "NJYRC",
+      "MIXQB"
+    ],
+    "answer": "NJYRC",
+    "answerIndex": 2,
+    "explanation": "Each letter is shifted by -2 positions cyclically (A–Z wrap-around). Check: MENTOR → KCLRMP and NOTICE → LMRGAC. Applying -2 to each letter of 'PLATE': P→N, L→J, A→Y, T→R, E→C. Thus 'PLATE' is coded as 'NJYRC'."
+  },
+  {
+    "id": "coding-decoding-easy-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'TUNNEL' is coded as 'GFMMVO' and 'WRITE' is coded as 'DIRGV'. Which word is represented by the code 'YIRWTV'?",
+    "options": [
+      "AQHCFD",
+      "CSJEHF",
+      "BRIDGE",
+      "EGDIRB"
+    ],
+    "answer": "BRIDGE",
+    "answerIndex": 2,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, C↔X, ..., where pos(code) = 27 − pos(letter). Since Atbash is self-inverse, applying it to 'YIRWTV' gives 'BRIDGE'."
+  },
+  {
+    "id": "coding-decoding-easy-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'MILK' is coded as 45 and 'EARTH' is coded as 52. What is the code for 'WORD'?",
+    "options": [
+      "59",
+      "60",
+      "61",
+      "62"
+    ],
+    "answer": "60",
+    "answerIndex": 1,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: MILK = 13 + 9 + 12 + 11 = 45; EARTH = 5 + 1 + 18 + 20 + 8 = 52. Therefore, WORD = W(23) + O(15) + R(18) + D(4) = 60."
+  },
+  {
+    "id": "coding-decoding-easy-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'BIRD' is written as '2-9-18-4' and 'FIELD' is written as '6-9-5-12-4'. How is 'FRESH' written in that code?",
+    "options": [
+      "6-17-5-19-8",
+      "7-18-5-19-8",
+      "6-18-5-19-8",
+      "6-18-6-19-8"
+    ],
+    "answer": "6-18-5-19-8",
+    "answerIndex": 2,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) separated by hyphens. For 'FRESH': F=6, R=18, E=5, S=19, H=8, giving '6-18-5-19-8'."
+  },
+  {
+    "id": "coding-decoding-easy-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'eagle' is called 'bus', 'bus' is called 'winter', 'winter' is called 'white', 'white' is called 'ship', and 'ship' is called 'forest', then what is the colour of pure milk called?",
+    "options": [
+      "winter",
+      "bus",
+      "ship",
+      "eagle"
+    ],
+    "answer": "ship",
+    "answerIndex": 2,
+    "explanation": "The real-world answer (colour of pure milk) is 'white'. According to the substitution rule, 'white' is called 'ship'."
+  },
+  {
+    "id": "coding-decoding-easy-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'TUNNEL' is written as 'LENNUT' and 'AGENCY' is written as 'YCNEGA'. How is 'WIDGET' written in that code?",
+    "options": [
+      "TWIDGE",
+      "TEGDIW",
+      "IWGDTE",
+      "GETWID"
+    ],
+    "answer": "TEGDIW",
+    "answerIndex": 1,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('TUNNEL') = 'LENNUT', reverse('AGENCY') = 'YCNEGA'. Therefore, reverse('WIDGET') = 'TEGDIW'."
+  },
+  {
+    "id": "coding-decoding-easy-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'LEGACY' is written as 'ELAGYC' and 'MEMORY' is written as 'EMOMYR'. How is 'PEOPLE' written in that code?",
+    "options": [
+      "EPPOEL",
+      "PLEPEO",
+      "ELPOEP",
+      "POELPE"
+    ],
+    "answer": "EPPOEL",
+    "answerIndex": 0,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'LEGACY' → 'ELAGYC', 'MEMORY' → 'EMOMYR'. Applying pairwise swap to 'PEOPLE' gives 'EPPOEL'."
+  },
+  {
+    "id": "coding-decoding-easy-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'NOVEL' = 204 and 'BREAD' = 90 in a certain code language, what is the value of 'TREND'?",
+    "options": [
+      "61",
+      "186",
+      "244",
+      "183"
+    ],
+    "answer": "183",
+    "answerIndex": 3,
+    "explanation": "The code equals 3 × (sum of alphabetical positions, A=1..Z=26). Check: NOVEL = 68 × 3 = 204; BREAD = 30 × 3 = 90. So TREND = 61 × 3 = 183."
+  },
+  {
+    "id": "coding-decoding-easy-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'ENTRY' is written as 'FOUSZ' and 'POSTER' is written as 'QPTUFS'. How is 'SUMMIT' written in that code?",
+    "options": [
+      "UWOOKV",
+      "VXPPLW",
+      "RTLLHS",
+      "TVNNJU"
+    ],
+    "answer": "TVNNJU",
+    "answerIndex": 3,
+    "explanation": "Each letter is shifted by +1 positions cyclically (A–Z wrap-around). Check: ENTRY → FOUSZ and POSTER → QPTUFS. Applying +1 to each letter of 'SUMMIT': S→T, U→V, M→N, M→N, I→J, T→U. Thus 'SUMMIT' is coded as 'TVNNJU'."
+  },
+  {
+    "id": "coding-decoding-easy-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'ISSUE' is coded as 'RHHFV' and 'CLIENT' is coded as 'XORVMG'. How will 'PIANO' be coded in the same language?",
+    "options": [
+      "LMZRK",
+      "KRZML",
+      "LSANM",
+      "JQYLK"
+    ],
+    "answer": "KRZML",
+    "answerIndex": 1,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). P→K, I→R, A→Z, N→M, O→L. So 'PIANO' → 'KRZML'."
+  },
+  {
+    "id": "coding-decoding-easy-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'MOTOR' is coded as 81 and 'FLAME' is coded as 37. What is the code for 'GEAR'?",
+    "options": [
+      "31",
+      "32",
+      "33",
+      "30"
+    ],
+    "answer": "31",
+    "answerIndex": 0,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: MOTOR = 13 + 15 + 20 + 15 + 18 = 81; FLAME = 6 + 12 + 1 + 13 + 5 = 37. Therefore, GEAR = G(7) + E(5) + A(1) + R(18) = 31."
+  },
+  {
+    "id": "coding-decoding-easy-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'PROOF' is written as '16-18-15-15-6' and 'STATE' is written as '19-20-1-20-5'. How is 'DRIVE' written in that code?",
+    "options": [
+      "4-18-9-22-5",
+      "5-18-9-22-5",
+      "4-17-9-22-5",
+      "4-18-10-22-5"
+    ],
+    "answer": "4-18-9-22-5",
+    "answerIndex": 0,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) separated by hyphens. For 'DRIVE': D=4, R=18, I=9, V=22, E=5, giving '4-18-9-22-5'."
+  },
+  {
+    "id": "coding-decoding-easy-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'moon' is called 'white', 'white' is called 'forest', 'forest' is called 'red', 'red' is called 'watch', and 'watch' is called 'chalk', then what is the colour of pure milk called?",
+    "options": [
+      "moon",
+      "forest",
+      "white",
+      "red"
+    ],
+    "answer": "forest",
+    "answerIndex": 1,
+    "explanation": "The real-world answer (colour of pure milk) is 'white'. According to the substitution rule, 'white' is called 'forest'."
+  },
+  {
+    "id": "coding-decoding-easy-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'PORTAL' is written as 'LATROP' and 'ACTION' is written as 'NOITCA'. How is 'RESOURCE' written in that code?",
+    "options": [
+      "ECRUOSER",
+      "ERESOURC",
+      "URCERESO",
+      "EROSRUEC"
+    ],
+    "answer": "ECRUOSER",
+    "answerIndex": 0,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('PORTAL') = 'LATROP', reverse('ACTION') = 'NOITCA'. Therefore, reverse('RESOURCE') = 'ECRUOSER'."
+  },
+  {
+    "id": "coding-decoding-easy-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'JUNGLE' is written as 'UJGNEL' and 'MASTER' is written as 'AMTSRE'. How is 'SOURCE' written in that code?",
+    "options": [
+      "ECRUOS",
+      "SUOCRE",
+      "OSRUEC",
+      "RCESOU"
+    ],
+    "answer": "OSRUEC",
+    "answerIndex": 2,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'JUNGLE' → 'UJGNEL', 'MASTER' → 'AMTSRE'. Applying pairwise swap to 'SOURCE' gives 'OSRUEC'."
+  },
+  {
+    "id": "coding-decoding-easy-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'NORTH' = 150 and 'WORLD' = 144 in a certain code language, what is the value of 'DEPTH'?",
+    "options": [
+      "108",
+      "53",
+      "106",
+      "159"
+    ],
+    "answer": "106",
+    "answerIndex": 2,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: NORTH = 75 × 2 = 150; WORLD = 72 × 2 = 144. So DEPTH = 53 × 2 = 106."
+  },
+  {
+    "id": "coding-decoding-easy-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'SOURCE' is written as 'PLROZB' and 'EAGLE' is written as 'BXDIB'. Which word is decoded from the code 'PTBBQ'?",
+    "options": [
+      "RVDDS",
+      "TXFFU",
+      "SWEET",
+      "QUCCR"
+    ],
+    "answer": "SWEET",
+    "answerIndex": 2,
+    "explanation": "Each letter is shifted by -3 positions cyclically (A–Z wrap-around). Check: SOURCE → PLROZB, EAGLE → BXDIB. Reversing the shift (+3) on 'PTBBQ' gives 'SWEET'. Verification: shifting 'SWEET' by -3 yields 'PTBBQ'."
+  },
+  {
+    "id": "coding-decoding-easy-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'GLOBAL' is coded as 'TOLYZO' and 'SWITCH' is coded as 'HDRGXS'. How will 'HONEST' be coded in the same language?",
+    "options": [
+      "RKLUGF",
+      "GHVMLS",
+      "SLMVHG",
+      "TMNWIH"
+    ],
+    "answer": "SLMVHG",
+    "answerIndex": 2,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). H→S, O→L, N→M, E→V, S→H, T→G. So 'HONEST' → 'SLMVHG'."
+  },
+  {
+    "id": "coding-decoding-easy-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'PAINT' is coded as 60 and 'WIRE' is coded as 55. What is the code for 'VOICE'?",
+    "options": [
+      "56",
+      "54",
+      "53",
+      "55"
+    ],
+    "answer": "54",
+    "answerIndex": 1,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: PAINT = 16 + 1 + 9 + 14 + 20 = 60; WIRE = 23 + 9 + 18 + 5 = 55. Therefore, VOICE = V(22) + O(15) + I(9) + C(3) + E(5) = 54."
+  },
+  {
+    "id": "coding-decoding-easy-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'SOUTH' is written as '191521208' and 'OCEAN' is written as '1535114'. How is 'PANEL' written in that code?",
+    "options": [
+      "16114511",
+      "17114512",
+      "16114512",
+      "16115512"
+    ],
+    "answer": "16114512",
+    "answerIndex": 2,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'PANEL': P=16, A=1, N=14, E=5, L=12, giving '16114512'."
+  },
+  {
+    "id": "coding-decoding-easy-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'train' is called 'leaf', 'leaf' is called 'root', 'root' is called 'plane', and 'plane' is called 'dinner', then what is the vehicle that runs on railway tracks called?",
+    "options": [
+      "leaf",
+      "root",
+      "train",
+      "plane"
+    ],
+    "answer": "leaf",
+    "answerIndex": 0,
+    "explanation": "The real-world answer (vehicle that runs on railway tracks) is 'train'. According to the substitution rule, 'train' is called 'leaf'."
+  },
+  {
+    "id": "coding-decoding-easy-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'TICKET' is written as 'TEKCIT' and 'PALACE' is written as 'ECALAP'. How is 'GARDEN' written in that code?",
+    "options": [
+      "AGDRNE",
+      "NGARDE",
+      "DENGAR",
+      "NEDRAG"
+    ],
+    "answer": "NEDRAG",
+    "answerIndex": 3,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('TICKET') = 'TEKCIT', reverse('PALACE') = 'ECALAP'. Therefore, reverse('GARDEN') = 'NEDRAG'."
+  },
+  {
+    "id": "coding-decoding-easy-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'STONE' is written as 'TSNOE' and 'DIARY' is written as 'IDRAY'. How is 'LINUX' written in that code?",
+    "options": [
+      "LNIXU",
+      "XUNIL",
+      "NUXLI",
+      "ILUNX"
+    ],
+    "answer": "ILUNX",
+    "answerIndex": 3,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), ... (the last unmatched letter stays fixed). Check: 'STONE' → 'TSNOE', 'DIARY' → 'IDRAY'. Applying pairwise swap to 'LINUX' gives 'ILUNX'."
+  },
+  {
+    "id": "coding-decoding-easy-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'PINK' = 150 and 'LABEL' = 96 in a certain code language, what is the value of 'STAR'?",
+    "options": [
+      "177",
+      "174",
+      "58",
+      "232"
+    ],
+    "answer": "174",
+    "answerIndex": 1,
+    "explanation": "The code equals 3 × (sum of alphabetical positions, A=1..Z=26). Check: PINK = 50 × 3 = 150; LABEL = 32 × 3 = 96. So STAR = 58 × 3 = 174."
+  },
+  {
+    "id": "coding-decoding-easy-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'EAGLE' is written as 'HDJOH' and 'MOBILE' is written as 'PRELOH'. How is 'SCREEN' written in that code?",
+    "options": [
+      "WGVIIR",
+      "VFUHHQ",
+      "UETGGP",
+      "XHWJJS"
+    ],
+    "answer": "VFUHHQ",
+    "answerIndex": 1,
+    "explanation": "Each letter is shifted by +3 positions cyclically (A–Z wrap-around). Check: EAGLE → HDJOH and MOBILE → PRELOH. Applying +3 to each letter of 'SCREEN': S→V, C→F, R→U, E→H, E→H, N→Q. Thus 'SCREEN' is coded as 'VFUHHQ'."
+  },
+  {
+    "id": "coding-decoding-easy-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'OTHER' is coded as 'LGSVI' and 'NORMAL' is coded as 'MLINZO'. How will 'SHEET' be coded in the same language?",
+    "options": [
+      "GVVSH",
+      "ITWWH",
+      "HSVVG",
+      "GRUUF"
+    ],
+    "answer": "HSVVG",
+    "answerIndex": 2,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). S→H, H→S, E→V, E→V, T→G. So 'SHEET' → 'HSVVG'."
+  },
+  {
+    "id": "coding-decoding-easy-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'TEAM' is coded as 39 and 'BELL' is coded as 31. What is the code for 'PRINT'?",
+    "options": [
+      "78",
+      "76",
+      "77",
+      "79"
+    ],
+    "answer": "77",
+    "answerIndex": 2,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: TEAM = 20 + 5 + 1 + 13 = 39; BELL = 2 + 5 + 12 + 12 = 31. Therefore, PRINT = P(16) + R(18) + I(9) + N(14) + T(20) = 77."
+  },
+  {
+    "id": "coding-decoding-easy-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'SPARK' is written as '191611811' and 'GRAND' is written as '7181144'. How is 'ROAD' written in that code?",
+    "options": [
+      "181414",
+      "181514",
+      "181524",
+      "191514"
+    ],
+    "answer": "181514",
+    "answerIndex": 1,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'ROAD': R=18, O=15, A=1, D=4, giving '181514'."
+  },
+  {
+    "id": "coding-decoding-easy-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'purple' is called 'green', 'green' is called 'yellow', 'yellow' is called 'dinner', and 'dinner' is called 'tiger', then what is the colour of fresh grass called?",
+    "options": [
+      "green",
+      "yellow",
+      "purple",
+      "dinner"
+    ],
+    "answer": "yellow",
+    "answerIndex": 1,
+    "explanation": "The real-world answer (colour of fresh grass) is 'green'. According to the substitution rule, 'green' is called 'yellow'."
+  },
+  {
+    "id": "coding-decoding-easy-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'LOCKED' is written as 'DEKCOL' and 'PROTOCOL' is written as 'LOCOTORP'. How is 'SISTER' written in that code?",
+    "options": [
+      "TERSIS",
+      "RSISTE",
+      "ISTSRE",
+      "RETSIS"
+    ],
+    "answer": "RETSIS",
+    "answerIndex": 3,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('LOCKED') = 'DEKCOL', reverse('PROTOCOL') = 'LOCOTORP'. Therefore, reverse('SISTER') = 'RETSIS'."
+  },
+  {
+    "id": "coding-decoding-easy-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'PROOF' is written as 'RPOOF' and 'JOURNAL' is written as 'OJRUANL'. How is 'TRAIL' written in that code?",
+    "options": [
+      "RTIAL",
+      "AILTR",
+      "TARLI",
+      "LIART"
+    ],
+    "answer": "RTIAL",
+    "answerIndex": 0,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), ... (the last unmatched letter stays fixed). Check: 'PROOF' → 'RPOOF', 'JOURNAL' → 'OJRUANL'. Applying pairwise swap to 'TRAIL' gives 'RTIAL'."
+  },
+  {
+    "id": "coding-decoding-easy-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'SLEEP' = 114 and 'SPACE' = 88 in a certain code language, what is the value of 'GRAY'?",
+    "options": [
+      "51",
+      "102",
+      "153",
+      "104"
+    ],
+    "answer": "102",
+    "answerIndex": 1,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: SLEEP = 57 × 2 = 114; SPACE = 44 × 2 = 88. So GRAY = 51 × 2 = 102."
+  },
+  {
+    "id": "coding-decoding-easy-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'VENDOR' is written as 'AJSITW' and 'TRAIL' is written as 'YWFNQ'. How is 'FLOOR' written in that code?",
+    "options": [
+      "MSVVY",
+      "KQTTW",
+      "JPSSV",
+      "LRUUX"
+    ],
+    "answer": "KQTTW",
+    "answerIndex": 1,
+    "explanation": "Each letter is shifted by +5 positions cyclically (A–Z wrap-around). Check: VENDOR → AJSITW and TRAIL → YWFNQ. Applying +5 to each letter of 'FLOOR': F→K, L→Q, O→T, O→T, R→W. Thus 'FLOOR' is coded as 'KQTTW'."
+  },
+  {
+    "id": "coding-decoding-easy-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'WONDER' is coded as 'DLMWVI' and 'SHEET' is coded as 'HSVVG'. How will 'SOCKET' be coded in the same language?",
+    "options": [
+      "IMYQWH",
+      "GKWOUF",
+      "HLXPVG",
+      "GVPXLH"
+    ],
+    "answer": "HLXPVG",
+    "answerIndex": 2,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). S→H, O→L, C→X, K→P, E→V, T→G. So 'SOCKET' → 'HLXPVG'."
+  },
+  {
+    "id": "coding-decoding-easy-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'PULSE' is coded as 73 and 'SPARK' is coded as 65. What is the code for 'TRAIL'?",
+    "options": [
+      "61",
+      "59",
+      "62",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: PULSE = 16 + 21 + 12 + 19 + 5 = 73; SPARK = 19 + 16 + 1 + 18 + 11 = 65. Therefore, TRAIL = T(20) + R(18) + A(1) + I(9) + L(12) = 60."
+  },
+  {
+    "id": "coding-decoding-easy-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'WHEEL' is written as '23-8-5-5-12' and 'TOUCH' is written as '20-15-21-3-8'. How is 'CODE' written in that code?",
+    "options": [
+      "3-15-4-5",
+      "3-15-5-5",
+      "3-14-4-5",
+      "4-15-4-5"
+    ],
+    "answer": "3-15-4-5",
+    "answerIndex": 0,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) separated by hyphens. For 'CODE': C=3, O=15, D=4, E=5, giving '3-15-4-5'."
+  },
+  {
+    "id": "coding-decoding-easy-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'root' is called 'breakfast', 'breakfast' is called 'brain', 'brain' is called 'heart', and 'heart' is called 'bus', then what is the part of a tree that absorbs water from soil called?",
+    "options": [
+      "breakfast",
+      "root",
+      "heart",
+      "brain"
+    ],
+    "answer": "breakfast",
+    "answerIndex": 0,
+    "explanation": "The real-world answer (part of a tree that absorbs water from soil) is 'root'. According to the substitution rule, 'root' is called 'breakfast'."
+  },
+  {
+    "id": "coding-decoding-easy-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'SEARCH' is written as 'HCRAES' and 'STREET' is written as 'TEERTS'. How is 'JOURNAL' written in that code?",
+    "options": [
+      "OJRUANL",
+      "LJOURNA",
+      "LANRUOJ",
+      "RNALJOU"
+    ],
+    "answer": "LANRUOJ",
+    "answerIndex": 2,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('SEARCH') = 'HCRAES', reverse('STREET') = 'TEERTS'. Therefore, reverse('JOURNAL') = 'LANRUOJ'."
+  },
+  {
+    "id": "coding-decoding-easy-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'REWARD' is written as 'ERAWDR' and 'STREET' is written as 'TSERTE'. How is 'COMMIT' written in that code?",
+    "options": [
+      "MITCOM",
+      "CMOIMT",
+      "OCMMTI",
+      "TIMMOC"
+    ],
+    "answer": "OCMMTI",
+    "answerIndex": 2,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'REWARD' → 'ERAWDR', 'STREET' → 'TSERTE'. Applying pairwise swap to 'COMMIT' gives 'OCMMTI'."
+  },
+  {
+    "id": "coding-decoding-easy-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'SNOW' = 213 and 'PORT' = 207 in a certain code language, what is the value of 'GRAND'?",
+    "options": [
+      "132",
+      "135",
+      "44",
+      "176"
+    ],
+    "answer": "132",
+    "answerIndex": 0,
+    "explanation": "The code equals 3 × (sum of alphabetical positions, A=1..Z=26). Check: SNOW = 71 × 3 = 213; PORT = 69 × 3 = 207. So GRAND = 44 × 3 = 132."
+  },
+  {
+    "id": "coding-decoding-easy-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'STAFF' is written as 'YZGLL' and 'WALLET' is written as 'CGRRKZ'. How is 'RUNNER' written in that code?",
+    "options": [
+      "ZCVVMZ",
+      "WZSSJW",
+      "YBUULY",
+      "XATTKX"
+    ],
+    "answer": "XATTKX",
+    "answerIndex": 3,
+    "explanation": "Each letter is shifted by +6 positions cyclically (A–Z wrap-around). Check: STAFF → YZGLL and WALLET → CGRRKZ. Applying +6 to each letter of 'RUNNER': R→X, U→A, N→T, N→T, E→K, R→X. Thus 'RUNNER' is coded as 'XATTKX'."
+  },
+  {
+    "id": "coding-decoding-easy-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'OFFER' is coded as 'LUUVI' and 'PERIOD' is coded as 'KVIRLW'. How will 'ISSUE' be coded in the same language?",
+    "options": [
+      "QGGEU",
+      "SIIGW",
+      "VFHHR",
+      "RHHFV"
+    ],
+    "answer": "RHHFV",
+    "answerIndex": 3,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). I→R, S→H, S→H, U→F, E→V. So 'ISSUE' → 'RHHFV'."
+  },
+  {
+    "id": "coding-decoding-easy-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'PANEL' is coded as 48 and 'OCEAN' is coded as 38. What is the code for 'DREAM'?",
+    "options": [
+      "43",
+      "42",
+      "40",
+      "41"
+    ],
+    "answer": "41",
+    "answerIndex": 3,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: PANEL = 16 + 1 + 14 + 5 + 12 = 48; OCEAN = 15 + 3 + 5 + 1 + 14 = 38. Therefore, DREAM = D(4) + R(18) + E(5) + A(1) + M(13) = 41."
+  },
+  {
+    "id": "coding-decoding-easy-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'VIDEO' is written as '2294515' and 'FIRE' is written as '69185'. How is 'CHILD' written in that code?",
+    "options": [
+      "3810124",
+      "389124",
+      "379124",
+      "489124"
+    ],
+    "answer": "389124",
+    "answerIndex": 1,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'CHILD': C=3, H=8, I=9, L=12, D=4, giving '389124'."
+  },
+  {
+    "id": "coding-decoding-easy-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'hammer' is called 'whale', 'whale' is called 'pencil', 'pencil' is called 'sun', 'sun' is called 'green', and 'green' is called 'bus', then what is the celestial body that shines brightly during the day called?",
+    "options": [
+      "pencil",
+      "whale",
+      "green",
+      "hammer"
+    ],
+    "answer": "green",
+    "answerIndex": 2,
+    "explanation": "The real-world answer (celestial body that shines brightly during the day) is 'sun'. According to the substitution rule, 'sun' is called 'green'."
+  },
+  {
+    "id": "coding-decoding-easy-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'PROGRAM' is written as 'MARGORP' and 'OFFSET' is written as 'TESFFO'. How is 'SESSION' written in that code?",
+    "options": [
+      "NOISSES",
+      "SIONSES",
+      "NSESSIO",
+      "ESSSOIN"
+    ],
+    "answer": "NOISSES",
+    "answerIndex": 0,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('PROGRAM') = 'MARGORP', reverse('OFFSET') = 'TESFFO'. Therefore, reverse('SESSION') = 'NOISSES'."
+  },
+  {
+    "id": "coding-decoding-easy-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'STONE' is written as 'TSNOE' and 'PRINT' is written as 'RPNIT'. How is 'JUSTICE' written in that code?",
+    "options": [
+      "ECITSUJ",
+      "JSUITEC",
+      "TICEJUS",
+      "UJTSCIE"
+    ],
+    "answer": "UJTSCIE",
+    "answerIndex": 3,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), ... (the last unmatched letter stays fixed). Check: 'STONE' → 'TSNOE', 'PRINT' → 'RPNIT'. Applying pairwise swap to 'JUSTICE' gives 'UJTSCIE'."
+  },
+  {
+    "id": "coding-decoding-easy-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'CHART' = 100 and 'PRICE' = 102 in a certain code language, what is the value of 'CARD'?",
+    "options": [
+      "78",
+      "52",
+      "26",
+      "54"
+    ],
+    "answer": "52",
+    "answerIndex": 1,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: CHART = 50 × 2 = 100; PRICE = 51 × 2 = 102. So CARD = 26 × 2 = 52."
+  },
+  {
+    "id": "coding-decoding-easy-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'LETTER' is written as 'KDSSDQ' and 'SPARK' is written as 'ROZQJ'. Which word is decoded from the code 'BNTQS'?",
+    "options": [
+      "BNTQS",
+      "COURT",
+      "DPVSU",
+      "AMSPR"
+    ],
+    "answer": "COURT",
+    "answerIndex": 1,
+    "explanation": "Each letter is shifted by -1 positions cyclically (A–Z wrap-around). Check: LETTER → KDSSDQ, SPARK → ROZQJ. Reversing the shift (+1) on 'BNTQS' gives 'COURT'. Verification: shifting 'COURT' by -1 yields 'BNTQS'."
+  },
+  {
+    "id": "coding-decoding-easy-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'FRESH' is coded as 'UIVHS' and 'TRAIN' is coded as 'GIZRM'. How will 'STATUS' be coded in the same language?",
+    "options": [
+      "HGZGFH",
+      "HFGZGH",
+      "GFYFEG",
+      "IHAHGI"
+    ],
+    "answer": "HGZGFH",
+    "answerIndex": 0,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). S→H, T→G, A→Z, T→G, U→F, S→H. So 'STATUS' → 'HGZGFH'."
+  },
+  {
+    "id": "coding-decoding-easy-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'WHEEL' is coded as 53 and 'THINK' is coded as 62. What is the code for 'TUBE'?",
+    "options": [
+      "49",
+      "48",
+      "50",
+      "47"
+    ],
+    "answer": "48",
+    "answerIndex": 1,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: WHEEL = 23 + 8 + 5 + 5 + 12 = 53; THINK = 20 + 8 + 9 + 14 + 11 = 62. Therefore, TUBE = T(20) + U(21) + B(2) + E(5) = 48."
+  },
+  {
+    "id": "coding-decoding-easy-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'CHESS' is written as '3851919' and 'PARK' is written as '1611811'. How is 'RICE' written in that code?",
+    "options": [
+      "19935",
+      "18945",
+      "18935",
+      "18835"
+    ],
+    "answer": "18935",
+    "answerIndex": 2,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'RICE': R=18, I=9, C=3, E=5, giving '18935'."
+  },
+  {
+    "id": "coding-decoding-easy-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'breakfast' is called 'blue', 'blue' is called 'tiger', 'tiger' is called 'root', and 'root' is called 'white', then what is the meal eaten first in the morning called?",
+    "options": [
+      "tiger",
+      "breakfast",
+      "blue",
+      "root"
+    ],
+    "answer": "blue",
+    "answerIndex": 2,
+    "explanation": "The real-world answer (meal eaten first in the morning) is 'breakfast'. According to the substitution rule, 'breakfast' is called 'blue'."
+  },
+  {
+    "id": "coding-decoding-easy-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'NEEDLE' is written as 'ELDEEN' and 'SOLUTION' is written as 'NOITULOS'. How is 'HANDLE' written in that code?",
+    "options": [
+      "EHANDL",
+      "ELDNAH",
+      "DLEHAN",
+      "AHDNEL"
+    ],
+    "answer": "ELDNAH",
+    "answerIndex": 1,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('NEEDLE') = 'ELDEEN', reverse('SOLUTION') = 'NOITULOS'. Therefore, reverse('HANDLE') = 'ELDNAH'."
+  },
+  {
+    "id": "coding-decoding-easy-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'PERIOD' is written as 'EPIRDO' and 'SEARCH' is written as 'ESRAHC'. How is 'OPTION' written in that code?",
+    "options": [
+      "OTPOIN",
+      "IONOPT",
+      "POITNO",
+      "NOITPO"
+    ],
+    "answer": "POITNO",
+    "answerIndex": 2,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'PERIOD' → 'EPIRDO', 'SEARCH' → 'ESRAHC'. Applying pairwise swap to 'OPTION' gives 'POITNO'."
+  },
+  {
+    "id": "coding-decoding-easy-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'TIME' = 94 and 'FRUIT' = 148 in a certain code language, what is the value of 'CRANE'?",
+    "options": [
+      "41",
+      "123",
+      "84",
+      "82"
+    ],
+    "answer": "82",
+    "answerIndex": 3,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: TIME = 47 × 2 = 94; FRUIT = 74 × 2 = 148. So CRANE = 41 × 2 = 82."
+  },
+  {
+    "id": "coding-decoding-easy-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'CENTRE' is written as 'WYHNLY' and 'REPORT' is written as 'LYJILN'. Which word is decoded from the code 'MQYYN'?",
+    "options": [
+      "SWEET",
+      "RVDDS",
+      "TXFFU",
+      "QUCCR"
+    ],
+    "answer": "SWEET",
+    "answerIndex": 0,
+    "explanation": "Each letter is shifted by -6 positions cyclically (A–Z wrap-around). Check: CENTRE → WYHNLY, REPORT → LYJILN. Reversing the shift (+6) on 'MQYYN' gives 'SWEET'. Verification: shifting 'SWEET' by -6 yields 'MQYYN'."
+  },
+  {
+    "id": "coding-decoding-easy-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'MEDIA' is coded as 'NVWRZ' and 'PRIZE' is coded as 'KIRAV'. How will 'GRADE' be coded in the same language?",
+    "options": [
+      "VWZIT",
+      "UJAXW",
+      "SHYVU",
+      "TIZWV"
+    ],
+    "answer": "TIZWV",
+    "answerIndex": 3,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). G→T, R→I, A→Z, D→W, E→V. So 'GRADE' → 'TIZWV'."
+  },
+  {
+    "id": "coding-decoding-easy-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'LAYER' is coded as 61 and 'INDEX' is coded as 56. What is the code for 'MILK'?",
+    "options": [
+      "45",
+      "47",
+      "44",
+      "46"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: LAYER = 12 + 1 + 25 + 5 + 18 = 61; INDEX = 9 + 14 + 4 + 5 + 24 = 56. Therefore, MILK = M(13) + I(9) + L(12) + K(11) = 45."
+  },
+  {
+    "id": "coding-decoding-easy-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'MUSIC' is written as '13211993' and 'QUERY' is written as '172151825'. How is 'VOICE' written in that code?",
+    "options": [
+      "22151035",
+      "2315935",
+      "2215935",
+      "2214935"
+    ],
+    "answer": "2215935",
+    "answerIndex": 2,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'VOICE': V=22, O=15, I=9, C=3, E=5, giving '2215935'."
+  },
+  {
+    "id": "coding-decoding-easy-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Word Substitution Chain",
+    "question": "If 'black' is called 'breakfast', 'breakfast' is called 'lion', 'lion' is called 'chalk', and 'chalk' is called 'gold', then what is the colour of charcoal called?",
+    "options": [
+      "black",
+      "chalk",
+      "lion",
+      "breakfast"
+    ],
+    "answer": "breakfast",
+    "answerIndex": 3,
+    "explanation": "The real-world answer (colour of charcoal) is 'black'. According to the substitution rule, 'black' is called 'breakfast'."
+  },
+  {
+    "id": "coding-decoding-easy-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "String Reversal",
+    "question": "In a certain code language, 'TENNIS' is written as 'SINNET' and 'DEBATE' is written as 'ETABED'. How is 'SPRING' written in that code?",
+    "options": [
+      "INGSPR",
+      "GNIRPS",
+      "PSIRGN",
+      "GSPRIN"
+    ],
+    "answer": "GNIRPS",
+    "answerIndex": 1,
+    "explanation": "The code is formed by reversing the letters of the word completely. Check: reverse('TENNIS') = 'SINNET', reverse('DEBATE') = 'ETABED'. Therefore, reverse('SPRING') = 'GNIRPS'."
+  },
+  {
+    "id": "coding-decoding-easy-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Pairwise Swap",
+    "question": "In a certain code language, 'KEYBOARD' is written as 'EKBYAODR' and 'SOCKET' is written as 'OSKCTE'. How is 'DANGER' written in that code?",
+    "options": [
+      "REGNAD",
+      "ADGNRE",
+      "DNAEGR",
+      "GERDAN"
+    ],
+    "answer": "ADGNRE",
+    "answerIndex": 1,
+    "explanation": "Adjacent pairs of letters are swapped: positions (1,2), (3,4), .... Check: 'KEYBOARD' → 'EKBYAODR', 'SOCKET' → 'OSKCTE'. Applying pairwise swap to 'DANGER' gives 'ADGNRE'."
+  },
+  {
+    "id": "coding-decoding-easy-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "If 'SKILL' = 126 and 'SPACE' = 88 in a certain code language, what is the value of 'GRAND'?",
+    "options": [
+      "88",
+      "132",
+      "90",
+      "44"
+    ],
+    "answer": "88",
+    "answerIndex": 0,
+    "explanation": "The code equals 2 × (sum of alphabetical positions, A=1..Z=26). Check: SKILL = 63 × 2 = 126; SPACE = 44 × 2 = 88. So GRAND = 44 × 2 = 88."
+  },
+  {
+    "id": "coding-decoding-easy-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Caesar Shift",
+    "question": "In a certain code language, 'GLOBE' is written as 'MRUHK' and 'PAPER' is written as 'VGVKX'. Which word is decoded from the code 'YKRKIZ'?",
+    "options": [
+      "SELECT",
+      "RDKDBS",
+      "TFMFDU",
+      "QCJCAR"
+    ],
+    "answer": "SELECT",
+    "answerIndex": 0,
+    "explanation": "Each letter is shifted by +6 positions cyclically (A–Z wrap-around). Check: GLOBE → MRUHK, PAPER → VGVKX. Reversing the shift (-6) on 'YKRKIZ' gives 'SELECT'. Verification: shifting 'SELECT' by +6 yields 'YKRKIZ'."
+  },
+  {
+    "id": "coding-decoding-easy-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Atbash Reverse Alphabet",
+    "question": "In a certain code language, 'GRAND' is coded as 'TIZMW' and 'SMART' is coded as 'HNZIG'. How will 'SKILL' be coded in the same language?",
+    "options": [
+      "HPROO",
+      "IQSPP",
+      "GOQNN",
+      "OORPH"
+    ],
+    "answer": "HPROO",
+    "answerIndex": 0,
+    "explanation": "This uses the Atbash (reverse-alphabet) cipher: A↔Z, B↔Y, ..., pos(code) = 27 − pos(letter). S→H, K→P, I→R, L→O, L→O. So 'SKILL' → 'HPROO'."
+  },
+  {
+    "id": "coding-decoding-easy-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Letter Position Sum",
+    "question": "In a certain code language, 'PIPE' is coded as 46 and 'GRAPH' is coded as 50. What is the code for 'LEAF'?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "25"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "Each word is coded as the sum of its alphabetical positions (A=1, B=2, ..., Z=26). Verify: PIPE = 16 + 9 + 16 + 5 = 46; GRAPH = 7 + 18 + 1 + 16 + 8 = 50. Therefore, LEAF = L(12) + E(5) + A(1) + F(6) = 24."
+  },
+  {
+    "id": "coding-decoding-easy-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Coding Decoding",
+    "difficulty": "easy",
+    "subtopic": "Concatenated Positions",
+    "question": "In a certain code language, 'STORE' is written as '192015185' and 'GATE' is written as '71205'. How is 'CLOUD' written in that code?",
+    "options": [
+      "31215214",
+      "41215214",
+      "31115214",
+      "31216214"
+    ],
+    "answer": "31215214",
+    "answerIndex": 0,
+    "explanation": "Each letter is replaced directly by its 1-based alphabetical position (A=1, B=2, ..., Z=26) and concatenated. For 'CLOUD': C=3, L=12, O=15, U=21, D=4, giving '31215214'."
+  }
+]

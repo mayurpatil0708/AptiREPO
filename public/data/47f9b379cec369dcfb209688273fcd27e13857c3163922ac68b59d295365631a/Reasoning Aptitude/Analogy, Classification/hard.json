@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "analogy-classification-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: BDHJ, ACEG, CFIL, DHMP",
+    "options": [
+      "BDHJ",
+      "ACEG",
+      "CFIL",
+      "DHMP"
+    ],
+    "answer": "DHMP",
+    "answerIndex": 3,
+    "explanation": "In ACEG, BDHJ, CFIL, the outer letter-position sum equals the inner sum (e.g. ACEG: 1+7 = 3+5). In DHMP, 4+16 = 20 ≠ 8+13 = 21."
+  },
+  {
+    "id": "analogy-classification-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 128, 49, 216, 175",
+    "options": [
+      "128",
+      "49",
+      "216",
+      "175"
+    ],
+    "answer": "175",
+    "answerIndex": 3,
+    "explanation": "49=7², 128=2⁷, and 216=6³ are perfect powers (aᵇ with a,b≥2), whereas 175 (=5²×7) is not."
+  },
+  {
+    "id": "analogy-classification-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 62, 34, 79, 25",
+    "options": [
+      "62",
+      "34",
+      "79",
+      "25"
+    ],
+    "answer": "62",
+    "answerIndex": 0,
+    "explanation": "Three numbers share digital root 7 (2+5=7, 3+4=7, 7+9=16→7), whereas 62 has 6+2=8."
+  },
+  {
+    "id": "analogy-classification-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Ephemeral : Permanent :: Ubiquitous : ?",
+    "options": [
+      "Omnipresent",
+      "Pervasive",
+      "Rare",
+      "Constant"
+    ],
+    "answer": "Rare",
+    "answerIndex": 2,
+    "explanation": "Antonym relation: ephemeral (short-lived) is opposite to permanent, and ubiquitous (everywhere) is opposite to rare."
+  },
+  {
+    "id": "analogy-classification-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Ameliorate : Worsen :: Mitigate : ?",
+    "options": [
+      "Soften",
+      "Stabilize",
+      "Alleviate",
+      "Aggravate"
+    ],
+    "answer": "Aggravate",
+    "answerIndex": 3,
+    "explanation": "Antonym relation: ameliorate (make better) is opposite to worsen, and mitigate (make less severe) is opposite to aggravate."
+  },
+  {
+    "id": "analogy-classification-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Drought : Famine :: ? : ?",
+    "options": [
+      "Relief : Calamity",
+      "Cure : Illness",
+      "Inertia : Stagnation",
+      "Harvest : Monsoon"
+    ],
+    "answer": "Inertia : Stagnation",
+    "answerIndex": 2,
+    "explanation": "Cause–Resulting Deprivation/State (in exact order): prolonged drought leads to famine, and prolonged inertia leads to stagnation. 'Harvest : Monsoon' reverses cause and effect."
+  },
+  {
+    "id": "analogy-classification-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "TLB : Page Table :: CPU Cache : ?",
+    "options": [
+      "Solid-State Drive",
+      "Interrupt Vector",
+      "Main Memory",
+      "ALU Register File"
+    ],
+    "answer": "Main Memory",
+    "answerIndex": 2,
+    "explanation": "Hardware Acceleration–Backing Structure relation: a TLB caches recent page-table translations, just as a CPU cache stores hot main-memory lines."
+  },
+  {
+    "id": "analogy-classification-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Influenza, Cholera, Tuberculosis, Tetanus",
+    "options": [
+      "Influenza",
+      "Cholera",
+      "Tuberculosis",
+      "Tetanus"
+    ],
+    "answer": "Influenza",
+    "answerIndex": 0,
+    "explanation": "Tuberculosis, Cholera, and Tetanus are bacterial diseases, whereas Influenza is caused by a virus."
+  },
+  {
+    "id": "analogy-classification-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 68, 23, 14, 47",
+    "options": [
+      "68",
+      "23",
+      "14",
+      "47"
+    ],
+    "answer": "47",
+    "answerIndex": 3,
+    "explanation": "Three numbers share digital root 5 (1+4=5, 2+3=5, 6+8=14→5), whereas 47 has 4+7=11→2."
+  },
+  {
+    "id": "analogy-classification-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Panacea : Disease :: ? : ?",
+    "options": [
+      "Symptom : Patient",
+      "Virus : Vaccine",
+      "Diagnosis : Clinic",
+      "Antidote : Poison"
+    ],
+    "answer": "Antidote : Poison",
+    "answerIndex": 3,
+    "explanation": "Remedy–Affliction relation (in exact order): a panacea is a cure for disease, just as an antidote counteracts poison. Note 'Virus : Vaccine' reverses the order."
+  },
+  {
+    "id": "analogy-classification-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Ascetic : Self-denial :: Hedonist : ?",
+    "options": [
+      "Austerity",
+      "Dogma",
+      "Solitude",
+      "Pleasure"
+    ],
+    "answer": "Pleasure",
+    "answerIndex": 3,
+    "explanation": "Person–Defining Pursuit relation: an ascetic practices self-denial, whereas a hedonist pursues pleasure."
+  },
+  {
+    "id": "analogy-classification-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: GIHK, VXWY, BDCF, PRQT",
+    "options": [
+      "GIHK",
+      "VXWY",
+      "BDCF",
+      "PRQT"
+    ],
+    "answer": "VXWY",
+    "answerIndex": 1,
+    "explanation": "BDCF, GIHK, PRQT follow the 4-letter cyclic gap pattern (+2, -1, +3), whereas VXWY follows (+2, -1, +2)."
+  },
+  {
+    "id": "analogy-classification-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "11 : 169 :: 17 : ?",
+    "options": [
+      "324",
+      "289",
+      "441",
+      "361"
+    ],
+    "answer": "361",
+    "answerIndex": 3,
+    "explanation": "Rule: square the next prime number strictly greater than n. Next prime after 11 is 13 (13² = 169); next prime after 17 is 19 (19² = 361)."
+  },
+  {
+    "id": "analogy-classification-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "D4 : H8 :: K11 : ?",
+    "options": [
+      "O15",
+      "O14",
+      "P16",
+      "N14"
+    ],
+    "answer": "O15",
+    "answerIndex": 0,
+    "explanation": "Each term pairs a letter with its alphabet position (A=1..Z=26), and both advance by +4: D4 → H8, K11 → O15."
+  },
+  {
+    "id": "analogy-classification-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Durability, Partition Tolerance, Atomicity, Isolation",
+    "options": [
+      "Durability",
+      "Partition Tolerance",
+      "Atomicity",
+      "Isolation"
+    ],
+    "answer": "Partition Tolerance",
+    "answerIndex": 1,
+    "explanation": "Atomicity, Isolation, and Durability are ACID database properties, whereas Partition Tolerance belongs to the CAP theorem."
+  },
+  {
+    "id": "analogy-classification-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "25 : 29 :: 47 : ?",
+    "options": [
+      "74",
+      "60",
+      "65",
+      "51"
+    ],
+    "answer": "65",
+    "answerIndex": 2,
+    "explanation": "Rule: sum of squares of the digits. Check: 2² + 5² = 4 + 25 = 29. Hence 4² + 7² = 16 + 49 = 65."
+  },
+  {
+    "id": "analogy-classification-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "K4G : N9E :: M6G : ?",
+    "options": [
+      "P10E",
+      "Q12D",
+      "P11E",
+      "O11F"
+    ],
+    "answer": "P11E",
+    "answerIndex": 2,
+    "explanation": "First letter shifts +3 (K→N, M→P), second shifts −2 (G→E), and the number is |pos1 − pos2|: P(16) − E(5) = 11."
+  },
+  {
+    "id": "analogy-classification-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Vector Clock : Causal Ordering :: Bloom Filter : ?",
+    "options": [
+      "Key Exchange",
+      "Lossless Compression",
+      "Shortest Path",
+      "Membership Testing"
+    ],
+    "answer": "Membership Testing",
+    "answerIndex": 3,
+    "explanation": "Distributed-Systems Primitive–Purpose relation: vector clocks track causal ordering of events, while Bloom filters perform probabilistic set-membership testing."
+  },
+  {
+    "id": "analogy-classification-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "Select the set of numbers related in the same way as (5, 7, 74):",
+    "options": [
+      "(5, 9, 108)",
+      "(7, 9, 128)",
+      "(4, 9, 95)",
+      "(6, 8, 100)"
+    ],
+    "answer": "(6, 8, 100)",
+    "answerIndex": 3,
+    "explanation": "Triad rule: c = a² + b². Check: 5² + 7² = 25 + 49 = 74. Only (6, 8, 100) satisfies 6² + 8² = 36 + 64 = 100."
+  },
+  {
+    "id": "analogy-classification-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: AES, ECDSA, DES, ChaCha20",
+    "options": [
+      "AES",
+      "ECDSA",
+      "DES",
+      "ChaCha20"
+    ],
+    "answer": "ECDSA",
+    "answerIndex": 1,
+    "explanation": "AES, DES, and ChaCha20 are symmetric-key ciphers, whereas ECDSA is an asymmetric (public-key) digital signature algorithm."
+  },
+  {
+    "id": "analogy-classification-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Paraguay, Mongolia, Bolivia, Uruguay",
+    "options": [
+      "Paraguay",
+      "Mongolia",
+      "Bolivia",
+      "Uruguay"
+    ],
+    "answer": "Uruguay",
+    "answerIndex": 3,
+    "explanation": "Paraguay, Bolivia, and Mongolia are landlocked countries, whereas Uruguay has a coastline on the Atlantic Ocean."
+  },
+  {
+    "id": "analogy-classification-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: FCFS, SRTF, Round Robin, Preemptive Priority",
+    "options": [
+      "FCFS",
+      "SRTF",
+      "Round Robin",
+      "Preemptive Priority"
+    ],
+    "answer": "FCFS",
+    "answerIndex": 0,
+    "explanation": "Round Robin, SRTF, and Preemptive Priority are preemptive CPU scheduling algorithms, whereas FCFS is non-preemptive."
+  },
+  {
+    "id": "analogy-classification-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 97, 75, 58, 32",
+    "options": [
+      "97",
+      "75",
+      "58",
+      "32"
+    ],
+    "answer": "75",
+    "answerIndex": 1,
+    "explanation": "32, 58, 97 are all ≡ 6 (mod 13) (remainder 6 when divided by 13), whereas 75 = 5×13 + 10 ≡ 10 (mod 13)."
+  },
+  {
+    "id": "analogy-classification-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Boron, Silicon, Germanium, Phosphorus",
+    "options": [
+      "Boron",
+      "Silicon",
+      "Germanium",
+      "Phosphorus"
+    ],
+    "answer": "Phosphorus",
+    "answerIndex": 3,
+    "explanation": "Boron, Silicon, and Germanium are metalloids, whereas Phosphorus is a non-metal."
+  },
+  {
+    "id": "analogy-classification-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Semaphore : Mutual Exclusion :: Watchdog Timer : ?",
+    "options": [
+      "Heap Defragmentation",
+      "Instruction Pipelining",
+      "Fault Recovery",
+      "Clock Division"
+    ],
+    "answer": "Fault Recovery",
+    "answerIndex": 2,
+    "explanation": "System Mechanism–Purpose relation: a semaphore coordinates mutual exclusion/synchronization, while a watchdog timer triggers recovery after a system hang."
+  },
+  {
+    "id": "analogy-classification-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: HJNK, DFJG, MOSQ, QSWT",
+    "options": [
+      "HJNK",
+      "DFJG",
+      "MOSQ",
+      "QSWT"
+    ],
+    "answer": "MOSQ",
+    "answerIndex": 2,
+    "explanation": "DFJG, HJNK, QSWT follow the 4-letter cyclic gap pattern (+2, +4, -3), whereas MOSQ follows (+2, +4, -2)."
+  },
+  {
+    "id": "analogy-classification-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 35, 21, 18, 42",
+    "options": [
+      "35",
+      "21",
+      "18",
+      "42"
+    ],
+    "answer": "35",
+    "answerIndex": 0,
+    "explanation": "18÷9=2, 21÷3=7, and 42÷6=7 are Harshad (Niven) numbers (divisible by their digit sum), whereas 35÷8 is not an integer."
+  },
+  {
+    "id": "analogy-classification-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "BG9 : DJ14 :: FL18 : ?",
+    "options": [
+      "HO22",
+      "IP25",
+      "HN22",
+      "HO23"
+    ],
+    "answer": "HO23",
+    "answerIndex": 3,
+    "explanation": "First letter shifts +2 (B→D, F→H), second letter shifts +3 (G→J, L→O), and the number equals the sum of the two letters' positions: H(8)+O(15) = 23."
+  },
+  {
+    "id": "analogy-classification-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "C9F : G17J :: E13H : ?",
+    "options": [
+      "I20L",
+      "H19K",
+      "J23M",
+      "I21L"
+    ],
+    "answer": "I21L",
+    "answerIndex": 3,
+    "explanation": "Both letters shift +4 (C→G, F→J; E→I, H→L), and the middle number equals pos(first) + pos(last): I(9) + L(12) = 21."
+  },
+  {
+    "id": "analogy-classification-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "B25 : F21 :: J17 : ?",
+    "options": [
+      "N14",
+      "O12",
+      "M14",
+      "N13"
+    ],
+    "answer": "N13",
+    "answerIndex": 3,
+    "explanation": "Letter shifts +4, and the number is its reverse-alphabet position (27 − pos): B(2)→25, F(6)→21; J(10)→17, N(14)→13."
+  },
+  {
+    "id": "analogy-classification-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Volume, Work, Temperature, Pressure",
+    "options": [
+      "Volume",
+      "Work",
+      "Temperature",
+      "Pressure"
+    ],
+    "answer": "Work",
+    "answerIndex": 1,
+    "explanation": "Volume, Pressure, and Temperature are thermodynamic state variables, whereas Work is a path function."
+  },
+  {
+    "id": "analogy-classification-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Entropy : Disorder :: Enthalpy : ?",
+    "options": [
+      "Heat Content",
+      "Momentum Flux",
+      "Electric Potential",
+      "Surface Tension"
+    ],
+    "answer": "Heat Content",
+    "answerIndex": 0,
+    "explanation": "Thermodynamic Quantity–Meaning relation: entropy measures disorder/microstates, and enthalpy represents heat content at constant pressure."
+  },
+  {
+    "id": "analogy-classification-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "4 : 8 :: 5 : ?",
+    "options": [
+      "100",
+      "105",
+      "95",
+      "120"
+    ],
+    "answer": "95",
+    "answerIndex": 2,
+    "explanation": "Rule is n : n! − n². Check: 4! − 4² = 24 − 16 = 8. Hence 5! − 5² = 120 − 25 = 95."
+  },
+  {
+    "id": "analogy-classification-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Anachronism : Era :: ? : ?",
+    "options": [
+      "Prelude : Finale",
+      "Metaphor : Rhyme",
+      "Solecism : Grammar",
+      "Archive : Folio"
+    ],
+    "answer": "Solecism : Grammar",
+    "answerIndex": 2,
+    "explanation": "Misplacement/Violation–System relation: an anachronism is an error in chronological era, just as a solecism is an error in grammar."
+  },
+  {
+    "id": "analogy-classification-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: CDBE, NOLN, FGEH, ZAYB",
+    "options": [
+      "CDBE",
+      "NOLN",
+      "FGEH",
+      "ZAYB"
+    ],
+    "answer": "NOLN",
+    "answerIndex": 1,
+    "explanation": "ZAYB, CDBE, FGEH follow the 4-letter cyclic gap pattern (+1, -2, +3), whereas NOLN follows (+1, -3, +2)."
+  },
+  {
+    "id": "analogy-classification-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Metaphor, Assonance, Onomatopoeia, Alliteration",
+    "options": [
+      "Metaphor",
+      "Assonance",
+      "Onomatopoeia",
+      "Alliteration"
+    ],
+    "answer": "Metaphor",
+    "answerIndex": 0,
+    "explanation": "Alliteration, Assonance, and Onomatopoeia are sound-based literary devices, whereas Metaphor is a figure of comparison."
+  },
+  {
+    "id": "analogy-classification-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "3 : 61 :: 5 : ?",
+    "options": [
+      "210",
+      "125",
+      "216",
+      "211"
+    ],
+    "answer": "211",
+    "answerIndex": 3,
+    "explanation": "Rule is n : (n+1)³ − n. Check: 4³ − 3 = 64 − 3 = 61. Hence 6³ − 5 = 216 − 5 = 211."
+  },
+  {
+    "id": "analogy-classification-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Microwaves, Sound in Air, Gamma Rays, Ultraviolet Rays",
+    "options": [
+      "Microwaves",
+      "Sound in Air",
+      "Gamma Rays",
+      "Ultraviolet Rays"
+    ],
+    "answer": "Sound in Air",
+    "answerIndex": 1,
+    "explanation": "Gamma rays, microwaves, and UV rays are transverse electromagnetic waves, whereas sound in air is a longitudinal mechanical wave."
+  },
+  {
+    "id": "analogy-classification-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Iconoclast : Tradition :: ? : ?",
+    "options": [
+      "Scribe : Manuscript",
+      "Maverick : Convention",
+      "Curator : Museum",
+      "Disciple : Doctrine"
+    ],
+    "answer": "Maverick : Convention",
+    "answerIndex": 1,
+    "explanation": "Challenger–Established Norm relation: an iconoclast rejects cherished traditions, just as a maverick defies conventions."
+  },
+  {
+    "id": "analogy-classification-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: KNPQ, ADEG, WZAC, YBCE",
+    "options": [
+      "KNPQ",
+      "ADEG",
+      "WZAC",
+      "YBCE"
+    ],
+    "answer": "KNPQ",
+    "answerIndex": 0,
+    "explanation": "YBCE, WZAC, ADEG follow the 4-letter cyclic gap pattern (+3, +1, +2), whereas KNPQ follows (+3, +2, +1)."
+  },
+  {
+    "id": "analogy-classification-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "ACEG : CZIB :: MPRT : ?",
+    "options": [
+      "OMVP",
+      "NMVO",
+      "OMVO",
+      "ONVO"
+    ],
+    "answer": "OMVO",
+    "answerIndex": 2,
+    "explanation": "Progressive cyclic shifts (+2, -3, +4, -5) with wrap-around (A=1..Z=26): ACEG → CZIB. Applying (+2, -3, +4, -5) to MPRT yields OMVO."
+  },
+  {
+    "id": "analogy-classification-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 51, 59, 26, 48",
+    "options": [
+      "51",
+      "59",
+      "26",
+      "48"
+    ],
+    "answer": "51",
+    "answerIndex": 0,
+    "explanation": "26, 48, 59 are all ≡ 4 (mod 11) (remainder 4 when divided by 11), whereas 51 = 4×11 + 7 ≡ 7 (mod 11)."
+  },
+  {
+    "id": "analogy-classification-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Effervescent : Enthusiasm :: ? : ?",
+    "options": [
+      "Melancholic : Sorrow",
+      "Lugubrious : Cheer",
+      "Apathetic : Zeal",
+      "Stoic : Anger"
+    ],
+    "answer": "Melancholic : Sorrow",
+    "answerIndex": 0,
+    "explanation": "Characteristic–Dominant Emotion relation: effervescent expresses overflowing enthusiasm, and melancholic expresses deep sorrow."
+  },
+  {
+    "id": "analogy-classification-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Red Herring, Straw Man, Affirming the Consequent, Ad Hominem",
+    "options": [
+      "Red Herring",
+      "Straw Man",
+      "Affirming the Consequent",
+      "Ad Hominem"
+    ],
+    "answer": "Affirming the Consequent",
+    "answerIndex": 2,
+    "explanation": "Ad Hominem, Straw Man, and Red Herring are informal fallacies of relevance, whereas Affirming the Consequent is a formal logical fallacy."
+  },
+  {
+    "id": "analogy-classification-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Somnambulist : Walking in Sleep :: Somniloquist : ?",
+    "options": [
+      "Fearing Night",
+      "Forgetting Dreams",
+      "Talking in Sleep",
+      "Waking Early"
+    ],
+    "answer": "Talking in Sleep",
+    "answerIndex": 2,
+    "explanation": "Condition–Behavior relation: a somnambulist walks during sleep, and a somniloquist talks during sleep."
+  },
+  {
+    "id": "analogy-classification-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Myelin Sheath : Axon :: Electrical Insulation : ?",
+    "options": [
+      "Copper Wire",
+      "Magnetic Core",
+      "Heat Sink",
+      "Optical Prism"
+    ],
+    "answer": "Copper Wire",
+    "answerIndex": 0,
+    "explanation": "Functional Analogy (Biology–Engineering): myelin insulates an axon to speed impulse conduction, just as insulation coats a copper wire."
+  },
+  {
+    "id": "analogy-classification-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Combustion, Melting of Ice, Photosynthesis, Evaporation",
+    "options": [
+      "Combustion",
+      "Melting of Ice",
+      "Photosynthesis",
+      "Evaporation"
+    ],
+    "answer": "Combustion",
+    "answerIndex": 0,
+    "explanation": "Melting of ice, evaporation, and photosynthesis are endothermic processes, whereas combustion is exothermic."
+  },
+  {
+    "id": "analogy-classification-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "Select the set of numbers related in the same way as (4, 17, 21):",
+    "options": [
+      "(6, 35, 41)",
+      "(5, 26, 32)",
+      "(8, 65, 72)",
+      "(7, 50, 57)"
+    ],
+    "answer": "(7, 50, 57)",
+    "answerIndex": 3,
+    "explanation": "Triad rule: b = a² + 1 and c = a + b. Check: 4²+1=17 and 4+17=21. Only (7, 50, 57) satisfies 7²+1=50 and 7+50=57."
+  },
+  {
+    "id": "analogy-classification-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "2 : 29 :: 4 : ?",
+    "options": [
+      "125",
+      "121",
+      "68",
+      "129"
+    ],
+    "answer": "129",
+    "answerIndex": 3,
+    "explanation": "Rule is n : (n+1)³ + n. Check: 3³ + 2 = 29. Hence 5³ + 4 = 125 + 4 = 129."
+  },
+  {
+    "id": "analogy-classification-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "134 : 26 :: 245 : ?",
+    "options": [
+      "45",
+      "49",
+      "36",
+      "41"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Rule: sum of squares of the digits. Check: 1² + 3² + 4² = 1+9+16 = 26. Hence 2² + 4² + 5² = 4+16+25 = 45."
+  },
+  {
+    "id": "analogy-classification-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Laconic : Verbose :: Altruistic : ?",
+    "options": [
+      "Candid",
+      "Prudent",
+      "Selfish",
+      "Benevolent"
+    ],
+    "answer": "Selfish",
+    "answerIndex": 2,
+    "explanation": "Antonym relation: laconic (using few words) is opposite to verbose, and altruistic (selfless) is opposite to selfish."
+  },
+  {
+    "id": "analogy-classification-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: GET, PUT, POST, DELETE",
+    "options": [
+      "GET",
+      "PUT",
+      "POST",
+      "DELETE"
+    ],
+    "answer": "POST",
+    "answerIndex": 2,
+    "explanation": "Under HTTP semantics (RFC 9110), GET, PUT, and DELETE are idempotent methods, whereas POST is non-idempotent."
+  },
+  {
+    "id": "analogy-classification-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: OSPF, RIP, BGP, ARP",
+    "options": [
+      "OSPF",
+      "RIP",
+      "BGP",
+      "ARP"
+    ],
+    "answer": "ARP",
+    "answerIndex": 3,
+    "explanation": "OSPF, BGP, and RIP are IP routing protocols, whereas ARP resolves IP addresses to link-layer MAC addresses."
+  },
+  {
+    "id": "analogy-classification-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "X48 : B4 :: Y50 : ?",
+    "options": [
+      "C5",
+      "B6",
+      "C6",
+      "D8"
+    ],
+    "answer": "C6",
+    "answerIndex": 2,
+    "explanation": "Letter shifts +4 cyclically (X→B, Y→C), and the number is twice the resulting letter's position: C(3) × 2 = 6."
+  },
+  {
+    "id": "analogy-classification-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "ARP : IP-to-MAC Mapping :: DNS : ?",
+    "options": [
+      "Domain-to-IP Mapping",
+      "Packet Encryption",
+      "Error Checksum",
+      "Port Multiplexing"
+    ],
+    "answer": "Domain-to-IP Mapping",
+    "answerIndex": 0,
+    "explanation": "Network Protocol–Mapping relation: ARP resolves IP addresses to MAC addresses, and DNS resolves domain names to IP addresses."
+  },
+  {
+    "id": "analogy-classification-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 27, 52, 84, 45",
+    "options": [
+      "27",
+      "52",
+      "84",
+      "45"
+    ],
+    "answer": "52",
+    "answerIndex": 1,
+    "explanation": "27÷9=3, 45÷9=5, and 84÷12=7 are Harshad numbers (divisible by their digit sum), whereas 52÷7 is not an integer."
+  },
+  {
+    "id": "analogy-classification-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "C9 : F36 :: E25 : ?",
+    "options": [
+      "H64",
+      "G49",
+      "H49",
+      "I81"
+    ],
+    "answer": "H64",
+    "answerIndex": 0,
+    "explanation": "Letter shifts +3, and the number is the square of the letter's alphabet position: C(3)→9, F(6)→36; E(5)→25, H(8)→64."
+  },
+  {
+    "id": "analogy-classification-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Oyster, Octopus, Squid, Cuttlefish",
+    "options": [
+      "Oyster",
+      "Octopus",
+      "Squid",
+      "Cuttlefish"
+    ],
+    "answer": "Oyster",
+    "answerIndex": 0,
+    "explanation": "Octopus, Squid, and Cuttlefish are cephalopods, whereas Oyster is a bivalve mollusc."
+  },
+  {
+    "id": "analogy-classification-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: EFHK, STVZ, ABDG, MNPS",
+    "options": [
+      "EFHK",
+      "STVZ",
+      "ABDG",
+      "MNPS"
+    ],
+    "answer": "STVZ",
+    "answerIndex": 1,
+    "explanation": "ABDG, EFHK, MNPS follow the 4-letter cyclic gap pattern (+1, +2, +3), whereas STVZ follows (+1, +2, +4)."
+  },
+  {
+    "id": "analogy-classification-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Synergy : Collaboration :: ? : ?",
+    "options": [
+      "Discord : Harmony",
+      "Isolation : Teamwork",
+      "Dividend : Bankruptcy",
+      "Friction : Conflict"
+    ],
+    "answer": "Friction : Conflict",
+    "answerIndex": 3,
+    "explanation": "Outcome–Driving Process (Effect : Cause): collaboration produces synergy, just as conflict produces friction."
+  },
+  {
+    "id": "analogy-classification-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "6 : 49 :: 11 : ?",
+    "options": [
+      "121",
+      "123",
+      "144",
+      "132"
+    ],
+    "answer": "144",
+    "answerIndex": 2,
+    "explanation": "Rule is n : n² + 2n + 1 = (n + 1)². Check: (6+1)² = 49. Hence (11+1)² = 144."
+  },
+  {
+    "id": "analogy-classification-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 36, 75, 112, 63",
+    "options": [
+      "36",
+      "75",
+      "112",
+      "63"
+    ],
+    "answer": "75",
+    "answerIndex": 1,
+    "explanation": "36÷9=4, 63÷9=7, and 112÷4=28 are Harshad numbers (divisible by their digit sum), whereas 75÷12 is not an integer."
+  },
+  {
+    "id": "analogy-classification-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Transient, Fleeting, Evanescent, Perennial",
+    "options": [
+      "Transient",
+      "Fleeting",
+      "Evanescent",
+      "Perennial"
+    ],
+    "answer": "Perennial",
+    "answerIndex": 3,
+    "explanation": "Transient, Evanescent, and Fleeting mean short-lived/temporary, whereas Perennial means enduring or lasting continually."
+  },
+  {
+    "id": "analogy-classification-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "ZBDG : YDAK :: YACF : ?",
+    "options": [
+      "XCZJ",
+      "XDZJ",
+      "XCZK",
+      "WCZJ"
+    ],
+    "answer": "XCZJ",
+    "answerIndex": 0,
+    "explanation": "Progressive cyclic shifts (-1, +2, -3, +4) with wrap-around (A=1..Z=26): ZBDG → YDAK. Applying (-1, +2, -3, +4) to YACF yields XCZJ."
+  },
+  {
+    "id": "analogy-classification-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 169, 32, 81, 140",
+    "options": [
+      "169",
+      "32",
+      "81",
+      "140"
+    ],
+    "answer": "140",
+    "answerIndex": 3,
+    "explanation": "32=2⁵, 81=3⁴, and 169=13² are perfect powers (aᵇ with a,b≥2), whereas 140 is not."
+  },
+  {
+    "id": "analogy-classification-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "7 : 77 :: 13 : ?",
+    "options": [
+      "143",
+      "221",
+      "208",
+      "195"
+    ],
+    "answer": "221",
+    "answerIndex": 1,
+    "explanation": "Rule: multiply a prime by the very next prime. Check: 7 × 11 = 77. Hence 13 × 17 = 221."
+  },
+  {
+    "id": "analogy-classification-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Multiplexer : Combinational :: JK Flip-Flop : ?",
+    "options": [
+      "Passive",
+      "Analog",
+      "Sequential",
+      "Asymptotic"
+    ],
+    "answer": "Sequential",
+    "answerIndex": 2,
+    "explanation": "Digital Circuit–Category relation: a multiplexer is combinational (output depends only on current inputs), whereas a JK flip-flop is sequential (stores state)."
+  },
+  {
+    "id": "analogy-classification-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "RSA : Integer Factorization :: Diffie-Hellman : ?",
+    "options": [
+      "Boolean Satisfiability",
+      "Matrix Inversion",
+      "Discrete Logarithm",
+      "Graph Isomorphism"
+    ],
+    "answer": "Discrete Logarithm",
+    "answerIndex": 2,
+    "explanation": "Public-Key Scheme–Hard Problem relation: RSA relies on integer factorization, and classic Diffie-Hellman relies on the discrete logarithm problem."
+  },
+  {
+    "id": "analogy-classification-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Epilogue : Novel :: ? : ?",
+    "options": [
+      "Overture : Opera",
+      "Prologue : Play",
+      "Preface : Textbook",
+      "Coda : Symphony"
+    ],
+    "answer": "Coda : Symphony",
+    "answerIndex": 3,
+    "explanation": "Concluding Section–Work relation: an epilogue closes a novel, and a coda closes a symphony (the distractors are opening sections)."
+  },
+  {
+    "id": "analogy-classification-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Dijkstra's Algorithm : Shortest Path :: Kruskal's Algorithm : ?",
+    "options": [
+      "Convex Hull",
+      "Topological Sort",
+      "Maximum Flow",
+      "Minimum Spanning Tree"
+    ],
+    "answer": "Minimum Spanning Tree",
+    "answerIndex": 3,
+    "explanation": "Algorithm–Problem relation: Dijkstra solves single-source shortest path (non-negative weights), and Kruskal finds a minimum spanning tree."
+  },
+  {
+    "id": "analogy-classification-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "CAT : X :: DOG : ?",
+    "options": [
+      "A",
+      "Z",
+      "Y",
+      "B"
+    ],
+    "answer": "Z",
+    "answerIndex": 1,
+    "explanation": "Sum of positions mod 26 gives the target letter: CAT: 3+1+20 = 24 → X(24); DOG: 4+15+7 = 26 → Z(26)."
+  },
+  {
+    "id": "analogy-classification-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "MNOP : NLRL :: STUV : ?",
+    "options": [
+      "TRXS",
+      "TSXR",
+      "SRXR",
+      "TRXR"
+    ],
+    "answer": "TRXR",
+    "answerIndex": 3,
+    "explanation": "Progressive cyclic shifts (+1, -2, +3, -4) with wrap-around (A=1..Z=26): MNOP → NLRL. Applying (+1, -2, +3, -4) to STUV yields TRXR."
+  },
+  {
+    "id": "analogy-classification-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 30, 23, 58, 45",
+    "options": [
+      "30",
+      "23",
+      "58",
+      "45"
+    ],
+    "answer": "45",
+    "answerIndex": 3,
+    "explanation": "23, 30, 58 are all ≡ 2 (mod 7) (remainder 2 when divided by 7), whereas 45 = 6×7 + 3 ≡ 3 (mod 7)."
+  },
+  {
+    "id": "analogy-classification-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "4 : 48 :: 7 : ?",
+    "options": [
+      "343",
+      "245",
+      "336",
+      "294"
+    ],
+    "answer": "294",
+    "answerIndex": 3,
+    "explanation": "Rule is n : n³ − n² = n²(n−1). Check: 64 − 16 = 48. Hence 343 − 49 = 294."
+  },
+  {
+    "id": "analogy-classification-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "YACB : ZDHI :: VXZN : ?",
+    "options": [
+      "WBEU",
+      "WAEU",
+      "WAEV",
+      "VAEU"
+    ],
+    "answer": "WAEU",
+    "answerIndex": 1,
+    "explanation": "Progressive cyclic shifts (+1, +3, +5, +7) with wrap-around (A=1..Z=26): YACB → ZDHI. Applying (+1, +3, +5, +7) to VXZN yields WAEU."
+  },
+  {
+    "id": "analogy-classification-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Mirage : Desert :: ? : ?",
+    "options": [
+      "Glacier : Valley",
+      "Tide : River",
+      "Monsoon : Plateau",
+      "Fata Morgana : Sea"
+    ],
+    "answer": "Fata Morgana : Sea",
+    "answerIndex": 3,
+    "explanation": "Optical Illusion–Typical Environment relation: a classic mirage appears over a hot desert, while a Fata Morgana mirage appears over the sea/horizon."
+  },
+  {
+    "id": "analogy-classification-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "4 : 30 :: 8 : ?",
+    "options": [
+      "72",
+      "80",
+      "90",
+      "99"
+    ],
+    "answer": "90",
+    "answerIndex": 2,
+    "explanation": "Rule is n : n² + 3n + 2 = (n+1)(n+2). Check: 5×6 = 30. Hence 9×10 = 90."
+  },
+  {
+    "id": "analogy-classification-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "ACE : I :: BDF : ?",
+    "options": [
+      "M",
+      "N",
+      "K",
+      "L"
+    ],
+    "answer": "L",
+    "answerIndex": 3,
+    "explanation": "Map the triplet to the letter whose position equals the sum of its letter positions (mod 26): ACE: 1+3+5 = 9 → I(9); BDF: 2+4+6 = 12 → L(12)."
+  },
+  {
+    "id": "analogy-classification-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Philatelist : Postage Stamps :: Speleologist : ?",
+    "options": [
+      "Caves",
+      "Glaciers",
+      "Coins",
+      "Clouds"
+    ],
+    "answer": "Caves",
+    "answerIndex": 0,
+    "explanation": "Specialist–Subject relation: a philatelist collects/studies postage stamps, and a speleologist studies and explores caves."
+  },
+  {
+    "id": "analogy-classification-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Bernoulli's Principle : Fluid Pressure :: Hooke's Law : ?",
+    "options": [
+      "Radioactive Decay",
+      "Magnetic Flux",
+      "Thermal Radiation",
+      "Elastic Deformation"
+    ],
+    "answer": "Elastic Deformation",
+    "answerIndex": 3,
+    "explanation": "Physics Law–Domain relation: Bernoulli relates fluid speed and pressure, and Hooke's law relates spring force to elastic deformation."
+  },
+  {
+    "id": "analogy-classification-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 125, 98, 64, 27",
+    "options": [
+      "125",
+      "98",
+      "64",
+      "27"
+    ],
+    "answer": "98",
+    "answerIndex": 1,
+    "explanation": "27=3³, 64=4³=2⁶, and 125=5³ are perfect powers, whereas 98 (=2×7²) is not."
+  },
+  {
+    "id": "analogy-classification-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "4 : 28 :: 5 : ?",
+    "options": [
+      "125",
+      "120",
+      "115",
+      "130"
+    ],
+    "answer": "125",
+    "answerIndex": 0,
+    "explanation": "Rule is n : n! + n. Check: 4! + 4 = 24 + 4 = 28. Hence 5! + 5 = 120 + 5 = 125."
+  },
+  {
+    "id": "analogy-classification-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Deadlock : Circular Wait :: Race Condition : ?",
+    "options": [
+      "Virtual Paging",
+      "Unsynchronized Shared State",
+      "Static Linking",
+      "Branch Misprediction"
+    ],
+    "answer": "Unsynchronized Shared State",
+    "answerIndex": 1,
+    "explanation": "Concurrency Hazard–Root Condition relation: circular wait enables deadlock, while unsynchronized access to shared state causes a race condition."
+  },
+  {
+    "id": "analogy-classification-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Encoder, Full Adder, SR Latch, Decoder",
+    "options": [
+      "Encoder",
+      "Full Adder",
+      "SR Latch",
+      "Decoder"
+    ],
+    "answer": "SR Latch",
+    "answerIndex": 2,
+    "explanation": "Encoder, Decoder, and Full Adder are combinational circuits, whereas SR Latch is a sequential (memory) circuit."
+  },
+  {
+    "id": "analogy-classification-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Pruning : Orchard :: ? : ?",
+    "options": [
+      "Printing : Press",
+      "Editing : Manuscript",
+      "Shelving : Library",
+      "Sowing : Harvest"
+    ],
+    "answer": "Editing : Manuscript",
+    "answerIndex": 1,
+    "explanation": "Trimming/Refining–Subject relation: pruning trims an orchard to improve it, and editing refines a manuscript by cutting excess."
+  },
+  {
+    "id": "analogy-classification-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Classification",
+    "question": "Choose the odd number out: 57, 58, 40, 13",
+    "options": [
+      "57",
+      "58",
+      "40",
+      "13"
+    ],
+    "answer": "57",
+    "answerIndex": 0,
+    "explanation": "Three numbers share digital root 4 (1+3=4, 4+0=4, 5+8=13→4), whereas 57 has 5+7=12→3."
+  },
+  {
+    "id": "analogy-classification-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: ALTER, CREATE, DROP, UPDATE",
+    "options": [
+      "ALTER",
+      "CREATE",
+      "DROP",
+      "UPDATE"
+    ],
+    "answer": "UPDATE",
+    "answerIndex": 3,
+    "explanation": "CREATE, ALTER, and DROP are SQL DDL (Data Definition Language) commands, whereas UPDATE is a DML (Data Manipulation Language) command."
+  },
+  {
+    "id": "analogy-classification-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "WXYZ : ZCFI :: QRST : ?",
+    "options": [
+      "TXZC",
+      "SWZC",
+      "TWZC",
+      "TWZD"
+    ],
+    "answer": "TWZC",
+    "answerIndex": 2,
+    "explanation": "Progressive cyclic shifts (+3, +5, +7, +9) with wrap-around (A=1..Z=26): WXYZ → ZCFI. Applying (+3, +5, +7, +9) to QRST yields TWZC."
+  },
+  {
+    "id": "analogy-classification-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: auto, volatile, register, static",
+    "options": [
+      "auto",
+      "volatile",
+      "register",
+      "static"
+    ],
+    "answer": "volatile",
+    "answerIndex": 1,
+    "explanation": "In C, auto, static, and register are storage-class specifiers, whereas volatile is a type qualifier."
+  },
+  {
+    "id": "analogy-classification-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Select the pair that shares the exact same relationship as — Garrulous : Speech :: ? : ?",
+    "options": [
+      "Reticent : Debate",
+      "Gluttonous : Food",
+      "Agile : Endurance",
+      "Frugal : Wealth"
+    ],
+    "answer": "Gluttonous : Food",
+    "answerIndex": 1,
+    "explanation": "Excessive-Indulgence relation: a garrulous person indulges excessively in speech, just as a gluttonous person indulges excessively in food."
+  },
+  {
+    "id": "analogy-classification-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Gold, Potassium, Iridium, Platinum",
+    "options": [
+      "Gold",
+      "Potassium",
+      "Iridium",
+      "Platinum"
+    ],
+    "answer": "Potassium",
+    "answerIndex": 1,
+    "explanation": "Gold, Platinum, and Iridium are corrosion-resistant noble metals, whereas Potassium is a highly reactive alkali metal."
+  },
+  {
+    "id": "analogy-classification-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: BFJN, CGKO, DHMR, AEIM",
+    "options": [
+      "BFJN",
+      "CGKO",
+      "DHMR",
+      "AEIM"
+    ],
+    "answer": "DHMR",
+    "answerIndex": 2,
+    "explanation": "In AEIM, BFJN, CGKO, the outer letter-position sum equals the inner sum (e.g. AEIM: 1+13 = 5+9). In DHMR, 4+18 = 22 ≠ 8+13 = 21."
+  },
+  {
+    "id": "analogy-classification-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: Minimum Spanning Tree, Hamiltonian Cycle, 3-SAT, Graph 3-Coloring",
+    "options": [
+      "Minimum Spanning Tree",
+      "Hamiltonian Cycle",
+      "3-SAT",
+      "Graph 3-Coloring"
+    ],
+    "answer": "Minimum Spanning Tree",
+    "answerIndex": 0,
+    "explanation": "3-SAT, Hamiltonian Cycle, and Graph 3-Coloring are NP-complete decision problems, whereas Minimum Spanning Tree is solvable in polynomial time (P)."
+  },
+  {
+    "id": "analogy-classification-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter Analogy",
+    "question": "DEK : U :: FHM : ?",
+    "options": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "answer": "B",
+    "answerIndex": 3,
+    "explanation": "Sum of positions plus 1 (mod 26) gives the target letter: DEK: 4+5+11 = 20 → U(21); FHM: 6+8+13 = 27 → B(2)."
+  },
+  {
+    "id": "analogy-classification-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Alphanumeric Analogy",
+    "question": "BC6 : EF30 :: DG28 : ?",
+    "options": [
+      "GJ70",
+      "HK88",
+      "GJ63",
+      "FJ60"
+    ],
+    "answer": "GJ70",
+    "answerIndex": 0,
+    "explanation": "Each letter shifts +3 (B→E, C→F; D→G, G→J), and the number is the product of the two letters' positions: G(7)×J(10) = 70."
+  },
+  {
+    "id": "analogy-classification-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: JPEG, LZW, Huffman Coding, RLE",
+    "options": [
+      "JPEG",
+      "LZW",
+      "Huffman Coding",
+      "RLE"
+    ],
+    "answer": "JPEG",
+    "answerIndex": 0,
+    "explanation": "Huffman Coding, LZW, and Run-Length Encoding (RLE) are lossless compression algorithms, whereas JPEG is lossy."
+  },
+  {
+    "id": "analogy-classification-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Classification",
+    "question": "Choose the odd one out: LRU, Optimal, FIFO, Banker's Algorithm",
+    "options": [
+      "LRU",
+      "Optimal",
+      "FIFO",
+      "Banker's Algorithm"
+    ],
+    "answer": "Banker's Algorithm",
+    "answerIndex": 3,
+    "explanation": "FIFO, LRU, and Optimal are page-replacement algorithms, whereas Banker's Algorithm is a deadlock-avoidance algorithm."
+  },
+  {
+    "id": "analogy-classification-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Word Analogy",
+    "question": "Pipeline Hazard : Forwarding :: Thrashing : ?",
+    "options": [
+      "Constant Folding",
+      "Loop Unrolling",
+      "Working-Set Allocation",
+      "Dead-Code Elimination"
+    ],
+    "answer": "Working-Set Allocation",
+    "answerIndex": 2,
+    "explanation": "Systems Bottleneck–Mitigation relation: operand forwarding mitigates CPU pipeline data hazards, and allocating enough frames for the working set mitigates OS thrashing."
+  },
+  {
+    "id": "analogy-classification-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Number Analogy",
+    "question": "3 : 36 :: 6 : ?",
+    "options": [
+      "216",
+      "252",
+      "222",
+      "180"
+    ],
+    "answer": "252",
+    "answerIndex": 1,
+    "explanation": "Rule is n : n³ + n² = n²(n+1). Check: 27 + 9 = 36. Hence 216 + 36 = 252."
+  },
+  {
+    "id": "analogy-classification-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Analogy, Classification",
+    "difficulty": "hard",
+    "subtopic": "Letter-Group Classification",
+    "question": "Choose the odd letter group out: ADGJ, DGKM, EJOT, BEHK",
+    "options": [
+      "ADGJ",
+      "DGKM",
+      "EJOT",
+      "BEHK"
+    ],
+    "answer": "DGKM",
+    "answerIndex": 1,
+    "explanation": "In ADGJ, BEHK, EJOT, the outer letter-position sum equals the inner sum (e.g. ADGJ: 1+10 = 4+7). In DGKM, 4+13 = 17 ≠ 7+11 = 18."
+  }
+]

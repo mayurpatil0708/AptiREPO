@@ -1,0 +1,257 @@
+import { useMemo, useState } from 'react'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { ArrowLeft, Bookmark, ChevronLeft, ChevronRight, Flag } from 'lucide-react'
+import { MISTAKE_CATEGORIES, MISTAKE_META, type MistakeCategory } from '../domain/extended.ts'
+import { db } from '../store/db.ts'
+import { useCatalog } from '../hooks/useCatalog.ts'
+import { toggleBookmark } from '../store/repository.ts'
+import { removeMistakeTag, saveMistakeTag } from '../store/profile.ts'
+import { QuestionBody } from '../components/QuestionBody.tsx'
+import { AnswerReview } from '../components/AnswerReview.tsx'
+import { SimilarQuestionsButton } from '../components/SimilarQuestionsPanel.tsx'
+import { Explanation } from '../features/runner/Explanation.tsx'
+import { NoteEditor } from '../features/runner/NoteEditor.tsx'
+import { Dialog } from '../components/Dialog.tsx'
+import { Button } from '../components/Button.tsx'
+import { EmptyState } from '../components/Status.tsx'
+import { useToast } from '../components/Toast.tsx'
+import { diffLabel } from '../utils/format.ts'
+import { formatElapsed } from '../utils/dates.ts'
+
+type ReviewFilter = 'all' | 'correct' | 'wrong' | 'blank' | 'bookmarked' | 'marked'
+
+export default function Review() {
+  const { sessionId, number } = useParams()
+  const [params, setParams] = useSearchParams()
+  const navigate = useNavigate()
+  const { manifest } = useCatalog()
+  const { push } = useToast()
+  const filter = (params.get('filter') ?? 'all') as ReviewFilter
+  const [explanationOpen, setExplanationOpen] = useState(true)
+  const [noteOpen, setNoteOpen] = useState(false)
+
+  const session = useLiveQuery(
+    async () => (sessionId ? db.sessions.get(sessionId) : undefined),
+    [sessionId],
+  )
+  const attempts = useLiveQuery(
+    async () => (sessionId ? db.attempts.where('sessionId').equals(sessionId).sortBy('ordinal') : []),
+    [sessionId],
+    [],
+  )
+  const bookmarks = useLiveQuery(() => db.bookmarks.toArray(), [], [])
+  const bookmarkedIds = useMemo(() => new Set(bookmarks.map(b => b.ref.id)), [bookmarks])
+  const sessionItemIds = useMemo(
+    () => new Set(session?.items.map(it => it.ref.id) ?? []),
+    [session],
+  )
+
+  const filteredIndices = useMemo(() => {
+    if (!session) return []
+    return session.items
+      .map((it, idx) => ({ it, idx, att: attempts[idx] }))
+      .filter(({ it, att }) => {
+        if (filter === 'correct') return att?.correct === true
+        if (filter === 'wrong') return att?.correct === false
+        if (filter === 'blank') return att?.correct === null || it.choice === null
+        if (filter === 'bookmarked') return bookmarkedIds.has(it.ref.id)
+        if (filter === 'marked') return it.marked
+        return true
+      })
+      .map(x => x.idx)
+  }, [session, attempts, filter, bookmarkedIds])
+
+  const oneBased = Math.max(1, parseInt(number ?? '1', 10) || 1)
+  const pos = Math.min(Math.max(0, oneBased - 1), Math.max(0, filteredIndices.length - 1))
+  const globalIdx = filteredIndices[pos]
+  const item = globalIdx !== undefined ? session?.items[globalIdx] : undefined
+  const attempt = globalIdx !== undefined ? attempts[globalIdx] : undefined
+
+  const snapshot = useLiveQuery(
+    async () => (item ? db.snapshots.get([item.ref.id, item.ref.sha256]) : undefined),
+    [item?.ref.id, item?.ref.sha256],
+  )
+  const isBookmarked = useLiveQuery(
+    async () => (item ? Boolean(await db.bookmarks.get(item.ref.id)) : false),
+    [item?.ref.id],
+    false,
+  )
+  const mistakeTag = useLiveQuery(
+    async () => (item ? db.mistakeTags.get(item.ref.id) : undefined),
+    [item?.ref.id],
+  )
+
+  const handleTag = async (cat: MistakeCategory) => {
+    if (!item) return
+    if (mistakeTag?.category === cat) {
+      await removeMistakeTag(item.ref.id)
+      push({ tone: 'info', title: 'Mistake label removed' })
+    } else {
+      await saveMistakeTag(item.ref.id, cat)
+      push({ tone: 'success', title: `Tagged as ${MISTAKE_META[cat].label}` })
+    }
+  }
+
+  if (session === undefined) {
+    return <div className="surface-card p-8 text-center text-sm text-[var(--muted)]">Loading review…</div>
+  }
+  if (!session || session.status !== 'submitted') {
+    return (
+      <EmptyState
+        title="Review unavailable"
+        description="Only submitted sessions can be reviewed."
+        action={<Link to="/" className="btn-touch inline-flex items-center px-4 rounded-xl bg-[var(--action)] text-[var(--on-action)] text-sm font-semibold no-underline">Home</Link>}
+      />
+    )
+  }
+
+  return (
+    <div className="max-w-[70ch] mx-auto space-y-5 pb-10">
+      <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--line)]">
+        <div className="flex flex-wrap items-center gap-3">
+          <Link
+            to={`/results/${session.id}`}
+            className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[36px]"
+          >
+            <ArrowLeft size={16} aria-hidden="true" /> Results
+          </Link>
+          <select
+            aria-label="Filter review items"
+            value={filter}
+            onChange={e => {
+              const next = new URLSearchParams(params)
+              next.set('filter', e.target.value)
+              setParams(next, { replace: true })
+              navigate(`/review/${session.id}/1?filter=${e.target.value}`, { replace: true })
+            }}
+            className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[14px] text-[var(--ink)]"
+          >
+            <option value="all">All questions</option>
+            <option value="correct">Correct only</option>
+            <option value="wrong">Incorrect only</option>
+            <option value="blank">Unattempted only</option>
+            <option value="bookmarked">Bookmarked only</option>
+            <option value="marked">Marked for review</option>
+          </select>
+        </div>
+        <span className="text-[13px] font-semibold text-[var(--muted)] tabular-nums">
+          {filteredIndices.length === 0 ? '0 items' : `${pos + 1} of ${filteredIndices.length} (Q${(globalIdx ?? 0) + 1})`}
+        </span>
+      </div>
+
+      {filteredIndices.length === 0 ? (
+        <EmptyState
+          title={`No ${filter} questions in this session`}
+          description="Switch the filter back to All questions to inspect every item."
+          action={<Button onClick={() => navigate(`/review/${session.id}/1?filter=all`)}>Show all questions</Button>}
+        />
+      ) : snapshot && item && attempt ? (
+        <div className="space-y-5">
+          <article className="space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[13px] text-[var(--muted)]">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span className="font-semibold text-[var(--ink)]">{snapshot.row.topic}</span>
+                <span>· {diffLabel(snapshot.row.difficulty)}</span>
+                <span>· {snapshot.row.subtopic}</span>
+                {attempt.flag && (
+                  <span className="font-medium text-[var(--ink)]">· {attempt.flag}</span>
+                )}
+              </div>
+              <span className="tabular-nums font-medium">
+                {formatElapsed(attempt.activeMs)} / {formatElapsed(attempt.targetMs)}
+              </span>
+            </div>
+
+            <QuestionBody text={snapshot.row.question} />
+
+            <AnswerReview
+              options={snapshot.row.options}
+              chosen={attempt.choice}
+              correctIndex={snapshot.row.answerIndex}
+            />
+
+            {attempt.correct === false && (
+              <div className="space-y-3 pt-2 border-t border-[var(--line)]">
+                <div className="space-y-2">
+                  <div className="text-[13px] font-medium text-[var(--muted)]">What happened? (optional)</div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {MISTAKE_CATEGORIES.map(cat => (
+                      <button
+                        key={cat}
+                        type="button"
+                        aria-pressed={mistakeTag?.category === cat}
+                        onClick={() => handleTag(cat)}
+                        className={`px-3 py-1.5 min-h-[38px] rounded-lg border text-[13px] font-medium cursor-pointer ${
+                          mistakeTag?.category === cat
+                            ? 'border-[var(--action)] bg-[var(--action)] text-[var(--on-action)]'
+                            : 'border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--surface-alt)]'
+                        }`}
+                      >
+                        {MISTAKE_META[cat].short}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <SimilarQuestionsButton
+                    manifest={manifest}
+                    source={snapshot}
+                    excludeIds={sessionItemIds}
+                    label="Practise similar questions"
+                    variant="primary"
+                    size="sm"
+                  />
+                </div>
+              </div>
+            )}
+
+            <Explanation
+              explanation={snapshot.row.explanation}
+              open={explanationOpen}
+              onToggle={() => setExplanationOpen(o => !o)}
+            />
+
+            <div className="flex flex-wrap gap-2 pt-3 border-t border-[var(--line)]">
+              <Button
+                size="sm"
+                variant={isBookmarked ? 'primary' : 'ghost'}
+                onClick={() => toggleBookmark(item.ref, snapshot)}
+              >
+                <Bookmark size={15} fill={isBookmarked ? 'currentColor' : 'none'} aria-hidden="true" />
+                {isBookmarked ? 'Saved' : 'Bookmark'}
+              </Button>
+              <Button size="sm" variant="ghost" onClick={() => setNoteOpen(true)}>
+                <Flag size={15} aria-hidden="true" /> Add / edit note
+              </Button>
+            </div>
+          </article>
+
+          <div className="flex items-center justify-between gap-2 pt-2 border-t border-[var(--line)]">
+            <Button
+              variant="secondary"
+              disabled={pos === 0}
+              onClick={() => navigate(`/review/${session.id}/${pos}?filter=${filter}`)}
+            >
+              <ChevronLeft size={16} aria-hidden="true" /> Previous
+            </Button>
+            <Button
+              variant="primary"
+              disabled={pos >= filteredIndices.length - 1}
+              onClick={() => navigate(`/review/${session.id}/${pos + 2}?filter=${filter}`)}
+            >
+              Next <ChevronRight size={16} aria-hidden="true" />
+            </Button>
+          </div>
+
+          <Dialog open={noteOpen} title="Question note" onClose={() => setNoteOpen(false)}>
+            <NoteEditor qRef={item.ref} snapshot={snapshot} />
+          </Dialog>
+        </div>
+      ) : (
+        <div className="surface-card p-6 text-sm text-[var(--muted)]">Loading question…</div>
+      )}
+    </div>
+  )
+}

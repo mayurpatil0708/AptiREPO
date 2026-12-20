@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "numerical-reasoning-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n10 × 7 - 8 + 9 = 78",
+    "options": [
+      "'+' ↔ '-' and 7 ↔ 8",
+      "'+' ↔ '-' and 9 ↔ 10",
+      "'-' ↔ '×' and 8 ↔ 10",
+      "'+' ↔ '÷' and 7 ↔ 8"
+    ],
+    "answer": "'+' ↔ '-' and 7 ↔ 8",
+    "answerIndex": 0,
+    "explanation": "Applying '+' ↔ '-' and 7 ↔ 8 transforms the equation into 10 × 8 + 7 - 9 = 78, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 78."
+  },
+  {
+    "id": "numerical-reasoning-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: C ≠ E; S β B; E α S; B ® A\nConclusions:\nI. C δ S\nII. E β A",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Decoded statements: C ≠ E; E = S; S < B; B ≤ A. Exact constraint checking over all valid assignments proves: Only conclusion II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 3 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 15, 53, 43, 30, 51, 21\nWhat is the 2nd number from the left in Step 3?",
+    "options": [
+      "18",
+      "15",
+      "46",
+      "54"
+    ],
+    "answer": "46",
+    "answerIndex": 2,
+    "explanation": "Step 1: [15, 53, 43, 30, 51, 21]\nStep 2: [15, 43, 30, 51, 21, 53]\nStep 3: [18, 46, 15, 54, 24, 56]\nStep 4: [15, 24, 18, 54, 46, 56]\nAnswer: 46."
+  },
+  {
+    "id": "numerical-reasoning-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: A value of 800 first increased by 25% and then decreased by 25%\nQuantity II: 800",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I < II",
+    "answerIndex": 1,
+    "explanation": "Quantity I = 800 × (1 − 25²/10000) = 750, which is strictly less than 800 (Quantity II)."
+  },
+  {
+    "id": "numerical-reasoning-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "Find the smallest integer strictly greater than 226 that leaves remainders 2, 4, and 6 when divided by 3, 5, and 7 respectively.",
+    "options": [
+      "209",
+      "329",
+      "314",
+      "419"
+    ],
+    "answer": "314",
+    "answerIndex": 2,
+    "explanation": "General form: N = 105k + 104. Taking the smallest k with N > 226 gives N = 314."
+  },
+  {
+    "id": "numerical-reasoning-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '4' appear when writing all integers from 1 to 395 inclusive?",
+    "options": [
+      "81",
+      "80",
+      "90",
+      "79"
+    ],
+    "answer": "80",
+    "answerIndex": 1,
+    "explanation": "Counting every occurrence of '4' in units, tens, and hundreds places from 1 to 395 gives exactly 80."
+  },
+  {
+    "id": "numerical-reasoning-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  9   12   13\nRow 2:  15   X   13   (where X is the resultant of Row 1)\nWhat is the resultant of Row 2?",
+    "options": [
+      "157",
+      "43",
+      "159",
+      "161"
+    ],
+    "answer": "159",
+    "answerIndex": 2,
+    "explanation": "Row 1: odd followed by even → 9 + (12 ÷ 2) = 15; then odd followed by prime odd → 2×15 + 13 = 43 ⇒ X = 43. Row 2 (15, 43, 13): odd followed by prime odd → 2×15 + 43 = 73; then odd followed by prime odd → 2×73 + 13 = 159 ⇒ Row 2 resultant = 159. Final answer = 159."
+  },
+  {
+    "id": "numerical-reasoning-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 495: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 952: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 164: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 275: 1 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\nWhat is the code?",
+    "options": [
+      "256",
+      "652",
+      "526",
+      "625"
+    ],
+    "answer": "625",
+    "answerIndex": 3,
+    "explanation": "Checking all distinct 3-digit codes from 1 to 9 leaves strictly one match: 625."
+  },
+  {
+    "id": "numerical-reasoning-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n17 × 8 + 15 - 5 = 108",
+    "options": [
+      "'+' ↔ '-' and 15 ↔ 17",
+      "'+' ↔ '÷' and 5 ↔ 17",
+      "'-' ↔ '×' and 8 ↔ 17",
+      "'-' ↔ '×' and 5 ↔ 17"
+    ],
+    "answer": "'+' ↔ '-' and 15 ↔ 17",
+    "answerIndex": 0,
+    "explanation": "Applying '+' ↔ '-' and 15 ↔ 17 transforms the equation into 15 × 8 - 17 + 5 = 108, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 108."
+  },
+  {
+    "id": "numerical-reasoning-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: T α B; C ≠ T; E δ Q; B © E\nConclusions:\nI. C β B\nII. T © Q",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Decoded statements: C ≠ T; T = B; B ≥ E; E > Q. Exact constraint checking over all valid assignments proves: Only conclusion II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 3 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 46, 51, 28, 19, 39, 55\nWhat is the sum of the 2nd and 5th numbers from the left in Step 4?",
+    "options": [
+      "22",
+      "68",
+      "23",
+      "14"
+    ],
+    "answer": "68",
+    "answerIndex": 1,
+    "explanation": "Step 1: [19, 46, 51, 28, 39, 55]\nStep 2: [19, 46, 51, 28, 39, 55]\nStep 3: [22, 23, 54, 14, 42, 58]\nStep 4: [22, 14, 23, 42, 54, 58]\nAnswer: 68."
+  },
+  {
+    "id": "numerical-reasoning-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Condition Sequence Counting",
+    "question": "In the sequence below, how many odd digits are immediately preceded by a multiple of 3 AND immediately followed by a digit strictly greater than themselves?\n4 9 1 7 2 8 2 1 1 2 9 8 9 3 3 3 3 4 1 3 3 9 3 8 8 2 4 7",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "Matching triples (pos of middle digit): 917 (pos 3), 334 (pos 17), 339 (pos 21), 938 (pos 23). Total count = 4."
+  },
+  {
+    "id": "numerical-reasoning-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 1200 increased successively by 50% and then 15%\nQuantity II: 1200 increased once by 72.5%",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I = II",
+    "answerIndex": 2,
+    "explanation": "Successive change = 50 + 15 + (50×15)/100 = 72.5%, so both equal 2070."
+  },
+  {
+    "id": "numerical-reasoning-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "Find the smallest integer strictly greater than 152 that leaves remainders 1, 1, and 4 when divided by 3, 4, and 5 respectively.",
+    "options": [
+      "181",
+      "229",
+      "109",
+      "169"
+    ],
+    "answer": "169",
+    "answerIndex": 3,
+    "explanation": "General form: N = 60k + 49. Taking the smallest k with N > 152 gives N = 169."
+  },
+  {
+    "id": "numerical-reasoning-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many integers from 50 to 181 inclusive contain the digit '5' at least once?",
+    "options": [
+      "31",
+      "41",
+      "32",
+      "30"
+    ],
+    "answer": "31",
+    "answerIndex": 0,
+    "explanation": "Counting distinct integers containing '5' in [50, 181] gives exactly 31."
+  },
+  {
+    "id": "numerical-reasoning-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  10   4   5\nRow 2:  23   X   17   (where X is the resultant of Row 1)\nWhat is the absolute DIFFERENCE between the resultants of Row 1 and Row 2?",
+    "options": [
+      "128",
+      "130",
+      "19",
+      "147"
+    ],
+    "answer": "128",
+    "answerIndex": 0,
+    "explanation": "Row 1: even followed by even → (10 + 4) ÷ 2 = 7; then odd followed by prime odd → 2×7 + 5 = 19 ⇒ X = 19. Row 2 (23, 19, 17): odd followed by prime odd → 2×23 + 19 = 65; then odd followed by prime odd → 2×65 + 17 = 147 ⇒ Row 2 resultant = 147. Final answer = 128."
+  },
+  {
+    "id": "numerical-reasoning-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 534: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 872: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 431: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 187: 1 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\nWhat is the code?",
+    "options": [
+      "874",
+      "847",
+      "784",
+      "487"
+    ],
+    "answer": "784",
+    "answerIndex": 2,
+    "explanation": "Checking all distinct 3-digit codes from 1 to 9 leaves strictly one match: 784."
+  },
+  {
+    "id": "numerical-reasoning-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n21 + 9 - 11 ÷ 3 = 5",
+    "options": [
+      "'-' ↔ '×' and 9 ↔ 21",
+      "'+' ↔ '÷' and 9 ↔ 11",
+      "'+' ↔ '÷' and 9 ↔ 21",
+      "'+' ↔ '÷' and 3 ↔ 9"
+    ],
+    "answer": "'+' ↔ '÷' and 3 ↔ 9",
+    "answerIndex": 3,
+    "explanation": "Applying '+' ↔ '÷' and 3 ↔ 9 transforms the equation into 21 ÷ 3 - 11 + 9 = 5, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 5."
+  },
+  {
+    "id": "numerical-reasoning-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: C α T; T α F; D ® A; A ≠ C\nConclusions:\nI. D ≠ C\nII. A ≠ F",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Decoded statements: D ≤ A; A ≠ C; C = T; T = F. Exact constraint checking over all valid assignments proves: Only conclusion II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 3 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 59, 53, 38, 57, 21, 13\nWhat is the 3rd number from the left in Step 4?",
+    "options": [
+      "24",
+      "16",
+      "60",
+      "62"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Step 1: [13, 59, 53, 38, 57, 21]\nStep 2: [13, 53, 38, 57, 21, 59]\nStep 3: [16, 56, 19, 60, 24, 62]\nStep 4: [24, 60, 16, 62, 19, 56]\nAnswer: 16."
+  },
+  {
+    "id": "numerical-reasoning-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Condition Sequence Counting",
+    "question": "In the sequence below, how many odd digits are immediately preceded by a multiple of 3 AND immediately followed by a digit strictly greater than themselves?\n8 2 9 4 7 7 8 3 2 2 8 7 4 7 9 5 9 3 5 7 8 3 2 7 8 5 4 7",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "Matching triples (pos of middle digit): 959 (pos 16), 935 (pos 18), 357 (pos 19). Total count = 3."
+  },
+  {
+    "id": "numerical-reasoning-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 200 increased successively by 15% and then 30%\nQuantity II: 200 increased once by 49.5%",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I = II",
+    "answerIndex": 2,
+    "explanation": "Successive change = 15 + 30 + (15×30)/100 = 49.5%, so both equal 299."
+  },
+  {
+    "id": "numerical-reasoning-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "A positive integer N leaves remainders 1, 1, and 2 when divided by 3, 4, and 5 respectively. What remainder does N leave when divided by 6?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": "1",
+    "answerIndex": 3,
+    "explanation": "LCM(3, 4, 5) = 60. The smallest solution is N ≡ 37 (mod 60). Since 6 divides 60, N mod 6 = 37 mod 6 = 1."
+  },
+  {
+    "id": "numerical-reasoning-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '2' appear when writing all integers from 1 to 218 inclusive?",
+    "options": [
+      "60",
+      "62",
+      "61",
+      "71"
+    ],
+    "answer": "61",
+    "answerIndex": 2,
+    "explanation": "Counting every occurrence of '2' in units, tens, and hundreds places from 1 to 218 gives exactly 61."
+  },
+  {
+    "id": "numerical-reasoning-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  17   15   17\nRow 2:  16   X   14   (where X is the resultant of Row 1)\nWhat is the SUM of the resultants of Row 1 and Row 2?",
+    "options": [
+      "15",
+      "25",
+      "8",
+      "23"
+    ],
+    "answer": "23",
+    "answerIndex": 3,
+    "explanation": "Row 1: odd followed by composite odd → 17 + 15 = 32; then even followed by odd → |32 − 17| = 15 ⇒ X = 15. Row 2 (16, 15, 14): even followed by odd → |16 − 15| = 1; then odd followed by even → 1 + (14 ÷ 2) = 8 ⇒ Row 2 resultant = 8. Final answer = 23."
+  },
+  {
+    "id": "numerical-reasoning-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 629: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 136: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 215: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 594: 0 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• The sum of the three digits is 15.\nWhat is the code?",
+    "options": [
+      "671",
+      "168",
+      "861",
+      "681"
+    ],
+    "answer": "681",
+    "answerIndex": 3,
+    "explanation": "Checking all 504 distinct 3-digit codes against every clue leaves strictly one solution: 681."
+  },
+  {
+    "id": "numerical-reasoning-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n10 × 7 ÷ 12 - 2 = 53",
+    "options": [
+      "'+' ↔ '÷' and 7 ↔ 12",
+      "'-' ↔ '×' and 7 ↔ 10",
+      "'×' ↔ '÷' and 10 ↔ 12",
+      "'×' ↔ '÷' and 2 ↔ 7"
+    ],
+    "answer": "'×' ↔ '÷' and 2 ↔ 7",
+    "answerIndex": 3,
+    "explanation": "Applying '×' ↔ '÷' and 2 ↔ 7 transforms the equation into 10 ÷ 2 × 12 - 7 = 53, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 53."
+  },
+  {
+    "id": "numerical-reasoning-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: U α E; C β Q; E β D; D ≠ C\nConclusions:\nI. U β D\nII. E ≠ Q",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Decoded statements: U = E; E < D; D ≠ C; C < Q. Exact constraint checking over all valid assignments proves: Only conclusion I follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 7 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 37, 39, 59, 60, 57, 56\nWhat is the 3rd number from the left in Step 4?",
+    "options": [
+      "46",
+      "44",
+      "30",
+      "28"
+    ],
+    "answer": "28",
+    "answerIndex": 3,
+    "explanation": "Step 1: [37, 39, 59, 60, 57, 56]\nStep 2: [37, 39, 59, 57, 56, 60]\nStep 3: [44, 46, 66, 64, 28, 30]\nStep 4: [30, 44, 28, 46, 64, 66]\nAnswer: 28."
+  },
+  {
+    "id": "numerical-reasoning-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x², where x is a non-zero real number\nQuantity II: 5x",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "If x = 6, x² > 5x; if x = 1, x² < 5x. Thus the relationship cannot be determined."
+  },
+  {
+    "id": "numerical-reasoning-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "Find the smallest integer strictly greater than 158 that leaves remainders 2, 1, and 5 when divided by 3, 4, and 7 respectively.",
+    "options": [
+      "185",
+      "257",
+      "173",
+      "89"
+    ],
+    "answer": "173",
+    "answerIndex": 2,
+    "explanation": "General form: N = 84k + 5. Taking the smallest k with N > 158 gives N = 173."
+  },
+  {
+    "id": "numerical-reasoning-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '7' appear when writing all integers from 1 to 424 inclusive?",
+    "options": [
+      "83",
+      "82",
+      "81",
+      "92"
+    ],
+    "answer": "82",
+    "answerIndex": 1,
+    "explanation": "Counting every occurrence of '7' in units, tens, and hundreds places from 1 to 424 gives exactly 82."
+  },
+  {
+    "id": "numerical-reasoning-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  18   4   7\nRow 2:  19   X   9   (where X is the resultant of Row 1)\nWhat is the resultant of Row 2?",
+    "options": [
+      "74",
+      "29",
+      "76",
+      "78"
+    ],
+    "answer": "76",
+    "answerIndex": 2,
+    "explanation": "Row 1: even followed by even → (18 + 4) ÷ 2 = 11; then odd followed by prime odd → 2×11 + 7 = 29 ⇒ X = 29. Row 2 (19, 29, 9): odd followed by prime odd → 2×19 + 29 = 67; then odd followed by composite odd → 67 + 9 = 76 ⇒ Row 2 resultant = 76. Final answer = 76."
+  },
+  {
+    "id": "numerical-reasoning-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 384: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 596: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 512: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 297: 0 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• The sum of the three digits is 19.\nWhat is the code?",
+    "options": [
+      "685",
+      "654",
+      "365",
+      "568"
+    ],
+    "answer": "685",
+    "answerIndex": 0,
+    "explanation": "Checking all 504 distinct 3-digit codes against every clue leaves strictly one solution: 685."
+  },
+  {
+    "id": "numerical-reasoning-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n17 - 18 ÷ 13 + 6 = 7",
+    "options": [
+      "'+' ↔ '÷' and 6 ↔ 17",
+      "'-' ↔ '÷' and 13 ↔ 17",
+      "'+' ↔ '×' and 6 ↔ 13",
+      "'+' ↔ '-' and 6 ↔ 13"
+    ],
+    "answer": "'+' ↔ '-' and 6 ↔ 13",
+    "answerIndex": 3,
+    "explanation": "Applying '+' ↔ '-' and 6 ↔ 13 transforms the equation into 17 + 18 ÷ 6 - 13 = 7, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 7."
+  },
+  {
+    "id": "numerical-reasoning-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: D δ C; C α E; E © T; S ≠ D\nConclusions:\nI. S β C\nII. D δ T",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Decoded statements: S ≠ D; D > C; C = E; E ≥ T. Exact constraint checking over all valid assignments proves: Only conclusion II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 5 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 33, 41, 16, 48, 34, 17\nWhat is the sum of the 2nd and 5th numbers from the left in Step 3?",
+    "options": [
+      "60",
+      "46",
+      "8",
+      "38"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "Step 1: [16, 33, 41, 48, 34, 17]\nStep 2: [16, 33, 41, 34, 17, 48]\nStep 3: [8, 38, 46, 17, 22, 24]\nStep 4: [22, 24, 8, 17, 46, 38]\nAnswer: 60."
+  },
+  {
+    "id": "numerical-reasoning-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "3-Variable Symbol Balance",
+    "question": "Solve for the unique values of ♠, ♣, ♥:\n3♠ + 2♣ + 3♥ = 51\n2♠ + 3♣ + ♥ = 43\n2♠ + ♣ + 3♥ = 37\nFind the value of: ♠ × ♣ + ♥",
+    "options": [
+      "51",
+      "42",
+      "56",
+      "20"
+    ],
+    "answer": "51",
+    "answerIndex": 0,
+    "explanation": "Since det = 4 ≠ 0, the system has a unique solution: ♠ = 5, ♣ = 9, ♥ = 6. Evaluating ♠ × ♣ + ♥ gives 51."
+  },
+  {
+    "id": "numerical-reasoning-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x², where x is a non-zero real number\nQuantity II: 4x",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "If x = 5, x² > 4x; if x = 1, x² < 4x. Thus the relationship cannot be determined."
+  },
+  {
+    "id": "numerical-reasoning-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "Find the smallest integer strictly greater than 81 that leaves remainders 1, 1, and 2 when divided by 3, 4, and 5 respectively.",
+    "options": [
+      "157",
+      "37",
+      "97",
+      "109"
+    ],
+    "answer": "97",
+    "answerIndex": 2,
+    "explanation": "General form: N = 60k + 37. Taking the smallest k with N > 81 gives N = 97."
+  },
+  {
+    "id": "numerical-reasoning-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '9' appear when writing all integers from 50 to 479 inclusive?",
+    "options": [
+      "83",
+      "84",
+      "82",
+      "93"
+    ],
+    "answer": "83",
+    "answerIndex": 0,
+    "explanation": "Counting every occurrence of '9' in units, tens, and hundreds places from 50 to 479 gives exactly 83."
+  },
+  {
+    "id": "numerical-reasoning-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  16   5   19\nRow 2:  23   X   19   (where X is the resultant of Row 1)\nWhat is the resultant of Row 2?",
+    "options": [
+      "41",
+      "191",
+      "195",
+      "193"
+    ],
+    "answer": "193",
+    "answerIndex": 3,
+    "explanation": "Row 1: even followed by odd → |16 − 5| = 11; then odd followed by prime odd → 2×11 + 19 = 41 ⇒ X = 41. Row 2 (23, 41, 19): odd followed by prime odd → 2×23 + 41 = 87; then odd followed by prime odd → 2×87 + 19 = 193 ⇒ Row 2 resultant = 193. Final answer = 193."
+  },
+  {
+    "id": "numerical-reasoning-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 163: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 597: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 561: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 974: 1 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\nWhat is the code?",
+    "options": [
+      "197",
+      "719",
+      "791",
+      "179"
+    ],
+    "answer": "179",
+    "answerIndex": 3,
+    "explanation": "Checking all distinct 3-digit codes from 1 to 9 leaves strictly one match: 179."
+  },
+  {
+    "id": "numerical-reasoning-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n15 - 4 + 5 ÷ 11 = 12",
+    "options": [
+      "'+' ↔ '÷' and 4 ↔ 15",
+      "'-' ↔ '×' and 11 ↔ 15",
+      "'+' ↔ '÷' and 5 ↔ 15",
+      "'+' ↔ '-' and 11 ↔ 15"
+    ],
+    "answer": "'+' ↔ '÷' and 4 ↔ 15",
+    "answerIndex": 0,
+    "explanation": "Applying '+' ↔ '÷' and 4 ↔ 15 transforms the equation into 4 - 15 ÷ 5 + 11 = 12, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 12."
+  },
+  {
+    "id": "numerical-reasoning-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: R β C; S © R; D © S; Q © D\nConclusions:\nI. Q δ S\nII. Q α S",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 2,
+    "explanation": "Decoded statements: Q ≥ D; D ≥ S; S ≥ R; R < C. Exact constraint checking over all valid assignments proves: Either conclusion I or II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 5 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 20, 50, 53, 51, 37, 59\nWhat is the sum of the 2nd and 5th numbers from the left in Step 3?",
+    "options": [
+      "58",
+      "67",
+      "25",
+      "10"
+    ],
+    "answer": "67",
+    "answerIndex": 1,
+    "explanation": "Step 1: [20, 50, 53, 51, 37, 59]\nStep 2: [20, 50, 53, 51, 37, 59]\nStep 3: [10, 25, 58, 56, 42, 64]\nStep 4: [10, 42, 25, 64, 56, 58]\nAnswer: 67."
+  },
+  {
+    "id": "numerical-reasoning-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "3-Variable Symbol Balance",
+    "question": "Solve for the unique values of ♠, ♣, ♥:\n3♠ + 2♣ = 24\n♣ + 2♥ = 23\n3♠ + 2♣ + 3♥ = 54\nFind the value of: ♠² + ♣ × ♥",
+    "options": [
+      "72",
+      "19",
+      "63",
+      "66"
+    ],
+    "answer": "66",
+    "answerIndex": 3,
+    "explanation": "Since det = 9 ≠ 0, the system has a unique solution: ♠ = 6, ♣ = 3, ♥ = 10. Evaluating ♠² + ♣ × ♥ gives 66."
+  },
+  {
+    "id": "numerical-reasoning-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Condition Sequence Counting",
+    "question": "In the sequence below, how many odd digits are immediately preceded by a multiple of 3 AND immediately followed by a digit strictly greater than themselves?\n9 1 8 6 6 6 9 9 6 8 9 8 5 8 5 2 9 5 7 3 4 3 8 4 5 6 1 3",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Matching triples (pos of middle digit): 918 (pos 2), 957 (pos 18), 613 (pos 27). Total count = 3."
+  },
+  {
+    "id": "numerical-reasoning-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 500 increased successively by 20% and then 25%\nQuantity II: 500 increased once by 50%",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I = II",
+    "answerIndex": 2,
+    "explanation": "Successive change = 20 + 25 + (20×25)/100 = 50%, so both equal 750."
+  },
+  {
+    "id": "numerical-reasoning-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "Find the smallest integer strictly greater than 106 that leaves remainders 1, 3, and 6 when divided by 3, 4, and 7 respectively.",
+    "options": [
+      "151",
+      "55",
+      "223",
+      "139"
+    ],
+    "answer": "139",
+    "answerIndex": 3,
+    "explanation": "General form: N = 84k + 55. Taking the smallest k with N > 106 gives N = 139."
+  },
+  {
+    "id": "numerical-reasoning-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '6' appear when writing all integers from 50 to 221 inclusive?",
+    "options": [
+      "36",
+      "47",
+      "38",
+      "37"
+    ],
+    "answer": "37",
+    "answerIndex": 3,
+    "explanation": "Counting every occurrence of '6' in units, tens, and hundreds places from 50 to 221 gives exactly 37."
+  },
+  {
+    "id": "numerical-reasoning-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  7   17   4\nRow 2:  11   X   24   (where X is the resultant of Row 1)\nWhat is the absolute DIFFERENCE between the resultants of Row 1 and Row 2?",
+    "options": [
+      "3",
+      "1",
+      "34",
+      "33"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Row 1: odd followed by prime odd → 2×7 + 17 = 31; then odd followed by even → 31 + (4 ÷ 2) = 33 ⇒ X = 33. Row 2 (11, 33, 24): odd followed by composite odd → 11 + 33 = 44; then even followed by even → (44 + 24) ÷ 2 = 34 ⇒ Row 2 resultant = 34. Final answer = 1."
+  },
+  {
+    "id": "numerical-reasoning-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 519: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 142: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 794: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 358: 0 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• The sum of the three digits is 11.\nWhat is the code?",
+    "options": [
+      "217",
+      "641",
+      "416",
+      "164"
+    ],
+    "answer": "416",
+    "answerIndex": 2,
+    "explanation": "Checking all 504 distinct 3-digit codes against every clue leaves strictly one solution: 416."
+  },
+  {
+    "id": "numerical-reasoning-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n15 - 2 × 16 + 14 = 211",
+    "options": [
+      "'-' ↔ '×' and 2 ↔ 16",
+      "'+' ↔ '×' and 2 ↔ 15",
+      "'+' ↔ '÷' and 14 ↔ 16",
+      "'-' ↔ '÷' and 2 ↔ 15"
+    ],
+    "answer": "'+' ↔ '×' and 2 ↔ 15",
+    "answerIndex": 1,
+    "explanation": "Applying '+' ↔ '×' and 2 ↔ 15 transforms the equation into 2 - 15 + 16 × 14 = 211, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 211."
+  },
+  {
+    "id": "numerical-reasoning-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: B © F; R α U; A ≠ B; F ® R\nConclusions:\nI. A ≠ F\nII. B α U",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Decoded statements: A ≠ B; B ≥ F; F ≤ R; R = U. Exact constraint checking over all valid assignments proves: Neither conclusion I nor II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 3 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 47, 54, 35, 29, 23, 42\nWhat is the 2nd number from the left in Step 4?",
+    "options": [
+      "26",
+      "21",
+      "50",
+      "32"
+    ],
+    "answer": "32",
+    "answerIndex": 3,
+    "explanation": "Step 1: [23, 47, 54, 35, 29, 42]\nStep 2: [23, 47, 35, 29, 42, 54]\nStep 3: [26, 50, 38, 32, 21, 27]\nStep 4: [21, 32, 50, 26, 27, 38]\nAnswer: 32."
+  },
+  {
+    "id": "numerical-reasoning-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "3-Variable Symbol Balance",
+    "question": "Solve for the unique values of ▲, ●, ■:\n▲ + 3● = 21\n● + 2■ = 26\n3▲ + ● + 3■ = 64\nFind the value of: ▲² + ● × ■",
+    "options": [
+      "121",
+      "125",
+      "24",
+      "134"
+    ],
+    "answer": "125",
+    "answerIndex": 1,
+    "explanation": "Since det = 19 ≠ 0, the system has a unique solution: ▲ = 9, ● = 4, ■ = 11. Evaluating ▲² + ● × ■ gives 125."
+  },
+  {
+    "id": "numerical-reasoning-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Condition Sequence Counting",
+    "question": "In the sequence below, how many odd digits are immediately preceded by a multiple of 3 AND immediately followed by a digit strictly greater than themselves?\n3 3 9 9 6 4 8 2 5 1 4 2 5 2 7 3 1 4 1 7 3 9 3 3 8 6 2 6",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": "3",
+    "answerIndex": 0,
+    "explanation": "Matching triples (pos of middle digit): 339 (pos 2), 314 (pos 17), 338 (pos 24). Total count = 3."
+  },
+  {
+    "id": "numerical-reasoning-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: A value of 800 first increased by 30% and then decreased by 30%\nQuantity II: 800",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I < II",
+    "answerIndex": 1,
+    "explanation": "Quantity I = 800 × (1 − 30²/10000) = 728, which is strictly less than 800 (Quantity II)."
+  },
+  {
+    "id": "numerical-reasoning-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "A positive integer N leaves remainders 1, 3, and 4 when divided by 3, 4, and 7 respectively. What remainder does N leave when divided by 6?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "LCM(3, 4, 7) = 84. The smallest solution is N ≡ 67 (mod 84). Since 6 divides 84, N mod 6 = 67 mod 6 = 1."
+  },
+  {
+    "id": "numerical-reasoning-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '8' appear when writing all integers from 50 to 396 inclusive?",
+    "options": [
+      "74",
+      "75",
+      "73",
+      "84"
+    ],
+    "answer": "74",
+    "answerIndex": 0,
+    "explanation": "Counting every occurrence of '8' in units, tens, and hundreds places from 50 to 396 gives exactly 74."
+  },
+  {
+    "id": "numerical-reasoning-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  18   20   15\nRow 2:  12   X   13   (where X is the resultant of Row 1)\nWhat is the resultant of Row 2?",
+    "options": [
+      "61",
+      "34",
+      "57",
+      "59"
+    ],
+    "answer": "59",
+    "answerIndex": 3,
+    "explanation": "Row 1: even followed by even → (18 + 20) ÷ 2 = 19; then odd followed by composite odd → 19 + 15 = 34 ⇒ X = 34. Row 2 (12, 34, 13): even followed by even → (12 + 34) ÷ 2 = 23; then odd followed by prime odd → 2×23 + 13 = 59 ⇒ Row 2 resultant = 59. Final answer = 59."
+  },
+  {
+    "id": "numerical-reasoning-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 485: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 694: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 618: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 837: 0 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• The sum of the three digits is 20.\nWhat is the code?",
+    "options": [
+      "659",
+      "426",
+      "462",
+      "965"
+    ],
+    "answer": "965",
+    "answerIndex": 3,
+    "explanation": "Checking all 504 distinct 3-digit codes against every clue leaves strictly one solution: 965."
+  },
+  {
+    "id": "numerical-reasoning-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n9 ÷ 16 × 2 + 12 = 70",
+    "options": [
+      "'+' ↔ '÷' and 12 ↔ 16",
+      "'+' ↔ '×' and 9 ↔ 16",
+      "'-' ↔ '÷' and 12 ↔ 16",
+      "'×' ↔ '÷' and 12 ↔ 16"
+    ],
+    "answer": "'×' ↔ '÷' and 12 ↔ 16",
+    "answerIndex": 3,
+    "explanation": "Applying '×' ↔ '÷' and 12 ↔ 16 transforms the equation into 9 × 12 ÷ 2 + 16 = 70, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 70."
+  },
+  {
+    "id": "numerical-reasoning-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: A δ R; B © A; Q ≠ B; R α U\nConclusions:\nI. Q ≠ A\nII. B δ U",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Decoded statements: Q ≠ B; B ≥ A; A > R; R = U. Exact constraint checking over all valid assignments proves: Only conclusion II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 7 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 44, 64, 58, 17, 28, 13\nWhat is the sum of the 2nd and 5th numbers from the left in Step 3?",
+    "options": [
+      "20",
+      "22",
+      "36",
+      "29"
+    ],
+    "answer": "36",
+    "answerIndex": 2,
+    "explanation": "Step 1: [13, 44, 64, 58, 17, 28]\nStep 2: [13, 44, 58, 17, 28, 64]\nStep 3: [20, 22, 29, 24, 14, 32]\nStep 4: [20, 22, 14, 32, 24, 29]\nAnswer: 36."
+  },
+  {
+    "id": "numerical-reasoning-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "3-Variable Symbol Balance",
+    "question": "Solve for the unique values of ♠, ♣, ♥:\n3♠ + ♣ = 23\n2♣ + ♥ = 8\n♠ + 3♣ + 2♥ = 21\nFind the value of: ♠ × ♣ + ♥",
+    "options": [
+      "18",
+      "25",
+      "13",
+      "16"
+    ],
+    "answer": "18",
+    "answerIndex": 0,
+    "explanation": "Since det = 4 ≠ 0, the system has a unique solution: ♠ = 7, ♣ = 2, ♥ = 4. Evaluating ♠ × ♣ + ♥ gives 18."
+  },
+  {
+    "id": "numerical-reasoning-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x, where x² − 11x + 18 = 0\nQuantity II: y, where y² − 19y + 84 = 0",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "x ∈ {2, 9} and y ∈ {7, 12}. Since 2 < 7 but 9 > 7, no unique ordering holds."
+  },
+  {
+    "id": "numerical-reasoning-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "Find the smallest integer strictly greater than 233 that leaves remainders 1, 2, and 3 when divided by 3, 4, and 5 respectively.",
+    "options": [
+      "298",
+      "250",
+      "178",
+      "238"
+    ],
+    "answer": "238",
+    "answerIndex": 3,
+    "explanation": "General form: N = 60k + 58. Taking the smallest k with N > 233 gives N = 238."
+  },
+  {
+    "id": "numerical-reasoning-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '3' appear when writing all integers from 10 to 376 inclusive?",
+    "options": [
+      "153",
+      "164",
+      "155",
+      "154"
+    ],
+    "answer": "154",
+    "answerIndex": 3,
+    "explanation": "Counting every occurrence of '3' in units, tens, and hundreds places from 10 to 376 gives exactly 154."
+  },
+  {
+    "id": "numerical-reasoning-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  8   22   19\nRow 2:  14   X   15   (where X is the resultant of Row 1)\nWhat is the absolute DIFFERENCE between the resultants of Row 1 and Row 2?",
+    "options": [
+      "3",
+      "49",
+      "50",
+      "1"
+    ],
+    "answer": "1",
+    "answerIndex": 3,
+    "explanation": "Row 1: even followed by even → (8 + 22) ÷ 2 = 15; then odd followed by prime odd → 2×15 + 19 = 49 ⇒ X = 49. Row 2 (14, 49, 15): even followed by odd → |14 − 49| = 35; then odd followed by composite odd → 35 + 15 = 50 ⇒ Row 2 resultant = 50. Final answer = 1."
+  },
+  {
+    "id": "numerical-reasoning-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 285: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 954: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 638: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 357: 1 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• The sum of the three digits is 12.\nWhat is the code?",
+    "options": [
+      "395",
+      "345",
+      "435",
+      "354"
+    ],
+    "answer": "345",
+    "answerIndex": 1,
+    "explanation": "Checking all 504 distinct 3-digit codes against every clue leaves strictly one solution: 345."
+  },
+  {
+    "id": "numerical-reasoning-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n9 - 2 × 5 + 15 = 34",
+    "options": [
+      "'+' ↔ '-' and 5 ↔ 15",
+      "'+' ↔ '÷' and 9 ↔ 15",
+      "'+' ↔ '÷' and 2 ↔ 5",
+      "'+' ↔ '-' and 5 ↔ 9"
+    ],
+    "answer": "'+' ↔ '-' and 5 ↔ 15",
+    "answerIndex": 0,
+    "explanation": "Applying '+' ↔ '-' and 5 ↔ 15 transforms the equation into 9 + 2 × 15 - 5 = 34, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 34."
+  },
+  {
+    "id": "numerical-reasoning-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: D β C; R ® T; F α R; T ≠ D\nConclusions:\nI. F ® T\nII. R ≠ C",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Decoded statements: F = R; R ≤ T; T ≠ D; D < C. Exact constraint checking over all valid assignments proves: Only conclusion I follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 3 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 38, 54, 17, 55, 56, 48\nWhat is the sum of the 2nd and 5th numbers from the left in Step 4?",
+    "options": [
+      "27",
+      "52",
+      "20",
+      "24"
+    ],
+    "answer": "52",
+    "answerIndex": 1,
+    "explanation": "Step 1: [17, 38, 54, 55, 56, 48]\nStep 2: [17, 38, 54, 55, 48, 56]\nStep 3: [20, 19, 27, 58, 24, 28]\nStep 4: [20, 24, 27, 19, 28, 58]\nAnswer: 52."
+  },
+  {
+    "id": "numerical-reasoning-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "3-Variable Symbol Balance",
+    "question": "Solve for the unique values of ♠, ♣, ♥:\n2♠ + 2♣ + 3♥ = 39\n2♠ + ♣ + ♥ = 24\n3♠ + 3♣ + 3♥ = 54\nFind the value of: ♠² + ♣ × ♥",
+    "options": [
+      "54",
+      "18",
+      "69",
+      "63"
+    ],
+    "answer": "63",
+    "answerIndex": 3,
+    "explanation": "Since det = 3 ≠ 0, the system has a unique solution: ♠ = 6, ♣ = 9, ♥ = 3. Evaluating ♠² + ♣ × ♥ gives 63."
+  },
+  {
+    "id": "numerical-reasoning-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: A value of 500 first increased by 30% and then decreased by 30%\nQuantity II: 500",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I < II",
+    "answerIndex": 1,
+    "explanation": "Quantity I = 500 × (1 − 30²/10000) = 455, which is strictly less than 500 (Quantity II)."
+  },
+  {
+    "id": "numerical-reasoning-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "A positive integer N leaves remainders 2, 3, and 3 when divided by 3, 4, and 5 respectively. What remainder does N leave when divided by 6?",
+    "options": [
+      "0",
+      "2",
+      "5",
+      "1"
+    ],
+    "answer": "5",
+    "answerIndex": 2,
+    "explanation": "LCM(3, 4, 5) = 60. The smallest solution is N ≡ 23 (mod 60). Since 6 divides 60, N mod 6 = 23 mod 6 = 5."
+  },
+  {
+    "id": "numerical-reasoning-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '7' appear when writing all integers from 100 to 381 inclusive?",
+    "options": [
+      "59",
+      "68",
+      "58",
+      "57"
+    ],
+    "answer": "58",
+    "answerIndex": 2,
+    "explanation": "Counting every occurrence of '7' in units, tens, and hundreds places from 100 to 381 gives exactly 58."
+  },
+  {
+    "id": "numerical-reasoning-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  13   24   4\nRow 2:  23   X   4   (where X is the resultant of Row 1)\nWhat is the SUM of the resultants of Row 1 and Row 2?",
+    "options": [
+      "52",
+      "54",
+      "27",
+      "56"
+    ],
+    "answer": "54",
+    "answerIndex": 1,
+    "explanation": "Row 1: odd followed by even → 13 + (24 ÷ 2) = 25; then odd followed by even → 25 + (4 ÷ 2) = 27 ⇒ X = 27. Row 2 (23, 27, 4): odd followed by composite odd → 23 + 27 = 50; then even followed by even → (50 + 4) ÷ 2 = 27 ⇒ Row 2 resultant = 27. Final answer = 54."
+  },
+  {
+    "id": "numerical-reasoning-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 619: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 372: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 346: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 678: 1 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\nWhat is the code?",
+    "options": [
+      "672",
+      "726",
+      "762",
+      "627"
+    ],
+    "answer": "627",
+    "answerIndex": 3,
+    "explanation": "Checking all distinct 3-digit codes from 1 to 9 leaves strictly one match: 627."
+  },
+  {
+    "id": "numerical-reasoning-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n10 × 3 - 12 ÷ 15 = 25",
+    "options": [
+      "'-' ↔ '÷' and 3 ↔ 15",
+      "'×' ↔ '÷' and 3 ↔ 10",
+      "'-' ↔ '÷' and 3 ↔ 10",
+      "'-' ↔ '÷' and 3 ↔ 12"
+    ],
+    "answer": "'-' ↔ '÷' and 3 ↔ 12",
+    "answerIndex": 3,
+    "explanation": "Applying '-' ↔ '÷' and 3 ↔ 12 transforms the equation into 10 × 12 ÷ 3 - 15 = 25, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 25."
+  },
+  {
+    "id": "numerical-reasoning-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: S β C; C δ A; P ≠ S; A ® U\nConclusions:\nI. P α C\nII. S ® U",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Decoded statements: P ≠ S; S < C; C > A; A ≤ U. Exact constraint checking over all valid assignments proves: Neither conclusion I nor II follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 7 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 37, 53, 16, 12, 61, 50\nWhat is the 3rd number from the left in Step 4?",
+    "options": [
+      "8",
+      "25",
+      "6",
+      "60"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "Step 1: [12, 37, 53, 16, 61, 50]\nStep 2: [12, 37, 53, 16, 50, 61]\nStep 3: [6, 44, 60, 8, 25, 68]\nStep 4: [6, 60, 25, 8, 44, 68]\nAnswer: 25."
+  },
+  {
+    "id": "numerical-reasoning-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Condition Sequence Counting",
+    "question": "In the sequence below, find the SUM of all prime digits that are immediately flanked on BOTH sides by even digits.\n5 9 2 6 2 3 5 1 3 1 8 1 3 5 7 9 1 7 6 5 9 2 5 6 2 2 2 4",
+    "options": [
+      "13",
+      "16",
+      "11",
+      "9"
+    ],
+    "answer": "11",
+    "answerIndex": 2,
+    "explanation": "Qualifying prime digits (in brackets): 2[5]6, 6[2]2, 2[2]2, 2[2]4. Sum = 11."
+  },
+  {
+    "id": "numerical-reasoning-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x, where x² − 13x + 22 = 0\nQuantity II: y, where y² − 24y + 135 = 0",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "x ∈ {2, 11} and y ∈ {9, 15}. Since 2 < 9 but 11 > 9, no unique ordering holds."
+  },
+  {
+    "id": "numerical-reasoning-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "A positive integer N leaves remainders 2, 1, and 6 when divided by 3, 4, and 7 respectively. What remainder does N leave when divided by 6?",
+    "options": [
+      "5",
+      "0",
+      "2",
+      "1"
+    ],
+    "answer": "5",
+    "answerIndex": 0,
+    "explanation": "LCM(3, 4, 7) = 84. The smallest solution is N ≡ 41 (mod 84). Since 6 divides 84, N mod 6 = 41 mod 6 = 5."
+  },
+  {
+    "id": "numerical-reasoning-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many integers from 100 to 328 inclusive contain the digit '8' at least once?",
+    "options": [
+      "51",
+      "40",
+      "42",
+      "41"
+    ],
+    "answer": "41",
+    "answerIndex": 3,
+    "explanation": "Counting distinct integers containing '8' in [100, 328] gives exactly 41."
+  },
+  {
+    "id": "numerical-reasoning-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  16   11   9\nRow 2:  16   X   21   (where X is the resultant of Row 1)\nWhat is the resultant of Row 2?",
+    "options": [
+      "36",
+      "14",
+      "38",
+      "34"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Row 1: even followed by odd → |16 − 11| = 5; then odd followed by composite odd → 5 + 9 = 14 ⇒ X = 14. Row 2 (16, 14, 21): even followed by even → (16 + 14) ÷ 2 = 15; then odd followed by composite odd → 15 + 21 = 36 ⇒ Row 2 resultant = 36. Final answer = 36."
+  },
+  {
+    "id": "numerical-reasoning-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 378: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 317: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 932: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 372: 1 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\nWhat is the code?",
+    "options": [
+      "127",
+      "172",
+      "271",
+      "712"
+    ],
+    "answer": "271",
+    "answerIndex": 2,
+    "explanation": "Checking all distinct 3-digit codes from 1 to 9 leaves strictly one match: 271."
+  },
+  {
+    "id": "numerical-reasoning-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n15 × 3 + 13 - 11 = 35",
+    "options": [
+      "'+' ↔ '×' and 3 ↔ 13",
+      "'-' ↔ '×' and 3 ↔ 13",
+      "'+' ↔ '-' and 3 ↔ 13",
+      "'-' ↔ '÷' and 11 ↔ 15"
+    ],
+    "answer": "'-' ↔ '×' and 3 ↔ 13",
+    "answerIndex": 1,
+    "explanation": "Applying '-' ↔ '×' and 3 ↔ 13 transforms the equation into 15 - 13 + 3 × 11 = 35, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 35."
+  },
+  {
+    "id": "numerical-reasoning-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Complex Coded Inequality (with ≠ & Either-Or)",
+    "question": "Codes: δ means '>', © means '≥', α means '=', β means '<', ® means '≤', ≠ means 'not equal to'.\nStatements: P © A; C ≠ S; A α C; S © U\nConclusions:\nI. P © C\nII. A ≠ U",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Decoded statements: P ≥ A; A = C; C ≠ S; S ≥ U. Exact constraint checking over all valid assignments proves: Only conclusion I follows."
+  },
+  {
+    "id": "numerical-reasoning-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Step Number Machine",
+    "question": "A number transformation machine processes a 6-number list using these sequential steps:\n• Step 1: Move the smallest number to the 1st position (shifting others right).\n• Step 2: Move the largest number to the 6th position (shifting others left).\n• Step 3: Add 3 to every odd number; divide every even number by 2.\n• Step 4: Arrange the resulting numbers in ascending order of their digit sum (smaller value first on ties).\nInput: 31, 62, 39, 55, 14, 56\nWhat is the 4th number from the left in Step 4?",
+    "options": [
+      "7",
+      "42",
+      "31",
+      "34"
+    ],
+    "answer": "34",
+    "answerIndex": 3,
+    "explanation": "Step 1: [14, 31, 62, 39, 55, 56]\nStep 2: [14, 31, 39, 55, 56, 62]\nStep 3: [7, 34, 42, 58, 28, 31]\nStep 4: [31, 42, 7, 34, 28, 58]\nAnswer: 34."
+  },
+  {
+    "id": "numerical-reasoning-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Condition Sequence Counting",
+    "question": "In the sequence below, find the SUM of all prime digits that are immediately flanked on BOTH sides by even digits.\n3 6 2 4 1 1 8 3 3 4 5 5 9 4 9 9 2 1 5 1 5 4 7 3 4 4 5 6",
+    "options": [
+      "9",
+      "12",
+      "7",
+      "5"
+    ],
+    "answer": "7",
+    "answerIndex": 2,
+    "explanation": "Qualifying prime digits (in brackets): 6[2]4, 4[5]6. Sum = 7."
+  },
+  {
+    "id": "numerical-reasoning-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Tricky Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x, where x² − 30x + 209 = 0\nQuantity II: y, where y² − 13y + 36 = 0",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I > II",
+    "answerIndex": 0,
+    "explanation": "x ∈ {11, 19}, y ∈ {4, 9}. Every possible value of x exceeds every possible value of y."
+  },
+  {
+    "id": "numerical-reasoning-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Modulo & Remainder Logic",
+    "question": "A positive integer N leaves remainders 3, 1, and 1 when divided by 4, 5, and 6 respectively. What remainder does N leave when divided by 6?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "LCM(4, 5, 6) = 60. The smallest solution is N ≡ 31 (mod 60). Since 6 divides 60, N mod 6 = 31 mod 6 = 1."
+  },
+  {
+    "id": "numerical-reasoning-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Digit Occurrence Counting",
+    "question": "How many times does the digit '4' appear when writing all integers from 1 to 410 inclusive?",
+    "options": [
+      "91",
+      "102",
+      "93",
+      "92"
+    ],
+    "answer": "92",
+    "answerIndex": 3,
+    "explanation": "Counting every occurrence of '4' in units, tens, and hundreds places from 1 to 410 gives exactly 92."
+  },
+  {
+    "id": "numerical-reasoning-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Two-Row Resultant Matrix",
+    "question": "Each row is evaluated left-to-right using these rules (in order):\n1. Odd followed by composite odd: add them.\n2. Odd followed by prime odd: (2 × first) + second.\n3. Even followed by odd: absolute difference.\n4. Even followed by even: average of the two.\n5. Odd followed by even: first + (second ÷ 2).\n\nRow 1:  7   16   12\nRow 2:  13   X   21   (where X is the resultant of Row 1)\nWhat is the absolute DIFFERENCE between the resultants of Row 1 and Row 2?",
+    "options": [
+      "21",
+      "13",
+      "10",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Row 1: odd followed by even → 7 + (16 ÷ 2) = 15; then odd followed by even → 15 + (12 ÷ 2) = 21 ⇒ X = 21. Row 2 (13, 21, 21): odd followed by composite odd → 13 + 21 = 34; then even followed by odd → |34 − 21| = 13 ⇒ Row 2 resultant = 13. Final answer = 8."
+  },
+  {
+    "id": "numerical-reasoning-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Multi-Constraint Digit Lock",
+    "question": "A 3-digit lock code has three DISTINCT digits from 1 to 9 satisfying:\n• 265: 1 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• 148: 0 digit(s) correct & well-placed, 2 digit(s) correct but wrongly placed\n• 743: 0 digit(s) correct & well-placed, 1 digit(s) correct but wrongly placed\n• 573: 0 digit(s) correct & well-placed, 0 digit(s) correct but wrongly placed\n• The sum of the three digits is 14.\nWhat is the code?",
+    "options": [
+      "284",
+      "214",
+      "461",
+      "864"
+    ],
+    "answer": "284",
+    "answerIndex": 0,
+    "explanation": "Checking all 504 distinct 3-digit codes against every clue leaves strictly one solution: 284."
+  },
+  {
+    "id": "numerical-reasoning-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "hard",
+    "subtopic": "Dual Sign & Number Interchange",
+    "question": "Which combined interchange of ONE pair of signs and ONE pair of numbers makes the equation correct?\n5 × 9 + 16 - 10 = 43",
+    "options": [
+      "'-' ↔ '÷' and 9 ↔ 16",
+      "'-' ↔ '÷' and 5 ↔ 10",
+      "'-' ↔ '÷' and 10 ↔ 16",
+      "'+' ↔ '-' and 9 ↔ 10"
+    ],
+    "answer": "'+' ↔ '-' and 9 ↔ 10",
+    "answerIndex": 3,
+    "explanation": "Applying '+' ↔ '-' and 9 ↔ 10 transforms the equation into 5 × 10 - 16 + 9 = 43, which holds exactly under BODMAS. No single sign-only or number-only swap works, and none of the other options equals 43."
+  }
+]

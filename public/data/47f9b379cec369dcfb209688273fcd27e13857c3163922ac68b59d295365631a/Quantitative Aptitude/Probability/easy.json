@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "probability-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "A fair six-sided die is rolled once. What is the probability of getting a number greater than 4?",
+    "options": [
+      "1/6",
+      "1/3",
+      "2/3",
+      "1/2"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Favorable outcomes: {5, 6} (2 out of 6). Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining any doublet (both dice showing the same number)?",
+    "options": [
+      "5/6",
+      "5/36",
+      "1/6",
+      "7/36"
+    ],
+    "answer": "1/6",
+    "answerIndex": 2,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 6. Probability = 6/36 = 1/6."
+  },
+  {
+    "id": "probability-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "2 fair coins are tossed simultaneously. What is the probability of getting all faces identical?",
+    "options": [
+      "3/4",
+      "1/4",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "answerIndex": 2,
+    "explanation": "Total outcomes = 2^2 = 4. Favorable (2): HH, TT. Probability = 2/4 = 1/2."
+  },
+  {
+    "id": "probability-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a club or an ace?",
+    "options": [
+      "9/26",
+      "15/52",
+      "9/13",
+      "4/13"
+    ],
+    "answer": "4/13",
+    "answerIndex": 3,
+    "explanation": "Favorable cards = 16 out of 52. Probability = 16/52 = 4/13."
+  },
+  {
+    "id": "probability-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 5 red, 4 blue, and 3 green balls. One ball is drawn at random. What is the probability that it is red?",
+    "options": [
+      "1/2",
+      "7/12",
+      "5/12",
+      "1/3"
+    ],
+    "answer": "5/12",
+    "answerIndex": 2,
+    "explanation": "Total balls = 5 + 4 + 3 = 12. Favorable = 5. Probability = 5/12 = 5/12."
+  },
+  {
+    "id": "probability-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of reaching on time is 3/17, what is the probability that it does NOT occur?",
+    "options": [
+      "14/17",
+      "4/17",
+      "3/17",
+      "13/17"
+    ],
+    "answer": "14/17",
+    "answerIndex": 0,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 3/17 = 14/17."
+  },
+  {
+    "id": "probability-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 57 (inclusive). What is the probability that it is a multiple of 3?",
+    "options": [
+      "1/3",
+      "2/3",
+      "6/19",
+      "20/57"
+    ],
+    "answer": "1/3",
+    "answerIndex": 0,
+    "explanation": "There are 57 integers from 1 to 57, and 19 are a multiple of 3. Probability = 19/57 = 1/3."
+  },
+  {
+    "id": "probability-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'PLACEMENT'. What is the probability that it is a consonant?",
+    "options": [
+      "2/3",
+      "7/9",
+      "5/9",
+      "1/3"
+    ],
+    "answer": "2/3",
+    "answerIndex": 0,
+    "explanation": "'PLACEMENT' has 9 letters, of which 6 match. Probability = 6/9 = 2/3."
+  },
+  {
+    "id": "probability-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Calendar Probability",
+    "question": "What is the probability that an ordinary (non-leap) year contains 53 Thursdays?",
+    "options": [
+      "1/52",
+      "6/7",
+      "2/7",
+      "1/7"
+    ],
+    "answer": "1/7",
+    "answerIndex": 3,
+    "explanation": "An ordinary year has 365 days = 52 weeks + 1 odd day. Probability that the odd day is Thursday = 1/7."
+  },
+  {
+    "id": "probability-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Tails on the coin AND a 6 on the die?",
+    "options": [
+      "1/6",
+      "11/12",
+      "1/2",
+      "1/12"
+    ],
+    "answer": "1/12",
+    "answerIndex": 3,
+    "explanation": "Events are independent: P(Tails) × P(a 6) = (1/2) × (1/6) = 1/12."
+  },
+  {
+    "id": "probability-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "A standard cubical die is tossed. What is the probability of getting a number greater than 4?",
+    "options": [
+      "2/3",
+      "1/6",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 3,
+    "explanation": "Favorable outcomes: {5, 6} (2 out of 6). Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum strictly less than 7?",
+    "options": [
+      "7/12",
+      "5/12",
+      "7/18",
+      "4/9"
+    ],
+    "answer": "5/12",
+    "answerIndex": 1,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 15. Probability = 15/36 = 5/12."
+  },
+  {
+    "id": "probability-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "2 fair coins are tossed simultaneously. What is the probability of getting exactly 2 heads?",
+    "options": [
+      "2/3",
+      "1/4",
+      "1/2",
+      "3/4"
+    ],
+    "answer": "1/4",
+    "answerIndex": 1,
+    "explanation": "Total outcomes = 2^2 = 4. Favorable (1): HH. Probability = 1/4 = 1/4."
+  },
+  {
+    "id": "probability-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is an ace or a king?",
+    "options": [
+      "5/26",
+      "7/52",
+      "2/13",
+      "11/13"
+    ],
+    "answer": "2/13",
+    "answerIndex": 2,
+    "explanation": "Favorable cards = 8 out of 52. Probability = 8/52 = 2/13."
+  },
+  {
+    "id": "probability-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 2 red, 9 blue, and 5 green balls. One ball is drawn at random. What is the probability that it is blue?",
+    "options": [
+      "5/8",
+      "7/16",
+      "1/2",
+      "9/16"
+    ],
+    "answer": "9/16",
+    "answerIndex": 3,
+    "explanation": "Total balls = 2 + 9 + 5 = 16. Favorable = 9. Probability = 9/16 = 9/16."
+  },
+  {
+    "id": "probability-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the odds in favor of an event happening are 2 : 9, what is the probability that the event occurs?",
+    "options": [
+      "2/11",
+      "9/11",
+      "1/6",
+      "2/9"
+    ],
+    "answer": "2/11",
+    "answerIndex": 0,
+    "explanation": "Probability = a / (a + b) = 2 / (2 + 9) = 2/11."
+  },
+  {
+    "id": "probability-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 52 (inclusive). What is the probability that it is divisible by 5 or 3?",
+    "options": [
+      "25/52",
+      "23/52",
+      "7/13",
+      "6/13"
+    ],
+    "answer": "6/13",
+    "answerIndex": 3,
+    "explanation": "There are 52 integers from 1 to 52, and 24 are divisible by 5 or 3. Probability = 24/52 = 6/13."
+  },
+  {
+    "id": "probability-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'BINARY'. What is the probability that it is a vowel?",
+    "options": [
+      "2/3",
+      "1/6",
+      "1/3",
+      "1/2"
+    ],
+    "answer": "1/3",
+    "answerIndex": 2,
+    "explanation": "'BINARY' has 6 letters, of which 2 match. Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Calendar Probability",
+    "question": "If a day of the week is chosen at random, what is the probability that it is a weekend day (Saturday or Sunday)?",
+    "options": [
+      "2/7",
+      "5/7",
+      "1/7",
+      "3/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 0,
+    "explanation": "There are 2 weekend days out of 7 days in a week → 2/7."
+  },
+  {
+    "id": "probability-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Tails on the coin AND a multiple of 3 on the die?",
+    "options": [
+      "1/6",
+      "5/6",
+      "1/4",
+      "1/3"
+    ],
+    "answer": "1/6",
+    "answerIndex": 0,
+    "explanation": "Events are independent: P(Tails) × P(a multiple of 3) = (1/2) × (2/6) = 1/6."
+  },
+  {
+    "id": "probability-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "3 fair coins are tossed simultaneously. What is the probability of getting at most 1 tail?",
+    "options": [
+      "1/2",
+      "1/3",
+      "5/8",
+      "3/8"
+    ],
+    "answer": "1/2",
+    "answerIndex": 0,
+    "explanation": "Total outcomes = 2^3 = 8. Favorable (4): HHH, HHT, HTH, THH. Probability = 4/8 = 1/2."
+  },
+  {
+    "id": "probability-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a red king?",
+    "options": [
+      "1/26",
+      "1/13",
+      "25/26",
+      "1/52"
+    ],
+    "answer": "1/26",
+    "answerIndex": 0,
+    "explanation": "Favorable cards = 2 out of 52. Probability = 2/52 = 1/26."
+  },
+  {
+    "id": "probability-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 4 red, 7 blue, and 7 green balls. One ball is drawn at random. What is the probability that it is green?",
+    "options": [
+      "11/18",
+      "1/3",
+      "4/9",
+      "7/18"
+    ],
+    "answer": "7/18",
+    "answerIndex": 3,
+    "explanation": "Total balls = 4 + 7 + 7 = 18. Favorable = 7. Probability = 7/18 = 7/18."
+  },
+  {
+    "id": "probability-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of winning a match is 9/19, what is the probability that it does NOT occur?",
+    "options": [
+      "11/19",
+      "12/19",
+      "10/19",
+      "9/19"
+    ],
+    "answer": "10/19",
+    "answerIndex": 2,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 9/19 = 10/19."
+  },
+  {
+    "id": "probability-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 10 to 58 (inclusive). What is the probability that it is a multiple of 6?",
+    "options": [
+      "1/7",
+      "8/49",
+      "9/49",
+      "41/49"
+    ],
+    "answer": "8/49",
+    "answerIndex": 1,
+    "explanation": "There are 49 integers from 10 to 58, and 8 are a multiple of 6. Probability = 8/49 = 8/49."
+  },
+  {
+    "id": "probability-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'DRAFT'. What is the probability that it is the letter 'F'?",
+    "options": [
+      "1/5",
+      "3/5",
+      "2/5",
+      "4/5"
+    ],
+    "answer": "1/5",
+    "answerIndex": 0,
+    "explanation": "'DRAFT' has 5 letters, of which 1 match. Probability = 1/5 = 1/5."
+  },
+  {
+    "id": "probability-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Calendar Probability",
+    "question": "What is the probability that a randomly selected leap year contains 53 Sundays?",
+    "options": [
+      "1/7",
+      "3/7",
+      "5/7",
+      "2/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 3,
+    "explanation": "A leap year has 366 days = 52 weeks + 2 extra consecutive days. Out of 7 equally likely pairs, 2 contain Sunday → 2/7."
+  },
+  {
+    "id": "probability-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Heads on the coin AND an odd number on the die?",
+    "options": [
+      "3/4",
+      "1/4",
+      "1/3",
+      "1/2"
+    ],
+    "answer": "1/4",
+    "answerIndex": 1,
+    "explanation": "Events are independent: P(Heads) × P(an odd number) = (1/2) × (3/6) = 1/4."
+  },
+  {
+    "id": "probability-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "One unbiased die is thrown. What is the probability of getting a number greater than 4?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Favorable outcomes: {5, 6} (2 out of 6). Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum strictly less than 4?",
+    "options": [
+      "1/18",
+      "1/9",
+      "11/12",
+      "1/12"
+    ],
+    "answer": "1/12",
+    "answerIndex": 3,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 3. Probability = 3/36 = 1/12."
+  },
+  {
+    "id": "probability-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "3 fair coins are tossed simultaneously. What is the probability of getting exactly 2 tails?",
+    "options": [
+      "1/2",
+      "5/8",
+      "3/8",
+      "1/4"
+    ],
+    "answer": "3/8",
+    "answerIndex": 2,
+    "explanation": "Total outcomes = 2^3 = 8. Favorable (3): HTT, THT, TTH. Probability = 3/8 = 3/8."
+  },
+  {
+    "id": "probability-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a red card of rank 2 to 5?",
+    "options": [
+      "11/13",
+      "2/13",
+      "7/52",
+      "5/26"
+    ],
+    "answer": "2/13",
+    "answerIndex": 1,
+    "explanation": "Favorable cards = 8 out of 52. Probability = 8/52 = 2/13."
+  },
+  {
+    "id": "probability-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 3 red, 7 blue, and 7 green balls. One ball is drawn at random. What is the probability that it is red?",
+    "options": [
+      "14/17",
+      "3/17",
+      "4/17",
+      "2/17"
+    ],
+    "answer": "3/17",
+    "answerIndex": 1,
+    "explanation": "Total balls = 3 + 7 + 7 = 17. Favorable = 3. Probability = 3/17 = 3/17."
+  },
+  {
+    "id": "probability-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of winning a match is 6/23, what is the probability that it does NOT occur?",
+    "options": [
+      "17/23",
+      "16/23",
+      "7/23",
+      "6/23"
+    ],
+    "answer": "17/23",
+    "answerIndex": 0,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 6/23 = 17/23."
+  },
+  {
+    "id": "probability-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 56 (inclusive). What is the probability that it is divisible by 3 or 6?",
+    "options": [
+      "17/56",
+      "19/28",
+      "9/28",
+      "19/56"
+    ],
+    "answer": "9/28",
+    "answerIndex": 2,
+    "explanation": "There are 56 integers from 1 to 56, and 18 are divisible by 3 or 6. Probability = 18/56 = 9/28."
+  },
+  {
+    "id": "probability-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'CLOCK'. What is the probability that it is a vowel?",
+    "options": [
+      "2/5",
+      "4/5",
+      "1/5",
+      "3/5"
+    ],
+    "answer": "1/5",
+    "answerIndex": 2,
+    "explanation": "'CLOCK' has 5 letters, of which 1 match. Probability = 1/5 = 1/5."
+  },
+  {
+    "id": "probability-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Heads on the coin AND a number ≥ 5 on the die?",
+    "options": [
+      "1/6",
+      "5/6",
+      "1/4",
+      "1/3"
+    ],
+    "answer": "1/6",
+    "answerIndex": 0,
+    "explanation": "Events are independent: P(Heads) × P(a number ≥ 5) = (1/2) × (2/6) = 1/6."
+  },
+  {
+    "id": "probability-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "A fair six-sided die is rolled once. What is the probability of getting a factor of 6?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "5/6"
+    ],
+    "answer": "2/3",
+    "answerIndex": 2,
+    "explanation": "Favorable outcomes: {1, 2, 3, 6} (4 out of 6). Probability = 4/6 = 2/3."
+  },
+  {
+    "id": "probability-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum equal to 6?",
+    "options": [
+      "1/9",
+      "5/36",
+      "31/36",
+      "1/6"
+    ],
+    "answer": "5/36",
+    "answerIndex": 1,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 5. Probability = 5/36 = 5/36."
+  },
+  {
+    "id": "probability-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "3 fair coins are tossed simultaneously. What is the probability of getting all faces identical?",
+    "options": [
+      "1/8",
+      "3/8",
+      "3/4",
+      "1/4"
+    ],
+    "answer": "1/4",
+    "answerIndex": 3,
+    "explanation": "Total outcomes = 2^3 = 8. Favorable (2): HHH, TTT. Probability = 2/8 = 1/4."
+  },
+  {
+    "id": "probability-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a black face card?",
+    "options": [
+      "23/26",
+      "2/13",
+      "5/52",
+      "3/26"
+    ],
+    "answer": "3/26",
+    "answerIndex": 3,
+    "explanation": "Favorable cards = 6 out of 52. Probability = 6/52 = 3/26."
+  },
+  {
+    "id": "probability-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 6 red, 6 blue, and 7 green balls. One ball is drawn at random. What is the probability that it is green?",
+    "options": [
+      "12/19",
+      "8/19",
+      "7/19",
+      "6/19"
+    ],
+    "answer": "7/19",
+    "answerIndex": 2,
+    "explanation": "Total balls = 6 + 6 + 7 = 19. Favorable = 7. Probability = 7/19 = 7/19."
+  },
+  {
+    "id": "probability-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of passing a quiz is 13/21, what is the probability that it does NOT occur?",
+    "options": [
+      "13/21",
+      "8/21",
+      "1/3",
+      "2/3"
+    ],
+    "answer": "8/21",
+    "answerIndex": 1,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 13/21 = 8/21."
+  },
+  {
+    "id": "probability-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 37 (inclusive). What is the probability that it is divisible by 6 or 5?",
+    "options": [
+      "25/37",
+      "13/37",
+      "12/37",
+      "11/37"
+    ],
+    "answer": "12/37",
+    "answerIndex": 2,
+    "explanation": "There are 37 integers from 1 to 37, and 12 are divisible by 6 or 5. Probability = 12/37 = 12/37."
+  },
+  {
+    "id": "probability-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'GLASS'. What is the probability that it is a consonant?",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "4/5"
+    ],
+    "answer": "4/5",
+    "answerIndex": 3,
+    "explanation": "'GLASS' has 5 letters, of which 4 match. Probability = 4/5 = 4/5."
+  },
+  {
+    "id": "probability-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Tails on the coin AND an odd number on the die?",
+    "options": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/4",
+    "answerIndex": 1,
+    "explanation": "Events are independent: P(Tails) × P(an odd number) = (1/2) × (3/6) = 1/4."
+  },
+  {
+    "id": "probability-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "A standard cubical die is tossed. What is the probability of getting a number not equal to 6?",
+    "options": [
+      "1/2",
+      "2/3",
+      "5/6",
+      "1/6"
+    ],
+    "answer": "5/6",
+    "answerIndex": 2,
+    "explanation": "Favorable outcomes: {1, 2, 3, 4, 5} (5 out of 6). Probability = 5/6 = 5/6."
+  },
+  {
+    "id": "probability-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a doublet with an even number?",
+    "options": [
+      "1/18",
+      "1/9",
+      "11/12",
+      "1/12"
+    ],
+    "answer": "1/12",
+    "answerIndex": 3,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 3. Probability = 3/36 = 1/12."
+  },
+  {
+    "id": "probability-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a heart or a diamond?",
+    "options": [
+      "1/3",
+      "7/13",
+      "1/2",
+      "25/52"
+    ],
+    "answer": "1/2",
+    "answerIndex": 2,
+    "explanation": "Favorable cards = 26 out of 52. Probability = 26/52 = 1/2."
+  },
+  {
+    "id": "probability-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 9 red, 2 blue, and 4 green balls. One ball is drawn at random. What is the probability that it is green?",
+    "options": [
+      "1/3",
+      "4/15",
+      "1/5",
+      "11/15"
+    ],
+    "answer": "4/15",
+    "answerIndex": 1,
+    "explanation": "Total balls = 9 + 2 + 4 = 15. Favorable = 4. Probability = 4/15 = 4/15."
+  },
+  {
+    "id": "probability-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of passing a quiz is 2/17, what is the probability that it does NOT occur?",
+    "options": [
+      "14/17",
+      "2/17",
+      "15/17",
+      "3/17"
+    ],
+    "answer": "15/17",
+    "answerIndex": 2,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 2/17 = 15/17."
+  },
+  {
+    "id": "probability-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 10 to 91 (inclusive). What is the probability that it is a perfect square?",
+    "options": [
+      "7/82",
+      "3/41",
+      "38/41",
+      "5/82"
+    ],
+    "answer": "3/41",
+    "answerIndex": 1,
+    "explanation": "There are 82 integers from 10 to 91, and 6 are a perfect square. Probability = 6/82 = 3/41."
+  },
+  {
+    "id": "probability-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'ARRANGE'. What is the probability that it is the letter 'R'?",
+    "options": [
+      "1/7",
+      "2/7",
+      "5/7",
+      "3/7"
+    ],
+    "answer": "2/7",
+    "answerIndex": 1,
+    "explanation": "'ARRANGE' has 7 letters, of which 2 match. Probability = 2/7 = 2/7."
+  },
+  {
+    "id": "probability-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "A fair six-sided die is rolled once. What is the probability of getting a prime number?",
+    "options": [
+      "1/3",
+      "2/3",
+      "1/2",
+      "3/4"
+    ],
+    "answer": "1/2",
+    "answerIndex": 2,
+    "explanation": "Favorable outcomes: {2, 3, 5} (3 out of 6). Probability = 3/6 = 1/2."
+  },
+  {
+    "id": "probability-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a doublet with sum ≥ 8?",
+    "options": [
+      "11/12",
+      "1/9",
+      "1/12",
+      "1/18"
+    ],
+    "answer": "1/12",
+    "answerIndex": 2,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 3. Probability = 3/36 = 1/12."
+  },
+  {
+    "id": "probability-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 7 red, 5 blue, and 4 green balls. One ball is drawn at random. What is the probability that it is blue?",
+    "options": [
+      "5/16",
+      "3/8",
+      "1/4",
+      "11/16"
+    ],
+    "answer": "5/16",
+    "answerIndex": 0,
+    "explanation": "Total balls = 7 + 5 + 4 = 16. Favorable = 5. Probability = 5/16 = 5/16."
+  },
+  {
+    "id": "probability-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the odds in favor of an event happening are 8 : 2, what is the probability that the event occurs?",
+    "options": [
+      "1/5",
+      "1/4",
+      "4/5",
+      "8/11"
+    ],
+    "answer": "4/5",
+    "answerIndex": 2,
+    "explanation": "Probability = a / (a + b) = 8 / (8 + 2) = 4/5."
+  },
+  {
+    "id": "probability-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 10 to 92 (inclusive). What is the probability that it is divisible by 5 or 6?",
+    "options": [
+      "28/83",
+      "29/83",
+      "27/83",
+      "55/83"
+    ],
+    "answer": "28/83",
+    "answerIndex": 0,
+    "explanation": "There are 83 integers from 10 to 92, and 28 are divisible by 5 or 6. Probability = 28/83 = 28/83."
+  },
+  {
+    "id": "probability-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'APPLE'. What is the probability that it is a vowel?",
+    "options": [
+      "3/5",
+      "4/5",
+      "1/5",
+      "2/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 3,
+    "explanation": "'APPLE' has 5 letters, of which 2 match. Probability = 2/5 = 2/5."
+  },
+  {
+    "id": "probability-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Calendar Probability",
+    "question": "What is the probability that a randomly chosen January (with 31 days) has 5 Fridays?",
+    "options": [
+      "1/7",
+      "4/7",
+      "2/7",
+      "3/7"
+    ],
+    "answer": "3/7",
+    "answerIndex": 3,
+    "explanation": "January has 31 days = 4 full weeks + 3 extra consecutive day(s). Probability = 3/7."
+  },
+  {
+    "id": "probability-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "A standard cubical die is tossed. What is the probability of getting a composite number?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "1/6"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Favorable outcomes: {4, 6} (2 out of 6). Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum strictly greater than 8?",
+    "options": [
+      "1/4",
+      "5/18",
+      "11/36",
+      "13/18"
+    ],
+    "answer": "5/18",
+    "answerIndex": 1,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 10. Probability = 10/36 = 5/18."
+  },
+  {
+    "id": "probability-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "2 fair coins are tossed simultaneously. What is the probability of getting at most 1 tail?",
+    "options": [
+      "1/3",
+      "3/4",
+      "1/2",
+      "1/4"
+    ],
+    "answer": "3/4",
+    "answerIndex": 1,
+    "explanation": "Total outcomes = 2^2 = 4. Favorable (3): HH, HT, TH. Probability = 3/4 = 3/4."
+  },
+  {
+    "id": "probability-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 9 red, 6 blue, and 5 green balls. One ball is drawn at random. What is the probability that it is not red?",
+    "options": [
+      "11/20",
+      "3/5",
+      "1/2",
+      "9/20"
+    ],
+    "answer": "11/20",
+    "answerIndex": 0,
+    "explanation": "Total balls = 9 + 6 + 5 = 20. Favorable = 11. Probability = 11/20 = 11/20."
+  },
+  {
+    "id": "probability-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the odds in favor of an event happening are 2 : 3, what is the probability that the event occurs?",
+    "options": [
+      "2/3",
+      "2/5",
+      "1/3",
+      "3/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 1,
+    "explanation": "Probability = a / (a + b) = 2 / (2 + 3) = 2/5."
+  },
+  {
+    "id": "probability-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 77 (inclusive). What is the probability that it is divisible by 6 or 4?",
+    "options": [
+      "52/77",
+      "24/77",
+      "26/77",
+      "25/77"
+    ],
+    "answer": "25/77",
+    "answerIndex": 3,
+    "explanation": "There are 77 integers from 1 to 77, and 25 are divisible by 6 or 4. Probability = 25/77 = 25/77."
+  },
+  {
+    "id": "probability-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'DATA'. What is the probability that it is a vowel?",
+    "options": [
+      "1/4",
+      "3/4",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "answerIndex": 2,
+    "explanation": "'DATA' has 4 letters, of which 2 match. Probability = 2/4 = 1/2."
+  },
+  {
+    "id": "probability-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Tails on the coin AND a number ≥ 5 on the die?",
+    "options": [
+      "1/4",
+      "1/3",
+      "5/6",
+      "1/6"
+    ],
+    "answer": "1/6",
+    "answerIndex": 3,
+    "explanation": "Events are independent: P(Tails) × P(a number ≥ 5) = (1/2) × (2/6) = 1/6."
+  },
+  {
+    "id": "probability-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "One unbiased die is thrown. What is the probability of getting a multiple of 3?",
+    "options": [
+      "1/6",
+      "1/3",
+      "2/3",
+      "1/2"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Favorable outcomes: {3, 6} (2 out of 6). Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "2 fair coins are tossed simultaneously. What is the probability of getting exactly 1 head?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "answerIndex": 1,
+    "explanation": "Total outcomes = 2^2 = 4. Favorable (2): HT, TH. Probability = 2/4 = 1/2."
+  },
+  {
+    "id": "probability-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is an honor card (A, K, Q, or J)?",
+    "options": [
+      "9/13",
+      "9/26",
+      "15/52",
+      "4/13"
+    ],
+    "answer": "4/13",
+    "answerIndex": 3,
+    "explanation": "Favorable cards = 16 out of 52. Probability = 16/52 = 4/13."
+  },
+  {
+    "id": "probability-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 7 red, 9 blue, and 5 green balls. One ball is drawn at random. What is the probability that it is either blue or green?",
+    "options": [
+      "5/7",
+      "1/3",
+      "13/21",
+      "2/3"
+    ],
+    "answer": "2/3",
+    "answerIndex": 3,
+    "explanation": "Total balls = 7 + 9 + 5 = 21. Favorable = 14. Probability = 14/21 = 2/3."
+  },
+  {
+    "id": "probability-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 46 (inclusive). What is the probability that it is a perfect square?",
+    "options": [
+      "5/46",
+      "20/23",
+      "7/46",
+      "3/23"
+    ],
+    "answer": "3/23",
+    "answerIndex": 3,
+    "explanation": "There are 46 integers from 1 to 46, and 6 are a perfect square. Probability = 6/46 = 3/23."
+  },
+  {
+    "id": "probability-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'RECORD'. What is the probability that it is a consonant?",
+    "options": [
+      "1/2",
+      "5/6",
+      "2/3",
+      "1/3"
+    ],
+    "answer": "2/3",
+    "answerIndex": 2,
+    "explanation": "'RECORD' has 6 letters, of which 4 match. Probability = 4/6 = 2/3."
+  },
+  {
+    "id": "probability-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Heads on the coin AND an even number on the die?",
+    "options": [
+      "3/4",
+      "1/4",
+      "1/3",
+      "1/2"
+    ],
+    "answer": "1/4",
+    "answerIndex": 1,
+    "explanation": "Events are independent: P(Heads) × P(an even number) = (1/2) × (3/6) = 1/4."
+  },
+  {
+    "id": "probability-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "One unbiased die is thrown. What is the probability of getting a composite number?",
+    "options": [
+      "2/3",
+      "1/6",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 3,
+    "explanation": "Favorable outcomes: {4, 6} (2 out of 6). Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum strictly greater than 7?",
+    "options": [
+      "7/12",
+      "4/9",
+      "5/12",
+      "7/18"
+    ],
+    "answer": "5/12",
+    "answerIndex": 2,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 15. Probability = 15/36 = 5/12."
+  },
+  {
+    "id": "probability-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Coin Tosses",
+    "question": "3 fair coins are tossed simultaneously. What is the probability of getting at least 2 heads?",
+    "options": [
+      "1/3",
+      "5/8",
+      "3/8",
+      "1/2"
+    ],
+    "answer": "1/2",
+    "answerIndex": 3,
+    "explanation": "Total outcomes = 2^3 = 8. Favorable (4): HHH, HHT, HTH, THH. Probability = 4/8 = 1/2."
+  },
+  {
+    "id": "probability-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 7 red, 6 blue, and 7 green balls. One ball is drawn at random. What is the probability that it is not red?",
+    "options": [
+      "7/20",
+      "13/20",
+      "7/10",
+      "3/5"
+    ],
+    "answer": "13/20",
+    "answerIndex": 1,
+    "explanation": "Total balls = 7 + 6 + 7 = 20. Favorable = 13. Probability = 13/20 = 13/20."
+  },
+  {
+    "id": "probability-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the odds against an event happening are 8 : 3, what is the probability that the event occurs?",
+    "options": [
+      "3/8",
+      "2/3",
+      "8/11",
+      "3/11"
+    ],
+    "answer": "3/11",
+    "answerIndex": 3,
+    "explanation": "Odds against = 8:3 means P(not E)/P(E) = 8/3, so P(E) = 3/(8 + 3) = 3/11."
+  },
+  {
+    "id": "probability-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 10 to 42 (inclusive). What is the probability that it is divisible by 5 or 6?",
+    "options": [
+      "4/11",
+      "7/11",
+      "13/33",
+      "1/3"
+    ],
+    "answer": "4/11",
+    "answerIndex": 0,
+    "explanation": "There are 33 integers from 10 to 42, and 12 are divisible by 5 or 6. Probability = 12/33 = 4/11."
+  },
+  {
+    "id": "probability-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'DELETE'. What is the probability that it is the letter 'L'?",
+    "options": [
+      "1/6",
+      "5/6",
+      "1/3",
+      "1/2"
+    ],
+    "answer": "1/6",
+    "answerIndex": 0,
+    "explanation": "'DELETE' has 6 letters, of which 1 match. Probability = 1/6 = 1/6."
+  },
+  {
+    "id": "probability-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "One unbiased die is thrown. What is the probability of getting an even number?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "3/4"
+    ],
+    "answer": "1/2",
+    "answerIndex": 0,
+    "explanation": "Favorable outcomes: {2, 4, 6} (3 out of 6). Probability = 3/6 = 1/2."
+  },
+  {
+    "id": "probability-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum equal to 3?",
+    "options": [
+      "1/12",
+      "1/18",
+      "17/18",
+      "1/36"
+    ],
+    "answer": "1/18",
+    "answerIndex": 1,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 2. Probability = 2/36 = 1/18."
+  },
+  {
+    "id": "probability-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a non-face card?",
+    "options": [
+      "10/13",
+      "3/4",
+      "3/13",
+      "21/26"
+    ],
+    "answer": "10/13",
+    "answerIndex": 0,
+    "explanation": "Favorable cards = 40 out of 52. Probability = 40/52 = 10/13."
+  },
+  {
+    "id": "probability-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 4 red, 6 blue, and 5 green balls. One ball is drawn at random. What is the probability that it is not red?",
+    "options": [
+      "2/3",
+      "4/15",
+      "11/15",
+      "4/5"
+    ],
+    "answer": "11/15",
+    "answerIndex": 2,
+    "explanation": "Total balls = 4 + 6 + 5 = 15. Favorable = 11. Probability = 11/15 = 11/15."
+  },
+  {
+    "id": "probability-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of winning a match is 1/13, what is the probability that it does NOT occur?",
+    "options": [
+      "1/13",
+      "11/13",
+      "2/13",
+      "12/13"
+    ],
+    "answer": "12/13",
+    "answerIndex": 3,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 1/13 = 12/13."
+  },
+  {
+    "id": "probability-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 89 (inclusive). What is the probability that it is divisible by 3 or 6?",
+    "options": [
+      "29/89",
+      "30/89",
+      "28/89",
+      "60/89"
+    ],
+    "answer": "29/89",
+    "answerIndex": 0,
+    "explanation": "There are 89 integers from 1 to 89, and 29 are divisible by 3 or 6. Probability = 29/89 = 29/89."
+  },
+  {
+    "id": "probability-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'MARKET'. What is the probability that it is the letter 'K'?",
+    "options": [
+      "1/6",
+      "5/6",
+      "1/3",
+      "1/2"
+    ],
+    "answer": "1/6",
+    "answerIndex": 0,
+    "explanation": "'MARKET' has 6 letters, of which 1 match. Probability = 1/6 = 1/6."
+  },
+  {
+    "id": "probability-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Independent Pair",
+    "question": "A fair coin is tossed and a fair die is rolled. What is the probability of getting Heads on the coin AND a number ≤ 4 on the die?",
+    "options": [
+      "1/2",
+      "1/3",
+      "5/12",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Events are independent: P(Heads) × P(a number ≤ 4) = (1/2) × (4/6) = 1/3."
+  },
+  {
+    "id": "probability-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Single Die",
+    "question": "One unbiased die is thrown. What is the probability of getting a factor of 6?",
+    "options": [
+      "2/3",
+      "1/3",
+      "1/2",
+      "5/6"
+    ],
+    "answer": "2/3",
+    "answerIndex": 0,
+    "explanation": "Favorable outcomes: {1, 2, 3, 6} (4 out of 6). Probability = 4/6 = 2/3."
+  },
+  {
+    "id": "probability-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum equal to 11?",
+    "options": [
+      "1/12",
+      "1/18",
+      "1/36",
+      "17/18"
+    ],
+    "answer": "1/18",
+    "answerIndex": 1,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 2. Probability = 2/36 = 1/18."
+  },
+  {
+    "id": "probability-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 6 red, 9 blue, and 8 green balls. One ball is drawn at random. What is the probability that it is either red or green?",
+    "options": [
+      "9/23",
+      "14/23",
+      "13/23",
+      "15/23"
+    ],
+    "answer": "14/23",
+    "answerIndex": 1,
+    "explanation": "Total balls = 6 + 9 + 8 = 23. Favorable = 14. Probability = 14/23 = 14/23."
+  },
+  {
+    "id": "probability-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the probability of winning a match is 3/5, what is the probability that it does NOT occur?",
+    "options": [
+      "2/5",
+      "1/3",
+      "3/5",
+      "2/3"
+    ],
+    "answer": "2/5",
+    "answerIndex": 0,
+    "explanation": "P(not E) = 1 - P(E) = 1 - 3/5 = 2/5."
+  },
+  {
+    "id": "probability-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Random Integer",
+    "question": "An integer is chosen at random from 1 to 98 (inclusive). What is the probability that it is divisible by 6 or 4?",
+    "options": [
+      "16/49",
+      "31/98",
+      "33/98",
+      "33/49"
+    ],
+    "answer": "16/49",
+    "answerIndex": 0,
+    "explanation": "There are 98 integers from 1 to 98, and 32 are divisible by 6 or 4. Probability = 32/98 = 16/49."
+  },
+  {
+    "id": "probability-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Letter from Word",
+    "question": "A letter is selected at random from the word 'TESTS'. What is the probability that it is a consonant?",
+    "options": [
+      "2/5",
+      "1/5",
+      "4/5",
+      "3/5"
+    ],
+    "answer": "4/5",
+    "answerIndex": 2,
+    "explanation": "'TESTS' has 5 letters, of which 4 match. Probability = 4/5 = 4/5."
+  },
+  {
+    "id": "probability-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Two Dice",
+    "question": "Two fair dice are thrown simultaneously. What is the probability of obtaining a sum equal to 4?",
+    "options": [
+      "11/12",
+      "1/18",
+      "1/9",
+      "1/12"
+    ],
+    "answer": "1/12",
+    "answerIndex": 3,
+    "explanation": "Sample space = 6 × 6 = 36. Favorable pairs = 3. Probability = 3/36 = 1/12."
+  },
+  {
+    "id": "probability-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Playing Cards",
+    "question": "One card is drawn at random from a well-shuffled standard deck of 52 playing cards. What is the probability that it is a card with a prime number (2, 3, 5, or 7)?",
+    "options": [
+      "4/13",
+      "9/26",
+      "15/52",
+      "9/13"
+    ],
+    "answer": "4/13",
+    "answerIndex": 0,
+    "explanation": "Favorable cards = 16 out of 52. Probability = 16/52 = 4/13."
+  },
+  {
+    "id": "probability-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Balls from Bag",
+    "question": "A bag contains 8 red, 7 blue, and 7 green balls. One ball is drawn at random. What is the probability that it is red?",
+    "options": [
+      "9/22",
+      "4/11",
+      "7/11",
+      "7/22"
+    ],
+    "answer": "4/11",
+    "answerIndex": 1,
+    "explanation": "Total balls = 8 + 7 + 7 = 22. Favorable = 8. Probability = 8/22 = 4/11."
+  },
+  {
+    "id": "probability-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "subtopic": "Complement & Odds",
+    "question": "If the odds in favor of an event happening are 8 : 1, what is the probability that the event occurs?",
+    "options": [
+      "8/9",
+      "1/8",
+      "4/5",
+      "1/9"
+    ],
+    "answer": "8/9",
+    "answerIndex": 0,
+    "explanation": "Probability = a / (a + b) = 8 / (8 + 1) = 8/9."
+  }
+]

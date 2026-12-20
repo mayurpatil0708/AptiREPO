@@ -1,0 +1,52 @@
+{
+  "name": "ccpp-aptitude",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "data": "node scripts/build-data.mjs \"../APTI WEBSITE\" \"public/data\"",
+    "predev": "node scripts/ensure-data.mjs",
+    "dev": "vite",
+    "test:reference": "node --test tests/*.test.mjs",
+    "test:unit": "vitest run",
+    "typecheck:ref": "tsc -p tsconfig.reference.json",
+    "prebuild": "node scripts/ensure-data.mjs",
+    "build": "tsc -b && vite build && node scripts/budgets.mjs",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-is": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

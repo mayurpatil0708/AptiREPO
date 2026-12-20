@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "direction-sense-medium-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Rajesh walks 11 m towards West. Then turns left and walks 12 m. Then turns right and walks 9 m. Then turns left and walks 9 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "31 m, South-West",
+      "29 m, South-West",
+      "27 m, West",
+      "29 m, East"
+    ],
+    "answer": "29 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Coordinate trace: (0, 0) -> (-11, 0) -> (-11, -12) -> (-20, -12) -> (-20, -21). Distance = √((-20)² + (-21)²) = √841 = 29 m, and direction from (0, 0) to (-20, -21) is South-West."
+  },
+  {
+    "id": "direction-sense-medium-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Suresh is facing South. Turns 90° anticlockwise. Turns 45° clockwise. Turns 90° anticlockwise. Which direction is Suresh facing now?",
+    "options": [
+      "South-East",
+      "East",
+      "North-East",
+      "South-West"
+    ],
+    "answer": "North-East",
+    "answerIndex": 2,
+    "explanation": "Taking clockwise as positive: net rotation = -135°. Step-by-step: South -> -90° -> East -> +45° -> South-East -> -90° -> North-East. Hence, Suresh faces North-East."
+  },
+  {
+    "id": "direction-sense-medium-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North becomes South-East, and South-West becomes North, what will East become?",
+    "options": [
+      "South-West",
+      "North-West",
+      "West",
+      "North"
+    ],
+    "answer": "South-West",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 135° clockwise (3 steps of 45° clockwise). Applying the same shift to East gives South-West."
+  },
+  {
+    "id": "direction-sense-medium-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Vivek and Amit were talking to each other face-to-face at a crossing. If Vivek's shadow was exactly to the right of Vivek, which direction was Amit facing?",
+    "options": [
+      "South",
+      "North",
+      "West",
+      "East"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the right of Vivek, Vivek faces South. Because they face each other, Vivek faces South and Amit faces North. Hence, Amit faces North."
+  },
+  {
+    "id": "direction-sense-medium-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Ritesh and Mansi start from the same point. Ritesh walks 21 m West and then 24 m North. Mansi walks 49 m East. How far and in which direction is Ritesh from Mansi?",
+    "options": [
+      "72 m, North",
+      "74 m, South-West",
+      "74 m, North-West",
+      "76 m, North-West"
+    ],
+    "answer": "74 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Taking start as (0, 0): Ritesh is at (-21, 24) and Mansi is at (49, 0). Vector from Mansi to Ritesh is (-70, 24), giving distance √5476 = 74 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-medium-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Tanya walks 8 m towards West. Then turns left and walks 10 m. Then turns left and walks 20 m. Then turns towards West and walks 10 m. Then turns right and walks 8 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "3√2 m, South-East",
+      "2√2 m, North-East",
+      "√2 m, North-West",
+      "2√2 m, South-East"
+    ],
+    "answer": "2√2 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Coordinate trace: (0, 0) -> (-8, 0) -> (-8, -10) -> (12, -10) -> (2, -10) -> (2, -2). Distance = √((2)² + (-2)²) = √8 = 2√2 m, and direction from (0, 0) to (2, -2) is South-East."
+  },
+  {
+    "id": "direction-sense-medium-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Aishwarya is facing South-West. Turns 135° clockwise. Turns 45° anticlockwise. Turns 180° anticlockwise. Turns 45° clockwise. Which direction is Aishwarya facing now?",
+    "options": [
+      "West",
+      "South",
+      "North-West",
+      "South-West"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = -45°. Step-by-step: South-West -> +135° -> North -> -45° -> North-West -> -180° -> South-East -> +45° -> South. Hence, Aishwarya faces South."
+  },
+  {
+    "id": "direction-sense-medium-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If East becomes North-East, and West becomes South-West, what will South become?",
+    "options": [
+      "South-East",
+      "West",
+      "North",
+      "South-West"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 45° anticlockwise (7 steps of 45° clockwise). Applying the same shift to South gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Divya and Abhishek were talking to each other face-to-face at a crossing. If Divya's shadow was exactly to the right of Divya, which direction was Divya facing?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the right of Divya, Divya faces South. Because they face each other, Divya faces South and Abhishek faces North. Hence, Divya faces South."
+  },
+  {
+    "id": "direction-sense-medium-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Nikhil and Tarun start from the same point. Nikhil walks 20 m East and then 12 m North. Tarun walks 4 m East. How far and in which direction is Nikhil from Tarun?",
+    "options": [
+      "22 m, North-East",
+      "18 m, South",
+      "20 m, North-West",
+      "20 m, North-East"
+    ],
+    "answer": "20 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Taking start as (0, 0): Nikhil is at (20, 12) and Tarun is at (4, 0). Vector from Tarun to Nikhil is (16, 12), giving distance √400 = 20 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Kavya walks 12 m towards East. Then turns right and walks 5 m. Then turns left and walks 3 m. Then turns towards West and walks 9 m. Then turns left and walks 3 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "8 m, North-West",
+      "10 m, West",
+      "12 m, South-East",
+      "10 m, South-East"
+    ],
+    "answer": "10 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Coordinate trace: (0, 0) -> (12, 0) -> (12, -5) -> (15, -5) -> (6, -5) -> (6, -8). Distance = √((6)² + (-8)²) = √100 = 10 m, and direction from (0, 0) to (6, -8) is South-East."
+  },
+  {
+    "id": "direction-sense-medium-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Rohan is facing South. Turns 225° clockwise. Turns 45° clockwise. Turns 45° clockwise. Turns 270° anticlockwise. Which direction is Rohan facing now?",
+    "options": [
+      "North-West",
+      "North",
+      "East",
+      "South-West"
+    ],
+    "answer": "South-West",
+    "answerIndex": 3,
+    "explanation": "Taking clockwise as positive: net rotation = 45°. Step-by-step: South -> +225° -> North-East -> +45° -> East -> +45° -> South-East -> -270° -> South-West. Hence, Rohan faces South-West."
+  },
+  {
+    "id": "direction-sense-medium-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South-East becomes East, and North becomes North-West, what will South-West become?",
+    "options": [
+      "North-East",
+      "South-East",
+      "South",
+      "East"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "Every compass direction shifts by 45° anticlockwise (7 steps of 45° clockwise). Applying the same shift to South-West gives South."
+  },
+  {
+    "id": "direction-sense-medium-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Deepak and Sonal were talking to each other face-to-face at a crossing. If Sonal's shadow was exactly to the right of Sonal, which direction was Sonal facing?",
+    "options": [
+      "West",
+      "North",
+      "South",
+      "East"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the right of Sonal, Sonal faces North. Because they face each other, Deepak faces South and Sonal faces North. Hence, Sonal faces North."
+  },
+  {
+    "id": "direction-sense-medium-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Nandini and Komal start from the same point. Nandini walks 2 m West and then 12 m North. Komal walks 3 m East. How far and in which direction is Nandini from Komal?",
+    "options": [
+      "11 m, South-East",
+      "13 m, North-East",
+      "13 m, North-West",
+      "15 m, North-West"
+    ],
+    "answer": "13 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Taking start as (0, 0): Nandini is at (-2, 12) and Komal is at (3, 0). Vector from Komal to Nandini is (-5, 12), giving distance √169 = 13 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-medium-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Nandini walks 10 m towards West. Then turns left and walks 7 m. Then turns left and walks 52 m. Then turns left and walks 47 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "56 m, West",
+      "58 m, North-East",
+      "58 m, North",
+      "60 m, North-East"
+    ],
+    "answer": "58 m, North-East",
+    "answerIndex": 1,
+    "explanation": "Coordinate trace: (0, 0) -> (-10, 0) -> (-10, -7) -> (42, -7) -> (42, 40). Distance = √((42)² + (40)²) = √3364 = 58 m, and direction from (0, 0) to (42, 40) is North-East."
+  },
+  {
+    "id": "direction-sense-medium-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Shreya is facing West. Turns 270° clockwise. Turns 135° clockwise. Turns 225° anticlockwise. Which direction is Shreya facing now?",
+    "options": [
+      "South",
+      "North-West",
+      "East",
+      "West"
+    ],
+    "answer": "East",
+    "answerIndex": 2,
+    "explanation": "Taking clockwise as positive: net rotation = 180°. Step-by-step: West -> +270° -> South -> +135° -> North-West -> -225° -> East. Hence, Shreya faces East."
+  },
+  {
+    "id": "direction-sense-medium-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If East becomes South-West, and West becomes North-East, what will North become?",
+    "options": [
+      "South-East",
+      "South-West",
+      "South",
+      "West"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 135° clockwise (3 steps of 45° clockwise). Applying the same shift to North gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Rajesh and Aditi were talking to each other face-to-face at a crossing. If Rajesh's shadow was exactly to the left of Rajesh, which direction was Aditi facing?",
+    "options": [
+      "East",
+      "North",
+      "West",
+      "South"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the left of Rajesh, Rajesh faces South. Because they face each other, Rajesh faces South and Aditi faces North. Hence, Aditi faces North."
+  },
+  {
+    "id": "direction-sense-medium-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Aishwarya and Karthik start from the same point. Aishwarya walks 6 m East and then 12 m North. Karthik walks 1 m East. How far and in which direction is Aishwarya from Karthik?",
+    "options": [
+      "11 m, South",
+      "13 m, South-West",
+      "13 m, North-East",
+      "15 m, North-East"
+    ],
+    "answer": "13 m, North-East",
+    "answerIndex": 2,
+    "explanation": "Taking start as (0, 0): Aishwarya is at (6, 12) and Karthik is at (1, 0). Vector from Karthik to Aishwarya is (5, 12), giving distance √169 = 13 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Akshay walks 9 m towards East. Then turns left and walks 12 m. Then turns left and walks 1 m. Then turns left and walks 18 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "12 m, South-East",
+      "8 m, North-West",
+      "10 m, South-East",
+      "10 m, East"
+    ],
+    "answer": "10 m, South-East",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (9, 0) -> (9, 12) -> (8, 12) -> (8, -6). Distance = √((8)² + (-6)²) = √100 = 10 m, and direction from (0, 0) to (8, -6) is South-East."
+  },
+  {
+    "id": "direction-sense-medium-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Pooja is facing North. Turns 45° clockwise. Turns 225° anticlockwise. Turns 270° clockwise. Turns 90° anticlockwise. Which direction is Pooja facing now?",
+    "options": [
+      "North-West",
+      "North-East",
+      "South-East",
+      "North"
+    ],
+    "answer": "North",
+    "answerIndex": 3,
+    "explanation": "Taking clockwise as positive: net rotation = 0°. Step-by-step: North -> +45° -> North-East -> -225° -> South -> +270° -> East -> -90° -> North. Hence, Pooja faces North."
+  },
+  {
+    "id": "direction-sense-medium-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North-East becomes West, and West becomes South-East, what will North become?",
+    "options": [
+      "North-East",
+      "North",
+      "South",
+      "South-West"
+    ],
+    "answer": "South-West",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 135° anticlockwise (5 steps of 45° clockwise). Applying the same shift to North gives South-West."
+  },
+  {
+    "id": "direction-sense-medium-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Sonal and Anjali were talking to each other face-to-face at a crossing. If Anjali's shadow was exactly to the left of Anjali, which direction was Anjali facing?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the left of Anjali, Anjali faces North. Because they face each other, Sonal faces South and Anjali faces North. Hence, Anjali faces North."
+  },
+  {
+    "id": "direction-sense-medium-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Dev and Nikhil start from the same point. Dev walks 9 m East and then 14 m North. Nikhil walks 39 m West. How far and in which direction is Dev from Nikhil?",
+    "options": [
+      "50 m, North-East",
+      "52 m, North-East",
+      "50 m, East",
+      "48 m, North"
+    ],
+    "answer": "50 m, North-East",
+    "answerIndex": 0,
+    "explanation": "Taking start as (0, 0): Dev is at (9, 14) and Nikhil is at (-39, 0). Vector from Nikhil to Dev is (48, 14), giving distance √2500 = 50 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Harsh walks 12 m towards West. Then turns left and walks 3 m. Then turns left and walks 2 m. Then turns left and walks 13 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "10√2 m, South",
+      "11√2 m, North-West",
+      "10√2 m, North-West",
+      "9√2 m, West"
+    ],
+    "answer": "10√2 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (-12, 0) -> (-12, -3) -> (-10, -3) -> (-10, 10). Distance = √((-10)² + (10)²) = √200 = 10√2 m, and direction from (0, 0) to (-10, 10) is North-West."
+  },
+  {
+    "id": "direction-sense-medium-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Nitin is facing West. Turns 45° clockwise. Turns 45° clockwise. Turns 90° anticlockwise. Turns 45° clockwise. Which direction is Nitin facing now?",
+    "options": [
+      "North-East",
+      "North-West",
+      "West",
+      "South-East"
+    ],
+    "answer": "North-West",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = 45°. Step-by-step: West -> +45° -> North-West -> +45° -> North -> -90° -> West -> +45° -> North-West. Hence, Nitin faces North-West."
+  },
+  {
+    "id": "direction-sense-medium-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North-East becomes South, and East becomes South-West, what will West become?",
+    "options": [
+      "South-East",
+      "South-West",
+      "South",
+      "North-East"
+    ],
+    "answer": "North-East",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 135° clockwise (3 steps of 45° clockwise). Applying the same shift to West gives North-East."
+  },
+  {
+    "id": "direction-sense-medium-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Nandini and Harsh were talking to each other face-to-face at a crossing. If Harsh's shadow was exactly to the right of Harsh, which direction was Nandini facing?",
+    "options": [
+      "East",
+      "North",
+      "West",
+      "South"
+    ],
+    "answer": "South",
+    "answerIndex": 3,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the right of Harsh, Harsh faces North. Because they face each other, Nandini faces South and Harsh faces North. Hence, Nandini faces South."
+  },
+  {
+    "id": "direction-sense-medium-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Meera and Pallavi start from the same point. Meera walks 2 m West and then 10 m South. Pallavi walks 22 m East. How far and in which direction is Meera from Pallavi?",
+    "options": [
+      "28 m, South-West",
+      "26 m, South-West",
+      "24 m, South",
+      "26 m, South-East"
+    ],
+    "answer": "26 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Taking start as (0, 0): Meera is at (-2, -10) and Pallavi is at (22, 0). Vector from Pallavi to Meera is (-24, -10), giving distance √676 = 26 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-medium-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Kavya walks 8 m towards North. Then turns right and walks 8 m. Then turns right and walks 28 m. Then turns left and walks 2 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "10√5 m, West",
+      "10√5 m, South-East",
+      "11√5 m, South-East",
+      "9√5 m, North-West"
+    ],
+    "answer": "10√5 m, South-East",
+    "answerIndex": 1,
+    "explanation": "Coordinate trace: (0, 0) -> (0, 8) -> (8, 8) -> (8, -20) -> (10, -20). Distance = √((10)² + (-20)²) = √500 = 10√5 m, and direction from (0, 0) to (10, -20) is South-East."
+  },
+  {
+    "id": "direction-sense-medium-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Mansi is facing South-East. Turns 225° anticlockwise. Turns 45° clockwise. Turns 90° clockwise. Turns 225° anticlockwise. Which direction is Mansi facing now?",
+    "options": [
+      "North",
+      "South",
+      "South-West",
+      "South-East"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = -315°. Step-by-step: South-East -> -225° -> West -> +45° -> North-West -> +90° -> North-East -> -225° -> South. Hence, Mansi faces South."
+  },
+  {
+    "id": "direction-sense-medium-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If West becomes North, and North-East becomes South-East, what will South-East become?",
+    "options": [
+      "North-West",
+      "South-West",
+      "North-East",
+      "South"
+    ],
+    "answer": "South-West",
+    "answerIndex": 1,
+    "explanation": "Every compass direction shifts by 90° clockwise (2 steps of 45° clockwise). Applying the same shift to South-East gives South-West."
+  },
+  {
+    "id": "direction-sense-medium-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Shruti and Karthik were talking to each other face-to-face at a crossing. If Shruti's shadow was exactly to the left of Shruti, which direction was Shruti facing?",
+    "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "answer": "South",
+    "answerIndex": 0,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the left of Shruti, Shruti faces South. Because they face each other, Shruti faces South and Karthik faces North. Hence, Shruti faces South."
+  },
+  {
+    "id": "direction-sense-medium-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Anjali and Pooja start from the same point. Anjali walks 4 m West and then 70 m North. Pooja walks 20 m East. How far and in which direction is Anjali from Pooja?",
+    "options": [
+      "76 m, North-West",
+      "74 m, East",
+      "74 m, North-West",
+      "72 m, West"
+    ],
+    "answer": "74 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Taking start as (0, 0): Anjali is at (-4, 70) and Pooja is at (20, 0). Vector from Pooja to Anjali is (-24, 70), giving distance √5476 = 74 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-medium-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Gaurav walks 8 m towards South. Then turns right and walks 7 m. Then turns right and walks 93 m. Then turns towards South and walks 5 m. Then turns right and walks 11 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "82 m, West",
+      "84 m, North-West",
+      "80 m, South",
+      "82 m, North-West"
+    ],
+    "answer": "82 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Coordinate trace: (0, 0) -> (0, -8) -> (-7, -8) -> (-7, 85) -> (-7, 80) -> (-18, 80). Distance = √((-18)² + (80)²) = √6724 = 82 m, and direction from (0, 0) to (-18, 80) is North-West."
+  },
+  {
+    "id": "direction-sense-medium-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Nisha is facing East. Turns 225° clockwise. Turns 45° anticlockwise. Turns 135° anticlockwise. Which direction is Nisha facing now?",
+    "options": [
+      "North",
+      "West",
+      "East",
+      "South-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 3,
+    "explanation": "Taking clockwise as positive: net rotation = 45°. Step-by-step: East -> +225° -> North-West -> -45° -> West -> -135° -> South-East. Hence, Nisha faces South-East."
+  },
+  {
+    "id": "direction-sense-medium-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North-East becomes South, and East becomes South-West, what will South become?",
+    "options": [
+      "North-West",
+      "West",
+      "South-East",
+      "North"
+    ],
+    "answer": "North-West",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 135° clockwise (3 steps of 45° clockwise). Applying the same shift to South gives North-West."
+  },
+  {
+    "id": "direction-sense-medium-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Pooja and Bhavna were talking to each other face-to-face at a crossing. If Pooja's shadow was exactly to the left of Pooja, which direction was Pooja facing?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the left of Pooja, Pooja faces South. Because they face each other, Pooja faces South and Bhavna faces North. Hence, Pooja faces South."
+  },
+  {
+    "id": "direction-sense-medium-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Varun and Amit start from the same point. Varun walks 6 m East and then 12 m North. Amit walks 1 m East. How far and in which direction is Varun from Amit?",
+    "options": [
+      "11 m, North",
+      "13 m, South-West",
+      "15 m, North-East",
+      "13 m, North-East"
+    ],
+    "answer": "13 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Taking start as (0, 0): Varun is at (6, 12) and Amit is at (1, 0). Vector from Amit to Varun is (5, 12), giving distance √169 = 13 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Dhruv walks 5 m towards North. Then turns right and walks 9 m. Then turns left and walks 7 m. Then turns towards South and walks 3 m. Then turns left and walks 31 m. What is the shortest distance between Dhruv's starting and ending points?",
+    "options": [
+      "38 m",
+      "51 m",
+      "41 m",
+      "37 m"
+    ],
+    "answer": "41 m",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (0, 5) -> (9, 5) -> (9, 12) -> (9, 9) -> (40, 9). Shortest distance = √((40)² + (9)²) = √1681 = 41 m."
+  },
+  {
+    "id": "direction-sense-medium-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Arjun is facing North. Turns 270° anticlockwise. Turns 90° clockwise. Turns 180° anticlockwise. Which direction is Arjun facing now?",
+    "options": [
+      "North-East",
+      "North",
+      "East",
+      "North-West"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = -360°. Step-by-step: North -> -270° -> East -> +90° -> South -> -180° -> North. Hence, Arjun faces North."
+  },
+  {
+    "id": "direction-sense-medium-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South-West becomes West, and North-East becomes East, what will South-East become?",
+    "options": [
+      "North-East",
+      "North",
+      "South-East",
+      "South"
+    ],
+    "answer": "South",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 45° clockwise (1 steps of 45° clockwise). Applying the same shift to South-East gives South."
+  },
+  {
+    "id": "direction-sense-medium-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Sameer and Priya were talking to each other face-to-face at a crossing. If Sameer's shadow was exactly to the right of Sameer, which direction was Priya facing?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the right of Sameer, Sameer faces North. Because they face each other, Sameer faces North and Priya faces South. Hence, Priya faces South."
+  },
+  {
+    "id": "direction-sense-medium-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Tarun and Karthik start from the same point. Tarun walks 27 m East and then 70 m North. Karthik walks 3 m East. How far and in which direction is Tarun from Karthik?",
+    "options": [
+      "74 m, North-East",
+      "72 m, South-East",
+      "74 m, East",
+      "76 m, North-East"
+    ],
+    "answer": "74 m, North-East",
+    "answerIndex": 0,
+    "explanation": "Taking start as (0, 0): Tarun is at (27, 70) and Karthik is at (3, 0). Vector from Karthik to Tarun is (24, 70), giving distance √5476 = 74 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Dhruv walks 4 m towards South. Then turns left and walks 4 m. Then turns left and walks 53 m. Then turns towards South and walks 7 m. Then turns right and walks 44 m. What is the shortest distance between Dhruv's starting and ending points?",
+    "options": [
+      "58 m",
+      "63 m",
+      "62 m",
+      "57 m"
+    ],
+    "answer": "58 m",
+    "answerIndex": 0,
+    "explanation": "Coordinate trace: (0, 0) -> (0, -4) -> (4, -4) -> (4, 49) -> (4, 42) -> (-40, 42). Shortest distance = √((-40)² + (42)²) = √3364 = 58 m."
+  },
+  {
+    "id": "direction-sense-medium-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Abhishek is facing North-West. Turns 90° anticlockwise. Turns 45° clockwise. Turns 225° anticlockwise. Which direction is Abhishek facing now?",
+    "options": [
+      "North-East",
+      "North",
+      "South",
+      "East"
+    ],
+    "answer": "North-East",
+    "answerIndex": 0,
+    "explanation": "Taking clockwise as positive: net rotation = -270°. Step-by-step: North-West -> -90° -> South-West -> +45° -> West -> -225° -> North-East. Hence, Abhishek faces North-East."
+  },
+  {
+    "id": "direction-sense-medium-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South-West becomes East, and North-East becomes West, what will West become?",
+    "options": [
+      "South",
+      "North",
+      "West",
+      "South-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 135° anticlockwise (5 steps of 45° clockwise). Applying the same shift to West gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Amit and Dhruv were talking to each other face-to-face at a crossing. If Dhruv's shadow was exactly to the left of Dhruv, which direction was Dhruv facing?",
+    "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the left of Dhruv, Dhruv faces South. Because they face each other, Amit faces North and Dhruv faces South. Hence, Dhruv faces South."
+  },
+  {
+    "id": "direction-sense-medium-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Neha and Vikram start from the same point. Neha walks 36 m East and then 14 m South. Vikram walks 12 m West. How far and in which direction is Neha from Vikram?",
+    "options": [
+      "50 m, South",
+      "50 m, South-East",
+      "52 m, South-East",
+      "48 m, East"
+    ],
+    "answer": "50 m, South-East",
+    "answerIndex": 1,
+    "explanation": "Taking start as (0, 0): Neha is at (36, -14) and Vikram is at (-12, 0). Vector from Vikram to Neha is (48, -14), giving distance √2500 = 50 m and direction South-East."
+  },
+  {
+    "id": "direction-sense-medium-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Rahul walks 3 m towards South. Then turns right and walks 11 m. Then turns left and walks 13 m. Then turns left and walks 41 m. What is the shortest distance between Rahul's starting and ending points?",
+    "options": [
+      "34 m",
+      "39 m",
+      "44 m",
+      "37 m"
+    ],
+    "answer": "34 m",
+    "answerIndex": 0,
+    "explanation": "Coordinate trace: (0, 0) -> (0, -3) -> (-11, -3) -> (-11, -16) -> (30, -16). Shortest distance = √((30)² + (-16)²) = √1156 = 34 m."
+  },
+  {
+    "id": "direction-sense-medium-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Ritu is facing South-East. Turns 225° anticlockwise. Turns 270° anticlockwise. Turns 180° clockwise. Which direction is Ritu facing now?",
+    "options": [
+      "North",
+      "West",
+      "South",
+      "South-East"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "Taking clockwise as positive: net rotation = -315°. Step-by-step: South-East -> -225° -> West -> -270° -> North -> +180° -> South. Hence, Ritu faces South."
+  },
+  {
+    "id": "direction-sense-medium-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North becomes South-West, and South-West becomes East, what will South-East become?",
+    "options": [
+      "North-East",
+      "North",
+      "North-West",
+      "South"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "Every compass direction shifts by 135° anticlockwise (5 steps of 45° clockwise). Applying the same shift to South-East gives North."
+  },
+  {
+    "id": "direction-sense-medium-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Saurabh and Yash were talking to each other face-to-face at a crossing. If Yash's shadow was exactly to the right of Yash, which direction was Yash facing?",
+    "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "answer": "South",
+    "answerIndex": 0,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the right of Yash, Yash faces South. Because they face each other, Saurabh faces North and Yash faces South. Hence, Yash faces South."
+  },
+  {
+    "id": "direction-sense-medium-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Nitin and Pankaj start from the same point. Nitin walks 8 m West and then 16 m South. Pankaj walks 22 m East. How far and in which direction is Nitin from Pankaj?",
+    "options": [
+      "34 m, South-East",
+      "34 m, South-West",
+      "32 m, East",
+      "36 m, South-West"
+    ],
+    "answer": "34 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Taking start as (0, 0): Nitin is at (-8, -16) and Pankaj is at (22, 0). Vector from Pankaj to Nitin is (-30, -16), giving distance √1156 = 34 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-medium-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Arjun walks 7 m towards West. Then turns right and walks 5 m. Then turns right and walks 21 m. Then turns towards West and walks 5 m. Then turns left and walks 45 m. What is the shortest distance between Arjun's starting and ending points?",
+    "options": [
+      "41 m",
+      "47 m",
+      "40 m",
+      "43 m"
+    ],
+    "answer": "41 m",
+    "answerIndex": 0,
+    "explanation": "Coordinate trace: (0, 0) -> (-7, 0) -> (-7, 5) -> (14, 5) -> (9, 5) -> (9, -40). Shortest distance = √((9)² + (-40)²) = √1681 = 41 m."
+  },
+  {
+    "id": "direction-sense-medium-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Shruti is facing South-East. Turns 180° anticlockwise. Turns 135° clockwise. Turns 90° clockwise. Turns 180° anticlockwise. Which direction is Shruti facing now?",
+    "options": [
+      "South",
+      "East",
+      "South-West",
+      "North"
+    ],
+    "answer": "North",
+    "answerIndex": 3,
+    "explanation": "Taking clockwise as positive: net rotation = -135°. Step-by-step: South-East -> -180° -> North-West -> +135° -> East -> +90° -> South -> -180° -> North. Hence, Shruti faces North."
+  },
+  {
+    "id": "direction-sense-medium-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North-East becomes South-East, and South-East becomes South-West, what will South become?",
+    "options": [
+      "North",
+      "North-West",
+      "South-East",
+      "West"
+    ],
+    "answer": "West",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 90° clockwise (2 steps of 45° clockwise). Applying the same shift to South gives West."
+  },
+  {
+    "id": "direction-sense-medium-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Meera and Radhika were talking to each other face-to-face at a crossing. If Meera's shadow was exactly to the left of Meera, which direction was Radhika facing?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the left of Meera, Meera faces North. Because they face each other, Meera faces North and Radhika faces South. Hence, Radhika faces South."
+  },
+  {
+    "id": "direction-sense-medium-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Suresh and Rahul start from the same point. Suresh walks 7 m East and then 10 m North. Rahul walks 17 m West. How far and in which direction is Suresh from Rahul?",
+    "options": [
+      "24 m, South",
+      "26 m, North-East",
+      "26 m, West",
+      "28 m, North-East"
+    ],
+    "answer": "26 m, North-East",
+    "answerIndex": 1,
+    "explanation": "Taking start as (0, 0): Suresh is at (7, 10) and Rahul is at (-17, 0). Vector from Rahul to Suresh is (24, 10), giving distance √676 = 26 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Aishwarya walks 10 m towards South. Then turns left and walks 12 m. Then turns left and walks 58 m. Then turns left and walks 26 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "48 m, North",
+      "52 m, North-West",
+      "50 m, North-West",
+      "50 m, South-West"
+    ],
+    "answer": "50 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (0, -10) -> (12, -10) -> (12, 48) -> (-14, 48). Distance = √((-14)² + (48)²) = √2500 = 50 m, and direction from (0, 0) to (-14, 48) is North-West."
+  },
+  {
+    "id": "direction-sense-medium-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Shreya is facing North-East. Turns 90° anticlockwise. Turns 135° clockwise. Turns 180° anticlockwise. Which direction is Shreya facing now?",
+    "options": [
+      "South",
+      "North-West",
+      "West",
+      "East"
+    ],
+    "answer": "West",
+    "answerIndex": 2,
+    "explanation": "Taking clockwise as positive: net rotation = -135°. Step-by-step: North-East -> -90° -> North-West -> +135° -> East -> -180° -> West. Hence, Shreya faces West."
+  },
+  {
+    "id": "direction-sense-medium-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North-West becomes South-West, and South becomes East, what will South-West become?",
+    "options": [
+      "South-East",
+      "West",
+      "North-East",
+      "North-West"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 90° anticlockwise (6 steps of 45° clockwise). Applying the same shift to South-West gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Kriti and Kunal were talking to each other face-to-face at a crossing. If Kriti's shadow was exactly to the left of Kriti, which direction was Kunal facing?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": "South",
+    "answerIndex": 3,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the left of Kriti, Kriti faces North. Because they face each other, Kriti faces North and Kunal faces South. Hence, Kunal faces South."
+  },
+  {
+    "id": "direction-sense-medium-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Aditya and Aishwarya start from the same point. Aditya walks 35 m East and then 42 m North. Aishwarya walks 5 m West. How far and in which direction is Aditya from Aishwarya?",
+    "options": [
+      "58 m, South-East",
+      "60 m, North-East",
+      "56 m, North",
+      "58 m, North-East"
+    ],
+    "answer": "58 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Taking start as (0, 0): Aditya is at (35, 42) and Aishwarya is at (-5, 0). Vector from Aishwarya to Aditya is (40, 42), giving distance √3364 = 58 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-medium-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Tanya is facing West. Turns 270° anticlockwise. Turns 225° anticlockwise. Turns 270° anticlockwise. Turns 225° clockwise. Which direction is Tanya facing now?",
+    "options": [
+      "South",
+      "South-East",
+      "East",
+      "North-West"
+    ],
+    "answer": "East",
+    "answerIndex": 2,
+    "explanation": "Taking clockwise as positive: net rotation = -540°. Step-by-step: West -> -270° -> North -> -225° -> South-East -> -270° -> South-West -> +225° -> East. Hence, Tanya faces East."
+  },
+  {
+    "id": "direction-sense-medium-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South-West becomes South, and West becomes South-West, what will North become?",
+    "options": [
+      "West",
+      "East",
+      "South",
+      "North-West"
+    ],
+    "answer": "North-West",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 45° anticlockwise (7 steps of 45° clockwise). Applying the same shift to North gives North-West."
+  },
+  {
+    "id": "direction-sense-medium-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Isha and Vivek were talking to each other face-to-face at a crossing. If Isha's shadow was exactly to the right of Isha, which direction was Isha facing?",
+    "options": [
+      "West",
+      "South",
+      "East",
+      "North"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the right of Isha, Isha faces South. Because they face each other, Isha faces South and Vivek faces North. Hence, Isha faces South."
+  },
+  {
+    "id": "direction-sense-medium-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Yash and Divya start from the same point. Yash walks 17 m West and then 18 m North. Divya walks 63 m East. How far and in which direction is Yash from Divya?",
+    "options": [
+      "82 m, South-East",
+      "84 m, North-West",
+      "82 m, North-West",
+      "80 m, North"
+    ],
+    "answer": "82 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Taking start as (0, 0): Yash is at (-17, 18) and Divya is at (63, 0). Vector from Divya to Yash is (-80, 18), giving distance √6724 = 82 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-medium-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Chetan walks 9 m towards East. Then turns left and walks 10 m. Then turns towards South and walks 0 m. Then turns right and walks 5 m. Then turns left and walks 14 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "3√2 m, West",
+      "5√2 m, South-East",
+      "4√2 m, South-East",
+      "4√2 m, North-East"
+    ],
+    "answer": "4√2 m, South-East",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (9, 0) -> (9, 10) -> (9, 10) -> (4, 10) -> (4, -4). Distance = √((4)² + (-4)²) = √32 = 4√2 m, and direction from (0, 0) to (4, -4) is South-East."
+  },
+  {
+    "id": "direction-sense-medium-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Chetan is facing West. Turns 45° clockwise. Turns 45° clockwise. Turns 45° anticlockwise. Which direction is Chetan facing now?",
+    "options": [
+      "North-West",
+      "West",
+      "South",
+      "East"
+    ],
+    "answer": "North-West",
+    "answerIndex": 0,
+    "explanation": "Taking clockwise as positive: net rotation = 45°. Step-by-step: West -> +45° -> North-West -> +45° -> North -> -45° -> North-West. Hence, Chetan faces North-West."
+  },
+  {
+    "id": "direction-sense-medium-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If West becomes South-East, and East becomes North-West, what will North-West become?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "South-East"
+    ],
+    "answer": "South",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 135° anticlockwise (5 steps of 45° clockwise). Applying the same shift to North-West gives South."
+  },
+  {
+    "id": "direction-sense-medium-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Shreya and Harsh were talking to each other face-to-face at a crossing. If Harsh's shadow was exactly to the left of Harsh, which direction was Harsh facing?",
+    "options": [
+      "West",
+      "East",
+      "North",
+      "South"
+    ],
+    "answer": "North",
+    "answerIndex": 2,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the left of Harsh, Harsh faces North. Because they face each other, Shreya faces South and Harsh faces North. Hence, Harsh faces North."
+  },
+  {
+    "id": "direction-sense-medium-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Pooja and Shruti start from the same point. Pooja walks 14 m East and then 16 m South. Shruti walks 2 m East. How far and in which direction is Pooja from Shruti?",
+    "options": [
+      "20 m, North-West",
+      "18 m, South",
+      "22 m, South-East",
+      "20 m, South-East"
+    ],
+    "answer": "20 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Taking start as (0, 0): Pooja is at (14, -16) and Shruti is at (2, 0). Vector from Shruti to Pooja is (12, -16), giving distance √400 = 20 m and direction South-East."
+  },
+  {
+    "id": "direction-sense-medium-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Harsh walks 9 m towards West. Then turns right and walks 8 m. Then turns right and walks 3 m. Then turns right and walks 16 m. What is the shortest distance between Harsh's starting and ending points?",
+    "options": [
+      "6 m",
+      "7 m",
+      "16 m",
+      "10 m"
+    ],
+    "answer": "10 m",
+    "answerIndex": 3,
+    "explanation": "Coordinate trace: (0, 0) -> (-9, 0) -> (-9, 8) -> (-6, 8) -> (-6, -8). Shortest distance = √((-6)² + (-8)²) = √100 = 10 m."
+  },
+  {
+    "id": "direction-sense-medium-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Chetan is facing North-West. Turns 90° clockwise. Turns 90° clockwise. Turns 180° clockwise. Turns 90° anticlockwise. Which direction is Chetan facing now?",
+    "options": [
+      "South",
+      "South-West",
+      "North-West",
+      "East"
+    ],
+    "answer": "South-West",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = 270°. Step-by-step: North-West -> +90° -> North-East -> +90° -> South-East -> +180° -> North-West -> -90° -> South-West. Hence, Chetan faces South-West."
+  },
+  {
+    "id": "direction-sense-medium-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South becomes North-West, and North-West becomes East, what will North become?",
+    "options": [
+      "North",
+      "South",
+      "South-West",
+      "South-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 135° clockwise (3 steps of 45° clockwise). Applying the same shift to North gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Arjun and Saurabh were talking to each other face-to-face at a crossing. If Saurabh's shadow was exactly to the right of Saurabh, which direction was Arjun facing?",
+    "options": [
+      "South",
+      "North",
+      "West",
+      "East"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the right of Saurabh, Saurabh faces South. Because they face each other, Arjun faces North and Saurabh faces South. Hence, Arjun faces North."
+  },
+  {
+    "id": "direction-sense-medium-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Pooja and Kunal start from the same point. Pooja walks 7 m West and then 12 m South. Kunal walks 2 m West. How far and in which direction is Pooja from Kunal?",
+    "options": [
+      "15 m, South-West",
+      "13 m, South-West",
+      "11 m, East",
+      "13 m, South-East"
+    ],
+    "answer": "13 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Taking start as (0, 0): Pooja is at (-7, -12) and Kunal is at (-2, 0). Vector from Kunal to Pooja is (-5, -12), giving distance √169 = 13 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-medium-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Siddharth walks 10 m towards South. Then turns right and walks 4 m. Then turns right and walks 16 m. Then turns right and walks 12 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "10 m, North-East",
+      "8 m, South-East",
+      "12 m, North-East",
+      "10 m, North"
+    ],
+    "answer": "10 m, North-East",
+    "answerIndex": 0,
+    "explanation": "Coordinate trace: (0, 0) -> (0, -10) -> (-4, -10) -> (-4, 6) -> (8, 6). Distance = √((8)² + (6)²) = √100 = 10 m, and direction from (0, 0) to (8, 6) is North-East."
+  },
+  {
+    "id": "direction-sense-medium-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Tanvi is facing West. Turns 270° anticlockwise. Turns 180° clockwise. Turns 135° clockwise. Turns 135° anticlockwise. Which direction is Tanvi facing now?",
+    "options": [
+      "South-East",
+      "South",
+      "East",
+      "North-West"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = -90°. Step-by-step: West -> -270° -> North -> +180° -> South -> +135° -> North-West -> -135° -> South. Hence, Tanvi faces South."
+  },
+  {
+    "id": "direction-sense-medium-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South-West becomes South, and North becomes North-West, what will South become?",
+    "options": [
+      "South-East",
+      "West",
+      "East",
+      "North-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 45° anticlockwise (7 steps of 45° clockwise). Applying the same shift to South gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One morning after sunrise, Tanya and Amit were talking to each other face-to-face at a crossing. If Amit's shadow was exactly to the left of Amit, which direction was Amit facing?",
+    "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "answer": "North",
+    "answerIndex": 3,
+    "explanation": "In the morning, shadows fall towards the West. Since this is to the left of Amit, Amit faces North. Because they face each other, Tanya faces South and Amit faces North. Hence, Amit faces North."
+  },
+  {
+    "id": "direction-sense-medium-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Komal and Abhishek start from the same point. Komal walks 15 m West and then 70 m North. Abhishek walks 9 m East. How far and in which direction is Komal from Abhishek?",
+    "options": [
+      "74 m, South-East",
+      "76 m, North-West",
+      "72 m, South",
+      "74 m, North-West"
+    ],
+    "answer": "74 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Taking start as (0, 0): Komal is at (-15, 70) and Abhishek is at (9, 0). Vector from Abhishek to Komal is (-24, 70), giving distance √5476 = 74 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-medium-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Ananya walks 6 m towards East. Then turns right and walks 4 m. Then turns left and walks 2 m. Then turns left and walks 19 m. How far and in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "17 m, East",
+      "19 m, North-East",
+      "15 m, South-East",
+      "17 m, North-East"
+    ],
+    "answer": "17 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Coordinate trace: (0, 0) -> (6, 0) -> (6, -4) -> (8, -4) -> (8, 15). Distance = √((8)² + (15)²) = √289 = 17 m, and direction from (0, 0) to (8, 15) is North-East."
+  },
+  {
+    "id": "direction-sense-medium-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Tejas is facing South-East. Turns 225° anticlockwise. Turns 180° clockwise. Turns 180° anticlockwise. Turns 45° clockwise. Which direction is Tejas facing now?",
+    "options": [
+      "East",
+      "North-West",
+      "South-West",
+      "South-East"
+    ],
+    "answer": "North-West",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = -180°. Step-by-step: South-East -> -225° -> West -> +180° -> East -> -180° -> West -> +45° -> North-West. Hence, Tejas faces North-West."
+  },
+  {
+    "id": "direction-sense-medium-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South becomes North-East, and North-East becomes West, what will West become?",
+    "options": [
+      "South",
+      "North-East",
+      "West",
+      "South-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 3,
+    "explanation": "Every compass direction shifts by 135° anticlockwise (5 steps of 45° clockwise). Applying the same shift to West gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Ankit and Nandini were talking to each other face-to-face at a crossing. If Nandini's shadow was exactly to the left of Nandini, which direction was Ankit facing?",
+    "options": [
+      "West",
+      "North",
+      "East",
+      "South"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the left of Nandini, Nandini faces South. Because they face each other, Ankit faces North and Nandini faces South. Hence, Ankit faces North."
+  },
+  {
+    "id": "direction-sense-medium-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Sandeep and Gaurav start from the same point. Sandeep walks 5 m West and then 12 m South. Gaurav walks 30 m East. How far and in which direction is Sandeep from Gaurav?",
+    "options": [
+      "39 m, South-West",
+      "37 m, South-West",
+      "35 m, South-East",
+      "37 m, North"
+    ],
+    "answer": "37 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Taking start as (0, 0): Sandeep is at (-5, -12) and Gaurav is at (30, 0). Vector from Gaurav to Sandeep is (-35, -12), giving distance √1369 = 37 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-medium-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Ritesh walks 12 m towards East. Then turns right and walks 8 m. Then turns right and walks 20 m. Then turns right and walks 14 m. What is the shortest distance between Ritesh's starting and ending points?",
+    "options": [
+      "18 m",
+      "6 m",
+      "10 m",
+      "8 m"
+    ],
+    "answer": "10 m",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (12, 0) -> (12, -8) -> (-8, -8) -> (-8, 6). Shortest distance = √((-8)² + (6)²) = √100 = 10 m."
+  },
+  {
+    "id": "direction-sense-medium-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Shreya is facing South. Turns 135° anticlockwise. Turns 180° anticlockwise. Turns 180° anticlockwise. Turns 135° anticlockwise. Which direction is Shreya facing now?",
+    "options": [
+      "South",
+      "North-West",
+      "South-West",
+      "West"
+    ],
+    "answer": "West",
+    "answerIndex": 3,
+    "explanation": "Taking clockwise as positive: net rotation = -630°. Step-by-step: South -> -135° -> North-East -> -180° -> South-West -> -180° -> North-East -> -135° -> West. Hence, Shreya faces West."
+  },
+  {
+    "id": "direction-sense-medium-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If North-West becomes South-West, and East becomes North, what will South-West become?",
+    "options": [
+      "South-East",
+      "North-West",
+      "South-West",
+      "North"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "Every compass direction shifts by 90° anticlockwise (6 steps of 45° clockwise). Applying the same shift to South-West gives South-East."
+  },
+  {
+    "id": "direction-sense-medium-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Varun and Pankaj were talking to each other face-to-face at a crossing. If Pankaj's shadow was exactly to the left of Pankaj, which direction was Varun facing?",
+    "options": [
+      "South",
+      "North",
+      "West",
+      "East"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the left of Pankaj, Pankaj faces South. Because they face each other, Varun faces North and Pankaj faces South. Hence, Varun faces North."
+  },
+  {
+    "id": "direction-sense-medium-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Vaishali and Kunal start from the same point. Vaishali walks 7 m West and then 6 m North. Kunal walks 1 m East. How far and in which direction is Vaishali from Kunal?",
+    "options": [
+      "10 m, North-West",
+      "10 m, South-East",
+      "12 m, North-West",
+      "8 m, East"
+    ],
+    "answer": "10 m, North-West",
+    "answerIndex": 0,
+    "explanation": "Taking start as (0, 0): Vaishali is at (-7, 6) and Kunal is at (1, 0). Vector from Kunal to Vaishali is (-8, 6), giving distance √100 = 10 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-medium-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Aarav walks 10 m towards East. Then turns left and walks 6 m. Then turns left and walks 2 m. Then turns left and walks 12 m. What is the shortest distance between Aarav's starting and ending points?",
+    "options": [
+      "10 m",
+      "13 m",
+      "5 m",
+      "18 m"
+    ],
+    "answer": "10 m",
+    "answerIndex": 0,
+    "explanation": "Coordinate trace: (0, 0) -> (10, 0) -> (10, 6) -> (8, 6) -> (8, -6). Shortest distance = √((8)² + (-6)²) = √100 = 10 m."
+  },
+  {
+    "id": "direction-sense-medium-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Angular / Degree Turns",
+    "question": "Sneha is facing South-East. Turns 90° anticlockwise. Turns 135° anticlockwise. Turns 270° anticlockwise. Which direction is Sneha facing now?",
+    "options": [
+      "South",
+      "North",
+      "South-West",
+      "East"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "Taking clockwise as positive: net rotation = -495°. Step-by-step: South-East -> -90° -> North-East -> -135° -> West -> -270° -> North. Hence, Sneha faces North."
+  },
+  {
+    "id": "direction-sense-medium-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Rotated Compass",
+    "question": "If South becomes South-East, and West becomes South-West, what will South-East become?",
+    "options": [
+      "North-East",
+      "South",
+      "East",
+      "North"
+    ],
+    "answer": "East",
+    "answerIndex": 2,
+    "explanation": "Every compass direction shifts by 45° anticlockwise (7 steps of 45° clockwise). Applying the same shift to South-East gives East."
+  },
+  {
+    "id": "direction-sense-medium-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two-Person Shadow Puzzle",
+    "question": "One evening before sunset, Pallavi and Yash were talking to each other face-to-face at a crossing. If Yash's shadow was exactly to the right of Yash, which direction was Pallavi facing?",
+    "options": [
+      "East",
+      "South",
+      "North",
+      "West"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadows fall towards the East. Since this is to the right of Yash, Yash faces North. Because they face each other, Pallavi faces South and Yash faces North. Hence, Pallavi faces South."
+  },
+  {
+    "id": "direction-sense-medium-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Two Walkers Distance",
+    "question": "Deepak and Ritesh start from the same point. Deepak walks 13 m East and then 42 m South. Ritesh walks 27 m West. How far and in which direction is Deepak from Ritesh?",
+    "options": [
+      "60 m, South-East",
+      "56 m, South-West",
+      "58 m, West",
+      "58 m, South-East"
+    ],
+    "answer": "58 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Taking start as (0, 0): Deepak is at (13, -42) and Ritesh is at (-27, 0). Vector from Ritesh to Deepak is (40, -42), giving distance √3364 = 58 m and direction South-East."
+  },
+  {
+    "id": "direction-sense-medium-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "medium",
+    "subtopic": "Multi-leg Distance & Direction",
+    "question": "Varun walks 5 m towards East. Then turns left and walks 10 m. Then turns right and walks 17 m. Then turns towards West and walks 10 m. Then turns left and walks 26 m. What is the shortest distance between Varun's starting and ending points?",
+    "options": [
+      "15 m",
+      "19 m",
+      "20 m",
+      "17 m"
+    ],
+    "answer": "20 m",
+    "answerIndex": 2,
+    "explanation": "Coordinate trace: (0, 0) -> (5, 0) -> (5, 10) -> (22, 10) -> (12, 10) -> (12, -16). Shortest distance = √((12)² + (-16)²) = √400 = 20 m."
+  }
+]

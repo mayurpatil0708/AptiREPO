@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "percentage-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a bicycle was increased by 20% in year 1, increased by 20% in year 2, and decreased by 10% in year 3. If its final price is ₹1,620, what was its original price?",
+    "options": [
+      "₹1,050",
+      "₹1,450",
+      "₹1,250",
+      "₹1,246"
+    ],
+    "answer": "₹1,250",
+    "answerIndex": 2,
+    "explanation": "Original × (120/100) × (120/100) × (90/100) = 1,620. Reversing gives Original = 1,250."
+  },
+  {
+    "id": "percentage-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 15% of voters abstained and 10% of polled votes were invalid. A got 48%, B got 36%, and C got 16% of the valid votes. If A defeated B by 10,098 votes, find the total number of registered voters.",
+    "options": [
+      "109000",
+      "110000",
+      "111000",
+      "84150"
+    ],
+    "answer": "110000",
+    "answerIndex": 1,
+    "explanation": "Valid = 85% × 90% of T. Margin (A − B) = 12% of valid = 10,098 ⇒ valid = 84,150 ⇒ T = 110,000."
+  },
+  {
+    "id": "percentage-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Progressive Tax Slabs",
+    "question": "Tax slabs are: 0% up to ₹500,000, 5% on ₹500,000 to ₹900,000, and 20% on income above ₹900,000. If Abhishek earns ₹1,400,000, find the total tax payable.",
+    "options": [
+      "₹125,000",
+      "₹280,000",
+      "₹180,000",
+      "₹120,000"
+    ],
+    "answer": "₹120,000",
+    "answerIndex": 3,
+    "explanation": "Slab 1 (0–₹500,000): ₹0. Slab 2 (₹500,000–₹900,000): 5% of ₹400,000 = ₹20,000. Slab 3 (above ₹900,000): 20% of ₹500,000 = ₹100,000. Total = ₹120,000."
+  },
+  {
+    "id": "percentage-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Prachi and Tejas is ₹65,000. Prachi spends 85% and Tejas spends 50% of their respective incomes. If both save the same amount, find Tejas's monthly income.",
+    "options": [
+      "₹10,000",
+      "₹15,000",
+      "₹50,000",
+      "₹20,000"
+    ],
+    "answer": "₹15,000",
+    "answerIndex": 1,
+    "explanation": "Equal savings: 15% of A = 50% of B ⇒ A : B = 50 : 15 = 10 : 3. Total = ₹65,000, so Tejas's income = ₹15,000."
+  },
+  {
+    "id": "percentage-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 91% of engineers know Python, 89% know SQL, and 70% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "50%",
+      "45%",
+      "70%",
+      "55%"
+    ],
+    "answer": "50%",
+    "answerIndex": 0,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 91 + 89 + 70 − 200 = 50%."
+  },
+  {
+    "id": "percentage-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 40 kg salt solution contains 10% salt. If 18 kg of water is evaporated and then 3 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "28%",
+      "33%",
+      "18.18%",
+      "23%"
+    ],
+    "answer": "28%",
+    "answerIndex": 0,
+    "explanation": "Initial salt = 10% of 40 = 4 kg. After evaporating 18 kg water and adding 3 kg salt: salt = 7 kg, total = 40 − 18 + 3 = 25 kg. New % = (7/25) × 100 = 28%."
+  },
+  {
+    "id": "percentage-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Pankaj spends 20% of salary on rent, 40% of the remaining on groceries, pays a fixed ₹3,000 EMI, then invests 20% of what remains in mutual funds. If Pankaj is left with ₹17,568, find the monthly salary.",
+    "options": [
+      "₹60,000",
+      "₹52,000",
+      "₹48,000",
+      "₹56,000"
+    ],
+    "answer": "₹52,000",
+    "answerIndex": 1,
+    "explanation": "Work backwards from savings ₹17,568: before 20% mutual funds = ₹21,960; add back EMI ₹3,000 = ₹24,960; reverse 40% groceries = ₹41,600; reverse 20% rent = ₹52,000."
+  },
+  {
+    "id": "percentage-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 20% less than B, B is 25% more than C, and C is 25% less than D, by what percentage is A more or less than D?",
+    "options": [
+      "30% less",
+      "20% less",
+      "25% less",
+      "25% more"
+    ],
+    "answer": "25% less",
+    "answerIndex": 2,
+    "explanation": "Let D = 100. Then C = 75, B = 93.75, A = 75. Compared to D = 100, A is 25% less."
+  },
+  {
+    "id": "percentage-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 25%, a family reduces consumption by 2 kg so that expenditure increases by only 15%. What was the family's original consumption (in kg)?",
+    "options": [
+      "30",
+      "27",
+      "25",
+      "23"
+    ],
+    "answer": "25",
+    "answerIndex": 2,
+    "explanation": "New expenditure/Old expenditure = (100+15)/(100+25) = 115/125. Thus consumption decreases by (25−15)/(125) = 10/125 of original. Given drop = 2 kg ⇒ Original consumption = 2 × 125 / 10 = 25 kg."
+  },
+  {
+    "id": "percentage-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 15% of voters did not vote. Of the polled votes, 5% were rejected and another 400 ballots were later declared invalid. The winner obtained 60% of the valid votes and won by 7,349 votes. Find the total number of registered voters.",
+    "options": [
+      "46000",
+      "48000",
+      "39100",
+      "36745"
+    ],
+    "answer": "46000",
+    "answerIndex": 0,
+    "explanation": "Winner beats loser by (60% − 40%) = 20% of valid votes = 7,349 ⇒ valid = 36,745. Add back 400 fixed invalid ballots: 37,145. Divide by 0.95 → polled = 39,100. Divide by 0.85 → registered voters = 46,000."
+  },
+  {
+    "id": "percentage-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a power bank was decreased by 15% in year 1, increased by 20% in year 2, and decreased by 20% in year 3. If its final price is ₹1,224, what was its original price?",
+    "options": [
+      "₹1,700",
+      "₹1,500",
+      "₹1,300",
+      "₹1,440"
+    ],
+    "answer": "₹1,500",
+    "answerIndex": 1,
+    "explanation": "Original × (85/100) × (120/100) × (80/100) = 1,224. Reversing gives Original = 1,500."
+  },
+  {
+    "id": "percentage-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 20% of voters abstained and 10% of polled votes were invalid. A got 48%, B got 36%, and C got 16% of the valid votes. If A defeated B by 864 votes, find the total number of registered voters.",
+    "options": [
+      "7200",
+      "9000",
+      "10000",
+      "11000"
+    ],
+    "answer": "10000",
+    "answerIndex": 2,
+    "explanation": "Valid = 80% × 90% of T. Margin (A − B) = 12% of valid = 864 ⇒ valid = 7,200 ⇒ T = 10,000."
+  },
+  {
+    "id": "percentage-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Progressive Tax Slabs",
+    "question": "Tax slabs are: 0% up to ₹300,000, 5% on ₹300,000 to ₹700,000, and 15% on income above ₹700,000. If Karthik earns ₹1,450,000, find the total tax payable.",
+    "options": [
+      "₹217,500",
+      "₹132,500",
+      "₹172,500",
+      "₹137,500"
+    ],
+    "answer": "₹132,500",
+    "answerIndex": 1,
+    "explanation": "Slab 1 (0–₹300,000): ₹0. Slab 2 (₹300,000–₹700,000): 5% of ₹400,000 = ₹20,000. Slab 3 (above ₹700,000): 15% of ₹750,000 = ₹112,500. Total = ₹132,500."
+  },
+  {
+    "id": "percentage-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Nisha and Aditi is ₹75,000. Nisha spends 80% and Aditi spends 60% of their respective incomes. If both save the same amount, find Aditi's monthly income.",
+    "options": [
+      "₹20,000",
+      "₹50,000",
+      "₹30,000",
+      "₹25,000"
+    ],
+    "answer": "₹25,000",
+    "answerIndex": 3,
+    "explanation": "Equal savings: 20% of A = 40% of B ⇒ A : B = 40 : 20 = 2 : 1. Total = ₹75,000, so Aditi's income = ₹25,000."
+  },
+  {
+    "id": "percentage-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 75% of engineers know Python, 86% know SQL, and 87% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "75%",
+      "53%",
+      "43%",
+      "48%"
+    ],
+    "answer": "48%",
+    "answerIndex": 3,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 75 + 86 + 87 − 200 = 48%."
+  },
+  {
+    "id": "percentage-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 25 kg salt solution contains 20% salt. If 10 kg of water is evaporated and then 5 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "45%",
+      "55%",
+      "50%",
+      "33.33%"
+    ],
+    "answer": "50%",
+    "answerIndex": 2,
+    "explanation": "Initial salt = 20% of 25 = 5 kg. After evaporating 10 kg water and adding 5 kg salt: salt = 10 kg, total = 25 − 10 + 5 = 20 kg. New % = (10/20) × 100 = 50%."
+  },
+  {
+    "id": "percentage-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Siddharth spends 25% of salary on rent, 25% of the remaining on groceries, pays a fixed ₹2,000 EMI, then invests 25% of what remains in mutual funds. If Siddharth is left with ₹39,000, find the monthly salary.",
+    "options": [
+      "₹92,000",
+      "₹96,000",
+      "₹104,000",
+      "₹100,000"
+    ],
+    "answer": "₹96,000",
+    "answerIndex": 1,
+    "explanation": "Work backwards from savings ₹39,000: before 25% mutual funds = ₹52,000; add back EMI ₹2,000 = ₹54,000; reverse 25% groceries = ₹72,000; reverse 25% rent = ₹96,000."
+  },
+  {
+    "id": "percentage-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 10% more than B, B is 10% less than C, and C is 20% more than D, by what percentage is A more or less than D?",
+    "options": [
+      "18.8% more",
+      "18.8% less",
+      "23.8% more",
+      "20% more"
+    ],
+    "answer": "18.8% more",
+    "answerIndex": 0,
+    "explanation": "Let D = 100. Then C = 120, B = 108, A = 118.8. Compared to D = 100, A is 18.8% more."
+  },
+  {
+    "id": "percentage-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 30%, a family reduces consumption by 9 kg so that expenditure increases by only 12%. What was the family's original consumption (in kg)?",
+    "options": [
+      "74",
+      "56",
+      "70",
+      "65"
+    ],
+    "answer": "65",
+    "answerIndex": 3,
+    "explanation": "New expenditure/Old expenditure = (100+12)/(100+30) = 112/130. Thus consumption decreases by (30−12)/(130) = 18/130 of original. Given drop = 9 kg ⇒ Original consumption = 9 × 130 / 18 = 65 kg."
+  },
+  {
+    "id": "percentage-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 10% were rejected and another 400 ballots were later declared invalid. The winner obtained 60% of the valid votes and won by 7,408 votes. Find the total number of registered voters.",
+    "options": [
+      "54000",
+      "41600",
+      "52000",
+      "37040"
+    ],
+    "answer": "52000",
+    "answerIndex": 2,
+    "explanation": "Winner beats loser by (60% − 40%) = 20% of valid votes = 7,408 ⇒ valid = 37,040. Add back 400 fixed invalid ballots: 37,440. Divide by 0.9 → polled = 41,600. Divide by 0.8 → registered voters = 52,000."
+  },
+  {
+    "id": "percentage-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a monitor was decreased by 25% in year 1, decreased by 10% in year 2, and increased by 5% in year 3. If its final price is ₹2,835, what was its original price?",
+    "options": [
+      "₹4,200",
+      "₹4,050",
+      "₹3,800",
+      "₹4,000"
+    ],
+    "answer": "₹4,000",
+    "answerIndex": 3,
+    "explanation": "Original × (75/100) × (90/100) × (105/100) = 2,835. Reversing gives Original = 4,000."
+  },
+  {
+    "id": "percentage-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 10% of voters abstained and 10% of polled votes were invalid. A got 44%, B got 32%, and C got 24% of the valid votes. If A defeated B by 2,916 votes, find the total number of registered voters.",
+    "options": [
+      "24300",
+      "31000",
+      "30000",
+      "29000"
+    ],
+    "answer": "30000",
+    "answerIndex": 2,
+    "explanation": "Valid = 90% × 90% of T. Margin (A − B) = 12% of valid = 2,916 ⇒ valid = 24,300 ⇒ T = 30,000."
+  },
+  {
+    "id": "percentage-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Progressive Tax Slabs",
+    "question": "Tax slabs are: 0% up to ₹300,000, 10% on ₹300,000 to ₹800,000, and 25% on income above ₹800,000. If Tanvi earns ₹1,100,000, find the total tax payable.",
+    "options": [
+      "₹125,000",
+      "₹130,000",
+      "₹275,000",
+      "₹200,000"
+    ],
+    "answer": "₹125,000",
+    "answerIndex": 0,
+    "explanation": "Slab 1 (0–₹300,000): ₹0. Slab 2 (₹300,000–₹800,000): 10% of ₹500,000 = ₹50,000. Slab 3 (above ₹800,000): 25% of ₹300,000 = ₹75,000. Total = ₹125,000."
+  },
+  {
+    "id": "percentage-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Yash and Meera is ₹120,000. Yash spends 65% and Meera spends 75% of their respective incomes. If both save the same amount, find Meera's monthly income.",
+    "options": [
+      "₹50,000",
+      "₹75,000",
+      "₹65,000",
+      "₹70,000"
+    ],
+    "answer": "₹70,000",
+    "answerIndex": 3,
+    "explanation": "Equal savings: 35% of A = 25% of B ⇒ A : B = 25 : 35 = 5 : 7. Total = ₹120,000, so Meera's income = ₹70,000."
+  },
+  {
+    "id": "percentage-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 80% of engineers know Python, 85% know SQL, and 80% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "40%",
+      "80%",
+      "50%",
+      "45%"
+    ],
+    "answer": "45%",
+    "answerIndex": 3,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 80 + 85 + 80 − 200 = 45%."
+  },
+  {
+    "id": "percentage-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 50 kg salt solution contains 30% salt. If 12 kg of water is evaporated and then 2 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "37.5%",
+      "47.5%",
+      "42.5%",
+      "39.47%"
+    ],
+    "answer": "42.5%",
+    "answerIndex": 2,
+    "explanation": "Initial salt = 30% of 50 = 15 kg. After evaporating 12 kg water and adding 2 kg salt: salt = 17 kg, total = 50 − 12 + 2 = 40 kg. New % = (17/40) × 100 = 42.5%."
+  },
+  {
+    "id": "percentage-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Mohit spends 25% of salary on rent, 25% of the remaining on groceries, pays a fixed ₹3,000 EMI, then invests 50% of what remains in mutual funds. If Mohit is left with ₹28,875, find the monthly salary.",
+    "options": [
+      "₹108,000",
+      "₹104,000",
+      "₹112,000",
+      "₹116,000"
+    ],
+    "answer": "₹108,000",
+    "answerIndex": 0,
+    "explanation": "Work backwards from savings ₹28,875: before 50% mutual funds = ₹57,750; add back EMI ₹3,000 = ₹60,750; reverse 25% groceries = ₹81,000; reverse 25% rent = ₹108,000."
+  },
+  {
+    "id": "percentage-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 10% less than B, B is 10% less than C, and C is 10% more than D, by what percentage is A more or less than D?",
+    "options": [
+      "10% less",
+      "10.9% less",
+      "10.9% more",
+      "15.9% less"
+    ],
+    "answer": "10.9% less",
+    "answerIndex": 1,
+    "explanation": "Let D = 100. Then C = 110, B = 99, A = 89.1. Compared to D = 100, A is 10.9% less."
+  },
+  {
+    "id": "percentage-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 25%, a family reduces consumption by 12 kg so that expenditure increases by only 10%. What was the family's original consumption (in kg)?",
+    "options": [
+      "105",
+      "112",
+      "100",
+      "88"
+    ],
+    "answer": "100",
+    "answerIndex": 2,
+    "explanation": "New expenditure/Old expenditure = (100+10)/(100+25) = 110/125. Thus consumption decreases by (25−10)/(125) = 15/125 of original. Given drop = 12 kg ⇒ Original consumption = 12 × 125 / 15 = 100 kg."
+  },
+  {
+    "id": "percentage-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 5% were rejected and another 100 ballots were later declared invalid. The winner obtained 60% of the valid votes and won by 1,500 votes. Find the total number of registered voters.",
+    "options": [
+      "12000",
+      "10000",
+      "8000",
+      "7500"
+    ],
+    "answer": "10000",
+    "answerIndex": 1,
+    "explanation": "Winner beats loser by (60% − 40%) = 20% of valid votes = 1,500 ⇒ valid = 7,500. Add back 100 fixed invalid ballots: 7,600. Divide by 0.95 → polled = 8,000. Divide by 0.8 → registered voters = 10,000."
+  },
+  {
+    "id": "percentage-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a tablet was decreased by 20% in year 1, increased by 25% in year 2, and decreased by 20% in year 3. If its final price is ₹1,088, what was its original price?",
+    "options": [
+      "₹1,280",
+      "₹1,360",
+      "₹1,160",
+      "₹1,560"
+    ],
+    "answer": "₹1,360",
+    "answerIndex": 1,
+    "explanation": "Original × (80/100) × (125/100) × (80/100) = 1,088. Reversing gives Original = 1,360."
+  },
+  {
+    "id": "percentage-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election with 26,000 registered voters, 10% did not vote and 10% of polled votes were invalid. A got 45% and B got 35% of valid votes. How many votes did C receive?",
+    "options": [
+      "4312",
+      "4212",
+      "5200",
+      "7371"
+    ],
+    "answer": "4212",
+    "answerIndex": 1,
+    "explanation": "Valid votes = 21,060. C's share = 100% − 45% − 35% = 20% of 21,060 = 4,212."
+  },
+  {
+    "id": "percentage-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Income Tax Rate Change",
+    "question": "When Omkar's annual income increases by ₹960,000, the income tax rate drops from 24% to 16%, yet the total tax paid remains unchanged. Find Omkar's original annual income.",
+    "options": [
+      "₹1,900,000",
+      "₹1,940,000",
+      "₹1,920,000",
+      "₹2,880,000"
+    ],
+    "answer": "₹1,920,000",
+    "answerIndex": 2,
+    "explanation": "Tax equality: I × 24% = (I + ₹960,000) × 16%. Thus (24 − 16)% of I = 16% of ₹960,000 ⇒ I = ₹1,920,000."
+  },
+  {
+    "id": "percentage-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Sandeep and Ananya is ₹42,000. Sandeep spends 85% and Ananya spends 70% of their respective incomes. If both save the same amount, find Ananya's monthly income.",
+    "options": [
+      "₹9,000",
+      "₹28,000",
+      "₹14,000",
+      "₹19,000"
+    ],
+    "answer": "₹14,000",
+    "answerIndex": 2,
+    "explanation": "Equal savings: 15% of A = 30% of B ⇒ A : B = 30 : 15 = 2 : 1. Total = ₹42,000, so Ananya's income = ₹14,000."
+  },
+  {
+    "id": "percentage-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a cohort, 43% passed Quant, 54% passed Reasoning, and 48% passed Coding. 24% passed Quant & Reasoning, 24% passed Reasoning & Coding, and 17% passed Quant & Coding. If 9% failed all three, what percentage passed all three subjects?",
+    "options": [
+      "13%",
+      "15%",
+      "7%",
+      "11%"
+    ],
+    "answer": "11%",
+    "answerIndex": 3,
+    "explanation": "100 − 9 = 91% = 43 + 54 + 48 − (24 + 24 + 17) + All3 ⇒ All3 = 11%."
+  },
+  {
+    "id": "percentage-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 25 kg salt solution contains 12% salt. If 8 kg of water is evaporated and then 8 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "39%",
+      "49%",
+      "17.65%",
+      "44%"
+    ],
+    "answer": "44%",
+    "answerIndex": 3,
+    "explanation": "Initial salt = 12% of 25 = 3 kg. After evaporating 8 kg water and adding 8 kg salt: salt = 11 kg, total = 25 − 8 + 8 = 25 kg. New % = (11/25) × 100 = 44%."
+  },
+  {
+    "id": "percentage-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Nitin spends 20% of salary on rent, 10% of the remaining on groceries, pays a fixed ₹5,000 EMI, then invests 25% of what remains in mutual funds. If Nitin is left with ₹17,850, find the monthly salary.",
+    "options": [
+      "₹44,000",
+      "₹48,000",
+      "₹40,000",
+      "₹36,000"
+    ],
+    "answer": "₹40,000",
+    "answerIndex": 2,
+    "explanation": "Work backwards from savings ₹17,850: before 25% mutual funds = ₹23,800; add back EMI ₹5,000 = ₹28,800; reverse 10% groceries = ₹32,000; reverse 20% rent = ₹40,000."
+  },
+  {
+    "id": "percentage-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 40% more than B, B is 10% more than C, and C is 25% more than D, by what percentage is A more or less than D?",
+    "options": [
+      "92.5% more",
+      "75% more",
+      "97.5% more",
+      "92.5% less"
+    ],
+    "answer": "92.5% more",
+    "answerIndex": 0,
+    "explanation": "Let D = 100. Then C = 125, B = 137.5, A = 192.5. Compared to D = 100, A is 92.5% more."
+  },
+  {
+    "id": "percentage-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 25%, a family reduces consumption by 13 kg so that expenditure increases by only 12%. What was the family's original consumption (in kg)?",
+    "options": [
+      "125",
+      "112",
+      "130",
+      "138"
+    ],
+    "answer": "125",
+    "answerIndex": 0,
+    "explanation": "New expenditure/Old expenditure = (100+12)/(100+25) = 112/125. Thus consumption decreases by (25−12)/(125) = 13/125 of original. Given drop = 13 kg ⇒ Original consumption = 13 × 125 / 13 = 125 kg."
+  },
+  {
+    "id": "percentage-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 5% were rejected and another 200 ballots were later declared invalid. The winner obtained 60% of the valid votes and won by 3,000 votes. Find the total number of registered voters.",
+    "options": [
+      "20000",
+      "22000",
+      "16000",
+      "15000"
+    ],
+    "answer": "20000",
+    "answerIndex": 0,
+    "explanation": "Winner beats loser by (60% − 40%) = 20% of valid votes = 3,000 ⇒ valid = 15,000. Add back 200 fixed invalid ballots: 15,200. Divide by 0.95 → polled = 16,000. Divide by 0.8 → registered voters = 20,000."
+  },
+  {
+    "id": "percentage-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a backpack was decreased by 10% in year 1, decreased by 25% in year 2, and decreased by 20% in year 3. If its final price is ₹648, what was its original price?",
+    "options": [
+      "₹1,440",
+      "₹1,400",
+      "₹1,000",
+      "₹1,200"
+    ],
+    "answer": "₹1,200",
+    "answerIndex": 3,
+    "explanation": "Original × (90/100) × (75/100) × (80/100) = 648. Reversing gives Original = 1,200."
+  },
+  {
+    "id": "percentage-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 15% of voters abstained and 10% of polled votes were invalid. A got 45%, B got 35%, and C got 20% of the valid votes. If A defeated B by 2,754 votes, find the total number of registered voters.",
+    "options": [
+      "35000",
+      "36000",
+      "37000",
+      "27540"
+    ],
+    "answer": "36000",
+    "answerIndex": 1,
+    "explanation": "Valid = 85% × 90% of T. Margin (A − B) = 10% of valid = 2,754 ⇒ valid = 27,540 ⇒ T = 36,000."
+  },
+  {
+    "id": "percentage-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Income Tax Rate Change",
+    "question": "When Karthik's annual income increases by ₹320,000, the income tax rate drops from 20% to 12%, yet the total tax paid remains unchanged. Find Karthik's original annual income.",
+    "options": [
+      "₹460,000",
+      "₹480,000",
+      "₹500,000",
+      "₹800,000"
+    ],
+    "answer": "₹480,000",
+    "answerIndex": 1,
+    "explanation": "Tax equality: I × 20% = (I + ₹320,000) × 12%. Thus (20 − 12)% of I = 12% of ₹320,000 ⇒ I = ₹480,000."
+  },
+  {
+    "id": "percentage-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Pranav and Ritesh is ₹221,000. Pranav spends 60% and Ritesh spends 75% of their respective incomes. If both save the same amount, find Ritesh's monthly income.",
+    "options": [
+      "₹136,000",
+      "₹141,000",
+      "₹85,000",
+      "₹131,000"
+    ],
+    "answer": "₹136,000",
+    "answerIndex": 0,
+    "explanation": "Equal savings: 40% of A = 25% of B ⇒ A : B = 25 : 40 = 5 : 8. Total = ₹221,000, so Ritesh's income = ₹136,000."
+  },
+  {
+    "id": "percentage-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 77% of engineers know Python, 80% know SQL, and 80% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "77%",
+      "32%",
+      "42%",
+      "37%"
+    ],
+    "answer": "37%",
+    "answerIndex": 3,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 77 + 80 + 80 − 200 = 37%."
+  },
+  {
+    "id": "percentage-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 30 kg salt solution contains 30% salt. If 4 kg of water is evaporated and then 8 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "50%",
+      "34.62%",
+      "55%",
+      "45%"
+    ],
+    "answer": "50%",
+    "answerIndex": 0,
+    "explanation": "Initial salt = 30% of 30 = 9 kg. After evaporating 4 kg water and adding 8 kg salt: salt = 17 kg, total = 30 − 4 + 8 = 34 kg. New % = (17/34) × 100 = 50%."
+  },
+  {
+    "id": "percentage-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Sneha spends 20% of salary on rent, 40% of the remaining on groceries, pays a fixed ₹5,000 EMI, then invests 50% of what remains in mutual funds. If Sneha is left with ₹20,540, find the monthly salary.",
+    "options": [
+      "₹92,000",
+      "₹104,000",
+      "₹96,000",
+      "₹100,000"
+    ],
+    "answer": "₹96,000",
+    "answerIndex": 2,
+    "explanation": "Work backwards from savings ₹20,540: before 50% mutual funds = ₹41,080; add back EMI ₹5,000 = ₹46,080; reverse 40% groceries = ₹76,800; reverse 20% rent = ₹96,000."
+  },
+  {
+    "id": "percentage-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 25% less than B, B is 20% more than C, and C is 25% less than D, by what percentage is A more or less than D?",
+    "options": [
+      "32.5% less",
+      "30% less",
+      "37.5% less",
+      "32.5% more"
+    ],
+    "answer": "32.5% less",
+    "answerIndex": 0,
+    "explanation": "Let D = 100. Then C = 75, B = 90, A = 67.5. Compared to D = 100, A is 32.5% less."
+  },
+  {
+    "id": "percentage-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 50%, a family reduces consumption by 3 kg so that expenditure increases by only 5%. What was the family's original consumption (in kg)?",
+    "options": [
+      "10",
+      "13",
+      "15",
+      "7"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "New expenditure/Old expenditure = (100+5)/(100+50) = 105/150. Thus consumption decreases by (50−5)/(150) = 45/150 of original. Given drop = 3 kg ⇒ Original consumption = 3 × 150 / 45 = 10 kg."
+  },
+  {
+    "id": "percentage-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 10% were rejected and another 200 ballots were later declared invalid. The winner obtained 55% of the valid votes and won by 1,708 votes. Find the total number of registered voters.",
+    "options": [
+      "19200",
+      "17080",
+      "26000",
+      "24000"
+    ],
+    "answer": "24000",
+    "answerIndex": 3,
+    "explanation": "Winner beats loser by (55% − 45%) = 10% of valid votes = 1,708 ⇒ valid = 17,080. Add back 200 fixed invalid ballots: 17,280. Divide by 0.9 → polled = 19,200. Divide by 0.8 → registered voters = 24,000."
+  },
+  {
+    "id": "percentage-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a monitor was decreased by 10% in year 1, decreased by 10% in year 2, and increased by 20% in year 3. If its final price is ₹2,673, what was its original price?",
+    "options": [
+      "₹2,950",
+      "₹2,550",
+      "₹2,750",
+      "₹2,673"
+    ],
+    "answer": "₹2,750",
+    "answerIndex": 2,
+    "explanation": "Original × (90/100) × (90/100) × (120/100) = 2,673. Reversing gives Original = 2,750."
+  },
+  {
+    "id": "percentage-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election with 36,000 registered voters, 10% did not vote and 10% of polled votes were invalid. A got 45% and B got 30% of valid votes. How many votes did C receive?",
+    "options": [
+      "8748",
+      "7390",
+      "9000",
+      "7290"
+    ],
+    "answer": "7290",
+    "answerIndex": 3,
+    "explanation": "Valid votes = 29,160. C's share = 100% − 45% − 30% = 25% of 29,160 = 7,290."
+  },
+  {
+    "id": "percentage-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Income Tax Rate Change",
+    "question": "When Rajesh's annual income increases by ₹900,000, the income tax rate drops from 25% to 16%, yet the total tax paid remains unchanged. Find Rajesh's original annual income.",
+    "options": [
+      "₹1,620,000",
+      "₹1,600,000",
+      "₹1,580,000",
+      "₹2,500,000"
+    ],
+    "answer": "₹1,600,000",
+    "answerIndex": 1,
+    "explanation": "Tax equality: I × 25% = (I + ₹900,000) × 16%. Thus (25 − 16)% of I = 16% of ₹900,000 ⇒ I = ₹1,600,000."
+  },
+  {
+    "id": "percentage-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Ankit and Pallavi is ₹286,000. Ankit spends 65% and Pallavi spends 70% of their respective incomes. If both save the same amount, find Pallavi's monthly income.",
+    "options": [
+      "₹132,000",
+      "₹149,000",
+      "₹154,000",
+      "₹159,000"
+    ],
+    "answer": "₹154,000",
+    "answerIndex": 2,
+    "explanation": "Equal savings: 35% of A = 30% of B ⇒ A : B = 30 : 35 = 6 : 7. Total = ₹286,000, so Pallavi's income = ₹154,000."
+  },
+  {
+    "id": "percentage-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 91% of engineers know Python, 88% know SQL, and 83% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "83%",
+      "67%",
+      "57%",
+      "62%"
+    ],
+    "answer": "62%",
+    "answerIndex": 3,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 91 + 88 + 83 − 200 = 62%."
+  },
+  {
+    "id": "percentage-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "An 80 kg salt solution contains 10% salt. If 9 kg of water is evaporated and then 4 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "11%",
+      "16%",
+      "21%",
+      "11.27%"
+    ],
+    "answer": "16%",
+    "answerIndex": 1,
+    "explanation": "Initial salt = 10% of 80 = 8 kg. After evaporating 9 kg water and adding 4 kg salt: salt = 12 kg, total = 80 − 9 + 4 = 75 kg. New % = (12/75) × 100 = 16%."
+  },
+  {
+    "id": "percentage-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Saurabh spends 20% of salary on rent, 40% of the remaining on groceries, pays a fixed ₹3,000 EMI, then invests 50% of what remains in mutual funds. If Saurabh is left with ₹17,700, find the monthly salary.",
+    "options": [
+      "₹84,000",
+      "₹88,000",
+      "₹80,000",
+      "₹76,000"
+    ],
+    "answer": "₹80,000",
+    "answerIndex": 2,
+    "explanation": "Work backwards from savings ₹17,700: before 50% mutual funds = ₹35,400; add back EMI ₹3,000 = ₹38,400; reverse 40% groceries = ₹64,000; reverse 20% rent = ₹80,000."
+  },
+  {
+    "id": "percentage-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 50% more than B, B is 20% more than C, and C is 20% less than D, by what percentage is A more or less than D?",
+    "options": [
+      "49% more",
+      "44% more",
+      "44% less",
+      "50% more"
+    ],
+    "answer": "44% more",
+    "answerIndex": 1,
+    "explanation": "Let D = 100. Then C = 80, B = 96, A = 144. Compared to D = 100, A is 44% more."
+  },
+  {
+    "id": "percentage-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 40%, a family reduces consumption by 5 kg so that expenditure increases by only 15%. What was the family's original consumption (in kg)?",
+    "options": [
+      "28",
+      "33",
+      "23",
+      "12"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "New expenditure/Old expenditure = (100+15)/(100+40) = 115/140. Thus consumption decreases by (40−15)/(140) = 25/140 of original. Given drop = 5 kg ⇒ Original consumption = 5 × 140 / 25 = 28 kg."
+  },
+  {
+    "id": "percentage-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 15% of voters did not vote. Of the polled votes, 10% were rejected and another 400 ballots were later declared invalid. The winner obtained 65% of the valid votes and won by 8,142 votes. Find the total number of registered voters.",
+    "options": [
+      "36000",
+      "30600",
+      "38000",
+      "27140"
+    ],
+    "answer": "36000",
+    "answerIndex": 0,
+    "explanation": "Winner beats loser by (65% − 35%) = 30% of valid votes = 8,142 ⇒ valid = 27,140. Add back 400 fixed invalid ballots: 27,540. Divide by 0.9 → polled = 30,600. Divide by 0.85 → registered voters = 36,000."
+  },
+  {
+    "id": "percentage-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a backpack was increased by 25% in year 1, increased by 15% in year 2, and decreased by 5% in year 3. If its final price is ₹3,059, what was its original price?",
+    "options": [
+      "₹2,265",
+      "₹2,440",
+      "₹2,240",
+      "₹2,040"
+    ],
+    "answer": "₹2,240",
+    "answerIndex": 2,
+    "explanation": "Original × (125/100) × (115/100) × (95/100) = 3,059. Reversing gives Original = 2,240."
+  },
+  {
+    "id": "percentage-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 15% of voters abstained and 10% of polled votes were invalid. A got 45%, B got 30%, and C got 25% of the valid votes. If A defeated B by 8,721 votes, find the total number of registered voters.",
+    "options": [
+      "75000",
+      "77000",
+      "58140",
+      "76000"
+    ],
+    "answer": "76000",
+    "answerIndex": 3,
+    "explanation": "Valid = 85% × 90% of T. Margin (A − B) = 15% of valid = 8,721 ⇒ valid = 58,140 ⇒ T = 76,000."
+  },
+  {
+    "id": "percentage-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Income Tax Rate Change",
+    "question": "When Riya's annual income increases by ₹720,000, the income tax rate drops from 16% to 10%, yet the total tax paid remains unchanged. Find Riya's original annual income.",
+    "options": [
+      "₹1,200,000",
+      "₹1,180,000",
+      "₹1,920,000",
+      "₹1,220,000"
+    ],
+    "answer": "₹1,200,000",
+    "answerIndex": 0,
+    "explanation": "Tax equality: I × 16% = (I + ₹720,000) × 10%. Thus (16 − 10)% of I = 10% of ₹720,000 ⇒ I = ₹1,200,000."
+  },
+  {
+    "id": "percentage-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Saurabh and Pallavi is ₹68,000. Saurabh spends 70% and Pallavi spends 90% of their respective incomes. If both save the same amount, find Pallavi's monthly income.",
+    "options": [
+      "₹46,000",
+      "₹56,000",
+      "₹17,000",
+      "₹51,000"
+    ],
+    "answer": "₹51,000",
+    "answerIndex": 3,
+    "explanation": "Equal savings: 30% of A = 10% of B ⇒ A : B = 10 : 30 = 1 : 3. Total = ₹68,000, so Pallavi's income = ₹51,000."
+  },
+  {
+    "id": "percentage-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 87% of engineers know Python, 87% know SQL, and 91% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "70%",
+      "60%",
+      "65%",
+      "87%"
+    ],
+    "answer": "65%",
+    "answerIndex": 2,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 87 + 87 + 91 − 200 = 65%."
+  },
+  {
+    "id": "percentage-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 40 kg salt solution contains 15% salt. If 9 kg of water is evaporated and then 9 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "37.5%",
+      "32.5%",
+      "19.35%",
+      "42.5%"
+    ],
+    "answer": "37.5%",
+    "answerIndex": 0,
+    "explanation": "Initial salt = 15% of 40 = 6 kg. After evaporating 9 kg water and adding 9 kg salt: salt = 15 kg, total = 40 − 9 + 9 = 40 kg. New % = (15/40) × 100 = 37.5%."
+  },
+  {
+    "id": "percentage-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Kunal spends 10% of salary on rent, 20% of the remaining on groceries, pays a fixed ₹6,000 EMI, then invests 50% of what remains in mutual funds. If Kunal is left with ₹21,480, find the monthly salary.",
+    "options": [
+      "₹68,000",
+      "₹72,000",
+      "₹76,000",
+      "₹64,000"
+    ],
+    "answer": "₹68,000",
+    "answerIndex": 0,
+    "explanation": "Work backwards from savings ₹21,480: before 50% mutual funds = ₹42,960; add back EMI ₹6,000 = ₹48,960; reverse 20% groceries = ₹61,200; reverse 10% rent = ₹68,000."
+  },
+  {
+    "id": "percentage-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 20% more than B, B is 10% less than C, and C is 10% more than D, by what percentage is A more or less than D?",
+    "options": [
+      "20% more",
+      "23.8% more",
+      "18.8% less",
+      "18.8% more"
+    ],
+    "answer": "18.8% more",
+    "answerIndex": 3,
+    "explanation": "Let D = 100. Then C = 110, B = 99, A = 118.8. Compared to D = 100, A is 18.8% more."
+  },
+  {
+    "id": "percentage-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 20%, a family reduces consumption by 5 kg so that expenditure increases by only 10%. What was the family's original consumption (in kg)?",
+    "options": [
+      "25",
+      "60",
+      "65",
+      "55"
+    ],
+    "answer": "60",
+    "answerIndex": 1,
+    "explanation": "New expenditure/Old expenditure = (100+10)/(100+20) = 110/120. Thus consumption decreases by (20−10)/(120) = 10/120 of original. Given drop = 5 kg ⇒ Original consumption = 5 × 120 / 10 = 60 kg."
+  },
+  {
+    "id": "percentage-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 5% were rejected and another 250 ballots were later declared invalid. The winner obtained 60% of the valid votes and won by 3,294 votes. Find the total number of registered voters.",
+    "options": [
+      "16470",
+      "24000",
+      "22000",
+      "17600"
+    ],
+    "answer": "22000",
+    "answerIndex": 2,
+    "explanation": "Winner beats loser by (60% − 40%) = 20% of valid votes = 3,294 ⇒ valid = 16,470. Add back 250 fixed invalid ballots: 16,720. Divide by 0.95 → polled = 17,600. Divide by 0.8 → registered voters = 22,000."
+  },
+  {
+    "id": "percentage-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a smartphone was increased by 20% in year 1, increased by 30% in year 2, and decreased by 10% in year 3. If its final price is ₹5,616, what was its original price?",
+    "options": [
+      "₹3,800",
+      "₹4,200",
+      "₹4,000",
+      "₹4,011"
+    ],
+    "answer": "₹4,000",
+    "answerIndex": 2,
+    "explanation": "Original × (120/100) × (130/100) × (90/100) = 5,616. Reversing gives Original = 4,000."
+  },
+  {
+    "id": "percentage-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 15% of voters abstained and 10% of polled votes were invalid. A got 45%, B got 35%, and C got 20% of the valid votes. If A defeated B by 2,295 votes, find the total number of registered voters.",
+    "options": [
+      "30000",
+      "22950",
+      "29000",
+      "31000"
+    ],
+    "answer": "30000",
+    "answerIndex": 0,
+    "explanation": "Valid = 85% × 90% of T. Margin (A − B) = 10% of valid = 2,295 ⇒ valid = 22,950 ⇒ T = 30,000."
+  },
+  {
+    "id": "percentage-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Income Tax Rate Change",
+    "question": "When Kriti's annual income increases by ₹260,000, the income tax rate drops from 25% to 12%, yet the total tax paid remains unchanged. Find Kriti's original annual income.",
+    "options": [
+      "₹500,000",
+      "₹260,000",
+      "₹220,000",
+      "₹240,000"
+    ],
+    "answer": "₹240,000",
+    "answerIndex": 3,
+    "explanation": "Tax equality: I × 25% = (I + ₹260,000) × 12%. Thus (25 − 12)% of I = 12% of ₹260,000 ⇒ I = ₹240,000."
+  },
+  {
+    "id": "percentage-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Akshay and Nandini is ₹242,000. Akshay spends 75% and Nandini spends 70% of their respective incomes. If both save the same amount, find Akshay's monthly income.",
+    "options": [
+      "₹132,000",
+      "₹137,000",
+      "₹127,000",
+      "₹110,000"
+    ],
+    "answer": "₹132,000",
+    "answerIndex": 0,
+    "explanation": "Equal savings: 25% of A = 30% of B ⇒ A : B = 30 : 25 = 6 : 5. Total = ₹242,000, so Akshay's income = ₹132,000."
+  },
+  {
+    "id": "percentage-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a cohort, 48% passed Quant, 52% passed Reasoning, and 44% passed Coding. 28% passed Quant & Reasoning, 29% passed Reasoning & Coding, and 23% passed Quant & Coding. If 20% failed all three, what percentage passed all three subjects?",
+    "options": [
+      "18%",
+      "12%",
+      "20%",
+      "16%"
+    ],
+    "answer": "16%",
+    "answerIndex": 3,
+    "explanation": "100 − 20 = 80% = 48 + 52 + 44 − (28 + 29 + 23) + All3 ⇒ All3 = 16%."
+  },
+  {
+    "id": "percentage-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "An 80 kg salt solution contains 25% salt. If 7 kg of water is evaporated and then 7 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "33.75%",
+      "28.75%",
+      "38.75%",
+      "27.4%"
+    ],
+    "answer": "33.75%",
+    "answerIndex": 0,
+    "explanation": "Initial salt = 25% of 80 = 20 kg. After evaporating 7 kg water and adding 7 kg salt: salt = 27 kg, total = 80 − 7 + 7 = 80 kg. New % = (27/80) × 100 = 33.75%."
+  },
+  {
+    "id": "percentage-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Dhruv spends 10% of salary on rent, 25% of the remaining on groceries, pays a fixed ₹4,000 EMI, then invests 25% of what remains in mutual funds. If Dhruv is left with ₹29,400, find the monthly salary.",
+    "options": [
+      "₹60,000",
+      "₹68,000",
+      "₹72,000",
+      "₹64,000"
+    ],
+    "answer": "₹64,000",
+    "answerIndex": 3,
+    "explanation": "Work backwards from savings ₹29,400: before 25% mutual funds = ₹39,200; add back EMI ₹4,000 = ₹43,200; reverse 25% groceries = ₹57,600; reverse 10% rent = ₹64,000."
+  },
+  {
+    "id": "percentage-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 50% more than B, B is 25% less than C, and C is 20% less than D, by what percentage is A more or less than D?",
+    "options": [
+      "10% less",
+      "15% less",
+      "5% more",
+      "10% more"
+    ],
+    "answer": "10% less",
+    "answerIndex": 0,
+    "explanation": "Let D = 100. Then C = 80, B = 60, A = 90. Compared to D = 100, A is 10% less."
+  },
+  {
+    "id": "percentage-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 50%, a family reduces consumption by 14 kg so that expenditure increases by only 15%. What was the family's original consumption (in kg)?",
+    "options": [
+      "46",
+      "65",
+      "74",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "New expenditure/Old expenditure = (100+15)/(100+50) = 115/150. Thus consumption decreases by (50−15)/(150) = 35/150 of original. Given drop = 14 kg ⇒ Original consumption = 14 × 150 / 35 = 60 kg."
+  },
+  {
+    "id": "percentage-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 5% were rejected and another 250 ballots were later declared invalid. The winner obtained 60% of the valid votes and won by 3,902 votes. Find the total number of registered voters.",
+    "options": [
+      "26000",
+      "20800",
+      "19510",
+      "28000"
+    ],
+    "answer": "26000",
+    "answerIndex": 0,
+    "explanation": "Winner beats loser by (60% − 40%) = 20% of valid votes = 3,902 ⇒ valid = 19,510. Add back 250 fixed invalid ballots: 19,760. Divide by 0.95 → polled = 20,800. Divide by 0.8 → registered voters = 26,000."
+  },
+  {
+    "id": "percentage-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a router was decreased by 20% in year 1, increased by 10% in year 2, and increased by 25% in year 3. If its final price is ₹1,408, what was its original price?",
+    "options": [
+      "₹1,480",
+      "₹1,224",
+      "₹1,080",
+      "₹1,280"
+    ],
+    "answer": "₹1,280",
+    "answerIndex": 3,
+    "explanation": "Original × (80/100) × (110/100) × (125/100) = 1,408. Reversing gives Original = 1,280."
+  },
+  {
+    "id": "percentage-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 10% of voters abstained and 5% of polled votes were invalid. A got 42%, B got 30%, and C got 28% of the valid votes. If A defeated B by 16,929 votes, find the total number of registered voters.",
+    "options": [
+      "166000",
+      "164000",
+      "141075",
+      "165000"
+    ],
+    "answer": "165000",
+    "answerIndex": 3,
+    "explanation": "Valid = 90% × 95% of T. Margin (A − B) = 12% of valid = 16,929 ⇒ valid = 141,075 ⇒ T = 165,000."
+  },
+  {
+    "id": "percentage-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Progressive Tax Slabs",
+    "question": "Tax slabs are: 0% up to ₹300,000, 5% on ₹300,000 to ₹700,000, and 20% on income above ₹700,000. If Yash earns ₹1,400,000, find the total tax payable.",
+    "options": [
+      "₹160,000",
+      "₹280,000",
+      "₹165,000",
+      "₹220,000"
+    ],
+    "answer": "₹160,000",
+    "answerIndex": 0,
+    "explanation": "Slab 1 (0–₹300,000): ₹0. Slab 2 (₹300,000–₹700,000): 5% of ₹400,000 = ₹20,000. Slab 3 (above ₹700,000): 20% of ₹700,000 = ₹140,000. Total = ₹160,000."
+  },
+  {
+    "id": "percentage-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Divya and Mohit is ₹260,000. Divya spends 85% and Mohit spends 50% of their respective incomes. If both save the same amount, find Mohit's monthly income.",
+    "options": [
+      "₹200,000",
+      "₹65,000",
+      "₹60,000",
+      "₹55,000"
+    ],
+    "answer": "₹60,000",
+    "answerIndex": 2,
+    "explanation": "Equal savings: 15% of A = 50% of B ⇒ A : B = 50 : 15 = 10 : 3. Total = ₹260,000, so Mohit's income = ₹60,000."
+  },
+  {
+    "id": "percentage-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 84% of engineers know Python, 92% know SQL, and 92% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "84%",
+      "73%",
+      "63%",
+      "68%"
+    ],
+    "answer": "68%",
+    "answerIndex": 3,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 84 + 92 + 92 − 200 = 68%."
+  },
+  {
+    "id": "percentage-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 60 kg salt solution contains 25% salt. If 13 kg of water is evaporated and then 3 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "36%",
+      "31.91%",
+      "41%",
+      "31%"
+    ],
+    "answer": "36%",
+    "answerIndex": 0,
+    "explanation": "Initial salt = 25% of 60 = 15 kg. After evaporating 13 kg water and adding 3 kg salt: salt = 18 kg, total = 60 − 13 + 3 = 50 kg. New % = (18/50) × 100 = 36%."
+  },
+  {
+    "id": "percentage-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Vaishali spends 10% of salary on rent, 40% of the remaining on groceries, pays a fixed ₹6,000 EMI, then invests 25% of what remains in mutual funds. If Vaishali is left with ₹16,560, find the monthly salary.",
+    "options": [
+      "₹60,000",
+      "₹48,000",
+      "₹52,000",
+      "₹56,000"
+    ],
+    "answer": "₹52,000",
+    "answerIndex": 2,
+    "explanation": "Work backwards from savings ₹16,560: before 25% mutual funds = ₹22,080; add back EMI ₹6,000 = ₹28,080; reverse 40% groceries = ₹46,800; reverse 10% rent = ₹52,000."
+  },
+  {
+    "id": "percentage-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 40% more than B, B is 25% more than C, and C is 25% less than D, by what percentage is A more or less than D?",
+    "options": [
+      "36.25% more",
+      "31.25% more",
+      "31.25% less",
+      "40% more"
+    ],
+    "answer": "31.25% more",
+    "answerIndex": 1,
+    "explanation": "Let D = 100. Then C = 75, B = 93.75, A = 131.25. Compared to D = 100, A is 31.25% more."
+  },
+  {
+    "id": "percentage-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 20%, a family reduces consumption by 2 kg so that expenditure increases by only 15%. What was the family's original consumption (in kg)?",
+    "options": [
+      "48",
+      "46",
+      "50",
+      "53"
+    ],
+    "answer": "48",
+    "answerIndex": 0,
+    "explanation": "New expenditure/Old expenditure = (100+15)/(100+20) = 115/120. Thus consumption decreases by (20−15)/(120) = 5/120 of original. Given drop = 2 kg ⇒ Original consumption = 2 × 120 / 5 = 48 kg."
+  },
+  {
+    "id": "percentage-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 10% of voters did not vote. Of the polled votes, 10% were rejected and another 100 ballots were later declared invalid. The winner obtained 65% of the valid votes and won by 13,578 votes. Find the total number of registered voters.",
+    "options": [
+      "56000",
+      "45260",
+      "58000",
+      "50400"
+    ],
+    "answer": "56000",
+    "answerIndex": 0,
+    "explanation": "Winner beats loser by (65% − 35%) = 30% of valid votes = 13,578 ⇒ valid = 45,260. Add back 100 fixed invalid ballots: 45,360. Divide by 0.9 → polled = 50,400. Divide by 0.9 → registered voters = 56,000."
+  },
+  {
+    "id": "percentage-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Stage Successive % Reversal",
+    "question": "The price of a tablet was increased by 25% in year 1, increased by 10% in year 2, and increased by 10% in year 3. If its final price is ₹1,936, what was its original price?",
+    "options": [
+      "₹1,080",
+      "₹1,335",
+      "₹1,480",
+      "₹1,280"
+    ],
+    "answer": "₹1,280",
+    "answerIndex": 3,
+    "explanation": "Original × (125/100) × (110/100) × (110/100) = 1,936. Reversing gives Original = 1,280."
+  },
+  {
+    "id": "percentage-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Candidate Election",
+    "question": "In a 3-candidate election, 15% of voters abstained and 10% of polled votes were invalid. A got 42%, B got 30%, and C got 28% of the valid votes. If A defeated B by 8,262 votes, find the total number of registered voters.",
+    "options": [
+      "68850",
+      "90000",
+      "89000",
+      "91000"
+    ],
+    "answer": "90000",
+    "answerIndex": 1,
+    "explanation": "Valid = 85% × 90% of T. Margin (A − B) = 12% of valid = 8,262 ⇒ valid = 68,850 ⇒ T = 90,000."
+  },
+  {
+    "id": "percentage-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Income Tax Rate Change",
+    "question": "When Suresh's annual income increases by ₹560,000, the income tax rate drops from 24% to 10%, yet the total tax paid remains unchanged. Find Suresh's original annual income.",
+    "options": [
+      "₹400,000",
+      "₹960,000",
+      "₹420,000",
+      "₹380,000"
+    ],
+    "answer": "₹400,000",
+    "answerIndex": 0,
+    "explanation": "Tax equality: I × 24% = (I + ₹560,000) × 10%. Thus (24 − 10)% of I = 10% of ₹560,000 ⇒ I = ₹400,000."
+  },
+  {
+    "id": "percentage-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Combined Income & Savings",
+    "question": "The combined monthly income of Harsh and Saurabh is ₹147,000. Harsh spends 85% and Saurabh spends 80% of their respective incomes. If both save the same amount, find Saurabh's monthly income.",
+    "options": [
+      "₹84,000",
+      "₹63,000",
+      "₹58,000",
+      "₹68,000"
+    ],
+    "answer": "₹63,000",
+    "answerIndex": 1,
+    "explanation": "Equal savings: 15% of A = 20% of B ⇒ A : B = 20 : 15 = 4 : 3. Total = ₹147,000, so Saurabh's income = ₹63,000."
+  },
+  {
+    "id": "percentage-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Overlap",
+    "question": "In a company survey, 89% of engineers know Python, 80% know SQL, and 90% know Git. What is the minimum possible percentage who know all three?",
+    "options": [
+      "64%",
+      "54%",
+      "80%",
+      "59%"
+    ],
+    "answer": "59%",
+    "answerIndex": 3,
+    "explanation": "By pigeonhole/inclusion-exclusion, min(A∩B∩C) = A + B + C − 200% = 89 + 80 + 90 − 200 = 59%."
+  },
+  {
+    "id": "percentage-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Solution Evaporation & Addition",
+    "question": "A 30 kg salt solution contains 30% salt. If 10 kg of water is evaporated and then 2 kg of pure salt is added, what is the new percentage of salt in the solution?",
+    "options": [
+      "50%",
+      "34.38%",
+      "45%",
+      "55%"
+    ],
+    "answer": "50%",
+    "answerIndex": 0,
+    "explanation": "Initial salt = 30% of 30 = 9 kg. After evaporating 10 kg water and adding 2 kg salt: salt = 11 kg, total = 30 − 10 + 2 = 22 kg. New % = (11/22) × 100 = 50%."
+  },
+  {
+    "id": "percentage-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Multi-Stage Salary Allocation",
+    "question": "Pallavi spends 20% of salary on rent, 25% of the remaining on groceries, pays a fixed ₹8,000 EMI, then invests 25% of what remains in mutual funds. If Pallavi is left with ₹24,600, find the monthly salary.",
+    "options": [
+      "₹64,000",
+      "₹72,000",
+      "₹76,000",
+      "₹68,000"
+    ],
+    "answer": "₹68,000",
+    "answerIndex": 3,
+    "explanation": "Work backwards from savings ₹24,600: before 25% mutual funds = ₹32,800; add back EMI ₹8,000 = ₹40,800; reverse 25% groceries = ₹54,400; reverse 20% rent = ₹68,000."
+  },
+  {
+    "id": "percentage-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Chained Percentage Comparison",
+    "question": "If A is 20% less than B, B is 20% less than C, and C is 50% more than D, by what percentage is A more or less than D?",
+    "options": [
+      "9% less",
+      "10% more",
+      "4% more",
+      "4% less"
+    ],
+    "answer": "4% less",
+    "answerIndex": 3,
+    "explanation": "Let D = 100. Then C = 150, B = 120, A = 96. Compared to D = 100, A is 4% less."
+  },
+  {
+    "id": "percentage-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Price-Consumption with Expenditure Cap",
+    "question": "When the price of cooking oil rises by 50%, a family reduces consumption by 7 kg so that expenditure increases by only 15%. What was the family's original consumption (in kg)?",
+    "options": [
+      "35",
+      "30",
+      "37",
+      "23"
+    ],
+    "answer": "30",
+    "answerIndex": 1,
+    "explanation": "New expenditure/Old expenditure = (100+15)/(100+50) = 115/150. Thus consumption decreases by (50−15)/(150) = 35/150 of original. Given drop = 7 kg ⇒ Original consumption = 7 × 150 / 35 = 30 kg."
+  },
+  {
+    "id": "percentage-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "subtopic": "Election with Fixed Invalid Ballots",
+    "question": "In an election, 20% of voters did not vote. Of the polled votes, 5% were rejected and another 400 ballots were later declared invalid. The winner obtained 55% of the valid votes and won by 2,392 votes. Find the total number of registered voters.",
+    "options": [
+      "32000",
+      "34000",
+      "25600",
+      "23920"
+    ],
+    "answer": "32000",
+    "answerIndex": 0,
+    "explanation": "Winner beats loser by (55% − 45%) = 10% of valid votes = 2,392 ⇒ valid = 23,920. Add back 400 fixed invalid ballots: 24,320. Divide by 0.95 → polled = 25,600. Divide by 0.8 → registered voters = 32,000."
+  }
+]

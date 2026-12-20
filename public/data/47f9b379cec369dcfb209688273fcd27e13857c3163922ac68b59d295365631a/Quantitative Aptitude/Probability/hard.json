@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "probability-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "Two fair dice are thrown. Given that the sum of the numbers is 10, what is the probability that at least one die shows 6?",
+    "options": [
+      "1/18",
+      "2/3",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "2/3",
+    "answerIndex": 1,
+    "explanation": "Conditioned sample space (sum=10): 3 outcomes. Favorable (contains 6): 2. P(A|B) = 2/3 = 2/3."
+  },
+  {
+    "id": "probability-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 3 red and 3 blue balls; Urn 2 has 3 red and 2 blue balls; Urn 3 has 6 red and 2 blue balls. One of the 3 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be red. What is the probability that it came from Urn 1?",
+    "options": [
+      "27/37",
+      "37/60",
+      "1/2",
+      "10/37"
+    ],
+    "answer": "10/37",
+    "answerIndex": 3,
+    "explanation": "By Bayes' theorem: P(U1|red) = (1/3×1/2) / 37/60 = 10/37."
+  },
+  {
+    "id": "probability-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A factory has 3 machines: M1 produces 30% of items (6% defective), M2 produces 30% of items (3% defective), M3 produces 40% of items (4% defective). An item chosen at random is found to be defective. What is the probability that it was produced by machine M3?",
+    "options": [
+      "16/43",
+      "27/43",
+      "2/5",
+      "4/13"
+    ],
+    "answer": "16/43",
+    "answerIndex": 0,
+    "explanation": "By Bayes' theorem: (40×4) / (30×6 + 30×3 + 40×4) = 16/43."
+  },
+  {
+    "id": "probability-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 5 independent trials, the probability of success in each trial is 2/3. What is the probability of obtaining at most 3 successes?",
+    "options": [
+      "8/27",
+      "112/243",
+      "131/243",
+      "80/243"
+    ],
+    "answer": "131/243",
+    "answerIndex": 2,
+    "explanation": "Using binomial distribution P(X=j) = C(5,j)·(2/3)^j·(1/3)^(5-j), summing gives 131/243."
+  },
+  {
+    "id": "probability-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Karthik, Radhika take turns in order (Karthik → Radhika → ...). On each turn a player rolls a fair die; the first to roll a number ≥ 5 wins. What is the probability that Karthik wins the game?",
+    "options": [
+      "3/5",
+      "1/3",
+      "1/2",
+      "2/5"
+    ],
+    "answer": "3/5",
+    "answerIndex": 0,
+    "explanation": "Single-turn win prob p = 1/3, fail q = 2/3. Summing the infinite geometric series: p·q^0 / (1 - q^2) = 3/5."
+  },
+  {
+    "id": "probability-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Matching / Derangement Prob",
+    "question": "4 distinct letters are placed at random into 4 addressed envelopes (one per envelope). What is the probability that exactly 1 letter(s) go into their correct envelope?",
+    "options": [
+      "2/3",
+      "3/8",
+      "1/4",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 3,
+    "explanation": "Total ways = 4! = 24. Favorable = C(4,1) × D(3) = 4 × 2 = 8. Probability = 1/3."
+  },
+  {
+    "id": "probability-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A contains 5 red and 4 blue balls; Bag B contains 3 red and 3 blue balls. One ball is transferred randomly from Bag A to Bag B, and then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "31/63",
+      "7/15",
+      "32/63",
+      "1/2"
+    ],
+    "answer": "31/63",
+    "answerIndex": 0,
+    "explanation": "By total probability conditioning on whether the transferred ball is red or blue: P(blue) = 31/63."
+  },
+  {
+    "id": "probability-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Dice (216 Outcomes)",
+    "question": "Three fair six-sided dice are rolled simultaneously. What is the probability that at least two dice show the same number?",
+    "options": [
+      "4/9",
+      "31/72",
+      "11/24",
+      "5/9"
+    ],
+    "answer": "4/9",
+    "answerIndex": 0,
+    "explanation": "Total outcomes = 6³ = 216. Exact enumeration gives 96 favorable outcomes. Probability = 96/216 = 4/9."
+  },
+  {
+    "id": "probability-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "MI and RCB play a best-of-5 series (first to 3 wins). If P(MI wins a game) = 3/5, what is the probability that the series lasts EXACTLY 5 games?",
+    "options": [
+      "216/625",
+      "409/625",
+      "3/5",
+      "9/25"
+    ],
+    "answer": "216/625",
+    "answerIndex": 0,
+    "explanation": "For either team to clinch in game 5, they must win 2 of the first 4 games and game 5. Exact probability = 216/625."
+  },
+  {
+    "id": "probability-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "10 delegates sit randomly around a circular table. What is the probability that 3 specific delegates sit together consecutively?",
+    "options": [
+      "2/9",
+      "11/12",
+      "1/12",
+      "1/10"
+    ],
+    "answer": "1/12",
+    "answerIndex": 2,
+    "explanation": "Favorable = (7)! × 3!, Total = (9)!. Probability = 6 / ((9)(8)) = 1/12."
+  },
+  {
+    "id": "probability-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 21. What is the probability that they form an arithmetic progression (AP)?",
+    "options": [
+      "101/1330",
+      "7/95",
+      "123/133",
+      "10/133"
+    ],
+    "answer": "10/133",
+    "answerIndex": 3,
+    "explanation": "Total triples = C(21, 3) = 1330. Exact count of favorable triples = 100. Probability = 100/1330 = 10/133."
+  },
+  {
+    "id": "probability-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Multi-Card Probability",
+    "question": "From a standard well-shuffled 52-card deck, three cards are drawn simultaneously without replacement. What is the probability that at least one is an ace?",
+    "options": [
+      "1201/5525",
+      "2402/5525",
+      "1201/11050",
+      "4324/5525"
+    ],
+    "answer": "1201/5525",
+    "answerIndex": 0,
+    "explanation": "Total combinations = 22100. Favorable = 4804. Probability = 4804/22100 = 1201/5525."
+  },
+  {
+    "id": "probability-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "In a CDAC batch of 60 students, 25 passed DSA, 28 passed DBMS, and 12 passed both. If a student who passed DSA is selected at random, what is the probability that they also passed DBMS?",
+    "options": [
+      "3/7",
+      "12/25",
+      "13/25",
+      "1/5"
+    ],
+    "answer": "12/25",
+    "answerIndex": 1,
+    "explanation": "P(DBMS | DSA) = 12 / (25) = 12/25."
+  },
+  {
+    "id": "probability-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 6 red and 2 blue balls; Urn 2 has 7 red and 4 blue balls; Urn 3 has 6 red and 3 blue balls. One of the 3 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be blue. What is the probability that it came from Urn 2?",
+    "options": [
+      "77/125",
+      "4/11",
+      "125/396",
+      "48/125"
+    ],
+    "answer": "48/125",
+    "answerIndex": 3,
+    "explanation": "By Bayes' theorem: P(U2|blue) = (1/3×4/11) / 125/396 = 48/125."
+  },
+  {
+    "id": "probability-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A factory has 3 machines: M1 produces 25% of items (2% defective), M2 produces 35% of items (6% defective), M3 produces 40% of items (1% defective). An item chosen at random is found to be defective. What is the probability that it was produced by machine M3?",
+    "options": [
+      "2/15",
+      "1/9",
+      "2/5",
+      "13/15"
+    ],
+    "answer": "2/15",
+    "answerIndex": 0,
+    "explanation": "By Bayes' theorem: (40×1) / (25×2 + 35×6 + 40×1) = 2/15."
+  },
+  {
+    "id": "probability-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 6 independent trials, the probability of success in each trial is 1/3. What is the probability of obtaining exactly 2 successes?",
+    "options": [
+      "163/243",
+      "80/243",
+      "2/3",
+      "1/9"
+    ],
+    "answer": "80/243",
+    "answerIndex": 1,
+    "explanation": "Using binomial distribution P(X=j) = C(6,j)·(1/3)^j·(2/3)^(6-j), summing gives 80/243."
+  },
+  {
+    "id": "probability-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Rohan, Varun, Pranav take turns in order (Rohan → Varun → Pranav → ...). On each turn a player rolls a fair die; the first to roll a 6 wins. What is the probability that Rohan wins the game?",
+    "options": [
+      "36/91",
+      "1/3",
+      "1/6",
+      "30/91"
+    ],
+    "answer": "36/91",
+    "answerIndex": 0,
+    "explanation": "Single-turn win prob p = 1/6, fail q = 5/6. Summing the infinite geometric series: p·q^0 / (1 - q^3) = 36/91."
+  },
+  {
+    "id": "probability-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Matching / Derangement Prob",
+    "question": "6 distinct letters are placed at random into 6 addressed envelopes (one per envelope). What is the probability that exactly 2 letter(s) go into their correct envelope?",
+    "options": [
+      "53/144",
+      "13/16",
+      "1/6",
+      "3/16"
+    ],
+    "answer": "3/16",
+    "answerIndex": 3,
+    "explanation": "Total ways = 6! = 720. Favorable = C(6,2) × D(4) = 15 × 9 = 135. Probability = 3/16."
+  },
+  {
+    "id": "probability-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A has 4 red and 3 blue balls; Bag B has 5 red and 4 blue balls. Two balls are transferred at random from Bag A to Bag B, then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "41/77",
+      "7/16",
+      "4/9",
+      "36/77"
+    ],
+    "answer": "36/77",
+    "answerIndex": 3,
+    "explanation": "Condition on transferring (2R,0B), (1R,1B), or (0R,2B) to Bag B (now 11 balls): P(blue) = 36/77."
+  },
+  {
+    "id": "probability-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Dice (216 Outcomes)",
+    "question": "Three fair six-sided dice are rolled simultaneously. What is the probability that the product of the three numbers is divisible by 4?",
+    "options": [
+      "5/8",
+      "23/36",
+      "11/18",
+      "3/8"
+    ],
+    "answer": "5/8",
+    "answerIndex": 0,
+    "explanation": "Total outcomes = 6³ = 216. Exact enumeration gives 135 favorable outcomes. Probability = 135/216 = 5/8."
+  },
+  {
+    "id": "probability-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "Australia and Team Beta play a best-of-3 series (first to win 2 games wins). Each game, Australia wins with probability 3/4 independently. What is the probability that Australia wins the series?",
+    "options": [
+      "3/4",
+      "27/32",
+      "9/16",
+      "5/32"
+    ],
+    "answer": "27/32",
+    "answerIndex": 1,
+    "explanation": "Australia wins 2-0 (9/16) or 2-1 (9/32). Total = 27/32."
+  },
+  {
+    "id": "probability-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "6 people including Simran and Amit sit randomly around a circular table. What is the probability that Simran and Amit sit adjacent to each other?",
+    "options": [
+      "2/5",
+      "3/5",
+      "1/6",
+      "1/3"
+    ],
+    "answer": "2/5",
+    "answerIndex": 0,
+    "explanation": "Once Simran sits, Amit has 5 remaining seats, of which 2 are adjacent → 2/(5) = 2/5."
+  },
+  {
+    "id": "probability-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 17. What is the probability that they have a sum divisible by 3?",
+    "options": [
+      "57/170",
+      "231/680",
+      "23/68",
+      "45/68"
+    ],
+    "answer": "23/68",
+    "answerIndex": 2,
+    "explanation": "Total triples = C(17, 3) = 680. Exact count of favorable triples = 230. Probability = 230/680 = 23/68."
+  },
+  {
+    "id": "probability-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Multi-Card Probability",
+    "question": "From a standard well-shuffled 52-card deck, four cards are drawn simultaneously without replacement. What is the probability that one from each of the four suits?",
+    "options": [
+      "2197/20825",
+      "24/455",
+      "18628/20825",
+      "4394/20825"
+    ],
+    "answer": "2197/20825",
+    "answerIndex": 0,
+    "explanation": "Total combinations = 270725. Favorable = 28561. Probability = 28561/270725 = 2197/20825."
+  },
+  {
+    "id": "probability-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "In a CDAC batch of 106 students, 23 passed OS, 31 passed CN, and 10 passed both. If a student who passed OS is selected at random, what is the probability that they also passed CN?",
+    "options": [
+      "10/31",
+      "13/23",
+      "10/23",
+      "5/53"
+    ],
+    "answer": "10/23",
+    "answerIndex": 2,
+    "explanation": "P(CN | OS) = 10 / (23) = 10/23."
+  },
+  {
+    "id": "probability-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 2 red and 7 blue balls; Urn 2 has 4 red and 4 blue balls; Urn 3 has 2 red and 4 blue balls. One of the 3 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be blue. What is the probability that it came from Urn 2?",
+    "options": [
+      "1/2",
+      "26/35",
+      "35/54",
+      "9/35"
+    ],
+    "answer": "9/35",
+    "answerIndex": 3,
+    "explanation": "By Bayes' theorem: P(U2|blue) = (1/3×1/2) / 35/54 = 9/35."
+  },
+  {
+    "id": "probability-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A factory has 3 machines: M1 produces 30% of items (5% defective), M2 produces 30% of items (3% defective), M3 produces 40% of items (1% defective). An item chosen at random is found to be defective. What is the probability that it was produced by machine M2?",
+    "options": [
+      "9/28",
+      "19/28",
+      "3/10",
+      "1/3"
+    ],
+    "answer": "9/28",
+    "answerIndex": 0,
+    "explanation": "By Bayes' theorem: (30×3) / (30×5 + 30×3 + 40×1) = 9/28."
+  },
+  {
+    "id": "probability-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 1/6. What is the probability of obtaining exactly 2 successes?",
+    "options": [
+      "1/36",
+      "25/216",
+      "191/216",
+      "1/3"
+    ],
+    "answer": "25/216",
+    "answerIndex": 1,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(1/6)^j·(5/6)^(4-j), summing gives 25/216."
+  },
+  {
+    "id": "probability-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Suresh, Akshay take turns in order (Suresh → Akshay → ...). On each turn a player rolls a fair die; the first to roll a multiple of 3 wins. What is the probability that Akshay wins the game?",
+    "options": [
+      "3/5",
+      "1/2",
+      "2/5",
+      "2/9"
+    ],
+    "answer": "2/5",
+    "answerIndex": 2,
+    "explanation": "Single-turn win prob p = 1/3, fail q = 2/3. Summing the infinite geometric series: p·q^1 / (1 - q^2) = 2/5."
+  },
+  {
+    "id": "probability-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Matching / Derangement Prob",
+    "question": "4 distinct letters are placed at random into 4 addressed envelopes (one per envelope). What is the probability that NONE of the letters goes into its correct envelope?",
+    "options": [
+      "1/4",
+      "3/8",
+      "1/24",
+      "5/8"
+    ],
+    "answer": "3/8",
+    "answerIndex": 1,
+    "explanation": "Total ways = 4! = 24. Favorable = C(4,0) × D(4) = 1 × 9 = 9. Probability = 3/8."
+  },
+  {
+    "id": "probability-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A has 6 red and 4 blue balls; Bag B has 5 red and 5 blue balls. Two balls are transferred at random from Bag A to Bag B, then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "9/20",
+      "1/2",
+      "29/60",
+      "31/60"
+    ],
+    "answer": "29/60",
+    "answerIndex": 2,
+    "explanation": "Condition on transferring (2R,0B), (1R,1B), or (0R,2B) to Bag B (now 12 balls): P(blue) = 29/60."
+  },
+  {
+    "id": "probability-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Dice (216 Outcomes)",
+    "question": "Three fair six-sided dice are rolled simultaneously. What is the probability that the sum is divisible by 5?",
+    "options": [
+      "23/108",
+      "5/27",
+      "173/216",
+      "43/216"
+    ],
+    "answer": "43/216",
+    "answerIndex": 3,
+    "explanation": "Total outcomes = 6³ = 216. Exact enumeration gives 43 favorable outcomes. Probability = 43/216 = 43/216."
+  },
+  {
+    "id": "probability-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "Team Alpha and Team Beta play a best-of-5 series (first to 3 wins). If P(Team Alpha wins a game) = 2/5, what is the probability that the series lasts EXACTLY 5 games?",
+    "options": [
+      "409/625",
+      "216/625",
+      "2/5",
+      "4/25"
+    ],
+    "answer": "216/625",
+    "answerIndex": 1,
+    "explanation": "For either team to clinch in game 5, they must win 2 of the first 4 games and game 5. Exact probability = 216/625."
+  },
+  {
+    "id": "probability-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "9 delegates sit randomly around a circular table. What is the probability that 3 specific delegates sit together consecutively?",
+    "options": [
+      "1/9",
+      "25/28",
+      "3/28",
+      "1/4"
+    ],
+    "answer": "3/28",
+    "answerIndex": 2,
+    "explanation": "Favorable = (6)! × 3!, Total = (8)!. Probability = 6 / ((8)(7)) = 3/28."
+  },
+  {
+    "id": "probability-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 11. What is the probability that they have an even product?",
+    "options": [
+      "4/33",
+      "13/15",
+      "29/33",
+      "146/165"
+    ],
+    "answer": "29/33",
+    "answerIndex": 2,
+    "explanation": "Total triples = C(11, 3) = 165. Exact count of favorable triples = 145. Probability = 145/165 = 29/33."
+  },
+  {
+    "id": "probability-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Multi-Card Probability",
+    "question": "From a standard well-shuffled 52-card deck, three cards are drawn simultaneously without replacement. What is the probability that all belong to different suits?",
+    "options": [
+      "169/425",
+      "169/850",
+      "338/425",
+      "256/425"
+    ],
+    "answer": "169/425",
+    "answerIndex": 0,
+    "explanation": "Total combinations = 22100. Favorable = 8788. Probability = 8788/22100 = 169/425."
+  },
+  {
+    "id": "probability-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "In a CDAC batch of 98 students, 33 passed C++, 29 passed SQL, and 19 passed both. If a student who passed C++ is selected at random, what is the probability that they also passed SQL?",
+    "options": [
+      "19/33",
+      "19/98",
+      "19/29",
+      "14/33"
+    ],
+    "answer": "19/33",
+    "answerIndex": 0,
+    "explanation": "P(SQL | C++) = 19 / (33) = 19/33."
+  },
+  {
+    "id": "probability-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 7 red and 3 blue balls; Urn 2 has 3 red and 4 blue balls. One of the 2 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be red. What is the probability that it came from Urn 1?",
+    "options": [
+      "49/79",
+      "79/140",
+      "30/79",
+      "7/10"
+    ],
+    "answer": "49/79",
+    "answerIndex": 0,
+    "explanation": "By Bayes' theorem: P(U1|red) = (1/2×7/10) / 79/140 = 49/79."
+  },
+  {
+    "id": "probability-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A factory has 3 machines: M1 produces 25% of items (6% defective), M2 produces 35% of items (3% defective), M3 produces 40% of items (6% defective). An item chosen at random is found to be defective. What is the probability that it was produced by machine M2?",
+    "options": [
+      "7/20",
+      "7/33",
+      "26/33",
+      "1/5"
+    ],
+    "answer": "7/33",
+    "answerIndex": 1,
+    "explanation": "By Bayes' theorem: (35×3) / (25×6 + 35×3 + 40×6) = 7/33."
+  },
+  {
+    "id": "probability-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 1/2. What is the probability of obtaining at most 2 successes?",
+    "options": [
+      "11/16",
+      "3/8",
+      "1/4",
+      "5/16"
+    ],
+    "answer": "11/16",
+    "answerIndex": 0,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(1/2)^j·(1/2)^(4-j), summing gives 11/16."
+  },
+  {
+    "id": "probability-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Shreya, Aditya, Aditi take turns in order (Shreya → Aditya → Aditi → ...). On each turn a player rolls two fair dice; the first to roll a sum of 7 wins. What is the probability that Aditya wins the game?",
+    "options": [
+      "1/3",
+      "30/91",
+      "25/91",
+      "5/36"
+    ],
+    "answer": "30/91",
+    "answerIndex": 1,
+    "explanation": "Single-turn win prob p = 1/6, fail q = 5/6. Summing the infinite geometric series: p·q^1 / (1 - q^3) = 30/91."
+  },
+  {
+    "id": "probability-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Matching / Derangement Prob",
+    "question": "5 distinct letters are placed at random into 5 addressed envelopes (one per envelope). What is the probability that exactly 1 letter(s) go into their correct envelope?",
+    "options": [
+      "3/8",
+      "11/30",
+      "5/8",
+      "1/5"
+    ],
+    "answer": "3/8",
+    "answerIndex": 0,
+    "explanation": "Total ways = 5! = 120. Favorable = C(5,1) × D(4) = 5 × 9 = 45. Probability = 3/8."
+  },
+  {
+    "id": "probability-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A has 5 red and 4 blue balls; Bag B has 6 red and 2 blue balls. Two balls are transferred at random from Bag A to Bag B, then one ball is drawn from Bag B. What is the probability that it is red?",
+    "options": [
+      "11/17",
+      "3/4",
+      "13/45",
+      "32/45"
+    ],
+    "answer": "32/45",
+    "answerIndex": 3,
+    "explanation": "Condition on transferring (2R,0B), (1R,1B), or (0R,2B) to Bag B (now 10 balls): P(red) = 32/45."
+  },
+  {
+    "id": "probability-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "India and Team Alpha play a best-of-5 series (first to 3 wins). India has a 3/4 chance of winning each independent game. What is the probability that India wins the series?",
+    "options": [
+      "3/4",
+      "53/512",
+      "9/16",
+      "459/512"
+    ],
+    "answer": "459/512",
+    "answerIndex": 3,
+    "explanation": "Sum of P(3-0) + P(3-1) + P(3-2) = 459/512."
+  },
+  {
+    "id": "probability-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "9 students including Kriti and Priya stand randomly in a single line. What is the probability that Kriti and Priya stand side by side?",
+    "options": [
+      "1/4",
+      "2/9",
+      "1/9",
+      "7/9"
+    ],
+    "answer": "2/9",
+    "answerIndex": 1,
+    "explanation": "Favorable = 2 × (8)!, Total = 9!. Probability = 2/9 = 2/9."
+  },
+  {
+    "id": "probability-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 11. What is the probability that they can form the sides of a non-degenerate triangle?",
+    "options": [
+      "14/33",
+      "71/165",
+      "19/33",
+      "68/165"
+    ],
+    "answer": "14/33",
+    "answerIndex": 0,
+    "explanation": "Total triples = C(11, 3) = 165. Exact count of favorable triples = 70. Probability = 70/165 = 14/33."
+  },
+  {
+    "id": "probability-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "Two fair dice are thrown. Given that the sum of the numbers is 7, what is the probability that at least one die shows 4?",
+    "options": [
+      "1/18",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Conditioned sample space (sum=7): 6 outcomes. Favorable (contains 4): 2. P(A|B) = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 7 red and 4 blue balls; Urn 2 has 7 red and 2 blue balls. One of the 2 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be blue. What is the probability that it came from Urn 1?",
+    "options": [
+      "11/29",
+      "18/29",
+      "29/99",
+      "4/11"
+    ],
+    "answer": "18/29",
+    "answerIndex": 1,
+    "explanation": "By Bayes' theorem: P(U1|blue) = (1/2×4/11) / 29/99 = 18/29."
+  },
+  {
+    "id": "probability-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A spam filter checks emails where 5% are actually spam. It flags 95% of spam emails correctly, and falsely flags 2% of genuine emails. If an email is flagged, what is the probability that it is actually spam?",
+    "options": [
+      "2/7",
+      "19/20",
+      "5/7",
+      "6/7"
+    ],
+    "answer": "5/7",
+    "answerIndex": 2,
+    "explanation": "By Bayes' theorem: (5×95) / (5×95 + 95×2) = 5/7."
+  },
+  {
+    "id": "probability-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 1/3. What is the probability of obtaining exactly 1 successes?",
+    "options": [
+      "11/27",
+      "32/81",
+      "1/3",
+      "49/81"
+    ],
+    "answer": "32/81",
+    "answerIndex": 1,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(1/3)^j·(2/3)^(4-j), summing gives 32/81."
+  },
+  {
+    "id": "probability-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Vaishali, Bhavna take turns in order (Vaishali → Bhavna → ...). On each turn a player rolls a fair die; the first to roll a number ≥ 5 wins. What is the probability that Bhavna wins the game?",
+    "options": [
+      "1/2",
+      "2/9",
+      "2/5",
+      "3/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 2,
+    "explanation": "Single-turn win prob p = 1/3, fail q = 2/3. Summing the infinite geometric series: p·q^1 / (1 - q^2) = 2/5."
+  },
+  {
+    "id": "probability-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Matching / Derangement Prob",
+    "question": "5 distinct letters are placed at random into 5 addressed envelopes (one per envelope). What is the probability that exactly 2 letter(s) go into their correct envelope?",
+    "options": [
+      "11/30",
+      "1/5",
+      "5/6",
+      "1/6"
+    ],
+    "answer": "1/6",
+    "answerIndex": 3,
+    "explanation": "Total ways = 5! = 120. Favorable = C(5,2) × D(3) = 10 × 2 = 20. Probability = 1/6."
+  },
+  {
+    "id": "probability-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A contains 2 red and 4 blue balls; Bag B contains 5 red and 4 blue balls. One ball is transferred randomly from Bag A to Bag B, and then one ball is drawn from Bag B. What is the probability that it is red?",
+    "options": [
+      "7/15",
+      "3/5",
+      "5/9",
+      "8/15"
+    ],
+    "answer": "8/15",
+    "answerIndex": 3,
+    "explanation": "By total probability conditioning on whether the transferred ball is red or blue: P(red) = 8/15."
+  },
+  {
+    "id": "probability-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Dice (216 Outcomes)",
+    "question": "Three fair six-sided dice are rolled simultaneously. What is the probability that the numbers appear in strictly increasing order (1st < 2nd < 3rd)?",
+    "options": [
+      "23/216",
+      "5/54",
+      "49/54",
+      "17/216"
+    ],
+    "answer": "5/54",
+    "answerIndex": 1,
+    "explanation": "Total outcomes = 6³ = 216. Exact enumeration gives 20 favorable outcomes. Probability = 20/216 = 5/54."
+  },
+  {
+    "id": "probability-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "Team Alpha and MI play a best-of-5 series (first to 3 wins). Team Alpha has a 1/2 chance of winning each independent game. What is the probability that Team Alpha wins the series?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "3/4"
+    ],
+    "answer": "1/2",
+    "answerIndex": 0,
+    "explanation": "Sum of P(3-0) + P(3-1) + P(3-2) = 1/2."
+  },
+  {
+    "id": "probability-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "9 people including Bhavna and Pankaj sit randomly around a circular table. What is the probability that Bhavna and Pankaj sit adjacent to each other?",
+    "options": [
+      "3/4",
+      "1/4",
+      "1/9",
+      "2/9"
+    ],
+    "answer": "1/4",
+    "answerIndex": 1,
+    "explanation": "Once Bhavna sits, Pankaj has 8 remaining seats, of which 2 are adjacent → 2/(8) = 1/4."
+  },
+  {
+    "id": "probability-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 6. What is the probability that they can form the sides of a non-degenerate triangle?",
+    "options": [
+      "13/20",
+      "2/5",
+      "1/4",
+      "7/20"
+    ],
+    "answer": "7/20",
+    "answerIndex": 3,
+    "explanation": "Total triples = C(6, 3) = 20. Exact count of favorable triples = 7. Probability = 7/20 = 7/20."
+  },
+  {
+    "id": "probability-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Multi-Card Probability",
+    "question": "From a standard well-shuffled 52-card deck, three cards are drawn simultaneously without replacement. What is the probability that exactly two are face cards?",
+    "options": [
+      "132/1105",
+      "264/1105",
+      "66/1105",
+      "973/1105"
+    ],
+    "answer": "132/1105",
+    "answerIndex": 0,
+    "explanation": "Total combinations = 22100. Favorable = 2640. Probability = 2640/22100 = 132/1105."
+  },
+  {
+    "id": "probability-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "A family has two children (equally likely to be a boy or a girl). Given that the younger child is a girl, what is the probability that both are girls?",
+    "options": [
+      "1/3",
+      "1/4",
+      "2/3",
+      "1/2"
+    ],
+    "answer": "1/2",
+    "answerIndex": 3,
+    "explanation": "Sample space is {BB, BG, GB, GG}. Conditioning on 'the younger child is a girl' leaves the exact conditional probability 1/2."
+  },
+  {
+    "id": "probability-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 2 red and 4 blue balls; Urn 2 has 5 red and 7 blue balls; Urn 3 has 4 red and 5 blue balls. One of the 3 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be red. What is the probability that it came from Urn 2?",
+    "options": [
+      "28/43",
+      "5/12",
+      "15/43",
+      "43/108"
+    ],
+    "answer": "15/43",
+    "answerIndex": 2,
+    "explanation": "By Bayes' theorem: P(U2|red) = (1/3×5/12) / 43/108 = 15/43."
+  },
+  {
+    "id": "probability-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A spam filter checks emails where 2% are actually spam. It flags 99% of spam emails correctly, and falsely flags 10% of genuine emails. If an email is flagged, what is the probability that it is actually spam?",
+    "options": [
+      "490/589",
+      "99/589",
+      "99/100",
+      "1/6"
+    ],
+    "answer": "99/589",
+    "answerIndex": 1,
+    "explanation": "By Bayes' theorem: (2×99) / (2×99 + 98×10) = 99/589."
+  },
+  {
+    "id": "probability-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 1/6. What is the probability of obtaining exactly 1 successes?",
+    "options": [
+      "125/324",
+      "1/6",
+      "7/18",
+      "199/324"
+    ],
+    "answer": "125/324",
+    "answerIndex": 0,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(1/6)^j·(5/6)^(4-j), summing gives 125/324."
+  },
+  {
+    "id": "probability-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Ritesh, Karthik take turns in order (Ritesh → Karthik → ...). On each turn a player rolls a fair die; the first to roll a 6 wins. What is the probability that Ritesh wins the game?",
+    "options": [
+      "1/2",
+      "6/11",
+      "1/6",
+      "5/11"
+    ],
+    "answer": "6/11",
+    "answerIndex": 1,
+    "explanation": "Single-turn win prob p = 1/6, fail q = 5/6. Summing the infinite geometric series: p·q^0 / (1 - q^2) = 6/11."
+  },
+  {
+    "id": "probability-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A contains 6 red and 5 blue balls; Bag B contains 4 red and 3 blue balls. One ball is transferred randomly from Bag A to Bag B, and then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "1/3",
+      "1/2",
+      "4/9",
+      "3/7"
+    ],
+    "answer": "1/2",
+    "answerIndex": 1,
+    "explanation": "By total probability conditioning on whether the transferred ball is red or blue: P(blue) = 1/2."
+  },
+  {
+    "id": "probability-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "MI and Team Beta play a best-of-5 series (first to 3 wins). If P(MI wins a game) = 3/4, what is the probability that the series lasts EXACTLY 4 games?",
+    "options": [
+      "9/16",
+      "45/128",
+      "3/4",
+      "83/128"
+    ],
+    "answer": "45/128",
+    "answerIndex": 1,
+    "explanation": "For either team to clinch in game 4, they must win 2 of the first 3 games and game 4. Exact probability = 45/128."
+  },
+  {
+    "id": "probability-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "6 delegates sit randomly around a circular table. What is the probability that 3 specific delegates sit together consecutively?",
+    "options": [
+      "7/10",
+      "3/10",
+      "2/5",
+      "1/6"
+    ],
+    "answer": "3/10",
+    "answerIndex": 1,
+    "explanation": "Favorable = (3)! × 3!, Total = (5)!. Probability = 6 / ((5)(4)) = 3/10."
+  },
+  {
+    "id": "probability-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "Two fair dice are thrown. Given that the sum of the numbers is 7, what is the probability that at least one die shows 6?",
+    "options": [
+      "1/18",
+      "1/3",
+      "2/3",
+      "1/2"
+    ],
+    "answer": "1/3",
+    "answerIndex": 1,
+    "explanation": "Conditioned sample space (sum=7): 6 outcomes. Favorable (contains 6): 2. P(A|B) = 2/6 = 1/3."
+  },
+  {
+    "id": "probability-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 3 red and 5 blue balls; Urn 2 has 4 red and 5 blue balls; Urn 3 has 6 red and 2 blue balls. One of the 3 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be red. What is the probability that it came from Urn 2?",
+    "options": [
+      "32/113",
+      "81/113",
+      "4/9",
+      "113/216"
+    ],
+    "answer": "32/113",
+    "answerIndex": 0,
+    "explanation": "By Bayes' theorem: P(U2|red) = (1/3×4/9) / 113/216 = 32/113."
+  },
+  {
+    "id": "probability-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A factory has 3 machines: M1 produces 20% of items (1% defective), M2 produces 30% of items (3% defective), M3 produces 50% of items (2% defective). An item chosen at random is found to be defective. What is the probability that it was produced by machine M1?",
+    "options": [
+      "19/21",
+      "1/5",
+      "1/6",
+      "2/21"
+    ],
+    "answer": "2/21",
+    "answerIndex": 3,
+    "explanation": "By Bayes' theorem: (20×1) / (20×1 + 30×3 + 50×2) = 2/21."
+  },
+  {
+    "id": "probability-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 1/4. What is the probability of obtaining exactly 2 successes?",
+    "options": [
+      "1/2",
+      "101/128",
+      "27/128",
+      "1/16"
+    ],
+    "answer": "27/128",
+    "answerIndex": 2,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(1/4)^j·(3/4)^(4-j), summing gives 27/128."
+  },
+  {
+    "id": "probability-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Kriti, Pankaj, Amit take turns in order (Kriti → Pankaj → Amit → ...). On each turn a player rolls two fair dice; the first to roll a sum of 7 wins. What is the probability that Kriti wins the game?",
+    "options": [
+      "30/91",
+      "36/91",
+      "1/6",
+      "1/3"
+    ],
+    "answer": "36/91",
+    "answerIndex": 1,
+    "explanation": "Single-turn win prob p = 1/6, fail q = 5/6. Summing the infinite geometric series: p·q^0 / (1 - q^3) = 36/91."
+  },
+  {
+    "id": "probability-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A has 5 red and 5 blue balls; Bag B has 4 red and 6 blue balls. Two balls are transferred at random from Bag A to Bag B, then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "59/108",
+      "11/20",
+      "49/108",
+      "3/5"
+    ],
+    "answer": "59/108",
+    "answerIndex": 0,
+    "explanation": "Condition on transferring (2R,0B), (1R,1B), or (0R,2B) to Bag B (now 12 balls): P(blue) = 59/108."
+  },
+  {
+    "id": "probability-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "MI and Australia play a best-of-3 series (first to win 2 games wins). Each game, MI wins with probability 3/5 independently. What is the probability that MI wins the series?",
+    "options": [
+      "81/125",
+      "44/125",
+      "3/5",
+      "9/25"
+    ],
+    "answer": "81/125",
+    "answerIndex": 0,
+    "explanation": "MI wins 2-0 (9/25) or 2-1 (36/125). Total = 81/125."
+  },
+  {
+    "id": "probability-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "7 people including Nandini and Abhishek sit randomly around a round table. What is the probability that Nandini and Abhishek do NOT sit next to each other?",
+    "options": [
+      "1/2",
+      "1/7",
+      "1/3",
+      "2/3"
+    ],
+    "answer": "2/3",
+    "answerIndex": 3,
+    "explanation": "P(not adjacent) = 1 - 2/(6) = (4)/(6) = 2/3."
+  },
+  {
+    "id": "probability-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "Two cards are drawn without replacement from a 52-card deck. Given that both are red, what is the probability that both are face cards?",
+    "options": [
+      "5/54",
+      "3/65",
+      "62/65",
+      "5/442"
+    ],
+    "answer": "3/65",
+    "answerIndex": 1,
+    "explanation": "P(both are face cards | both are red) = 15 / 325 = 3/65."
+  },
+  {
+    "id": "probability-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 5 red and 7 blue balls; Urn 2 has 2 red and 4 blue balls. One of the 2 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be blue. What is the probability that it came from Urn 2?",
+    "options": [
+      "5/8",
+      "7/15",
+      "8/15",
+      "2/3"
+    ],
+    "answer": "8/15",
+    "answerIndex": 2,
+    "explanation": "By Bayes' theorem: P(U2|blue) = (1/2×2/3) / 5/8 = 8/15."
+  },
+  {
+    "id": "probability-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A factory has 3 machines: M1 produces 20% of items (2% defective), M2 produces 30% of items (2% defective), M3 produces 50% of items (5% defective). An item chosen at random is found to be defective. What is the probability that it was produced by machine M1?",
+    "options": [
+      "2/9",
+      "1/5",
+      "31/35",
+      "4/35"
+    ],
+    "answer": "4/35",
+    "answerIndex": 3,
+    "explanation": "By Bayes' theorem: (20×2) / (20×2 + 30×2 + 50×5) = 4/35."
+  },
+  {
+    "id": "probability-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 2/3. What is the probability of obtaining at least 2 successes?",
+    "options": [
+      "8/27",
+      "8/9",
+      "4/9",
+      "1/9"
+    ],
+    "answer": "8/9",
+    "answerIndex": 1,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(2/3)^j·(1/3)^(4-j), summing gives 8/9."
+  },
+  {
+    "id": "probability-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Manish, Suresh take turns in order (Manish → Suresh → ...). On each turn a player rolls a fair die; the first to roll a multiple of 3 wins. What is the probability that Suresh wins the game?",
+    "options": [
+      "2/5",
+      "1/2",
+      "2/9",
+      "3/5"
+    ],
+    "answer": "2/5",
+    "answerIndex": 0,
+    "explanation": "Single-turn win prob p = 1/3, fail q = 2/3. Summing the infinite geometric series: p·q^1 / (1 - q^2) = 2/5."
+  },
+  {
+    "id": "probability-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A contains 3 red and 4 blue balls; Bag B contains 6 red and 3 blue balls. One ball is transferred randomly from Bag A to Bag B, and then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "1/3",
+      "18/35",
+      "7/16",
+      "17/35"
+    ],
+    "answer": "17/35",
+    "answerIndex": 3,
+    "explanation": "By total probability conditioning on whether the transferred ball is red or blue: P(blue) = 17/35."
+  },
+  {
+    "id": "probability-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "England and Australia play a best-of-5 series (first to 3 wins). England has a 3/4 chance of winning each independent game. What is the probability that England wins the series?",
+    "options": [
+      "3/4",
+      "459/512",
+      "53/512",
+      "9/16"
+    ],
+    "answer": "459/512",
+    "answerIndex": 1,
+    "explanation": "Sum of P(3-0) + P(3-1) + P(3-2) = 459/512."
+  },
+  {
+    "id": "probability-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "5 boys and 5 girls are seated randomly in a single row. What is the probability that boys and girls sit alternately?",
+    "options": [
+      "1/5",
+      "125/126",
+      "1/126",
+      "1/11"
+    ],
+    "answer": "1/126",
+    "answerIndex": 2,
+    "explanation": "Alternating = 2 × 5! × 5!, Total = (10)!. Probability = 1/126."
+  },
+  {
+    "id": "probability-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 15. What is the probability that they have an even product?",
+    "options": [
+      "80/91",
+      "8/65",
+      "397/455",
+      "57/65"
+    ],
+    "answer": "57/65",
+    "answerIndex": 3,
+    "explanation": "Total triples = C(15, 3) = 455. Exact count of favorable triples = 399. Probability = 399/455 = 57/65."
+  },
+  {
+    "id": "probability-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "A family has two children (equally likely to be a boy or a girl). Given that the elder child is a boy, what is the probability that both are boys?",
+    "options": [
+      "2/3",
+      "1/2",
+      "1/3",
+      "1/4"
+    ],
+    "answer": "1/2",
+    "answerIndex": 1,
+    "explanation": "Sample space is {BB, BG, GB, GG}. Conditioning on 'the elder child is a boy' leaves the exact conditional probability 1/2."
+  },
+  {
+    "id": "probability-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 3 red and 7 blue balls; Urn 2 has 7 red and 7 blue balls; Urn 3 has 3 red and 3 blue balls. One of the 3 urns is chosen at random (equally likely). A ball is drawn from the chosen urn and found to be red. What is the probability that it came from Urn 1?",
+    "options": [
+      "13/30",
+      "10/13",
+      "3/10",
+      "3/13"
+    ],
+    "answer": "3/13",
+    "answerIndex": 3,
+    "explanation": "By Bayes' theorem: P(U1|red) = (1/3×3/10) / 13/30 = 3/13."
+  },
+  {
+    "id": "probability-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A spam filter checks emails where 5% are actually spam. It flags 98% of spam emails correctly, and falsely flags 5% of genuine emails. If an email is flagged, what is the probability that it is actually spam?",
+    "options": [
+      "98/193",
+      "1/2",
+      "95/193",
+      "49/50"
+    ],
+    "answer": "98/193",
+    "answerIndex": 0,
+    "explanation": "By Bayes' theorem: (5×98) / (5×98 + 95×5) = 98/193."
+  },
+  {
+    "id": "probability-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 5 independent trials, the probability of success in each trial is 1/6. What is the probability of obtaining at least 2 successes?",
+    "options": [
+      "1/36",
+      "625/3888",
+      "3125/3888",
+      "763/3888"
+    ],
+    "answer": "763/3888",
+    "answerIndex": 3,
+    "explanation": "Using binomial distribution P(X=j) = C(5,j)·(1/6)^j·(5/6)^(5-j), summing gives 763/3888."
+  },
+  {
+    "id": "probability-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Rohan, Vaishali, Bhavna take turns in order (Rohan → Vaishali → Bhavna → ...). On each turn a player rolls two fair dice; the first to roll a sum of 7 wins. What is the probability that Bhavna wins the game?",
+    "options": [
+      "25/216",
+      "36/91",
+      "1/3",
+      "25/91"
+    ],
+    "answer": "25/91",
+    "answerIndex": 3,
+    "explanation": "Single-turn win prob p = 1/6, fail q = 5/6. Summing the infinite geometric series: p·q^2 / (1 - q^3) = 25/91."
+  },
+  {
+    "id": "probability-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A contains 6 red and 2 blue balls; Bag B contains 2 red and 4 blue balls. One ball is transferred randomly from Bag A to Bag B, and then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "11/28",
+      "3/7",
+      "2/3",
+      "17/28"
+    ],
+    "answer": "11/28",
+    "answerIndex": 0,
+    "explanation": "By total probability conditioning on whether the transferred ball is red or blue: P(blue) = 11/28."
+  },
+  {
+    "id": "probability-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Dice (216 Outcomes)",
+    "question": "Three fair six-sided dice are rolled simultaneously. What is the probability that the sum is divisible by 6?",
+    "options": [
+      "13/72",
+      "11/72",
+      "5/6",
+      "1/6"
+    ],
+    "answer": "1/6",
+    "answerIndex": 3,
+    "explanation": "Total outcomes = 6³ = 216. Exact enumeration gives 36 favorable outcomes. Probability = 36/216 = 1/6."
+  },
+  {
+    "id": "probability-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Sports Series",
+    "question": "RCB and Australia play a best-of-5 series (first to 3 wins). If P(RCB wins a game) = 2/3, what is the probability that the series lasts EXACTLY 4 games?",
+    "options": [
+      "2/3",
+      "17/27",
+      "4/9",
+      "10/27"
+    ],
+    "answer": "10/27",
+    "answerIndex": 3,
+    "explanation": "For either team to clinch in game 4, they must win 2 of the first 3 games and game 4. Exact probability = 10/27."
+  },
+  {
+    "id": "probability-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Seating Probability",
+    "question": "4 boys and 4 girls are seated randomly in a single row. What is the probability that boys and girls sit alternately?",
+    "options": [
+      "1/4",
+      "1/35",
+      "1/9",
+      "34/35"
+    ],
+    "answer": "1/35",
+    "answerIndex": 1,
+    "explanation": "Alternating = 2 × 4! × 4!, Total = (8)!. Probability = 1/35."
+  },
+  {
+    "id": "probability-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Three Random Integers",
+    "question": "Three distinct integers are selected at random from 1 to 8. What is the probability that they can form the sides of a non-degenerate triangle?",
+    "options": [
+      "17/28",
+      "23/56",
+      "11/28",
+      "5/14"
+    ],
+    "answer": "11/28",
+    "answerIndex": 2,
+    "explanation": "Total triples = C(8, 3) = 56. Exact count of favorable triples = 22. Probability = 22/56 = 11/28."
+  },
+  {
+    "id": "probability-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Conditional Probability",
+    "question": "Two cards are drawn without replacement from a 52-card deck. Given that both are face cards, what is the probability that both are black?",
+    "options": [
+      "17/22",
+      "5/22",
+      "5/442",
+      "5/11"
+    ],
+    "answer": "5/22",
+    "answerIndex": 1,
+    "explanation": "P(both are black | both are face cards) = 15 / 66 = 5/22."
+  },
+  {
+    "id": "probability-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Urns)",
+    "question": "Urn 1 has 3 red and 7 blue balls; Urn 2 has 4 red and 5 blue balls. A fair die is thrown: if a 1 or 2 appears, Urn 1 is chosen; otherwise Urn 2 is chosen. A ball is drawn from the chosen urn and found to be blue. What is the probability that it came from Urn 2?",
+    "options": [
+      "5/9",
+      "163/270",
+      "100/163",
+      "63/163"
+    ],
+    "answer": "100/163",
+    "answerIndex": 2,
+    "explanation": "By Bayes' theorem: P(U2|blue) = (2/3×5/9) / 163/270 = 100/163."
+  },
+  {
+    "id": "probability-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Bayes' Theorem (Factory/Filter)",
+    "question": "A spam filter checks emails where 2% are actually spam. It flags 98% of spam emails correctly, and falsely flags 10% of genuine emails. If an email is flagged, what is the probability that it is actually spam?",
+    "options": [
+      "49/50",
+      "5/6",
+      "1/6",
+      "1/3"
+    ],
+    "answer": "1/6",
+    "answerIndex": 2,
+    "explanation": "By Bayes' theorem: (2×98) / (2×98 + 98×10) = 1/6."
+  },
+  {
+    "id": "probability-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Binomial Trials",
+    "question": "In 4 independent trials, the probability of success in each trial is 1/6. What is the probability of obtaining at most 1 successes?",
+    "options": [
+      "1/6",
+      "19/144",
+      "125/144",
+      "125/324"
+    ],
+    "answer": "125/144",
+    "answerIndex": 2,
+    "explanation": "Using binomial distribution P(X=j) = C(4,j)·(1/6)^j·(5/6)^(4-j), summing gives 125/144."
+  },
+  {
+    "id": "probability-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Turn-Taking Game (Infinite GP)",
+    "question": "Suresh, Shruti, Harsh take turns in order (Suresh → Shruti → Harsh → ...). On each turn a player tosses a fair coin; the first to get Heads wins. What is the probability that Suresh wins the game?",
+    "options": [
+      "4/7",
+      "1/3",
+      "1/2",
+      "2/7"
+    ],
+    "answer": "4/7",
+    "answerIndex": 0,
+    "explanation": "Single-turn win prob p = 1/2, fail q = 1/2. Summing the infinite geometric series: p·q^0 / (1 - q^3) = 4/7."
+  },
+  {
+    "id": "probability-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Matching / Derangement Prob",
+    "question": "6 distinct letters are placed at random into 6 addressed envelopes (one per envelope). What is the probability that NONE of the letters goes into its correct envelope?",
+    "options": [
+      "91/144",
+      "1/6",
+      "53/144",
+      "1/720"
+    ],
+    "answer": "53/144",
+    "answerIndex": 2,
+    "explanation": "Total ways = 6! = 720. Favorable = C(6,0) × D(6) = 1 × 265 = 265. Probability = 53/144."
+  },
+  {
+    "id": "probability-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "hard",
+    "subtopic": "Ball Transfer",
+    "question": "Bag A has 4 red and 5 blue balls; Bag B has 2 red and 3 blue balls. Two balls are transferred at random from Bag A to Bag B, then one ball is drawn from Bag B. What is the probability that it is blue?",
+    "options": [
+      "3/5",
+      "55/126",
+      "71/126",
+      "4/7"
+    ],
+    "answer": "71/126",
+    "answerIndex": 2,
+    "explanation": "Condition on transferring (2R,0B), (1R,1B), or (0R,2B) to Bag B (now 7 balls): P(blue) = 71/126."
+  }
+]

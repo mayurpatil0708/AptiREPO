@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "numerical-reasoning-medium-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If S means '+', R means '-', P means '×', Q means '÷', find the value of:\n(55 R (8 S 7)) P (16 Q 4)",
+    "options": [
+      "164",
+      "160",
+      "44",
+      "156"
+    ],
+    "answer": "160",
+    "answerIndex": 1,
+    "explanation": "Replacing the letters: (55 - (8 + 7)) × (16 ÷ 4). Evaluating inner brackets first: (8 + 7) = 15, then (55 - 15) = 40, and (16 ÷ 4) = 4. Finally, 40 × 4 = 160."
+  },
+  {
+    "id": "numerical-reasoning-medium-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 3■ + ● = 20 and ■ + 5● = 58, what is the value of 5■ + 5●?",
+    "options": [
+      "59",
+      "70",
+      "73",
+      "14"
+    ],
+    "answer": "70",
+    "answerIndex": 1,
+    "explanation": "Solving the linear system uniquely yields ■ = 3 and ● = 11. Therefore, 5■ + 5● = 70."
+  },
+  {
+    "id": "numerical-reasoning-medium-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n7 × 7 - 7 + 14 = 42",
+    "options": [
+      "+ and ÷",
+      "+ and -",
+      "- and ×",
+      "+ and ×"
+    ],
+    "answer": "+ and -",
+    "answerIndex": 1,
+    "explanation": "Interchanging '+' and '-' turns the equation into 7 × 7 + 7 - 14 = 42, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n24 ÷ 4 × 13 + 2 = 25",
+    "options": [
+      "2 and 13",
+      "2 and 4",
+      "2 and 24",
+      "4 and 24"
+    ],
+    "answer": "2 and 13",
+    "answerIndex": 0,
+    "explanation": "Swapping 2 and 13 yields 24 ÷ 4 × 2 + 13 = 25, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: K % R & Q; Q & C $ P\nConclusions:\nI. K % Q\nII. Q & P\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Decoding statements: K < R, R ≤ Q, Q ≤ C, C = P. Testing I [K % Q (K < Q)] and II [Q & P (Q ≤ P)] by transitivity yields: Both conclusions I and II follow."
+  },
+  {
+    "id": "numerical-reasoning-medium-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "When the first and last digits of 472 are interchanged and 27 is added to the absolute difference between the original and new numbers, what is the result?",
+    "options": [
+      "198",
+      "225",
+      "324",
+      "171"
+    ],
+    "answer": "225",
+    "answerIndex": 1,
+    "explanation": "Interchanging gives 274. |472 − 274| = 198. Adding 27 yields 225."
+  },
+  {
+    "id": "numerical-reasoning-medium-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x, where x² = 121\nQuantity II: y, where y = -9",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "Quantity I: x = +11 or −11. Quantity II: y = -9. Since 11 > -9 and −11 < -9, the relationship cannot be determined."
+  },
+  {
+    "id": "numerical-reasoning-medium-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 5\n• If both a and b are odd: |a − b| + 3\nEvaluating left-to-right, find (6 * 14) * 23.",
+    "options": [
+      "61",
+      "10",
+      "56",
+      "59"
+    ],
+    "answer": "56",
+    "answerIndex": 2,
+    "explanation": "Step 1 (6 * 14): both even → (6 + 14) ÷ 2 = 10. Step 2 (10 * 23): even & odd → 10 + 2×23 = 56. Final result = 56."
+  },
+  {
+    "id": "numerical-reasoning-medium-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 3s are immediately preceded by an odd digit and immediately followed by a digit greater than 5?\n7 2 4 5 1 1 8 1 6 4 4 2 6 9 4 7 3 8 5 3 9 7 9 5",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Scanning triples centered on 3, the matching triples are: 738 (pos 17), 539 (pos 20). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If P means '+', S means '-', Q means '×', R means '÷', find the value of:\n(48 S (10 S 6)) S (21 R 3)",
+    "options": [
+      "51",
+      "30",
+      "37",
+      "44"
+    ],
+    "answer": "37",
+    "answerIndex": 2,
+    "explanation": "Replacing the letters: (48 - (10 - 6)) - (21 ÷ 3). Evaluating inner brackets first: (10 - 6) = 4, then (48 - 4) = 44, and (21 ÷ 3) = 7. Finally, 44 - 7 = 37."
+  },
+  {
+    "id": "numerical-reasoning-medium-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 5▲ + 4● = 23 and 4▲ + 3● = 18, what is the value of 3▲ + 4●?",
+    "options": [
+      "17",
+      "15",
+      "20",
+      "5"
+    ],
+    "answer": "17",
+    "answerIndex": 0,
+    "explanation": "Solving the linear system uniquely yields ▲ = 3 and ● = 2. Therefore, 3▲ + 4● = 17."
+  },
+  {
+    "id": "numerical-reasoning-medium-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n4 ÷ 45 × 9 + 12 = 32",
+    "options": [
+      "× and ÷",
+      "- and ÷",
+      "+ and -",
+      "+ and ÷"
+    ],
+    "answer": "× and ÷",
+    "answerIndex": 0,
+    "explanation": "Interchanging '×' and '÷' turns the equation into 4 × 45 ÷ 9 + 12 = 32, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n13 + 8 × 52 ÷ 2 = 34",
+    "options": [
+      "2 and 8",
+      "13 and 52",
+      "8 and 52",
+      "2 and 13"
+    ],
+    "answer": "2 and 13",
+    "answerIndex": 3,
+    "explanation": "Swapping 2 and 13 yields 2 + 8 × 52 ÷ 13 = 34, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: B & N % C; C # D # L\nConclusions:\nI. B & C\nII. C # L\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Decoding statements: B ≤ N, N < C, C ≥ D, D ≥ L. Testing I [B & C (B ≤ C)] and II [C # L (C ≥ L)] by transitivity yields: Both conclusions I and II follow."
+  },
+  {
+    "id": "numerical-reasoning-medium-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "In the number 78547, 1 is added to every even digit and 1 is subtracted from every odd digit. What is the sum of the 2nd and 3rd digits plus the absolute difference between the 1st and 5th digits in the new number?",
+    "options": [
+      "13",
+      "31",
+      "14",
+      "12"
+    ],
+    "answer": "13",
+    "answerIndex": 0,
+    "explanation": "Transforming 78547 gives 69456 (digits [6, 9, 4, 5, 6]). Computing the required result yields 13."
+  },
+  {
+    "id": "numerical-reasoning-medium-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x, where x² = 9\nQuantity II: y, where y = -1",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "Quantity I: x = +3 or −3. Quantity II: y = -1. Since 3 > -1 and −3 < -1, the relationship cannot be determined."
+  },
+  {
+    "id": "numerical-reasoning-medium-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 5\n• If both a and b are odd: |a − b| + 1\nEvaluating left-to-right, find (10 * 11) * 13.",
+    "options": [
+      "63",
+      "32",
+      "58",
+      "59"
+    ],
+    "answer": "58",
+    "answerIndex": 2,
+    "explanation": "Step 1 (10 * 11): even & odd → 10 + 2×11 = 32. Step 2 (32 * 13): even & odd → 32 + 2×13 = 58. Final result = 58."
+  },
+  {
+    "id": "numerical-reasoning-medium-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 5s are immediately preceded by an odd digit and immediately followed by an even digit?\n3 2 7 5 8 8 4 2 7 5 4 7 5 7 2 9 7 4 9 2 3 9 5 9",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Scanning triples centered on 5, the matching triples are: 758 (pos 4), 754 (pos 10). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine transforms each input number according to a fixed rule:\nExamples: 42 → 28, 49 → 98, 26 → 66, 47 → 78\nWhat will be the output for input 15?",
+    "options": [
+      "55",
+      "51",
+      "64",
+      "19"
+    ],
+    "answer": "55",
+    "answerIndex": 0,
+    "explanation": "Rule: reverse the digits of the number and add 4. For 15: 51 + 4 = 55."
+  },
+  {
+    "id": "numerical-reasoning-medium-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If S means '+', R means '-', P means '×', Q means '÷', find the value of:\n(12 R (4 R 3)) P (54 Q 6)",
+    "options": [
+      "108",
+      "20",
+      "99",
+      "90"
+    ],
+    "answer": "99",
+    "answerIndex": 2,
+    "explanation": "Replacing the letters: (12 - (4 - 3)) × (54 ÷ 6). Evaluating inner brackets first: (4 - 3) = 1, then (12 - 1) = 11, and (54 ÷ 6) = 9. Finally, 11 × 9 = 99."
+  },
+  {
+    "id": "numerical-reasoning-medium-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 2♠ + 5♥ = 87 and 5♠ + 3♥ = 94, what is the value of ♠ × ♥ + 4?",
+    "options": [
+      "134",
+      "24",
+      "158",
+      "147"
+    ],
+    "answer": "147",
+    "answerIndex": 3,
+    "explanation": "Solving the linear system uniquely yields ♠ = 11 and ♥ = 13. Therefore, ♠ × ♥ + 4 = 147."
+  },
+  {
+    "id": "numerical-reasoning-medium-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n24 - 8 + 14 ÷ 15 = 2",
+    "options": [
+      "- and ÷",
+      "- and ×",
+      "+ and ×",
+      "+ and -"
+    ],
+    "answer": "- and ÷",
+    "answerIndex": 0,
+    "explanation": "Interchanging '-' and '÷' turns the equation into 24 ÷ 8 + 14 - 15 = 2, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n12 × 10 + 7 - 14 = 165",
+    "options": [
+      "10 and 12",
+      "10 and 14",
+      "7 and 12",
+      "12 and 14"
+    ],
+    "answer": "10 and 14",
+    "answerIndex": 1,
+    "explanation": "Swapping 10 and 14 yields 12 × 14 + 7 - 10 = 165, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: P $ L # S; S # M $ N\nConclusions:\nI. P # S\nII. S # N\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Decoding statements: P = L, L ≥ S, S ≥ M, M = N. Testing I [P # S (P ≥ S)] and II [S # N (S ≥ N)] by transitivity yields: Both conclusions I and II follow."
+  },
+  {
+    "id": "numerical-reasoning-medium-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "In the number 82574, 1 is added to every even digit and 1 is subtracted from every odd digit. What is the sum of the 2nd and 3rd digits plus the absolute difference between the 1st and 5th digits in the new number?",
+    "options": [
+      "26",
+      "11",
+      "10",
+      "12"
+    ],
+    "answer": "11",
+    "answerIndex": 1,
+    "explanation": "Transforming 82574 gives 93465 (digits [9, 3, 4, 6, 5]). Computing the required result yields 11."
+  },
+  {
+    "id": "numerical-reasoning-medium-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 20% more than 300\nQuantity II: 365 + 15",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I < II",
+    "answerIndex": 1,
+    "explanation": "Quantity I = 360. Quantity II = 380. Hence Quantity I < II."
+  },
+  {
+    "id": "numerical-reasoning-medium-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 1\n• If both a and b are odd: |a − b| + 5\nEvaluating left-to-right, find (17 * 16) * 24.",
+    "options": [
+      "30",
+      "29",
+      "27",
+      "34"
+    ],
+    "answer": "29",
+    "answerIndex": 1,
+    "explanation": "Step 1 (17 * 16): odd & even → 17 + 16 + 1 = 34. Step 2 (34 * 24): both even → (34 + 24) ÷ 2 = 29. Final result = 29."
+  },
+  {
+    "id": "numerical-reasoning-medium-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 8s are immediately preceded by an odd digit and immediately followed by an odd digit?\n6 7 3 8 3 1 9 3 6 5 3 3 3 6 9 6 2 9 6 7 8 1 8 2",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "2",
+    "answerIndex": 2,
+    "explanation": "Scanning triples centered on 8, the matching triples are: 383 (pos 4), 781 (pos 21). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine transforms each input number according to a fixed rule:\nExamples: 16 → 70, 17 → 80, 15 → 60, 84 → 57\nWhat will be the output for input 26?",
+    "options": [
+      "35",
+      "71",
+      "80",
+      "62"
+    ],
+    "answer": "71",
+    "answerIndex": 1,
+    "explanation": "Rule: reverse the digits of the number and add 9. For 26: 62 + 9 = 71."
+  },
+  {
+    "id": "numerical-reasoning-medium-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If S means '+', Q means '-', P means '×', R means '÷', find the value of:\n(20 Q (9 Q 7)) Q (42 R 6)",
+    "options": [
+      "4",
+      "11",
+      "25",
+      "18"
+    ],
+    "answer": "11",
+    "answerIndex": 1,
+    "explanation": "Replacing the letters: (20 - (9 - 7)) - (42 ÷ 6). Evaluating inner brackets first: (9 - 7) = 2, then (20 - 2) = 18, and (42 ÷ 6) = 7. Finally, 18 - 7 = 11."
+  },
+  {
+    "id": "numerical-reasoning-medium-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n25 - 5 + 9 ÷ 7 = 7",
+    "options": [
+      "+ and ×",
+      "- and ÷",
+      "× and ÷",
+      "+ and ÷"
+    ],
+    "answer": "- and ÷",
+    "answerIndex": 1,
+    "explanation": "Interchanging '-' and '÷' turns the equation into 25 ÷ 5 + 9 - 7 = 7, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n14 × 3 + 18 - 7 = 113",
+    "options": [
+      "3 and 7",
+      "14 and 18",
+      "7 and 18",
+      "3 and 18"
+    ],
+    "answer": "3 and 7",
+    "answerIndex": 0,
+    "explanation": "Swapping 3 and 7 yields 14 × 7 + 18 - 3 = 113, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: E & C & K; K & A $ S\nConclusions:\nI. E @ K\nII. C @ S\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Decoding statements: E ≤ C, C ≤ K, K ≤ A, A = S. Testing I [E @ K (E > K)] and II [C @ S (C > S)] by transitivity yields: Neither conclusion I nor II follows."
+  },
+  {
+    "id": "numerical-reasoning-medium-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "What is the absolute difference between the three-digit number 744 and the number formed by reversing its digits?",
+    "options": [
+      "297",
+      "198",
+      "306",
+      "396"
+    ],
+    "answer": "297",
+    "answerIndex": 0,
+    "explanation": "Reversing 744 gives 447. Note |744 − 447| = 99 × |7 − 4| = 297."
+  },
+  {
+    "id": "numerical-reasoning-medium-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 15% of 250\nQuantity II: 250% of 15",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I = II",
+    "answerIndex": 2,
+    "explanation": "Quantity I = 37.5. Quantity II = 37.5. Both are equal."
+  },
+  {
+    "id": "numerical-reasoning-medium-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 4b\n• If a is odd and b is even: a + b + 5\n• If both a and b are odd: |a − b| + 3\nEvaluating left-to-right, find (13 * 18) * 9.",
+    "options": [
+      "77",
+      "75",
+      "36",
+      "72"
+    ],
+    "answer": "72",
+    "answerIndex": 3,
+    "explanation": "Step 1 (13 * 18): odd & even → 13 + 18 + 5 = 36. Step 2 (36 * 9): even & odd → 36 + 4×9 = 72. Final result = 72."
+  },
+  {
+    "id": "numerical-reasoning-medium-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 8s are immediately preceded by an even digit and immediately followed by an even digit?\n4 4 3 7 4 3 4 3 4 8 4 8 2 2 6 8 7 3 4 4 5 9 2 8",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "Scanning triples centered on 8, the matching triples are: 484 (pos 10), 482 (pos 12). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine maps even inputs using a fixed rule:\nExamples: 16 → 15, 18 → 18, 34 → 24, 28 → 24\nWhat is the output for 46?",
+    "options": [
+      "31",
+      "35",
+      "23",
+      "33"
+    ],
+    "answer": "33",
+    "answerIndex": 3,
+    "explanation": "Rule: (number ÷ 2) + (sum of its digits). For 46: 23 + 10 = 33."
+  },
+  {
+    "id": "numerical-reasoning-medium-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If R means '+', Q means '-', P means '×', S means '÷', find the value of:\n(16 Q (5 R 5)) Q (20 S 4)",
+    "options": [
+      "1",
+      "11",
+      "6",
+      "21"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Replacing the letters: (16 - (5 + 5)) - (20 ÷ 4). Evaluating inner brackets first: (5 + 5) = 10, then (16 - 10) = 6, and (20 ÷ 4) = 5. Finally, 6 - 5 = 1."
+  },
+  {
+    "id": "numerical-reasoning-medium-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 5★ + 3◆ = 65 and 4★ + 3◆ = 58, what is the value of 5★ + 1◆?",
+    "options": [
+      "35",
+      "52",
+      "17",
+      "45"
+    ],
+    "answer": "45",
+    "answerIndex": 3,
+    "explanation": "Solving the linear system uniquely yields ★ = 7 and ◆ = 10. Therefore, 5★ + 1◆ = 45."
+  },
+  {
+    "id": "numerical-reasoning-medium-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n9 × 2 ÷ 16 - 8 = 16",
+    "options": [
+      "- and ÷",
+      "+ and -",
+      "× and ÷",
+      "+ and ×"
+    ],
+    "answer": "- and ÷",
+    "answerIndex": 0,
+    "explanation": "Interchanging '-' and '÷' turns the equation into 9 × 2 - 16 ÷ 8 = 16, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n13 × 10 + 8 - 12 = 102",
+    "options": [
+      "8 and 10",
+      "8 and 13",
+      "10 and 12",
+      "10 and 13"
+    ],
+    "answer": "8 and 10",
+    "answerIndex": 0,
+    "explanation": "Swapping 8 and 10 yields 13 × 8 + 10 - 12 = 102, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: R $ L & N; N # C # K\nConclusions:\nI. R @ N\nII. L % K\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Decoding statements: R = L, L ≤ N, N ≥ C, C ≥ K. Testing I [R @ N (R > N)] and II [L % K (L < K)] by transitivity yields: Neither conclusion I nor II follows."
+  },
+  {
+    "id": "numerical-reasoning-medium-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "Using the digits 5, 7, 4, 2 exactly once each, find the difference between the largest and the smallest four-digit numbers that can be formed.",
+    "options": [
+      "5094",
+      "4995",
+      "5085",
+      "5175"
+    ],
+    "answer": "5085",
+    "answerIndex": 2,
+    "explanation": "Largest = 7542, smallest = 2457. The difference between them is 5085."
+  },
+  {
+    "id": "numerical-reasoning-medium-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 20% more than 300\nQuantity II: 367 − 18",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I > II",
+    "answerIndex": 0,
+    "explanation": "Quantity I = 300 × (1 + 20/100) = 360. Quantity II = 349. Hence Quantity I > II."
+  },
+  {
+    "id": "numerical-reasoning-medium-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 2\n• If both a and b are odd: |a − b| + 4\nEvaluating left-to-right, find (24 * 14) * 9.",
+    "options": [
+      "16",
+      "18",
+      "19",
+      "14"
+    ],
+    "answer": "14",
+    "answerIndex": 3,
+    "explanation": "Step 1 (24 * 14): both even → (24 + 14) ÷ 2 = 19. Step 2 (19 * 9): both odd → |19 − 9| + 4 = 14. Final result = 14."
+  },
+  {
+    "id": "numerical-reasoning-medium-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 2s are immediately preceded by an odd digit and immediately followed by an even digit?\n6 4 9 5 7 6 4 5 3 3 2 6 6 3 1 8 7 2 8 7 2 5 4 1",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Scanning triples centered on 2, the matching triples are: 326 (pos 11), 728 (pos 18). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine maps even inputs using a fixed rule:\nExamples: 56 → 39, 50 → 30, 58 → 42, 20 → 12\nWhat is the output for 66?",
+    "options": [
+      "47",
+      "43",
+      "33",
+      "45"
+    ],
+    "answer": "45",
+    "answerIndex": 3,
+    "explanation": "Rule: (number ÷ 2) + (sum of its digits). For 66: 33 + 12 = 45."
+  },
+  {
+    "id": "numerical-reasoning-medium-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If P means '+', S means '-', Q means '×', R means '÷', find the value of:\n(30 S (4 P 10)) S (16 R 2)",
+    "options": [
+      "0",
+      "24",
+      "8",
+      "16"
+    ],
+    "answer": "8",
+    "answerIndex": 2,
+    "explanation": "Replacing the letters: (30 - (4 + 10)) - (16 ÷ 2). Evaluating inner brackets first: (4 + 10) = 14, then (30 - 14) = 16, and (16 ÷ 2) = 8. Finally, 16 - 8 = 8."
+  },
+  {
+    "id": "numerical-reasoning-medium-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 2▲ + 4● = 42 and 2▲ + ● = 24, what is the value of 1▲ + 2●?",
+    "options": [
+      "24",
+      "21",
+      "30",
+      "15"
+    ],
+    "answer": "21",
+    "answerIndex": 1,
+    "explanation": "Solving the linear system uniquely yields ▲ = 9 and ● = 6. Therefore, 1▲ + 2● = 21."
+  },
+  {
+    "id": "numerical-reasoning-medium-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n15 ÷ 3 + 12 - 9 = 2",
+    "options": [
+      "+ and ÷",
+      "+ and ×",
+      "× and ÷",
+      "+ and -"
+    ],
+    "answer": "+ and -",
+    "answerIndex": 3,
+    "explanation": "Interchanging '+' and '-' turns the equation into 15 ÷ 3 - 12 + 9 = 2, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n17 - 18 ÷ 5 × 9 = 7",
+    "options": [
+      "17 and 18",
+      "5 and 17",
+      "5 and 9",
+      "9 and 18"
+    ],
+    "answer": "5 and 9",
+    "answerIndex": 2,
+    "explanation": "Swapping 5 and 9 yields 17 - 18 ÷ 9 × 5 = 7, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: E & B $ N; N $ P $ Q\nConclusions:\nI. E & N\nII. N $ Q\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Decoding statements: E ≤ B, B = N, N = P, P = Q. Testing I [E & N (E ≤ N)] and II [N $ Q (N = Q)] by transitivity yields: Both conclusions I and II follow."
+  },
+  {
+    "id": "numerical-reasoning-medium-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "When the first and last digits of 851 are interchanged and 39 is added to the absolute difference between the original and new numbers, what is the result?",
+    "options": [
+      "831",
+      "732",
+      "654",
+      "693"
+    ],
+    "answer": "732",
+    "answerIndex": 1,
+    "explanation": "Interchanging gives 158. |851 − 158| = 693. Adding 39 yields 732."
+  },
+  {
+    "id": "numerical-reasoning-medium-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: x, where x² − 20x + 91 = 0\nQuantity II: y, where y = 8",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "answerIndex": 3,
+    "explanation": "Quantity I: (x − 7)(x − 13) = 0 ⇒ x ∈ {7, 13}. Since 7 < 8 < 13, the relationship cannot be determined."
+  },
+  {
+    "id": "numerical-reasoning-medium-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 3b\n• If a is odd and b is even: a + b + 5\n• If both a and b are odd: |a − b| + 1\nEvaluating left-to-right, find (21 * 8) * 23.",
+    "options": [
+      "104",
+      "103",
+      "34",
+      "108"
+    ],
+    "answer": "103",
+    "answerIndex": 1,
+    "explanation": "Step 1 (21 * 8): odd & even → 21 + 8 + 5 = 34. Step 2 (34 * 23): even & odd → 34 + 3×23 = 103. Final result = 103."
+  },
+  {
+    "id": "numerical-reasoning-medium-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 7s are immediately preceded by an odd digit and immediately followed by an odd digit?\n4 5 8 3 4 9 3 9 4 6 7 9 5 4 8 1 7 5 7 5 9 1 4 5",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Scanning triples centered on 7, the matching triples are: 175 (pos 17), 575 (pos 19). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine maps even inputs using a fixed rule:\nExamples: 28 → 24, 58 → 42, 20 → 12, 30 → 18\nWhat is the output for 54?",
+    "options": [
+      "36",
+      "34",
+      "27",
+      "38"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Rule: (number ÷ 2) + (sum of its digits). For 54: 27 + 9 = 36."
+  },
+  {
+    "id": "numerical-reasoning-medium-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If R means '+', P means '-', Q means '×', S means '÷', find the value of:\n(36 P (12 P 7)) Q (42 S 6)",
+    "options": [
+      "217",
+      "38",
+      "224",
+      "210"
+    ],
+    "answer": "217",
+    "answerIndex": 0,
+    "explanation": "Replacing the letters: (36 - (12 - 7)) × (42 ÷ 6). Evaluating inner brackets first: (12 - 7) = 5, then (36 - 5) = 31, and (42 ÷ 6) = 7. Finally, 31 × 7 = 217."
+  },
+  {
+    "id": "numerical-reasoning-medium-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 2■ + ● = 20 and ■ + 4● = 17, what is the value of ■ × ● + 5?",
+    "options": [
+      "32",
+      "21",
+      "23",
+      "11"
+    ],
+    "answer": "23",
+    "answerIndex": 2,
+    "explanation": "Solving the linear system uniquely yields ■ = 9 and ● = 2. Therefore, ■ × ● + 5 = 23."
+  },
+  {
+    "id": "numerical-reasoning-medium-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n3 - 6 × 7 + 11 = 34",
+    "options": [
+      "+ and ÷",
+      "- and ÷",
+      "+ and -",
+      "× and ÷"
+    ],
+    "answer": "+ and -",
+    "answerIndex": 2,
+    "explanation": "Interchanging '+' and '-' turns the equation into 3 + 6 × 7 - 11 = 34, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n18 ÷ 3 + 6 - 5 = 1",
+    "options": [
+      "3 and 6",
+      "5 and 6",
+      "5 and 18",
+      "6 and 18"
+    ],
+    "answer": "3 and 6",
+    "answerIndex": 0,
+    "explanation": "Swapping 3 and 6 yields 18 ÷ 6 + 3 - 5 = 1, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: L @ S # N; N @ D # C\nConclusions:\nI. L # N\nII. N & C\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Decoding statements: L > S, S ≥ N, N > D, D ≥ C. Testing I [L # N (L ≥ N)] and II [N & C (N ≤ C)] by transitivity yields: Only conclusion I follows."
+  },
+  {
+    "id": "numerical-reasoning-medium-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "Using the digits 7, 6, 9, 5 exactly once each, find the difference between the largest and the smallest four-digit numbers that can be formed.",
+    "options": [
+      "4095",
+      "4086",
+      "3996",
+      "4176"
+    ],
+    "answer": "4086",
+    "answerIndex": 1,
+    "explanation": "Largest = 9765, smallest = 5679. The difference between them is 4086."
+  },
+  {
+    "id": "numerical-reasoning-medium-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 20% more than 400\nQuantity II: (116 × 4)",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I > II",
+    "answerIndex": 0,
+    "explanation": "Quantity I = 400 × (1 + 20/100) = 480. Quantity II = 464. Hence Quantity I > II."
+  },
+  {
+    "id": "numerical-reasoning-medium-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 3\n• If both a and b are odd: |a − b| + 1\nEvaluating left-to-right, find (15 * 13) * 20.",
+    "options": [
+      "26",
+      "29",
+      "27",
+      "3"
+    ],
+    "answer": "26",
+    "answerIndex": 0,
+    "explanation": "Step 1 (15 * 13): both odd → |15 − 13| + 1 = 3. Step 2 (3 * 20): odd & even → 3 + 20 + 3 = 26. Final result = 26."
+  },
+  {
+    "id": "numerical-reasoning-medium-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 5s are immediately preceded by an odd digit and immediately followed by an even digit?\n8 6 6 9 8 1 2 7 9 5 6 6 5 5 2 2 1 4 1 3 3 8 8 1",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Scanning triples centered on 5, the matching triples are: 956 (pos 10), 552 (pos 14). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If Q means '+', R means '-', S means '×', P means '÷', find the value of:\n(36 R (9 R 2)) Q (8 P 2)",
+    "options": [
+      "29",
+      "47",
+      "37",
+      "33"
+    ],
+    "answer": "33",
+    "answerIndex": 3,
+    "explanation": "Replacing the letters: (36 - (9 - 2)) + (8 ÷ 2). Evaluating inner brackets first: (9 - 2) = 7, then (36 - 7) = 29, and (8 ÷ 2) = 4. Finally, 29 + 4 = 33."
+  },
+  {
+    "id": "numerical-reasoning-medium-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 3★ + ◆ = 24 and 5★ + 2◆ = 41, what is the value of ★ × ◆ + 1?",
+    "options": [
+      "22",
+      "10",
+      "29",
+      "19"
+    ],
+    "answer": "22",
+    "answerIndex": 0,
+    "explanation": "Solving the linear system uniquely yields ★ = 7 and ◆ = 3. Therefore, ★ × ◆ + 1 = 22."
+  },
+  {
+    "id": "numerical-reasoning-medium-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n7 - 36 ÷ 9 × 3 = 25",
+    "options": [
+      "+ and -",
+      "× and ÷",
+      "- and ÷",
+      "- and ×"
+    ],
+    "answer": "- and ×",
+    "answerIndex": 3,
+    "explanation": "Interchanging '-' and '×' turns the equation into 7 × 36 ÷ 9 - 3 = 25, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n24 - 15 ÷ 8 × 2 = 9",
+    "options": [
+      "8 and 15",
+      "15 and 24",
+      "2 and 15",
+      "2 and 24"
+    ],
+    "answer": "15 and 24",
+    "answerIndex": 1,
+    "explanation": "Swapping 15 and 24 yields 15 - 24 ÷ 8 × 2 = 9, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: M # B @ S; S $ A # K\nConclusions:\nI. M # S\nII. S $ K\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Decoding statements: M ≥ B, B > S, S = A, A ≥ K. Testing I [M # S (M ≥ S)] and II [S $ K (S = K)] by transitivity yields: Only conclusion I follows."
+  },
+  {
+    "id": "numerical-reasoning-medium-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 15% more than 200\nQuantity II: 235 − 18",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I > II",
+    "answerIndex": 0,
+    "explanation": "Quantity I = 200 × (1 + 15/100) = 230. Quantity II = 217. Hence Quantity I > II."
+  },
+  {
+    "id": "numerical-reasoning-medium-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 4b\n• If a is odd and b is even: a + b + 3\n• If both a and b are odd: |a − b| + 3\nEvaluating left-to-right, find (9 * 25) * 5.",
+    "options": [
+      "19",
+      "17",
+      "13",
+      "20"
+    ],
+    "answer": "17",
+    "answerIndex": 1,
+    "explanation": "Step 1 (9 * 25): both odd → |9 − 25| + 3 = 19. Step 2 (19 * 5): both odd → |19 − 5| + 3 = 17. Final result = 17."
+  },
+  {
+    "id": "numerical-reasoning-medium-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 5s are immediately preceded by an even digit and immediately followed by an odd digit?\n9 7 8 5 3 7 9 7 2 3 6 4 9 3 9 6 5 9 3 1 9 4 2 8",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Scanning triples centered on 5, the matching triples are: 853 (pos 4), 659 (pos 17). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine maps even inputs using a fixed rule:\nExamples: 58 → 42, 20 → 12, 56 → 39, 54 → 36\nWhat is the output for 26?",
+    "options": [
+      "19",
+      "21",
+      "13",
+      "23"
+    ],
+    "answer": "21",
+    "answerIndex": 1,
+    "explanation": "Rule: (number ÷ 2) + (sum of its digits). For 26: 13 + 8 = 21."
+  },
+  {
+    "id": "numerical-reasoning-medium-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If P means '+', Q means '-', R means '×', S means '÷', find the value of:\n(24 P (11 Q 6)) P (8 S 2)",
+    "options": [
+      "43",
+      "33",
+      "29",
+      "37"
+    ],
+    "answer": "33",
+    "answerIndex": 1,
+    "explanation": "Replacing the letters: (24 + (11 - 6)) + (8 ÷ 2). Evaluating inner brackets first: (11 - 6) = 5, then (24 + 5) = 29, and (8 ÷ 2) = 4. Finally, 29 + 4 = 33."
+  },
+  {
+    "id": "numerical-reasoning-medium-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 5▲ + 3● = 83 and 4▲ + 3● = 70, what is the value of 4▲ + 5●?",
+    "options": [
+      "19",
+      "76",
+      "82",
+      "95"
+    ],
+    "answer": "82",
+    "answerIndex": 2,
+    "explanation": "Solving the linear system uniquely yields ▲ = 13 and ● = 6. Therefore, 4▲ + 5● = 82."
+  },
+  {
+    "id": "numerical-reasoning-medium-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n16 + 70 - 14 ÷ 15 = 6",
+    "options": [
+      "+ and -",
+      "- and ×",
+      "× and ÷",
+      "- and ÷"
+    ],
+    "answer": "- and ÷",
+    "answerIndex": 3,
+    "explanation": "Interchanging '-' and '÷' turns the equation into 16 + 70 ÷ 14 - 15 = 6, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n7 × 14 ÷ 9 - 2 = 16",
+    "options": [
+      "2 and 9",
+      "9 and 14",
+      "7 and 14",
+      "7 and 9"
+    ],
+    "answer": "7 and 9",
+    "answerIndex": 3,
+    "explanation": "Swapping 7 and 9 yields 9 × 14 ÷ 7 - 2 = 16, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: B $ N $ S; S % L % R\nConclusions:\nI. B $ S\nII. S & R\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Decoding statements: B = N, N = S, S < L, L < R. Testing I [B $ S (B = S)] and II [S & R (S ≤ R)] by transitivity yields: Both conclusions I and II follow."
+  },
+  {
+    "id": "numerical-reasoning-medium-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "In the number 45383, 1 is added to every even digit and 1 is subtracted from every odd digit. What is the sum of the 2nd and 3rd digits plus the absolute difference between the 1st and 5th digits in the new number?",
+    "options": [
+      "8",
+      "9",
+      "23",
+      "10"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Transforming 45383 gives 54292 (digits [5, 4, 2, 9, 2]). Computing the required result yields 9."
+  },
+  {
+    "id": "numerical-reasoning-medium-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 15% more than 240\nQuantity II: 291 − 18",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I > II",
+    "answerIndex": 0,
+    "explanation": "Quantity I = 240 × (1 + 15/100) = 276. Quantity II = 273. Hence Quantity I > II."
+  },
+  {
+    "id": "numerical-reasoning-medium-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 2\n• If both a and b are odd: |a − b| + 5\nEvaluating left-to-right, find (8 * 10) * 17.",
+    "options": [
+      "9",
+      "15",
+      "13",
+      "18"
+    ],
+    "answer": "13",
+    "answerIndex": 2,
+    "explanation": "Step 1 (8 * 10): both even → (8 + 10) ÷ 2 = 9. Step 2 (9 * 17): both odd → |9 − 17| + 5 = 13. Final result = 13."
+  },
+  {
+    "id": "numerical-reasoning-medium-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 6s are immediately preceded by an even digit and immediately followed by an even digit?\n6 1 2 4 4 6 4 2 4 3 5 8 3 4 1 4 6 4 6 6 5 3 1 9",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Scanning triples centered on 6, the matching triples are: 464 (pos 6), 464 (pos 17), 466 (pos 19). Total count = 3."
+  },
+  {
+    "id": "numerical-reasoning-medium-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine maps even inputs using a fixed rule:\nExamples: 12 → 9, 46 → 33, 56 → 39, 22 → 15\nWhat is the output for 40?",
+    "options": [
+      "24",
+      "20",
+      "22",
+      "26"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Rule: (number ÷ 2) + (sum of its digits). For 40: 20 + 4 = 24."
+  },
+  {
+    "id": "numerical-reasoning-medium-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If P means '+', S means '-', Q means '×', R means '÷', find the value of:\n(12 P (10 S 7)) Q (10 R 2)",
+    "options": [
+      "80",
+      "70",
+      "20",
+      "75"
+    ],
+    "answer": "75",
+    "answerIndex": 3,
+    "explanation": "Replacing the letters: (12 + (10 - 7)) × (10 ÷ 2). Evaluating inner brackets first: (10 - 7) = 3, then (12 + 3) = 15, and (10 ÷ 2) = 5. Finally, 15 × 5 = 75."
+  },
+  {
+    "id": "numerical-reasoning-medium-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 4★ + 4◆ = 84 and 3★ + 4◆ = 75, what is the value of 5★ + 2◆?",
+    "options": [
+      "57",
+      "69",
+      "21",
+      "78"
+    ],
+    "answer": "69",
+    "answerIndex": 1,
+    "explanation": "Solving the linear system uniquely yields ★ = 9 and ◆ = 12. Therefore, 5★ + 2◆ = 69."
+  },
+  {
+    "id": "numerical-reasoning-medium-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n13 ÷ 60 + 12 × 8 = 53",
+    "options": [
+      "- and ×",
+      "+ and -",
+      "+ and ×",
+      "+ and ÷"
+    ],
+    "answer": "+ and ÷",
+    "answerIndex": 3,
+    "explanation": "Interchanging '+' and '÷' turns the equation into 13 + 60 ÷ 12 × 8 = 53, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n52 ÷ 9 - 13 + 6 = 1",
+    "options": [
+      "9 and 13",
+      "6 and 13",
+      "6 and 52",
+      "13 and 52"
+    ],
+    "answer": "9 and 13",
+    "answerIndex": 0,
+    "explanation": "Swapping 9 and 13 yields 52 ÷ 13 - 9 + 6 = 1, which is the unique valid interchange."
+  },
+  {
+    "id": "numerical-reasoning-medium-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Coded Inequality (Multi-Statement)",
+    "question": "Codes: '@' means '>', '#' means '≥', '$' means '=', '%' means '<', '&' means '≤'.\nStatements: R $ S @ C; C # D @ A\nConclusions:\nI. R $ C\nII. C # A\nChoose the correct option:",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Decoding statements: R = S, S > C, C ≥ D, D > A. Testing I [R $ C (R = C)] and II [C # A (C ≥ A)] by transitivity yields: Only conclusion II follows."
+  },
+  {
+    "id": "numerical-reasoning-medium-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Digit Manipulation",
+    "question": "Using the digits 7, 9, 3, 5 exactly once each, find the sum of the largest and the smallest four-digit numbers that can be formed.",
+    "options": [
+      "13332",
+      "13242",
+      "13422",
+      "13341"
+    ],
+    "answer": "13332",
+    "answerIndex": 0,
+    "explanation": "Largest = 9753, smallest = 3579. The sum of them is 13332."
+  },
+  {
+    "id": "numerical-reasoning-medium-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Quantitative Comparison",
+    "question": "Compare Quantity I and Quantity II:\nQuantity I: 10% more than 600\nQuantity II: 675 − 18",
+    "options": [
+      "Quantity I > II",
+      "Quantity I < II",
+      "Quantity I = II",
+      "Cannot be determined"
+    ],
+    "answer": "Quantity I > II",
+    "answerIndex": 0,
+    "explanation": "Quantity I = 600 × (1 + 10/100) = 660. Quantity II = 657. Hence Quantity I > II."
+  },
+  {
+    "id": "numerical-reasoning-medium-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Arithmetic Rule",
+    "question": "An operation (a * b) follows these rules:\n• If both a and b are even: (a + b) ÷ 2\n• If a is even and b is odd: a + 2b\n• If a is odd and b is even: a + b + 1\n• If both a and b are odd: |a − b| + 2\nEvaluating left-to-right, find (24 * 4) * 5.",
+    "options": [
+      "25",
+      "14",
+      "24",
+      "26"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Step 1 (24 * 4): both even → (24 + 4) ÷ 2 = 14. Step 2 (14 * 5): even & odd → 14 + 2×5 = 24. Final result = 24."
+  },
+  {
+    "id": "numerical-reasoning-medium-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Conditional Digit Counting",
+    "question": "In the digit sequence below, how many 7s are immediately preceded by an even digit and immediately followed by an odd digit?\n8 8 4 4 1 4 4 7 3 4 7 2 1 1 1 8 4 4 3 9 8 7 5 4",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "Scanning triples centered on 7, the matching triples are: 473 (pos 8), 875 (pos 22). Total count = 2."
+  },
+  {
+    "id": "numerical-reasoning-medium-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Single-Rule Number Machine",
+    "question": "A machine maps even inputs using a fixed rule:\nExamples: 56 → 39, 20 → 12, 40 → 24, 54 → 36\nWhat is the output for 46?",
+    "options": [
+      "23",
+      "31",
+      "35",
+      "33"
+    ],
+    "answer": "33",
+    "answerIndex": 3,
+    "explanation": "Rule: (number ÷ 2) + (sum of its digits). For 46: 23 + 10 = 33."
+  },
+  {
+    "id": "numerical-reasoning-medium-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Multi-Operator Bracket Substitution",
+    "question": "If S means '+', Q means '-', R means '×', P means '÷', find the value of:\n(24 Q (8 Q 5)) S (18 P 2)",
+    "options": [
+      "36",
+      "39",
+      "30",
+      "21"
+    ],
+    "answer": "30",
+    "answerIndex": 2,
+    "explanation": "Replacing the letters: (24 - (8 - 5)) + (18 ÷ 2). Evaluating inner brackets first: (8 - 5) = 3, then (24 - 3) = 21, and (18 ÷ 2) = 9. Finally, 21 + 9 = 30."
+  },
+  {
+    "id": "numerical-reasoning-medium-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Symbol Balancing",
+    "question": "If 3★ + ◆ = 18 and ★ + 3◆ = 38, what is the value of 5★ + 3◆?",
+    "options": [
+      "34",
+      "14",
+      "48",
+      "46"
+    ],
+    "answer": "46",
+    "answerIndex": 3,
+    "explanation": "Solving the linear system uniquely yields ★ = 2 and ◆ = 12. Therefore, 5★ + 3◆ = 46."
+  },
+  {
+    "id": "numerical-reasoning-medium-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Sign Interchange Puzzle",
+    "question": "Which two signs must be interchanged to make the following equation correct?\n14 + 27 × 9 ÷ 10 = 44",
+    "options": [
+      "+ and -",
+      "- and ÷",
+      "+ and ÷",
+      "× and ÷"
+    ],
+    "answer": "× and ÷",
+    "answerIndex": 3,
+    "explanation": "Interchanging '×' and '÷' turns the equation into 14 + 27 ÷ 9 × 10 = 44, which holds true under BODMAS. No other single pair of signs satisfies the equation."
+  },
+  {
+    "id": "numerical-reasoning-medium-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Numerical Reasoning",
+    "difficulty": "medium",
+    "subtopic": "Number Interchange Puzzle",
+    "question": "Which two numbers should be interchanged to make the equation correct?\n12 - 11 + 33 ÷ 5 = 10",
+    "options": [
+      "11 and 33",
+      "5 and 11",
+      "5 and 12",
+      "5 and 33"
+    ],
+    "answer": "5 and 11",
+    "answerIndex": 1,
+    "explanation": "Swapping 5 and 11 yields 12 - 5 + 33 ÷ 11 = 10, which is the unique valid interchange."
+  }
+]

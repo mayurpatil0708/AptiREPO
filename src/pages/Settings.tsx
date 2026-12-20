@@ -1,0 +1,308 @@
+import { useEffect, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { PREP_GOAL_LABELS, type PrepGoal } from '../domain/extended.ts'
+import type { Difficulty } from '../domain/models.ts'
+import { db } from '../store/db.ts'
+import { DEFAULT_SETTINGS, saveSettings } from '../store/preferences.ts'
+import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
+import { useCatalog } from '../hooks/useCatalog.ts'
+import { BackupPanel } from '../features/settings/BackupPanel.tsx'
+import { useToast } from '../components/Toast.tsx'
+import { Banner } from '../components/Status.tsx'
+import { formatBytes } from '../utils/format.ts'
+import { formatShortDate } from '../utils/dates.ts'
+
+export default function Settings() {
+  const { manifest } = useCatalog()
+  const { push } = useToast()
+  const settings = useLiveQuery(() => db.settings.get('settings'), [], DEFAULT_SETTINGS)
+  const profile = useLiveQuery(() => db.profile.get('profile'), [])
+  const [storageInfo, setStorageInfo] = useState<string>('Checking…')
+  const [nameDraft, setNameDraft] = useState('')
+  const [nameSynced, setNameSynced] = useState(false)
+
+  useEffect(() => {
+    if (profile !== undefined && !nameSynced) {
+      setNameDraft(profile?.name ?? '')
+      setNameSynced(true)
+    }
+  }, [profile, nameSynced])
+
+  useEffect(() => {
+    if (navigator.storage?.estimate) {
+      navigator.storage.estimate().then(est => {
+        setStorageInfo(`${formatBytes(est.usage ?? 0)} used of ${formatBytes(est.quota ?? 0)} available`)
+      }).catch(() => setStorageInfo('Unavailable in this browser'))
+    } else {
+      setStorageInfo('Storage API unavailable')
+    }
+  }, [])
+
+  const update = async (patch: Parameters<typeof saveSettings>[0]) => {
+    await saveSettings(patch)
+    push({ tone: 'success', title: 'Preferences saved' })
+  }
+
+  const updateProfile = async (patch: Parameters<typeof saveProfile>[0]) => {
+    await saveProfile(patch)
+    push({ tone: 'success', title: 'Profile updated' })
+  }
+
+  const cur = settings ?? DEFAULT_SETTINGS
+  const prof = profile ?? DEFAULT_PROFILE
+  const backupStale = !prof.lastBackupAt || Date.now() - prof.lastBackupAt > 14 * 86_400_000
+
+  return (
+    <div className="space-y-6 max-w-3xl">
+      <div>
+        <h1 className="text-2xl sm:text-3xl font-extrabold text-[var(--ink)] m-0">
+          Profile & Settings
+        </h1>
+        <p className="text-sm text-[var(--muted)] mt-1 m-0">
+          Personalize your study workspace, accessibility options, and local backups. No account required.
+        </p>
+      </div>
+
+      {/* Student Profile */}
+      <section className="surface-card p-5 sm:p-6 space-y-5">
+        <div className="flex items-center gap-4">
+          <span
+            className="w-14 h-14 rounded-2xl flex items-center justify-center text-lg font-extrabold text-white shrink-0"
+            style={{ background: 'var(--brand-gradient)' }}
+            aria-hidden="true"
+          >
+            {getInitials(nameDraft || prof.name)}
+          </span>
+          <div>
+            <h2 className="text-base font-bold text-[var(--ink)] m-0">Student profile</h2>
+            <p className="text-xs text-[var(--muted)] m-0">Used locally for personalized greetings and study planning.</p>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="space-y-1.5">
+            <label htmlFor="profile-name" className="block text-sm font-semibold text-[var(--ink)]">Your name</label>
+            <input
+              id="profile-name"
+              type="text"
+              maxLength={48}
+              value={nameDraft}
+              onChange={e => setNameDraft(e.target.value)}
+              onBlur={() => {
+                if (nameDraft.trim() !== prof.name) updateProfile({ name: nameDraft })
+              }}
+              placeholder="e.g., Sakshi"
+              className="w-full min-h-[44px] px-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)]"
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <label htmlFor="profile-goal" className="block text-sm font-semibold text-[var(--ink)]">Preparation goal</label>
+            <select
+              id="profile-goal"
+              value={prof.goal}
+              onChange={e => updateProfile({ goal: e.target.value as PrepGoal })}
+              className="w-full min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)]"
+            >
+              {Object.entries(PREP_GOAL_LABELS).map(([k, v]) => (
+                <option key={k} value={k}>{v}</option>
+              ))}
+            </select>
+          </div>
+
+          <div className="space-y-1.5">
+            <label htmlFor="profile-exam-date" className="block text-sm font-semibold text-[var(--ink)]">
+              Target exam date <span className="font-normal text-[var(--muted)]">(optional)</span>
+            </label>
+            <input
+              id="profile-exam-date"
+              type="date"
+              value={prof.examDate ?? ''}
+              onChange={e => updateProfile({ examDate: e.target.value || null })}
+              className="w-full min-h-[44px] px-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)]"
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <label htmlFor="profile-diff" className="block text-sm font-semibold text-[var(--ink)]">Preferred difficulty</label>
+            <select
+              id="profile-diff"
+              value={prof.preferredDifficulty}
+              onChange={e => updateProfile({ preferredDifficulty: e.target.value as Difficulty })}
+              className="w-full min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)]"
+            >
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      {/* Appearance */}
+      <section className="surface-card p-5 sm:p-6 space-y-4">
+        <h2 className="text-base font-bold text-[var(--ink)] m-0">Appearance</h2>
+        <div className="space-y-2.5">
+          <span className="block text-sm font-medium text-[var(--muted)]">Theme</span>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            {([
+              ['system', 'System', 'bg-gradient-to-br from-[#f7f6f2] to-[#0a101d]'],
+              ['light', 'Light', 'bg-[#f7f6f2]'],
+              ['dark', 'Dark', 'bg-[#0a101d]'],
+              ['contrast', 'High contrast', 'bg-[#000000] ring-1 ring-inset ring-[#ffff00]'],
+            ] as const).map(([val, label, swatch]) => (
+              <button
+                key={val}
+                type="button"
+                aria-pressed={cur.theme === val}
+                onClick={() => update({ theme: val })}
+                className={`p-3 rounded-xl border-2 text-left cursor-pointer transition-all flex flex-col gap-2 ${
+                  cur.theme === val
+                    ? 'border-[var(--action)] bg-[var(--action-soft)]/50'
+                    : 'border-[var(--line)] bg-[var(--surface)] hover:border-[var(--line-strong)]'
+                }`}
+              >
+                <span className={`w-full h-9 rounded-lg border border-[var(--line)] ${swatch}`} aria-hidden="true" />
+                <span className="text-xs font-bold text-[var(--ink)]">{label}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="space-y-2">
+          <span className="block text-sm font-medium text-[var(--muted)]">Reading text size</span>
+          <div className="flex flex-wrap gap-2">
+            {([100, 112, 125, 150] as const).map(pct => (
+              <button
+                key={pct}
+                type="button"
+                aria-pressed={cur.fontPercent === pct}
+                onClick={() => update({ fontPercent: pct })}
+                className={`btn-touch px-4 rounded-xl border-2 text-sm font-semibold tabular-nums cursor-pointer ${
+                  cur.fontPercent === pct
+                    ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
+                    : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)]'
+                }`}
+              >
+                {pct}%
+              </button>
+            ))}
+          </div>
+          <p className="text-sm text-[var(--muted)] pt-1 m-0">
+            Live sample: ₹1,250 × 12% = ₹150 · √144 = 12 · A → B
+          </p>
+        </div>
+      </section>
+
+      {/* Study Goals & Pace */}
+      <section className="surface-card p-5 sm:p-6 space-y-4">
+        <h2 className="text-base font-bold text-[var(--ink)] m-0">Study goals & pacing targets</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="space-y-1">
+            <label htmlFor="daily-goal" className="block text-sm font-medium text-[var(--ink)]">Daily goal (unique questions)</label>
+            <input
+              id="daily-goal"
+              type="number"
+              min={1}
+              max={200}
+              value={cur.dailyGoal}
+              onChange={e => {
+                const v = Math.floor(Number(e.target.value))
+                if (v >= 1 && v <= 200) update({ dailyGoal: v })
+              }}
+              className="w-32 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+            />
+          </div>
+          <div className="space-y-1">
+            <label htmlFor="weekly-goal" className="block text-sm font-medium text-[var(--ink)]">Weekly goal (questions)</label>
+            <input
+              id="weekly-goal"
+              type="number"
+              min={5}
+              max={1000}
+              value={prof.weeklyGoal}
+              onChange={e => {
+                const v = Math.floor(Number(e.target.value))
+                if (v >= 5 && v <= 1000) updateProfile({ weeklyGoal: v })
+              }}
+              className="w-32 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+            />
+          </div>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          {(['easy', 'medium', 'hard'] as const).map(lv => (
+            <div key={lv} className="space-y-1">
+              <label htmlFor={`target-${lv}`} className="block text-xs font-medium text-[var(--muted)] capitalize">
+                {lv} target (seconds)
+              </label>
+              <input
+                id={`target-${lv}`}
+                type="number"
+                min={5}
+                max={600}
+                value={cur.targetsSec[lv]}
+                onChange={e => {
+                  const v = Math.floor(Number(e.target.value))
+                  if (v >= 5 && v <= 600) update({ targetsSec: { ...cur.targetsSec, [lv]: v } })
+                }}
+                className="w-full min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+              />
+            </div>
+          ))}
+        </div>
+        <p className="text-xs text-[var(--muted)] m-0">
+          Target changes apply only to future sessions so historical speed flags stay accurate.
+        </p>
+      </section>
+
+      {/* Accessibility & Keyboard Reference */}
+      <section className="surface-card p-5 sm:p-6 space-y-4">
+        <h2 className="text-base font-bold text-[var(--ink)] m-0">Accessibility & shortcuts</h2>
+        <div className="space-y-2.5">
+          <label className="flex items-center gap-3 text-sm cursor-pointer">
+            <input type="checkbox" checked={cur.timerAlerts} onChange={e => update({ timerAlerts: e.target.checked })} className="w-4 h-4 accent-[var(--action)]" />
+            <span>Show 5-minute and 1-minute countdown alerts</span>
+          </label>
+          <label className="flex items-center gap-3 text-sm cursor-pointer">
+            <input type="checkbox" checked={cur.shortcuts} onChange={e => update({ shortcuts: e.target.checked })} className="w-4 h-4 accent-[var(--action)]" />
+            <span>Enable keyboard shortcuts while solving</span>
+          </label>
+          <label className="flex items-center gap-3 text-sm cursor-pointer">
+            <input type="checkbox" checked={cur.reduceMotion} onChange={e => update({ reduceMotion: e.target.checked })} className="w-4 h-4 accent-[var(--action)]" />
+            <span>Reduce non-essential motion and animations</span>
+          </label>
+        </div>
+
+        <div className="pt-3 border-t border-[var(--line)] grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+          {[
+            ['1–4 / A–D', 'Select option'],
+            ['N / P', 'Next / Previous'],
+            ['Shift + B', 'Bookmark anytime'],
+            ['E', 'Toggle explanation'],
+          ].map(([k, desc]) => (
+            <div key={k} className="flex items-center justify-between px-3 py-2 rounded-lg bg-[var(--surface-alt)]">
+              <kbd className="kbd-pill">{k}</kbd>
+              <span className="text-[var(--muted)]">{desc}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Backup & Storage */}
+      <section className="surface-card p-5 sm:p-6 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-base font-bold text-[var(--ink)] m-0">Backup & device storage</h2>
+          <span className="text-xs text-[var(--muted)] tabular-nums">{storageInfo}</span>
+        </div>
+        {backupStale && (
+          <Banner tone="info">
+            {prof.lastBackupAt
+              ? `Last backup exported on ${formatShortDate(prof.lastBackupAt)}. Export a fresh copy to keep your profile, notes, mistake tags, and daily plan safe.`
+              : 'All progress is saved on this device only. Export a backup periodically to protect your profile, notes, mistake tags, and history.'}
+          </Banner>
+        )}
+        <BackupPanel manifest={manifest} />
+      </section>
+    </div>
+  )
+}

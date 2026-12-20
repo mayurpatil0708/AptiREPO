@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "syllogism-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few maples are oaks.\n2. All banyans are oaks.\n3. No banyans are pines.\nConclusions:\nI. Some maples are not banyans.\nII. Some pines are maples.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some maples are not banyans'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('Some pines are maples'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No trays are boxes.\n2. Only a few bags are boxes.\n3. Some folders are not bags.\n4. Some folders are not boxes.\nConclusions:\nI. All bags being trays is a possibility.\nII. All trays being folders is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('All bags being trays is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. Conclusion II ('All trays being folders is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only fuses are cables.\n2. Only a few coils are fuses.\n3. Only a few wires are coils.\n4. No wires are fuses.\nConclusions:\nI. Some cables are not wires.\nII. Some coils are not wires.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some cables are not wires'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('Some coils are not wires'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only fans are lamps.\n2. No clocks are lamps.\n3. Some radios are not clocks.\n4. Only a few clocks are fans.\nConclusions:\nI. No radios are fans.\nII. Some lamps being clocks is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('No radios are fans'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some lamps being clocks is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Only a few Y are X.\n2. Only a few Z are Y.\n3. Some Z are W.\nConclusions:\nI. Some W are X.\nII. No W are X.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some W are X'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No W are X'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few medals are chains.\n2. Only a few coins are chains.\n3. Some coins are rings.\n4. No medals are rings.\nConclusions:\nI. Some coins are not medals.\nII. No coins are chains.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some coins are not medals'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No coins are chains'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some sculptors are not painters.\n2. Only potters are sculptors.\n3. Some carvers are not potters.\nConclusions:\nI. Some painters are not potters.\nII. Some potters not being sculptors is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some painters are not potters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some potters not being sculptors is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. No sparrows are owls.\n2. All crows are owls.\n3. Only a few crows are eagles.\nConclusions:\nI. Some owls are eagles.\nII. No sparrows are crows.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some owls are eagles'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No sparrows are crows'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. No keyboards are tablets.\n2. Only a few keyboards are laptops.\n3. Some monitors are laptops.\nConclusions:\nI. All monitors are tablets.\nII. No monitors are laptops.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All monitors are tablets'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No monitors are laptops'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. All W are V.\n2. Some X are V.\n3. Only a few U are X.\n4. Some X are not W.\nConclusions:\nI. Some X are W.\nII. No X are W.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some X are W'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No X are W'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only parsers are debuggers.\n2. No parsers are compilers.\n3. Only a few compilers are linkers.\nConclusions:\nI. Some linkers are not parsers.\nII. No debuggers are parsers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some linkers are not parsers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No debuggers are parsers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some gates are doors.\n2. Only a few gates are doors.\n3. No roofs are walls.\nConclusions:\nI. Some gates are roofs.\nII. No gates being roofs is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some gates are roofs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No gates being roofs is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No signals are ports.\n2. Only a few signals are frames.\n3. Some packets are frames.\n4. Only a few signals are packets.\nConclusions:\nI. No ports being frames is a possibility.\nII. Some frames are signals.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No ports being frames is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some frames are signals'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some F are G.\n2. Only a few H are F.\n3. Some J are not H.\nConclusions:\nI. Some F are not J.\nII. No F are G.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some F are not J'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No F are G'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some laptops are not tablets.\n2. Only a few tablets are monitors.\n3. No keyboards are monitors.\n4. All monitors are laptops.\nConclusions:\nI. All keyboards are laptops.\nII. Some keyboards are not laptops.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All keyboards are laptops'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some keyboards are not laptops'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some lions are not tigers.\n2. All tigers are dogs.\n3. Only dogs are cats.\nConclusions:\nI. No dogs being lions is a possibility.\nII. All dogs are tigers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No dogs being lions is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('All dogs are tigers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few C are B.\n2. Some B are not D.\n3. No A are D.\n4. All A are C.\nConclusions:\nI. Some B are A.\nII. Some D not being B is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some B are A'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some D not being B is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only otters are whales.\n2. Some sharks are not otters.\n3. Only a few sharks are seals.\n4. Some whales are not seals.\nConclusions:\nI. Some otters are not seals.\nII. No sharks being otters is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some otters are not seals'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No sharks being otters is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some halls are cabins.\n2. Only a few halls are cabins.\n3. No rooms are labs.\nConclusions:\nI. Some labs are halls.\nII. Some halls are rooms.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some labs are halls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some halls are rooms'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Only a few scarves are hats.\n2. Only a few scarves are coats.\n3. Only a few shirts are coats.\n4. Only a few hats are shirts.\nConclusions:\nI. All hats are scarves.\nII. Some hats are not scarves.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('All hats are scarves'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some hats are not scarves'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some moths are ants.\n2. Only a few moths are ants.\n3. Some beetles are bees.\nConclusions:\nI. Some beetles being ants is a possibility.\nII. Some ants are not beetles.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some beetles being ants is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some ants are not beetles'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only desks are benches.\n2. No desks are chairs.\n3. No chairs are tables.\n4. Some benches are not chairs.\nConclusions:\nI. All tables are desks.\nII. All desks being benches is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('All tables are desks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All desks being benches is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few rowers are runners.\n2. Some runners are swimmers.\n3. Some cyclists are swimmers.\n4. Some swimmers are not rowers.\nConclusions:\nI. No cyclists being runners is a possibility.\nII. Some runners not being cyclists is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No cyclists being runners is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some runners not being cyclists is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few sculptors are carvers.\n2. Some potters are carvers.\n3. Some painters are potters.\nConclusions:\nI. Some painters are not carvers.\nII. Some sculptors not being carvers is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some painters are not carvers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some sculptors not being carvers is a possibility'): DOES NOT FOLLOW — the statement is already definitely true, so it is not merely a possibility. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some X are not W.\n2. Some X are not U.\n3. Only V are U.\n4. Some W are not V.\nConclusions:\nI. Some W are V.\nII. No W are V.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some W are V'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No W are V'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows. Note: 'Only A are B' implies all B are A (checked under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few shards are brokers.\n2. All shards are clusters.\n3. Some clusters are nodes.\nConclusions:\nI. Some clusters are not brokers.\nII. No nodes are clusters.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some clusters are not brokers'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No nodes are clusters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Some folders are not trays.\n2. All trays are boxes.\n3. Only a few bags are boxes.\nConclusions:\nI. All folders are boxes.\nII. Some trays are boxes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All folders are boxes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some trays are boxes'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. All ferries are metros.\n2. Only a few trams are metros.\n3. All trains are trams.\nConclusions:\nI. All ferries being trams is a possibility.\nII. Some trains being metros is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All ferries being trams is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some trains being metros is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few roofs are walls.\n2. No roofs are gates.\n3. No gates are doors.\nConclusions:\nI. No walls are doors.\nII. No roofs being gates is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('No walls are doors'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No roofs being gates is a possibility'): DOES NOT FOLLOW — the statement is already definitely true, so it is not merely a possibility. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some foxes are not bears.\n2. Only a few deer are bears.\n3. Some deer are not wolves.\nConclusions:\nI. Some foxes are not wolves.\nII. All foxes are wolves.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some foxes are not wolves'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All foxes are wolves'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No mugs are plates.\n2. Only a few bowls are mugs.\n3. Only a few bowls are cups.\nConclusions:\nI. Some mugs not being cups is a possibility.\nII. Some bowls not being mugs is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some mugs not being cups is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some bowls not being mugs is a possibility'): DOES NOT FOLLOW — the statement is already definitely true, so it is not merely a possibility. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some tigers are not cats.\n2. All tigers are lions.\n3. Only a few tigers are cats.\n4. All cats are lions.\nConclusions:\nI. Some lions are dogs.\nII. No cats being dogs is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some lions are dogs'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No cats being dogs is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only cups are plates.\n2. No mugs are cups.\n3. Some mugs are not bowls.\nConclusions:\nI. Some bowls not being cups is a possibility.\nII. No mugs being bowls is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some bowls not being cups is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No mugs being bowls is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few frames are ports.\n2. No packets are frames.\n3. Some signals are not packets.\n4. No signals are ports.\nConclusions:\nI. All ports are packets.\nII. All frames being packets is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All ports are packets'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All frames being packets is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Only a few coins are rings.\n2. All chains are coins.\n3. No medals are chains.\nConclusions:\nI. All chains are rings.\nII. Some chains are not rings.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All chains are rings'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some chains are not rings'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No packets are ports.\n2. Some packets are not signals.\n3. Only signals are frames.\nConclusions:\nI. Some ports not being signals is a possibility.\nII. Some ports are signals.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some ports not being signals is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some ports are signals'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some plums are apples.\n2. No mangoes are apples.\n3. Only plums are apples.\nConclusions:\nI. All mangoes are berries.\nII. Some plums not being apples is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All mangoes are berries'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some plums not being apples is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some bakers are not tailors.\n2. Only a few farmers are bakers.\n3. Some farmers are weavers.\n4. Only a few weavers are bakers.\nConclusions:\nI. All weavers being tailors is a possibility.\nII. All weavers being farmers is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All weavers being tailors is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('All weavers being farmers is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some wires are not fuses.\n2. No wires are coils.\n3. Some cables are not coils.\n4. Only a few wires are cables.\nConclusions:\nI. No cables are fuses.\nII. Some coils being wires is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('No cables are fuses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some coils being wires is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. All quizzes are tests.\n2. Only a few drills are tests.\n3. Only a few exams are drills.\nConclusions:\nI. All quizzes are exams.\nII. Some quizzes are not exams.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All quizzes are exams'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some quizzes are not exams'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only mugs are plates.\n2. Only a few mugs are bowls.\n3. No bowls are cups.\nConclusions:\nI. Some mugs are not cups.\nII. All cups are bowls.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some mugs are not cups'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('All cups are bowls'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few N are O.\n2. Some T are not N.\n3. All T are M.\nConclusions:\nI. All O are T.\nII. Some M are not N.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('All O are T'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some M are not N'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No scripts are plugins.\n2. Only a few plugins are macros.\n3. Some macros are modules.\nConclusions:\nI. Some modules being plugins is a possibility.\nII. No modules being plugins is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some modules being plugins is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No modules being plugins is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few bears are wolves.\n2. Some deer are not bears.\n3. Only a few foxes are deer.\n4. Only a few wolves are foxes.\nConclusions:\nI. No bears are foxes.\nII. Some foxes not being deer is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('No bears are foxes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some foxes not being deer is a possibility'): DOES NOT FOLLOW — the statement is already definitely true, so it is not merely a possibility. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some frames are ports.\n2. Some signals are frames.\n3. Only a few signals are packets.\nConclusions:\nI. All packets are signals.\nII. Some packets are not signals.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All packets are signals'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some packets are not signals'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Some wires are cables.\n2. Some cables are fuses.\n3. Only fuses are coils.\n4. No coils are wires.\nConclusions:\nI. Some fuses are not wires.\nII. All fuses are coils.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some fuses are not wires'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('All fuses are coils'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some W are Y.\n2. No X are Y.\n3. Only Z are X.\nConclusions:\nI. All W are Z.\nII. All Z being X is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All W are Z'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All Z being X is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Some diaries are not books.\n2. Only a few manuals are diaries.\n3. Only a few novels are manuals.\n4. All manuals are books.\nConclusions:\nI. Some novels are books.\nII. Some diaries are manuals.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some novels are books'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('Some diaries are manuals'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. No dusters are chalks.\n2. Only a few dusters are charts.\n3. Some boards are charts.\nConclusions:\nI. No boards are chalks.\nII. All chalks are charts.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No boards are chalks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All chalks are charts'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. All farmers are bakers.\n2. Some bakers are not tailors.\n3. Only a few tailors are weavers.\n4. No bakers are weavers.\nConclusions:\nI. Some tailors are farmers.\nII. No tailors are farmers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some tailors are farmers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No tailors are farmers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. All singers are poets.\n2. Only a few poets are actors.\n3. Some dancers are actors.\nConclusions:\nI. No singers being dancers is a possibility.\nII. No dancers being actors is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('No singers being dancers is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No dancers being actors is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few oaks are pines.\n2. Some pines are not banyans.\n3. Some maples are not banyans.\n4. All maples are oaks.\nConclusions:\nI. Some pines are not maples.\nII. Some oaks are not banyans.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some pines are not maples'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some oaks are not banyans'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few mentors are coaches.\n2. No tutors are coaches.\n3. No teachers are tutors.\nConclusions:\nI. No teachers being coaches is a possibility.\nII. Some tutors not being mentors is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('No teachers being coaches is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some tutors not being mentors is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only tutors are mentors.\n2. No teachers are tutors.\n3. Some teachers are coaches.\n4. Some teachers are not mentors.\nConclusions:\nI. All mentors are coaches.\nII. All teachers being tutors is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('All mentors are coaches'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All teachers being tutors is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some drills are not exams.\n2. All exams are tests.\n3. All tests are quizzes.\n4. Only a few quizzes are drills.\nConclusions:\nI. No exams are drills.\nII. Some exams are drills.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No exams are drills'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some exams are drills'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No folders are boxes.\n2. Only a few trays are boxes.\n3. Some bags are trays.\n4. No folders are bags.\nConclusions:\nI. Some trays being folders is a possibility.\nII. No trays are boxes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some trays being folders is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No trays are boxes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few dusters are charts.\n2. All chalks are dusters.\n3. Some boards are chalks.\nConclusions:\nI. No boards are dusters.\nII. No charts being chalks is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('No boards are dusters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No charts being chalks is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. All chairs are desks.\n2. All desks are tables.\n3. No benches are tables.\n4. Only a few tables are chairs.\nConclusions:\nI. No desks are benches.\nII. No benches are chairs.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('No desks are benches'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No benches are chairs'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some peaks are plains.\n2. Only a few peaks are hills.\n3. Some valleys are hills.\n4. Some valleys are plains.\nConclusions:\nI. No valleys are peaks.\nII. All hills are peaks.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('No valleys are peaks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All hills are peaks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some maples are not banyans.\n2. Only a few maples are oaks.\n3. No pines are oaks.\n4. Only a few pines are banyans.\nConclusions:\nI. Some oaks are banyans.\nII. No oaks are banyans.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some oaks are banyans'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No oaks are banyans'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few foxes are bears.\n2. Some wolves are not bears.\n3. Only wolves are deer.\n4. No wolves are foxes.\nConclusions:\nI. Some foxes are not deer.\nII. No bears are foxes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some foxes are not deer'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('No bears are foxes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. All tailors are bakers.\n2. Only a few tailors are weavers.\n3. No weavers are farmers.\nConclusions:\nI. No weavers are bakers.\nII. No farmers being bakers is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('No weavers are bakers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No farmers being bakers is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some painters are not potters.\n2. All sculptors are painters.\n3. Some carvers are not sculptors.\n4. Only a few carvers are painters.\nConclusions:\nI. All potters being carvers is a possibility.\nII. No carvers being sculptors is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('All potters being carvers is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No carvers being sculptors is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some lamps are not fans.\n2. No fans are radios.\n3. Some radios are not clocks.\n4. Only lamps are radios.\nConclusions:\nI. All clocks are fans.\nII. All fans being radios is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('All clocks are fans'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All fans being radios is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. No plains are hills.\n2. Only a few plains are valleys.\n3. Some valleys are peaks.\n4. Only a few peaks are hills.\nConclusions:\nI. Some valleys are hills.\nII. No valleys are hills.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some valleys are hills'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No valleys are hills'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only buses are trucks.\n2. Some cars are not buses.\n3. All cars are vans.\nConclusions:\nI. Some cars are not trucks.\nII. All vans are buses.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some cars are not trucks'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('All vans are buses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only ants are bees.\n2. No ants are beetles.\n3. Some moths are not beetles.\n4. No ants are moths.\nConclusions:\nI. Some moths are bees.\nII. All bees are ants.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some moths are bees'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All bees are ants'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few novels are books.\n2. Only a few novels are manuals.\n3. Only a few diaries are manuals.\n4. Some diaries are not books.\nConclusions:\nI. Some manuals being books is a possibility.\nII. Some novels not being diaries is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some manuals being books is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some novels not being diaries is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. No Z are X.\n2. Only a few Z are Y.\n3. No Y are W.\n4. Some W are not Z.\nConclusions:\nI. No Y are X.\nII. All X are W.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No Y are X'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All X are W'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some lists are not stacks.\n2. Only a few lists are stacks.\n3. Some trees are not arrays.\nConclusions:\nI. All lists are trees.\nII. Some lists are not trees.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All lists are trees'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some lists are not trees'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some runners are not swimmers.\n2. No rowers are swimmers.\n3. Only rowers are cyclists.\nConclusions:\nI. No swimmers are cyclists.\nII. All swimmers being rowers is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No swimmers are cyclists'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('All swimmers being rowers is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. All sockets are threads.\n2. Only a few processes are sockets.\n3. Some processes are not kernels.\nConclusions:\nI. No processes are threads.\nII. Some processes are threads.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('No processes are threads'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some processes are threads'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few signals are packets.\n2. All frames are packets.\n3. Only a few ports are frames.\nConclusions:\nI. Some signals not being ports is a possibility.\nII. No frames being signals is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some signals not being ports is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No frames being signals is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Some drills are quizzes.\n2. No quizzes are exams.\n3. Only a few tests are exams.\n4. No drills are tests.\nConclusions:\nI. Some drills are exams.\nII. All tests are drills.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some drills are exams'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All tests are drills'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Only a few U are X.\n2. Some W are U.\n3. All V are W.\n4. Only a few X are V.\nConclusions:\nI. All W are X.\nII. Some W are not X.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('All W are X'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some W are not X'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. All dentists are surgeons.\n2. Some dentists are not doctors.\n3. Only a few doctors are nurses.\nConclusions:\nI. Some nurses not being dentists is a possibility.\nII. All doctors are dentists.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some nurses not being dentists is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('All doctors are dentists'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some vans are not buses.\n2. Some trucks are buses.\n3. Only a few vans are buses.\nConclusions:\nI. No trucks are vans.\nII. No trucks being cars is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('No trucks are vans'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No trucks being cars is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only D are A.\n2. No A are C.\n3. No C are B.\nConclusions:\nI. Some D are not C.\nII. Some C are not B.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some D are not C'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('Some C are not B'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few dancers are poets.\n2. Only a few singers are dancers.\n3. Some actors are not singers.\n4. No actors are poets.\nConclusions:\nI. Some poets are singers.\nII. Some actors are not dancers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some poets are singers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some actors are not dancers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some carvers are sculptors.\n2. Only a few carvers are sculptors.\n3. Some potters are not painters.\n4. All sculptors are potters.\nConclusions:\nI. Some sculptors are not painters.\nII. All sculptors are painters.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some sculptors are not painters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All sculptors are painters'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some monitors are keyboards.\n2. Only a few monitors are tablets.\n3. Some tablets are not laptops.\nConclusions:\nI. Some laptops being monitors is a possibility.\nII. No keyboards are tablets.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some laptops being monitors is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No keyboards are tablets'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few mangoes are plums.\n2. All apples are mangoes.\n3. No apples are berries.\n4. All berries are mangoes.\nConclusions:\nI. Some apples are not plums.\nII. All berries being plums is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some apples are not plums'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All berries being plums is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some books are not manuals.\n2. Only a few books are diaries.\n3. Some novels are diaries.\nConclusions:\nI. Some manuals being diaries is a possibility.\nII. No novels being books is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some manuals being diaries is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('No novels being books is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few bricks are stones.\n2. Some tiles are not bricks.\n3. Some beams are tiles.\nConclusions:\nI. Some stones are tiles.\nII. Some stones are not bricks.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some stones are tiles'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some stones are not bricks'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. All coils are cables.\n2. Some coils are fuses.\n3. Only a few fuses are wires.\n4. Some wires are cables.\nConclusions:\nI. All wires are coils.\nII. Some wires are not coils.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('All wires are coils'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some wires are not coils'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Some dancers are not actors.\n2. All dancers are singers.\n3. Only a few dancers are actors.\nConclusions:\nI. Some singers are not actors.\nII. All poets are singers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some singers are not actors'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('All poets are singers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No keyboards are tablets.\n2. Only a few laptops are keyboards.\n3. Only a few laptops are monitors.\n4. All tablets are monitors.\nConclusions:\nI. Some tablets are laptops.\nII. Some monitors are tablets.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some tablets are laptops'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some monitors are tablets'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some trains are not metros.\n2. Some ferries are metros.\n3. Only a few ferries are trams.\n4. Some trains are ferries.\nConclusions:\nI. Some trams being metros is a possibility.\nII. Some trams being trains is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some trams being metros is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some trams being trains is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only a few plums are berries.\n2. No plums are apples.\n3. All mangoes are apples.\n4. No mangoes are berries.\nConclusions:\nI. No apples are berries.\nII. Some plums are mangoes.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('No apples are berries'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('Some plums are mangoes'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some D are B.\n2. Only a few D are B.\n3. Some C are A.\n4. All B are A.\nConclusions:\nI. Some C are not B.\nII. All C are B.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some C are not B'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All C are B'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some chalks are not charts.\n2. Some boards are chalks.\n3. Only boards are dusters.\nConclusions:\nI. Some charts not being boards is a possibility.\nII. All chalks being charts is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some charts not being boards is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('All chalks being charts is a possibility'): DOES NOT FOLLOW — no valid Venn diagram permits this case. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Some testers are not analysts.\n2. Some testers are not coders.\n3. Only coders are architects.\nConclusions:\nI. Some architects are testers.\nII. All analysts being coders is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some architects are testers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All analysts being coders is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only A are B' means all B are A (verified under both classical and exclusive placement rules). A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few pens are pencils.\n2. Some pencils are not erasers.\n3. Some erasers are markers.\nConclusions:\nI. Some pens being erasers is a possibility.\nII. Some markers not being pens is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some pens being erasers is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). Conclusion II ('Some markers not being pens is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. No nurses are doctors.\n2. Some doctors are not dentists.\n3. Only a few dentists are surgeons.\n4. Some dentists are nurses.\nConclusions:\nI. Some doctors are not surgeons.\nII. All dentists are surgeons.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some doctors are not surgeons'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All dentists are surgeons'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. Some X are not U.\n2. All X are V.\n3. Some V are not W.\n4. Only a few X are U.\nConclusions:\nI. Some X are not W.\nII. All X are W.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some X are not W'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('All X are W'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  },
+  {
+    "id": "syllogism-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Only F are G.\n2. Only a few F are H.\n3. Only H are J.\nConclusions:\nI. Some F are not J.\nII. All H are F.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('Some F are not J'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('All H are F'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. 'Only A are B' means all B are A (verified under both classical and exclusive placement rules)."
+  },
+  {
+    "id": "syllogism-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. All beetles are moths.\n2. No beetles are ants.\n3. Only a few ants are bees.\nConclusions:\nI. All moths are ants.\nII. No bees being moths is a possibility.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 2,
+    "explanation": "Conclusion I ('All moths are ants'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No bees being moths is a possibility'): FOLLOWS — both the condition and its negation are consistent with valid Venn diagrams (strictly possible). 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'. A possibility follows only when the scenario is feasible and not already definitely true."
+  },
+  {
+    "id": "syllogism-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only / Only a Few Syllogism",
+    "question": "Statements:\n1. Some U are not V.\n2. Some X are U.\n3. No X are W.\n4. Only a few X are V.\nConclusions:\nI. Some U are not W.\nII. Some V are not W.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 1,
+    "explanation": "Conclusion I ('Some U are not W'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. Conclusion II ('Some V are not W'): FOLLOWS — holds in every valid Venn diagram satisfying the premises. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Only a Few & Possibility Syllogism",
+    "question": "Statements:\n1. Only a few coaches are tutors.\n2. All tutors are teachers.\n3. All teachers are mentors.\nConclusions:\nI. Some tutors are not mentors.\nII. No tutors are teachers.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Conclusion I ('Some tutors are not mentors'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No tutors are teachers'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. 'Only a few A are B' means both 'Some A are B' AND 'Some A are not B'."
+  },
+  {
+    "id": "syllogism-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Syllogism",
+    "difficulty": "hard",
+    "subtopic": "Hard Either-Or with Only a Few",
+    "question": "Statements:\n1. No vans are buses.\n2. Only a few cars are vans.\n3. No cars are trucks.\nConclusions:\nI. Some trucks are buses.\nII. No trucks are buses.\nWhich of the conclusions logically follows?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": "Either conclusion I or II follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I ('Some trucks are buses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. Conclusion II ('No trucks are buses'): DOES NOT FOLLOW — a valid Venn diagram exists that violates it. However, they form a complementary pair where both cannot simultaneously be false in any valid Venn model — so either conclusion I or II follows."
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "si-ci-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 4 times itself in 24 years. In how many years will it become 5 times itself at the same rate?",
+    "options": [
+      "32",
+      "30",
+      "24",
+      "40"
+    ],
+    "answer": "32",
+    "answerIndex": 0,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 24 × (4/3) = 32 years."
+  },
+  {
+    "id": "si-ci-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "₹13,600 is divided into two parts lent at 5% p.a. and 7% p.a. simple interest respectively. If the total interest earned in 2 years is ₹1,480, how much was lent at 5%?",
+    "options": [
+      "₹3,000",
+      "₹6,800",
+      "₹11,100",
+      "₹10,600"
+    ],
+    "answer": "₹10,600",
+    "answerIndex": 3,
+    "explanation": "Let part at 5% = x, then part at 7% = 13,600 − x.\n2 × [x×5 + (13,600 − x)×7] / 100 = 1,480 ⇒ x = ₹10,600."
+  },
+  {
+    "id": "si-ci-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹19,625 at 20% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹11,775",
+      "₹14,287",
+      "₹33,912",
+      "₹15,072"
+    ],
+    "answer": "₹14,287",
+    "answerIndex": 1,
+    "explanation": "A = 19,625 × (1 + 20/100)³ = ₹33,912.\nCI = ₹33,912 − ₹19,625 = ₹14,287."
+  },
+  {
+    "id": "si-ci-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹5,200 at 10% p.a. for 1 year, compounded half-yearly.",
+    "options": [
+      "₹520",
+      "₹533",
+      "₹5,733",
+      "₹793"
+    ],
+    "answer": "₹533",
+    "answerIndex": 1,
+    "explanation": "Rate per period = 5%, number of compounding periods = 2.\nA = 5,200 × (1 + 5/100)² = ₹5,733.\nCI = ₹5,733 − ₹5,200 = ₹533."
+  },
+  {
+    "id": "si-ci-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹15,750 after 3 years and ₹16,380 after 4 years. What is the rate of interest per annum?",
+    "options": [
+      "6%",
+      "4%",
+      "3.85%",
+      "2%"
+    ],
+    "answer": "4%",
+    "answerIndex": 1,
+    "explanation": "One year's interest on ₹15,750 = ₹16,380 − ₹15,750 = ₹630.\nR = (630 ÷ 15,750) × 100 = 4% p.a."
+  },
+  {
+    "id": "si-ci-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Nashik is 41,000. It increases by 10% in the first year, decreases by 10% in the second year, and increases by 10% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "45100",
+      "45649",
+      "43849",
+      "44649"
+    ],
+    "answer": "44649",
+    "answerIndex": 3,
+    "explanation": "Final population = 41,000 × (1 + 10/100) × (1 − 10/100) × (1 + 10/100) = 44,649."
+  },
+  {
+    "id": "si-ci-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹15,730 due in 5 years at 5% p.a. simple interest?",
+    "options": [
+      "₹3,146",
+      "₹2,760",
+      "₹3,003",
+      "₹2,860"
+    ],
+    "answer": "₹2,860",
+    "answerIndex": 3,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 5:\nD = x × [5 + 5×5×4 ÷ 200] = x × 5.5.\nx = 15,730 ÷ 5.5 = ₹2,860."
+  },
+  {
+    "id": "si-ci-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹32,000 at 5% p.a. for 3 years?",
+    "options": [
+      "₹80",
+      "₹324",
+      "₹240",
+      "₹244"
+    ],
+    "answer": "₹244",
+    "answerIndex": 3,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 32,000 × 5² × 305 ÷ 1,000,000 = ₹244."
+  },
+  {
+    "id": "si-ci-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum of ₹10,700 amounts to ₹13,910 in 3 years at a certain rate of simple interest. If the rate had been 4% higher, how much would it have amounted to in the same period?",
+    "options": [
+      "₹15,194",
+      "₹12,626",
+      "₹14,338",
+      "₹15,394"
+    ],
+    "answer": "₹15,194",
+    "answerIndex": 0,
+    "explanation": "Change in interest = (10,700 × 4 × 3) ÷ 100 = ₹1,284.\nNew amount = ₹13,910 + ₹1,284 = ₹15,194."
+  },
+  {
+    "id": "si-ci-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 2 times itself in 3 years. In how many years will it become 7 times itself at the same rate?",
+    "options": [
+      "21",
+      "10.5",
+      "15",
+      "18"
+    ],
+    "answer": "18",
+    "answerIndex": 3,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 3 × (6/1) = 18 years."
+  },
+  {
+    "id": "si-ci-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "₹22,800 is divided into two parts lent at 8% p.a. and 12% p.a. simple interest respectively. If the total interest earned in 1 year is ₹2,184, how much was lent at 8%?",
+    "options": [
+      "₹11,400",
+      "₹14,300",
+      "₹13,800",
+      "₹9,000"
+    ],
+    "answer": "₹13,800",
+    "answerIndex": 2,
+    "explanation": "Let part at 8% = x, then part at 12% = 22,800 − x.\n1 × [x×8 + (22,800 − x)×12] / 100 = 2,184 ⇒ x = ₹13,800."
+  },
+  {
+    "id": "si-ci-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹24,000 at 5% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹3,600",
+      "₹27,783",
+      "₹3,843",
+      "₹3,783"
+    ],
+    "answer": "₹3,783",
+    "answerIndex": 3,
+    "explanation": "A = 24,000 × (1 + 5/100)³ = ₹27,783.\nCI = ₹27,783 − ₹24,000 = ₹3,783."
+  },
+  {
+    "id": "si-ci-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹30,000 at 40% p.a. for 1 year, compounded quarterly.",
+    "options": [
+      "₹16,923",
+      "₹13,923",
+      "₹43,923",
+      "₹12,000"
+    ],
+    "answer": "₹13,923",
+    "answerIndex": 1,
+    "explanation": "Rate per period = 10%, number of compounding periods = 4.\nA = 30,000 × (1 + 10/100)⁴ = ₹43,923.\nCI = ₹43,923 − ₹30,000 = ₹13,923."
+  },
+  {
+    "id": "si-ci-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹22,750 after 2 years and ₹25,480 after 3 years. What is the rate of interest per annum?",
+    "options": [
+      "10.71%",
+      "14%",
+      "10%",
+      "12%"
+    ],
+    "answer": "12%",
+    "answerIndex": 3,
+    "explanation": "One year's interest on ₹22,750 = ₹25,480 − ₹22,750 = ₹2,730.\nR = (2,730 ÷ 22,750) × 100 = 12% p.a."
+  },
+  {
+    "id": "si-ci-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Hyderabad is 91,200. It increases by 25% in the first year, decreases by 10% in the second year, and increases by 5% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "106930",
+      "107730",
+      "109440",
+      "108730"
+    ],
+    "answer": "107730",
+    "answerIndex": 1,
+    "explanation": "Final population = 91,200 × (1 + 25/100) × (1 − 10/100) × (1 + 5/100) = 107,730."
+  },
+  {
+    "id": "si-ci-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹15,914 due in 4 years at 6% p.a. simple interest?",
+    "options": [
+      "₹3,978",
+      "₹3,550",
+      "₹3,650",
+      "₹3,869"
+    ],
+    "answer": "₹3,650",
+    "answerIndex": 2,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 4:\nD = x × [4 + 6×4×3 ÷ 200] = x × 4.36.\nx = 15,914 ÷ 4.36 = ₹3,650."
+  },
+  {
+    "id": "si-ci-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹48,000 at 5% p.a. for 3 years?",
+    "options": [
+      "₹366",
+      "₹120",
+      "₹486",
+      "₹360"
+    ],
+    "answer": "₹366",
+    "answerIndex": 0,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 48,000 × 5² × 305 ÷ 1,000,000 = ₹366."
+  },
+  {
+    "id": "si-ci-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum of ₹8,200 amounts to ₹11,070 in 5 years at a certain rate of simple interest. If the rate had been 3% lower, how much would it have amounted to in the same period?",
+    "options": [
+      "₹12,300",
+      "₹9,840",
+      "₹11,316",
+      "₹10,040"
+    ],
+    "answer": "₹9,840",
+    "answerIndex": 1,
+    "explanation": "Change in interest = (8,200 × 3 × 5) ÷ 100 = ₹1,230.\nNew amount = ₹11,070 − ₹1,230 = ₹9,840."
+  },
+  {
+    "id": "si-ci-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 3 times itself in 10 years. In how many years will it become 5 times itself at the same rate?",
+    "options": [
+      "25",
+      "15",
+      "16.67",
+      "20"
+    ],
+    "answer": "20",
+    "answerIndex": 3,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 10 × (4/2) = 20 years."
+  },
+  {
+    "id": "si-ci-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "A sum of ₹44,000 is split into two parts: the first is lent at 9% p.a. for 4 years and the second at 13% p.a. for 4 years (both SI). If both yield equal simple interest, find the first part.",
+    "options": [
+      "₹18,000",
+      "₹26,000",
+      "₹28,000",
+      "₹22,000"
+    ],
+    "answer": "₹26,000",
+    "answerIndex": 1,
+    "explanation": "P₁ × 9 × 4 = P₂ × 13 × 4 ⇒ P₁ : P₂ = 52 : 36 = 13 : 9.\nFirst part = (13/22) × ₹44,000 = ₹26,000."
+  },
+  {
+    "id": "si-ci-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹31,250 at 4% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹3,952",
+      "₹3,902",
+      "₹35,152",
+      "₹3,750"
+    ],
+    "answer": "₹3,902",
+    "answerIndex": 1,
+    "explanation": "A = 31,250 × (1 + 4/100)³ = ₹35,152.\nCI = ₹35,152 − ₹31,250 = ₹3,902."
+  },
+  {
+    "id": "si-ci-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹33,200 at 20% p.a. for 6 months, compounded quarterly.",
+    "options": [
+      "₹3,403",
+      "₹36,603",
+      "₹3,320",
+      "₹5,063"
+    ],
+    "answer": "₹3,403",
+    "answerIndex": 0,
+    "explanation": "Rate per period = 5%, number of compounding periods = 2.\nA = 33,200 × (1 + 5/100)² = ₹36,603.\nCI = ₹36,603 − ₹33,200 = ₹3,403."
+  },
+  {
+    "id": "si-ci-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "If the difference between CI and SI on a certain sum at 25% p.a. for 3 years is ₹2,457, find the sum.",
+    "options": [
+      "₹14,096",
+      "₹10,096",
+      "₹39,312",
+      "₹12,096"
+    ],
+    "answer": "₹12,096",
+    "answerIndex": 3,
+    "explanation": "CI − SI (3 yrs) = P × R²(300 + R) / 10⁶.\n2,457 = P × 25² × 325 ÷ 1,000,000 ⇒ P = ₹12,096."
+  },
+  {
+    "id": "si-ci-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹17,500 after 4 years and ₹18,200 after 5 years. What is the rate of interest per annum?",
+    "options": [
+      "2%",
+      "3.85%",
+      "4%",
+      "6%"
+    ],
+    "answer": "4%",
+    "answerIndex": 2,
+    "explanation": "One year's interest on ₹17,500 = ₹18,200 − ₹17,500 = ₹700.\nR = (700 ÷ 17,500) × 100 = 4% p.a."
+  },
+  {
+    "id": "si-ci-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Nagpur is 66,250. It increases by 20% in the first year, decreases by 10% in the second year, and increases by 20% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "85060",
+      "85860",
+      "86125",
+      "86860"
+    ],
+    "answer": "85860",
+    "answerIndex": 1,
+    "explanation": "Final population = 66,250 × (1 + 20/100) × (1 − 10/100) × (1 + 20/100) = 85,860."
+  },
+  {
+    "id": "si-ci-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹43,660 due in 4 years at 12% p.a. simple interest?",
+    "options": [
+      "₹9,250",
+      "₹9,150",
+      "₹10,915",
+      "₹10,360"
+    ],
+    "answer": "₹9,250",
+    "answerIndex": 0,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 4:\nD = x × [4 + 12×4×3 ÷ 200] = x × 4.72.\nx = 43,660 ÷ 4.72 = ₹9,250."
+  },
+  {
+    "id": "si-ci-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹16,000 at 15% p.a. for 3 years?",
+    "options": [
+      "₹1,134",
+      "₹1,080",
+      "₹360",
+      "₹1,494"
+    ],
+    "answer": "₹1,134",
+    "answerIndex": 0,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 16,000 × 15² × 315 ÷ 1,000,000 = ₹1,134."
+  },
+  {
+    "id": "si-ci-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum of ₹10,300 amounts to ₹12,772 in 2 years at a certain rate of simple interest. If the rate had been 3% higher, how much would it have amounted to in the same period?",
+    "options": [
+      "₹13,390",
+      "₹12,154",
+      "₹13,590",
+      "₹13,081"
+    ],
+    "answer": "₹13,390",
+    "answerIndex": 0,
+    "explanation": "Change in interest = (10,300 × 3 × 2) ÷ 100 = ₹618.\nNew amount = ₹12,772 + ₹618 = ₹13,390."
+  },
+  {
+    "id": "si-ci-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 2 times itself in 7 years. In how many years will it become 5 times itself at the same rate?",
+    "options": [
+      "28",
+      "21",
+      "35",
+      "17.5"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 7 × (4/1) = 28 years."
+  },
+  {
+    "id": "si-ci-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "₹15,200 is divided into two parts lent at 10% p.a. and 15% p.a. simple interest respectively. If the total interest earned in 1 year is ₹1,790, how much was lent at 10%?",
+    "options": [
+      "₹9,800",
+      "₹10,300",
+      "₹5,400",
+      "₹7,600"
+    ],
+    "answer": "₹9,800",
+    "answerIndex": 0,
+    "explanation": "Let part at 10% = x, then part at 15% = 15,200 − x.\n1 × [x×10 + (15,200 − x)×15] / 100 = 1,790 ⇒ x = ₹9,800."
+  },
+  {
+    "id": "si-ci-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹15,625 at 4% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹1,951",
+      "₹1,875",
+      "₹17,576",
+      "₹1,976"
+    ],
+    "answer": "₹1,951",
+    "answerIndex": 0,
+    "explanation": "A = 15,625 × (1 + 4/100)³ = ₹17,576.\nCI = ₹17,576 − ₹15,625 = ₹1,951."
+  },
+  {
+    "id": "si-ci-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹34,000 at 20% p.a. for 1.5 years, compounded half-yearly.",
+    "options": [
+      "₹45,254",
+      "₹10,200",
+      "₹14,654",
+      "₹11,254"
+    ],
+    "answer": "₹11,254",
+    "answerIndex": 3,
+    "explanation": "Rate per period = 10%, number of compounding periods = 3.\nA = 34,000 × (1 + 10/100)³ = ₹45,254.\nCI = ₹45,254 − ₹34,000 = ₹11,254."
+  },
+  {
+    "id": "si-ci-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "If the difference between CI and SI on a certain sum at 25% p.a. for 3 years is ₹169, find the sum.",
+    "options": [
+      "₹832",
+      "₹1,000",
+      "₹2,832",
+      "₹2,704"
+    ],
+    "answer": "₹832",
+    "answerIndex": 0,
+    "explanation": "CI − SI (3 yrs) = P × R²(300 + R) / 10⁶.\n169 = P × 25² × 325 ÷ 1,000,000 ⇒ P = ₹832."
+  },
+  {
+    "id": "si-ci-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹4,550 after 2 years and ₹5,460 after 3 years. What is the rate of interest per annum?",
+    "options": [
+      "16.67%",
+      "18%",
+      "22%",
+      "20%"
+    ],
+    "answer": "20%",
+    "answerIndex": 3,
+    "explanation": "One year's interest on ₹4,550 = ₹5,460 − ₹4,550 = ₹910.\nR = (910 ÷ 4,550) × 100 = 20% p.a."
+  },
+  {
+    "id": "si-ci-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Bengaluru is 2,360. It increases by 25% in the first year, decreases by 20% in the second year, and increases by 25% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "2950",
+      "3068",
+      "3950",
+      "2150"
+    ],
+    "answer": "2950",
+    "answerIndex": 0,
+    "explanation": "Final population = 2,360 × (1 + 25/100) × (1 − 20/100) × (1 + 25/100) = 2,950."
+  },
+  {
+    "id": "si-ci-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹25,080 due in 3 years at 10% p.a. simple interest?",
+    "options": [
+      "₹8,360",
+      "₹7,600",
+      "₹7,500",
+      "₹7,650"
+    ],
+    "answer": "₹7,600",
+    "answerIndex": 1,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 3:\nD = x × [3 + 10×3×2 ÷ 200] = x × 3.3.\nx = 25,080 ÷ 3.3 = ₹7,600."
+  },
+  {
+    "id": "si-ci-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹59,000 at 10% p.a. for 3 years?",
+    "options": [
+      "₹1,770",
+      "₹1,829",
+      "₹590",
+      "₹2,419"
+    ],
+    "answer": "₹1,829",
+    "answerIndex": 1,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 59,000 × 10² × 310 ÷ 1,000,000 = ₹1,829."
+  },
+  {
+    "id": "si-ci-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum was put at simple interest for 2 years. Had it been invested at a rate 4% higher, it would have fetched ₹496 more interest. Find the principal sum.",
+    "options": [
+      "₹6,696",
+      "₹6,200",
+      "₹5,200",
+      "₹12,400"
+    ],
+    "answer": "₹6,200",
+    "answerIndex": 1,
+    "explanation": "Extra/less interest = P × 4 × 2 / 100 = ₹496 ⇒ P = ₹6,200."
+  },
+  {
+    "id": "si-ci-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 4 times itself in 9 years. In how many years will it become 6 times itself at the same rate?",
+    "options": [
+      "13.5",
+      "18",
+      "12",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 9 × (5/3) = 15 years."
+  },
+  {
+    "id": "si-ci-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "A sum of ₹50,000 is split into two parts: the first is lent at 9% p.a. for 2 years and the second at 11% p.a. for 2 years (both SI). If both yield equal simple interest, find the first part.",
+    "options": [
+      "₹25,000",
+      "₹22,500",
+      "₹27,500",
+      "₹30,000"
+    ],
+    "answer": "₹27,500",
+    "answerIndex": 2,
+    "explanation": "P₁ × 9 × 2 = P₂ × 11 × 2 ⇒ P₁ : P₂ = 22 : 18 = 11 : 9.\nFirst part = (11/20) × ₹50,000 = ₹27,500."
+  },
+  {
+    "id": "si-ci-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹39,000 at 20% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹28,392",
+      "₹29,952",
+      "₹23,400",
+      "₹67,392"
+    ],
+    "answer": "₹28,392",
+    "answerIndex": 0,
+    "explanation": "A = 39,000 × (1 + 20/100)³ = ₹67,392.\nCI = ₹67,392 − ₹39,000 = ₹28,392."
+  },
+  {
+    "id": "si-ci-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹45,500 after 4 years and ₹48,230 after 5 years. What is the rate of interest per annum?",
+    "options": [
+      "8%",
+      "4%",
+      "6%",
+      "5.66%"
+    ],
+    "answer": "6%",
+    "answerIndex": 2,
+    "explanation": "One year's interest on ₹45,500 = ₹48,230 − ₹45,500 = ₹2,730.\nR = (2,730 ÷ 45,500) × 100 = 6% p.a."
+  },
+  {
+    "id": "si-ci-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Mumbai is 52,500. It increases by 20% in the first year, decreases by 20% in the second year, and increases by 10% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "55440",
+      "57750",
+      "54640",
+      "56440"
+    ],
+    "answer": "55440",
+    "answerIndex": 0,
+    "explanation": "Final population = 52,500 × (1 + 20/100) × (1 − 20/100) × (1 + 10/100) = 55,440."
+  },
+  {
+    "id": "si-ci-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹23,320 due in 4 years at 4% p.a. simple interest?",
+    "options": [
+      "₹5,720",
+      "₹5,500",
+      "₹5,830",
+      "₹5,400"
+    ],
+    "answer": "₹5,500",
+    "answerIndex": 1,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 4:\nD = x × [4 + 4×4×3 ÷ 200] = x × 4.24.\nx = 23,320 ÷ 4.24 = ₹5,500."
+  },
+  {
+    "id": "si-ci-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹56,000 at 15% p.a. for 3 years?",
+    "options": [
+      "₹5,229",
+      "₹1,260",
+      "₹3,969",
+      "₹3,780"
+    ],
+    "answer": "₹3,969",
+    "answerIndex": 2,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 56,000 × 15² × 315 ÷ 1,000,000 = ₹3,969."
+  },
+  {
+    "id": "si-ci-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum was put at simple interest for 3 years. Had it been invested at a rate 3% lower, it would have fetched ₹441 less interest. Find the principal sum.",
+    "options": [
+      "₹5,341",
+      "₹9,800",
+      "₹3,900",
+      "₹4,900"
+    ],
+    "answer": "₹4,900",
+    "answerIndex": 3,
+    "explanation": "Extra/less interest = P × 3 × 3 / 100 = ₹441 ⇒ P = ₹4,900."
+  },
+  {
+    "id": "si-ci-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 4 times itself in 21 years. In how many years will it become 6 times itself at the same rate?",
+    "options": [
+      "31.5",
+      "42",
+      "35",
+      "28"
+    ],
+    "answer": "35",
+    "answerIndex": 2,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 21 × (5/3) = 35 years."
+  },
+  {
+    "id": "si-ci-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "A sum of ₹20,900 is split into two parts: the first is lent at 8% p.a. for 2 years and the second at 12% p.a. for 5 years (both SI). If both yield equal simple interest, find the first part.",
+    "options": [
+      "₹16,500",
+      "₹10,450",
+      "₹17,600",
+      "₹4,400"
+    ],
+    "answer": "₹16,500",
+    "answerIndex": 0,
+    "explanation": "P₁ × 8 × 2 = P₂ × 12 × 5 ⇒ P₁ : P₂ = 60 : 16 = 15 : 4.\nFirst part = (15/19) × ₹20,900 = ₹16,500."
+  },
+  {
+    "id": "si-ci-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹24,000 at 15% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹12,501",
+      "₹10,800",
+      "₹36,501",
+      "₹13,041"
+    ],
+    "answer": "₹12,501",
+    "answerIndex": 0,
+    "explanation": "A = 24,000 × (1 + 15/100)³ = ₹36,501.\nCI = ₹36,501 − ₹24,000 = ₹12,501."
+  },
+  {
+    "id": "si-ci-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹19,625 at 40% p.a. for 1.5 years, compounded half-yearly.",
+    "options": [
+      "₹18,212",
+      "₹14,287",
+      "₹33,912",
+      "₹11,775"
+    ],
+    "answer": "₹14,287",
+    "answerIndex": 1,
+    "explanation": "Rate per period = 20%, number of compounding periods = 3.\nA = 19,625 × (1 + 20/100)³ = ₹33,912.\nCI = ₹33,912 − ₹19,625 = ₹14,287."
+  },
+  {
+    "id": "si-ci-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "The difference between CI and SI on a sum for 2 years at 5% p.a. is ₹20. Find the principal.",
+    "options": [
+      "₹4,000",
+      "₹9,000",
+      "₹8,000",
+      "₹16,000"
+    ],
+    "answer": "₹8,000",
+    "answerIndex": 2,
+    "explanation": "CI − SI (2 yrs) = P(R/100)² ⇒ 20 = P × (5/100)² ⇒ P = ₹8,000."
+  },
+  {
+    "id": "si-ci-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹11,250 after 4 years and ₹12,150 after 5 years. What is the rate of interest per annum?",
+    "options": [
+      "7.41%",
+      "6%",
+      "10%",
+      "8%"
+    ],
+    "answer": "8%",
+    "answerIndex": 3,
+    "explanation": "One year's interest on ₹11,250 = ₹12,150 − ₹11,250 = ₹900.\nR = (900 ÷ 11,250) × 100 = 8% p.a."
+  },
+  {
+    "id": "si-ci-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Bhopal is 43,000. It increases by 10% in the first year, decreases by 10% in the second year, and increases by 10% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "47300",
+      "46827",
+      "46027",
+      "47827"
+    ],
+    "answer": "46827",
+    "answerIndex": 1,
+    "explanation": "Final population = 43,000 × (1 + 10/100) × (1 − 10/100) × (1 + 10/100) = 46,827."
+  },
+  {
+    "id": "si-ci-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹6,720 due in 5 years at 6% p.a. simple interest?",
+    "options": [
+      "₹1,100",
+      "₹1,200",
+      "₹1,272",
+      "₹1,344"
+    ],
+    "answer": "₹1,200",
+    "answerIndex": 1,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 5:\nD = x × [5 + 6×5×4 ÷ 200] = x × 5.6.\nx = 6,720 ÷ 5.6 = ₹1,200."
+  },
+  {
+    "id": "si-ci-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹42,000 at 10% p.a. for 3 years?",
+    "options": [
+      "₹1,302",
+      "₹420",
+      "₹1,722",
+      "₹1,260"
+    ],
+    "answer": "₹1,302",
+    "answerIndex": 0,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 42,000 × 10² × 310 ÷ 1,000,000 = ₹1,302."
+  },
+  {
+    "id": "si-ci-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum was put at simple interest for 3 years. Had it been invested at a rate 2% lower, it would have fetched ₹378 less interest. Find the principal sum.",
+    "options": [
+      "₹12,600",
+      "₹6,300",
+      "₹6,678",
+      "₹5,300"
+    ],
+    "answer": "₹6,300",
+    "answerIndex": 1,
+    "explanation": "Extra/less interest = P × 2 × 3 / 100 = ₹378 ⇒ P = ₹6,300."
+  },
+  {
+    "id": "si-ci-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 4 times itself in 6 years. In how many years will it become 7 times itself at the same rate?",
+    "options": [
+      "14",
+      "10",
+      "10.5",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 6 × (6/3) = 12 years."
+  },
+  {
+    "id": "si-ci-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "A sum of ₹7,700 is split into two parts: the first is lent at 8% p.a. for 3 years and the second at 10% p.a. for 2 years (both SI). If both yield equal simple interest, find the first part.",
+    "options": [
+      "₹3,000",
+      "₹3,500",
+      "₹3,850",
+      "₹4,200"
+    ],
+    "answer": "₹3,500",
+    "answerIndex": 1,
+    "explanation": "P₁ × 8 × 3 = P₂ × 10 × 2 ⇒ P₁ : P₂ = 20 : 24 = 5 : 6.\nFirst part = (5/11) × ₹7,700 = ₹3,500."
+  },
+  {
+    "id": "si-ci-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹17,000 at 10% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹5,797",
+      "₹22,627",
+      "₹5,627",
+      "₹5,100"
+    ],
+    "answer": "₹5,627",
+    "answerIndex": 2,
+    "explanation": "A = 17,000 × (1 + 10/100)³ = ₹22,627.\nCI = ₹22,627 − ₹17,000 = ₹5,627."
+  },
+  {
+    "id": "si-ci-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹46,875 at 8% p.a. for 1.5 years, compounded half-yearly.",
+    "options": [
+      "₹7,728",
+      "₹5,853",
+      "₹52,728",
+      "₹5,625"
+    ],
+    "answer": "₹5,853",
+    "answerIndex": 1,
+    "explanation": "Rate per period = 4%, number of compounding periods = 3.\nA = 46,875 × (1 + 4/100)³ = ₹52,728.\nCI = ₹52,728 − ₹46,875 = ₹5,853."
+  },
+  {
+    "id": "si-ci-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "The difference between CI and SI on a sum for 2 years at 6% p.a. is ₹99. Find the principal.",
+    "options": [
+      "₹28,500",
+      "₹13,750",
+      "₹55,000",
+      "₹27,500"
+    ],
+    "answer": "₹27,500",
+    "answerIndex": 3,
+    "explanation": "CI − SI (2 yrs) = P(R/100)² ⇒ 99 = P × (6/100)² ⇒ P = ₹27,500."
+  },
+  {
+    "id": "si-ci-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹12,800 after 4 years and ₹14,720 after 5 years. What is the rate of interest per annum?",
+    "options": [
+      "15%",
+      "13.04%",
+      "17%",
+      "13%"
+    ],
+    "answer": "15%",
+    "answerIndex": 0,
+    "explanation": "One year's interest on ₹12,800 = ₹14,720 − ₹12,800 = ₹1,920.\nR = (1,920 ÷ 12,800) × 100 = 15% p.a."
+  },
+  {
+    "id": "si-ci-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Nagpur is 10,500. It increases by 10% in the first year, decreases by 20% in the second year, and increases by 5% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "9975",
+      "10702",
+      "9702",
+      "8902"
+    ],
+    "answer": "9702",
+    "answerIndex": 2,
+    "explanation": "Final population = 10,500 × (1 + 10/100) × (1 − 20/100) × (1 + 5/100) = 9,702."
+  },
+  {
+    "id": "si-ci-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹6,867 due in 4 years at 6% p.a. simple interest?",
+    "options": [
+      "₹1,475",
+      "₹1,575",
+      "₹1,669",
+      "₹1,716"
+    ],
+    "answer": "₹1,575",
+    "answerIndex": 1,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 4:\nD = x × [4 + 6×4×3 ÷ 200] = x × 4.36.\nx = 6,867 ÷ 4.36 = ₹1,575."
+  },
+  {
+    "id": "si-ci-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum was put at simple interest for 2 years. Had it been invested at a rate 4% higher, it would have fetched ₹856 more interest. Find the principal sum.",
+    "options": [
+      "₹9,700",
+      "₹21,400",
+      "₹10,700",
+      "₹11,556"
+    ],
+    "answer": "₹10,700",
+    "answerIndex": 2,
+    "explanation": "Extra/less interest = P × 4 × 2 / 100 = ₹856 ⇒ P = ₹10,700."
+  },
+  {
+    "id": "si-ci-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 3 times itself in 10 years. In how many years will it become 8 times itself at the same rate?",
+    "options": [
+      "26.67",
+      "40",
+      "30",
+      "35"
+    ],
+    "answer": "35",
+    "answerIndex": 3,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 10 × (7/2) = 35 years."
+  },
+  {
+    "id": "si-ci-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "A sum of ₹6,300 is split into two parts: the first is lent at 5% p.a. for 4 years and the second at 8% p.a. for 2 years (both SI). If both yield equal simple interest, find the first part.",
+    "options": [
+      "₹3,500",
+      "₹2,800",
+      "₹3,150",
+      "₹2,850"
+    ],
+    "answer": "₹2,800",
+    "answerIndex": 1,
+    "explanation": "P₁ × 5 × 4 = P₂ × 8 × 2 ⇒ P₁ : P₂ = 16 : 20 = 4 : 5.\nFirst part = (4/9) × ₹6,300 = ₹2,800."
+  },
+  {
+    "id": "si-ci-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹22,250 at 20% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹13,350",
+      "₹16,198",
+      "₹38,448",
+      "₹17,088"
+    ],
+    "answer": "₹16,198",
+    "answerIndex": 1,
+    "explanation": "A = 22,250 × (1 + 20/100)³ = ₹38,448.\nCI = ₹38,448 − ₹22,250 = ₹16,198."
+  },
+  {
+    "id": "si-ci-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹51,250 at 32% p.a. for 6 months, compounded quarterly.",
+    "options": [
+      "₹8,200",
+      "₹12,628",
+      "₹59,778",
+      "₹8,528"
+    ],
+    "answer": "₹8,528",
+    "answerIndex": 3,
+    "explanation": "Rate per period = 8%, number of compounding periods = 2.\nA = 51,250 × (1 + 8/100)² = ₹59,778.\nCI = ₹59,778 − ₹51,250 = ₹8,528."
+  },
+  {
+    "id": "si-ci-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "The difference between CI and SI on a sum for 2 years at 4% p.a. is ₹7. Find the principal.",
+    "options": [
+      "₹8,750",
+      "₹2,187",
+      "₹5,375",
+      "₹4,375"
+    ],
+    "answer": "₹4,375",
+    "answerIndex": 3,
+    "explanation": "CI − SI (2 yrs) = P(R/100)² ⇒ 7 = P × (4/100)² ⇒ P = ₹4,375."
+  },
+  {
+    "id": "si-ci-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹18,250 after 4 years and ₹18,980 after 5 years. What is the rate of interest per annum?",
+    "options": [
+      "4%",
+      "2%",
+      "3.85%",
+      "6%"
+    ],
+    "answer": "4%",
+    "answerIndex": 0,
+    "explanation": "One year's interest on ₹18,250 = ₹18,980 − ₹18,250 = ₹730.\nR = (730 ÷ 18,250) × 100 = 4% p.a."
+  },
+  {
+    "id": "si-ci-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Bhopal is 16,500. It increases by 20% in the first year, decreases by 10% in the second year, and increases by 10% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "19800",
+      "18802",
+      "19602",
+      "20602"
+    ],
+    "answer": "19602",
+    "answerIndex": 2,
+    "explanation": "Final population = 16,500 × (1 + 20/100) × (1 − 10/100) × (1 + 10/100) = 19,602."
+  },
+  {
+    "id": "si-ci-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹10,074 due in 3 years at 15% p.a. simple interest?",
+    "options": [
+      "₹2,820",
+      "₹2,920",
+      "₹2,930",
+      "₹3,358"
+    ],
+    "answer": "₹2,920",
+    "answerIndex": 1,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 3:\nD = x × [3 + 15×3×2 ÷ 200] = x × 3.45.\nx = 10,074 ÷ 3.45 = ₹2,920."
+  },
+  {
+    "id": "si-ci-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹32,000 at 15% p.a. for 3 years?",
+    "options": [
+      "₹2,988",
+      "₹2,160",
+      "₹2,268",
+      "₹720"
+    ],
+    "answer": "₹2,268",
+    "answerIndex": 2,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 32,000 × 15² × 315 ÷ 1,000,000 = ₹2,268."
+  },
+  {
+    "id": "si-ci-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum was put at simple interest for 5 years. Had it been invested at a rate 3% higher, it would have fetched ₹420 more interest. Find the principal sum.",
+    "options": [
+      "₹1,800",
+      "₹5,600",
+      "₹2,800",
+      "₹3,220"
+    ],
+    "answer": "₹2,800",
+    "answerIndex": 2,
+    "explanation": "Extra/less interest = P × 3 × 5 / 100 = ₹420 ⇒ P = ₹2,800."
+  },
+  {
+    "id": "si-ci-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 2 times itself in 8 years. In how many years will it become 4 times itself at the same rate?",
+    "options": [
+      "32",
+      "16",
+      "24",
+      "14"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 8 × (3/1) = 24 years."
+  },
+  {
+    "id": "si-ci-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "₹10,600 is divided into two parts lent at 6% p.a. and 10% p.a. simple interest respectively. If the total interest earned in 1 year is ₹820, how much was lent at 6%?",
+    "options": [
+      "₹6,500",
+      "₹5,300",
+      "₹4,600",
+      "₹6,000"
+    ],
+    "answer": "₹6,000",
+    "answerIndex": 3,
+    "explanation": "Let part at 6% = x, then part at 10% = 10,600 − x.\n1 × [x×6 + (10,600 − x)×10] / 100 = 820 ⇒ x = ₹6,000."
+  },
+  {
+    "id": "si-ci-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹5,625 at 20% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹3,375",
+      "₹4,320",
+      "₹4,095",
+      "₹9,720"
+    ],
+    "answer": "₹4,095",
+    "answerIndex": 2,
+    "explanation": "A = 5,625 × (1 + 20/100)³ = ₹9,720.\nCI = ₹9,720 − ₹5,625 = ₹4,095."
+  },
+  {
+    "id": "si-ci-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹9,000 at 20% p.a. for 1.5 years, compounded half-yearly.",
+    "options": [
+      "₹2,700",
+      "₹3,879",
+      "₹11,979",
+      "₹2,979"
+    ],
+    "answer": "₹2,979",
+    "answerIndex": 3,
+    "explanation": "Rate per period = 10%, number of compounding periods = 3.\nA = 9,000 × (1 + 10/100)³ = ₹11,979.\nCI = ₹11,979 − ₹9,000 = ₹2,979."
+  },
+  {
+    "id": "si-ci-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "If the difference between CI and SI on a certain sum at 20% p.a. for 3 years is ₹992, find the sum.",
+    "options": [
+      "₹5,750",
+      "₹7,750",
+      "₹24,800",
+      "₹9,750"
+    ],
+    "answer": "₹7,750",
+    "answerIndex": 1,
+    "explanation": "CI − SI (3 yrs) = P × R²(300 + R) / 10⁶.\n992 = P × 20² × 320 ÷ 1,000,000 ⇒ P = ₹7,750."
+  },
+  {
+    "id": "si-ci-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹1,700 after 4 years and ₹2,040 after 5 years. What is the rate of interest per annum?",
+    "options": [
+      "18%",
+      "20%",
+      "22%",
+      "16.67%"
+    ],
+    "answer": "20%",
+    "answerIndex": 1,
+    "explanation": "One year's interest on ₹1,700 = ₹2,040 − ₹1,700 = ₹340.\nR = (340 ÷ 1,700) × 100 = 20% p.a."
+  },
+  {
+    "id": "si-ci-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Hyderabad is 19,500. It increases by 20% in the first year, decreases by 10% in the second year, and increases by 5% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "22113",
+      "23113",
+      "22425",
+      "21313"
+    ],
+    "answer": "22113",
+    "answerIndex": 0,
+    "explanation": "Final population = 19,500 × (1 + 20/100) × (1 − 10/100) × (1 + 5/100) = 22,113."
+  },
+  {
+    "id": "si-ci-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹6,720 due in 5 years at 10% p.a. simple interest?",
+    "options": [
+      "₹1,232",
+      "₹1,120",
+      "₹1,020",
+      "₹1,344"
+    ],
+    "answer": "₹1,120",
+    "answerIndex": 1,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 5:\nD = x × [5 + 10×5×4 ÷ 200] = x × 6.\nx = 6,720 ÷ 6 = ₹1,120."
+  },
+  {
+    "id": "si-ci-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹52,000 at 10% p.a. for 3 years?",
+    "options": [
+      "₹1,560",
+      "₹520",
+      "₹1,612",
+      "₹2,132"
+    ],
+    "answer": "₹1,612",
+    "answerIndex": 2,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 52,000 × 10² × 310 ÷ 1,000,000 = ₹1,612."
+  },
+  {
+    "id": "si-ci-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum of ₹10,000 amounts to ₹14,000 in 5 years at a certain rate of simple interest. If the rate had been 2% higher, how much would it have amounted to in the same period?",
+    "options": [
+      "₹15,200",
+      "₹14,200",
+      "₹15,000",
+      "₹13,000"
+    ],
+    "answer": "₹15,000",
+    "answerIndex": 2,
+    "explanation": "Change in interest = (10,000 × 2 × 5) ÷ 100 = ₹1,000.\nNew amount = ₹14,000 + ₹1,000 = ₹15,000."
+  },
+  {
+    "id": "si-ci-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 2 times itself in 3 years. In how many years will it become 5 times itself at the same rate?",
+    "options": [
+      "9",
+      "7.5",
+      "12",
+      "15"
+    ],
+    "answer": "12",
+    "answerIndex": 2,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 3 × (4/1) = 12 years."
+  },
+  {
+    "id": "si-ci-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "₹20,400 is divided into two parts lent at 6% p.a. and 13% p.a. simple interest respectively. If the total interest earned in 2 years is ₹3,792, how much was lent at 6%?",
+    "options": [
+      "₹11,300",
+      "₹10,800",
+      "₹10,200",
+      "₹9,600"
+    ],
+    "answer": "₹10,800",
+    "answerIndex": 1,
+    "explanation": "Let part at 6% = x, then part at 13% = 20,400 − x.\n2 × [x×6 + (20,400 − x)×13] / 100 = 3,792 ⇒ x = ₹10,800."
+  },
+  {
+    "id": "si-ci-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Half-Yearly & Quarterly Compounding",
+    "question": "Find the compound interest on ₹55,250 at 40% p.a. for 1.5 years, compounded half-yearly.",
+    "options": [
+      "₹95,472",
+      "₹51,272",
+      "₹33,150",
+      "₹40,222"
+    ],
+    "answer": "₹40,222",
+    "answerIndex": 3,
+    "explanation": "Rate per period = 20%, number of compounding periods = 3.\nA = 55,250 × (1 + 20/100)³ = ₹95,472.\nCI = ₹95,472 − ₹55,250 = ₹40,222."
+  },
+  {
+    "id": "si-ci-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "If the difference between CI and SI on a certain sum at 5% p.a. for 3 years is ₹183, find the sum.",
+    "options": [
+      "₹26,000",
+      "₹22,000",
+      "₹24,000",
+      "₹73,200"
+    ],
+    "answer": "₹24,000",
+    "answerIndex": 2,
+    "explanation": "CI − SI (3 yrs) = P × R²(300 + R) / 10⁶.\n183 = P × 5² × 305 ÷ 1,000,000 ⇒ P = ₹24,000."
+  },
+  {
+    "id": "si-ci-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹3,650 after 2 years and ₹4,380 after 3 years. What is the rate of interest per annum?",
+    "options": [
+      "18%",
+      "20%",
+      "22%",
+      "16.67%"
+    ],
+    "answer": "20%",
+    "answerIndex": 1,
+    "explanation": "One year's interest on ₹3,650 = ₹4,380 − ₹3,650 = ₹730.\nR = (730 ÷ 3,650) × 100 = 20% p.a."
+  },
+  {
+    "id": "si-ci-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Pune is 15,800. It increases by 25% in the first year, decreases by 20% in the second year, and increases by 5% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "17590",
+      "17380",
+      "16590",
+      "15790"
+    ],
+    "answer": "16590",
+    "answerIndex": 2,
+    "explanation": "Final population = 15,800 × (1 + 25/100) × (1 − 20/100) × (1 + 5/100) = 16,590."
+  },
+  {
+    "id": "si-ci-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Equal Annual SI Installments",
+    "question": "What equal annual payment will discharge a debt of ₹4,290 due in 3 years at 10% p.a. simple interest?",
+    "options": [
+      "₹800",
+      "₹1,200",
+      "₹1,430",
+      "₹1,300"
+    ],
+    "answer": "₹1,300",
+    "answerIndex": 3,
+    "explanation": "Let each annual installment be ₹x. It earns SI for remaining years until the end of year 3:\nD = x × [3 + 10×3×2 ÷ 200] = x × 3.3.\nx = 4,290 ÷ 3.3 = ₹1,300."
+  },
+  {
+    "id": "si-ci-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI − SI Difference (3 Years)",
+    "question": "What is the difference between compound interest and simple interest on ₹55,040 at 25% p.a. for 3 years?",
+    "options": [
+      "₹3,440",
+      "₹11,180",
+      "₹14,620",
+      "₹10,320"
+    ],
+    "answer": "₹11,180",
+    "answerIndex": 1,
+    "explanation": "CI − SI (3 yrs) = P × R² × (300 + R) / 10⁶ = 55,040 × 25² × 325 ÷ 1,000,000 = ₹11,180."
+  },
+  {
+    "id": "si-ci-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Rate Shift Analysis",
+    "question": "A sum was put at simple interest for 5 years. Had it been invested at a rate 2% higher, it would have fetched ₹920 more interest. Find the principal sum.",
+    "options": [
+      "₹9,200",
+      "₹18,400",
+      "₹8,200",
+      "₹10,120"
+    ],
+    "answer": "₹9,200",
+    "answerIndex": 0,
+    "explanation": "Extra/less interest = P × 2 × 5 / 100 = ₹920 ⇒ P = ₹9,200."
+  },
+  {
+    "id": "si-ci-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "SI Multiple Growth (m → n Times)",
+    "question": "A sum of money at simple interest becomes 2 times itself in 3 years. In how many years will it become 8 times itself at the same rate?",
+    "options": [
+      "24",
+      "21",
+      "12",
+      "18"
+    ],
+    "answer": "21",
+    "answerIndex": 1,
+    "explanation": "SI to become m times = (m − 1)P. So time ∝ (m − 1).\nt₂ = t₁ × (n − 1)/(m − 1) = 3 × (7/1) = 21 years."
+  },
+  {
+    "id": "si-ci-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Splitting Principal at Two SI Rates",
+    "question": "A sum of ₹46,400 is split into two parts: the first is lent at 5% p.a. for 2 years and the second at 8% p.a. for 6 years (both SI). If both yield equal simple interest, find the first part.",
+    "options": [
+      "₹38,400",
+      "₹23,200",
+      "₹40,000",
+      "₹8,000"
+    ],
+    "answer": "₹38,400",
+    "answerIndex": 0,
+    "explanation": "P₁ × 5 × 2 = P₂ × 8 × 6 ⇒ P₁ : P₂ = 48 : 10 = 24 : 5.\nFirst part = (24/29) × ₹46,400 = ₹38,400."
+  },
+  {
+    "id": "si-ci-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Compound Interest (3 Years Annual)",
+    "question": "Find the compound interest on ₹32,125 at 20% p.a. for 3 years, compounded annually.",
+    "options": [
+      "₹23,387",
+      "₹24,672",
+      "₹19,275",
+      "₹55,512"
+    ],
+    "answer": "₹23,387",
+    "answerIndex": 0,
+    "explanation": "A = 32,125 × (1 + 20/100)³ = ₹55,512.\nCI = ₹55,512 − ₹32,125 = ₹23,387."
+  },
+  {
+    "id": "si-ci-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Finding P or R from CI − SI",
+    "question": "The difference between CI and SI on a sum for 2 years at 20% p.a. is ₹21. Find the principal.",
+    "options": [
+      "₹1,050",
+      "₹262",
+      "₹1,525",
+      "₹525"
+    ],
+    "answer": "₹525",
+    "answerIndex": 3,
+    "explanation": "CI − SI (2 yrs) = P(R/100)² ⇒ 21 = P × (20/100)² ⇒ P = ₹525."
+  },
+  {
+    "id": "si-ci-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "CI Rate from Consecutive Years",
+    "question": "A sum invested at compound interest (compounded annually) amounts to ₹4,000 after 2 years and ₹4,400 after 3 years. What is the rate of interest per annum?",
+    "options": [
+      "9.09%",
+      "10%",
+      "8%",
+      "12%"
+    ],
+    "answer": "10%",
+    "answerIndex": 1,
+    "explanation": "One year's interest on ₹4,000 = ₹4,400 − ₹4,000 = ₹400.\nR = (400 ÷ 4,000) × 100 = 10% p.a."
+  },
+  {
+    "id": "si-ci-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Simple Interest and Compound Interest",
+    "difficulty": "medium",
+    "subtopic": "Population Growth (Alternating Rates)",
+    "question": "The population of a town near Mysuru is 46,250. It increases by 20% in the first year, decreases by 20% in the second year, and increases by 20% in the third year. What is the population at the end of 3 years?",
+    "options": [
+      "52480",
+      "55500",
+      "53280",
+      "54280"
+    ],
+    "answer": "53280",
+    "answerIndex": 2,
+    "explanation": "Final population = 46,250 × (1 + 20/100) × (1 − 20/100) × (1 + 20/100) = 53,280."
+  }
+]

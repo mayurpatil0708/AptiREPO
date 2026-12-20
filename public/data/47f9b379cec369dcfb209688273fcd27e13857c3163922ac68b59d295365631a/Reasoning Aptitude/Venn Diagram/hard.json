@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "venn-diagram-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 101 applicants, 49 passed Math, 34 passed Physics, 46 passed Chemistry, and 18 passed none. If the number who passed EXACTLY two options is 37 more than the number who passed ALL three, how many passed ALL three?",
+    "options": [
+      "6",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "Let x = n(all three). Then exactly two = x + 37. Union = 101 − 18 = 83. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (49+34+46) − 83 = 46. Substituting ex2 = x + 37: 3x + 37 = 46 ⇒ x = 3."
+  },
+  {
+    "id": "venn-diagram-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "Out of 150 applicants, 135 passed Math, 134 passed Physics, and 109 passed Chemistry. What is the MINIMUM possible number of applicants who passed ALL three?",
+    "options": [
+      "73",
+      "78",
+      "119",
+      "83"
+    ],
+    "answer": "78",
+    "answerIndex": 1,
+    "explanation": "To minimize triple overlap, put as many applicants as possible in at most 2 sets (capacity = 2×150 = 300). Total memberships = 135 + 134 + 109 = 378. Minimum all-three = max(0, 378 − 300) = 78."
+  },
+  {
+    "id": "venn-diagram-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 66 applicants, 29 passed Math, 24 passed Physics, 29 passed Chemistry; 12 passed Math&Physics, 8 passed Physics&Chemistry, and 14 passed Chemistry&Math. What is the MAXIMUM possible number who passed NONE of the three?",
+    "options": [
+      "20",
+      "18",
+      "16",
+      "10"
+    ],
+    "answer": "18",
+    "answerIndex": 1,
+    "explanation": "Neither = 66 − (48 + x). To maximize neither, minimize x = n(A∩B∩C). The feasible range of x keeping all regions ≥ 0 is [0, 8]. At x = 0, neither = 66 − (48 + 0) = 18."
+  },
+  {
+    "id": "venn-diagram-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 200 residents: 43% play Chess, 43% play Carrom, 47% play Table Tennis; 12% play Chess&Carrom, 16% play Carrom&Table Tennis, 19% play Table Tennis&Chess; and 7% play none. How many residents play ONLY Chess?",
+    "options": [
+      "14",
+      "38",
+      "28",
+      "48"
+    ],
+    "answer": "38",
+    "answerIndex": 1,
+    "explanation": "Union = 100% − 7% = 93%. Triple overlap = 93% − (43+43+47)% + (12+16+19)% = 7%. Pairwise-only: AB=5%, BC=9%, CA=12%; Single-only: A=19%, B=22%, C=19%. Target (ONLY Chess) = 19% of 200 = 38."
+  },
+  {
+    "id": "venn-diagram-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 75 respondents, 29 enjoy Reading, 27 enjoy Music, 27 enjoy Travel, and 8 enjoy none. If the number who enjoy EXACTLY two is 2 times the number who enjoy all three, how many enjoy EXACTLY ONE?",
+    "options": [
+      "8",
+      "67",
+      "55",
+      "4"
+    ],
+    "answer": "55",
+    "answerIndex": 2,
+    "explanation": "Union = 75 − 8 = 67. Let x = all three; then ex2 = 2x. (nA+nB+nC) − Union = ex2 + 2x = 4x = 83 − 67 = 16 ⇒ x = 4, ex2 = 8. Therefore, exactly one = Union − ex2 − x = 67 − 8 − 4 = 55."
+  },
+  {
+    "id": "venn-diagram-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 96 applicants, 58 passed Math, 51 passed Physics, 44 passed Chemistry. Exactly 16 passed Math&Physics only, 12 passed Physics&Chemistry only, 14 passed Chemistry&Math only, and 7 passed none. What is the absolute difference between those who passed EXACTLY one option and those who passed AT LEAST two?",
+    "options": [
+      "6",
+      "17",
+      "28",
+      "21"
+    ],
+    "answer": "17",
+    "answerIndex": 1,
+    "explanation": "Union = 96 − 7 = 89. ex2 = 16+12+14 = 42. From (nA+nB+nC) − Union = ex2 + 2x: x = (64 − 42) / 2 = 11. At least two = 42 + 11 = 53. Exactly one = 89 − 53 = 36. |36 − 53| = 17."
+  },
+  {
+    "id": "venn-diagram-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Multiples of 6', 'Multiples of 9', and 'Multiples of 18'?",
+    "options": [
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "Two overlapping circles, with the third circle completely separate",
+      "Two overlapping circles both lying completely inside a third larger circle",
+      "Two overlapping circles whose entire overlapping region forms the third category"
+    ],
+    "answer": "Two overlapping circles whose entire overlapping region forms the third category",
+    "answerIndex": 3,
+    "explanation": "Since lcm(6,9) = 18, multiples of 18 are precisely the intersection of multiples of 6 and 9. Hence: Two overlapping circles whose entire overlapping region forms the third category."
+  },
+  {
+    "id": "venn-diagram-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of CDAC trainees (Linux, Docker, Git): Only Linux=11, Only Docker=11, Only Git=17, Linux∩Docker only=16, Docker∩Git only=15, Git∩Linux only=3, All three=10. How many CDAC trainees are in Docker or Git, but NOT in Linux?",
+    "options": [
+      "53",
+      "34",
+      "33",
+      "43"
+    ],
+    "answer": "43",
+    "answerIndex": 3,
+    "explanation": "Adding matching disjoint regions: Only Docker (11) + Only Git (17) + Docker∩Git only (15) = 43."
+  },
+  {
+    "id": "venn-diagram-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 86 students (C++, Java, Python) has 6 outside all circles and regions: Only C++=2x, Only Java=x+3, Only Python=x+1, C++∩Java only=x−1, Java∩Python only=x, Python∩C++ only=x+2, All three=5. Find the number total in C++.",
+    "options": [
+      "56",
+      "51",
+      "36",
+      "46"
+    ],
+    "answer": "46",
+    "answerIndex": 3,
+    "explanation": "Sum of inner regions = 86 − 6 = 80 ⇒ 7x + 10 = 80 ⇒ x = 10. Then total in C++ = 2x + (x−1) + (x+2) + 5 = 4x + 6 = 46."
+  },
+  {
+    "id": "venn-diagram-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for households across Newspaper A, Newspaper B, and Newspaper C: Only Newspaper A=21, Only Newspaper B=25, Only Newspaper C=10, Newspaper A∩Newspaper B only=15, Newspaper B∩Newspaper C only=11, Newspaper C∩Newspaper A only=10, All three=4. What percentage of those in Newspaper A are also in Newspaper B?",
+    "options": [
+      "43%",
+      "30%",
+      "33%",
+      "38%"
+    ],
+    "answer": "38%",
+    "answerIndex": 3,
+    "explanation": "Total in Newspaper A = 21 + 15 + 10 + 4 = 50. In both Newspaper A and Newspaper B = 15 + 4 = 19. Percentage = (19 / 50) × 100% = 38%."
+  },
+  {
+    "id": "venn-diagram-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 85 employees, 53 speak Hindi, 38 speak English, 43 speak Marathi, and 4 speak none. If the number who speak EXACTLY two options is 29 more than the number who speak ALL three, how many speak ALL three?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "11"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "Let x = n(all three). Then exactly two = x + 29. Union = 85 − 4 = 81. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (53+38+43) − 81 = 53. Substituting ex2 = x + 29: 3x + 29 = 53 ⇒ x = 8."
+  },
+  {
+    "id": "venn-diagram-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 97 CDAC trainees, 43 use Linux, 42 use Docker, 52 use Git; 23 use Linux&Docker, 25 use Docker&Git, and 22 use Git&Linux. What is the MINIMUM possible number who use all three?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "22"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [6, 22]. Thus the minimum possible value is 6."
+  },
+  {
+    "id": "venn-diagram-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 92 developers, 46 use SQL, 44 use JavaScript, 59 use Java; 21 use SQL&JavaScript, 26 use JavaScript&Java, and 29 use Java&SQL. What is the MAXIMUM possible number who use NONE of the three?",
+    "options": [
+      "15",
+      "0",
+      "17",
+      "13"
+    ],
+    "answer": "15",
+    "answerIndex": 0,
+    "explanation": "Neither = 92 − (73 + x). To maximize neither, minimize x = n(A∩B∩C). The feasible range of x keeping all regions ≥ 0 is [4, 19]. At x = 4, neither = 92 − (73 + 4) = 15."
+  },
+  {
+    "id": "venn-diagram-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 1000 developers: 34% use SQL, 42% use JavaScript, 38% use Java; 12% use SQL&JavaScript, 12% use JavaScript&Java, 9% use Java&SQL; and 15% use none. How many developers use ONLY SQL?",
+    "options": [
+      "120",
+      "220",
+      "170",
+      "40"
+    ],
+    "answer": "170",
+    "answerIndex": 2,
+    "explanation": "Union = 100% − 15% = 85%. Triple overlap = 85% − (34+42+38)% + (12+12+9)% = 4%. Pairwise-only: AB=8%, BC=8%, CA=5%; Single-only: A=17%, B=22%, C=21%. Target (ONLY SQL) = 17% of 1000 = 170."
+  },
+  {
+    "id": "venn-diagram-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 63 households, 24 read Newspaper A, 17 read Newspaper B, 28 read Newspaper C, and 14 read none. If the number who read EXACTLY two is 2 times the number who read all three, how many read EXACTLY ONE?",
+    "options": [
+      "5",
+      "10",
+      "34",
+      "49"
+    ],
+    "answer": "34",
+    "answerIndex": 2,
+    "explanation": "Union = 63 − 14 = 49. Let x = all three; then ex2 = 2x. (nA+nB+nC) − Union = ex2 + 2x = 4x = 69 − 49 = 20 ⇒ x = 5, ex2 = 10. Therefore, exactly one = Union − ex2 − x = 49 − 10 − 5 = 34."
+  },
+  {
+    "id": "venn-diagram-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 101 households, 47 read Newspaper A, 56 read Newspaper B, 46 read Newspaper C. Exactly 12 read Newspaper A&Newspaper B only, 17 read Newspaper B&Newspaper C only, 8 read Newspaper C&Newspaper A only, and 13 read none. What is the absolute difference between those who read EXACTLY one option and those who read AT LEAST two?",
+    "options": [
+      "22",
+      "2",
+      "14",
+      "10"
+    ],
+    "answer": "10",
+    "answerIndex": 3,
+    "explanation": "Union = 101 − 13 = 88. ex2 = 12+17+8 = 37. From (nA+nB+nC) − Union = ex2 + 2x: x = (61 − 37) / 2 = 12. At least two = 37 + 12 = 49. Exactly one = 88 − 49 = 39. |39 − 49| = 10."
+  },
+  {
+    "id": "venn-diagram-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Real numbers', 'Rational numbers', and 'Irrational numbers'?",
+    "options": [
+      "Two completely separate circles both lying inside a third larger circle",
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Two overlapping circles both lying completely inside a third larger circle",
+      "Two overlapping circles whose entire overlapping region forms the third category"
+    ],
+    "answer": "Two completely separate circles both lying inside a third larger circle",
+    "answerIndex": 0,
+    "explanation": "Rational and irrational numbers are disjoint subsets whose union forms the real numbers. Hence: Two completely separate circles both lying inside a third larger circle."
+  },
+  {
+    "id": "venn-diagram-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of students (C++, Java, Python): Only C++=17, Only Java=13, Only Python=6, C++∩Java only=5, Java∩Python only=8, Python∩C++ only=6, All three=4. How many students are in C++ and in either Java or Python, but NOT both Java and Python?",
+    "options": [
+      "7",
+      "15",
+      "11",
+      "19"
+    ],
+    "answer": "11",
+    "answerIndex": 2,
+    "explanation": "Adding matching disjoint regions: C++∩Java only (5) + Python∩C++ only (6) = 11."
+  },
+  {
+    "id": "venn-diagram-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 50 employees (Hindi, English, Marathi) has 12 outside all circles and regions: Only Hindi=2x, Only English=x+3, Only Marathi=x+1, Hindi∩English only=x−1, English∩Marathi only=x, Marathi∩Hindi only=x+2, All three=5. Find the number in EXACTLY two groups.",
+    "options": [
+      "9",
+      "18",
+      "17",
+      "13"
+    ],
+    "answer": "13",
+    "answerIndex": 3,
+    "explanation": "Sum of inner regions = 50 − 12 = 38 ⇒ 7x + 10 = 38 ⇒ x = 4. Then in EXACTLY two groups = (x−1) + x + (x+2) = 3x + 1 = 13."
+  },
+  {
+    "id": "venn-diagram-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for players across Cricket, Football, and Badminton: Only Cricket=82, Only Football=24, Only Badminton=13, Cricket∩Football only=10, Football∩Badminton only=7, Badminton∩Cricket only=4, All three=4. What percentage of those in Cricket are also in Football?",
+    "options": [
+      "9%",
+      "19%",
+      "10%",
+      "14%"
+    ],
+    "answer": "14%",
+    "answerIndex": 3,
+    "explanation": "Total in Cricket = 82 + 10 + 4 + 4 = 100. In both Cricket and Football = 10 + 4 = 14. Percentage = (14 / 100) × 100% = 14%."
+  },
+  {
+    "id": "venn-diagram-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 88 households, 31 read Newspaper A, 48 read Newspaper B, 34 read Newspaper C, and 18 read none. If the number who read EXACTLY two options is 34 more than the number who read ALL three, how many read ALL three?",
+    "options": [
+      "5",
+      "6",
+      "1",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "Let x = n(all three). Then exactly two = x + 34. Union = 88 − 18 = 70. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (31+48+34) − 70 = 43. Substituting ex2 = x + 34: 3x + 34 = 43 ⇒ x = 3."
+  },
+  {
+    "id": "venn-diagram-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "Out of 150 employees, 117 speak Hindi, 134 speak English, and 127 speak Marathi. What is the MINIMUM possible number of employees who speak ALL three?",
+    "options": [
+      "101",
+      "78",
+      "83",
+      "73"
+    ],
+    "answer": "78",
+    "answerIndex": 1,
+    "explanation": "To minimize triple overlap, put as many employees as possible in at most 2 sets (capacity = 2×150 = 300). Total memberships = 117 + 134 + 127 = 378. Minimum all-three = max(0, 378 − 300) = 78."
+  },
+  {
+    "id": "venn-diagram-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 74 employees, 20 like Tea, 34 like Coffee, 35 like Juice; 7 like Tea&Coffee, 20 like Coffee&Juice, and 7 like Juice&Tea. What is the MAXIMUM possible number who like NONE of the three?",
+    "options": [
+      "12",
+      "21",
+      "19",
+      "17"
+    ],
+    "answer": "19",
+    "answerIndex": 2,
+    "explanation": "Neither = 74 − (55 + x). To maximize neither, minimize x = n(A∩B∩C). The feasible range of x keeping all regions ≥ 0 is [0, 7]. At x = 0, neither = 74 − (55 + 0) = 19."
+  },
+  {
+    "id": "venn-diagram-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 400 applicants: 32% passed Math, 31% passed Physics, 34% passed Chemistry; 14% passed Math&Physics, 14% passed Physics&Chemistry, 15% passed Chemistry&Math; and 39% passed none. How many applicants passed EXACTLY one?",
+    "options": [
+      "148",
+      "28",
+      "108",
+      "128"
+    ],
+    "answer": "128",
+    "answerIndex": 3,
+    "explanation": "Union = 100% − 39% = 61%. Triple overlap = 61% − (32+31+34)% + (14+14+15)% = 7%. Pairwise-only: AB=7%, BC=7%, CA=8%; Single-only: A=10%, B=10%, C=12%. Target (EXACTLY one) = 32% of 400 = 128."
+  },
+  {
+    "id": "venn-diagram-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 68 CDAC trainees, 31 use Linux, 40 use Docker, 28 use Git, and 9 use none. If the number who use EXACTLY two is 2 times the number who use all three, how many use EXACTLY ONE?",
+    "options": [
+      "29",
+      "59",
+      "10",
+      "20"
+    ],
+    "answer": "29",
+    "answerIndex": 0,
+    "explanation": "Union = 68 − 9 = 59. Let x = all three; then ex2 = 2x. (nA+nB+nC) − Union = ex2 + 2x = 4x = 99 − 59 = 40 ⇒ x = 10, ex2 = 20. Therefore, exactly one = Union − ex2 − x = 59 − 20 − 10 = 29."
+  },
+  {
+    "id": "venn-diagram-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 115 developers, 57 use SQL, 49 use JavaScript, 44 use Java. Exactly 13 use SQL&JavaScript only, 9 use JavaScript&Java only, 18 use Java&SQL only, and 19 use none. What is the absolute difference between those who use EXACTLY one option and those who use AT LEAST two?",
+    "options": [
+      "7",
+      "6",
+      "9",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Union = 115 − 19 = 96. ex2 = 13+9+18 = 40. From (nA+nB+nC) − Union = ex2 + 2x: x = (54 − 40) / 2 = 7. At least two = 40 + 7 = 47. Exactly one = 96 − 47 = 49. |49 − 47| = 2."
+  },
+  {
+    "id": "venn-diagram-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Natural numbers', 'Whole numbers', and 'Integers'?",
+    "options": [
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "Two completely separate circles both lying inside a third larger circle",
+      "Two overlapping circles both lying completely inside a third larger circle"
+    ],
+    "answer": "Three concentric circles (one inside the second, which is inside the third)",
+    "answerIndex": 0,
+    "explanation": "Natural numbers (1,2,3...) lie inside whole numbers (0,1,2...), which lie inside integers. Hence: Three concentric circles (one inside the second, which is inside the third)."
+  },
+  {
+    "id": "venn-diagram-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of households (Newspaper A, Newspaper B, Newspaper C): Only Newspaper A=11, Only Newspaper B=12, Only Newspaper C=10, Newspaper A∩Newspaper B only=17, Newspaper B∩Newspaper C only=4, Newspaper C∩Newspaper A only=18, All three=7. How many households are in an ODD number of groups (either exactly 1 or all 3)?",
+    "options": [
+      "33",
+      "40",
+      "47",
+      "39"
+    ],
+    "answer": "40",
+    "answerIndex": 1,
+    "explanation": "Adding matching disjoint regions: (11+12+10) + 7 = 40."
+  },
+  {
+    "id": "venn-diagram-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 71 residents (Chess, Carrom, Table Tennis) has 12 outside all circles and regions: Only Chess=2x, Only Carrom=x+3, Only Table Tennis=x+1, Chess∩Carrom only=x−1, Carrom∩Table Tennis only=x, Table Tennis∩Chess only=x+2, All three=5. Find the number total in Chess.",
+    "options": [
+      "34",
+      "41",
+      "27",
+      "39"
+    ],
+    "answer": "34",
+    "answerIndex": 0,
+    "explanation": "Sum of inner regions = 71 − 12 = 59 ⇒ 7x + 10 = 59 ⇒ x = 7. Then total in Chess = 2x + (x−1) + (x+2) + 5 = 4x + 6 = 34."
+  },
+  {
+    "id": "venn-diagram-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for students across C++, Java, and Python: Only C++=81, Only Java=24, Only Python=21, C++∩Java only=10, Java∩Python only=15, Python∩C++ only=6, All three=3. What percentage of those in C++ are also in Java?",
+    "options": [
+      "13%",
+      "8%",
+      "10%",
+      "18%"
+    ],
+    "answer": "13%",
+    "answerIndex": 0,
+    "explanation": "Total in C++ = 81 + 10 + 6 + 3 = 100. In both C++ and Java = 10 + 3 = 13. Percentage = (13 / 100) × 100% = 13%."
+  },
+  {
+    "id": "venn-diagram-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 85 CDAC trainees, 44 use Linux, 50 use Docker, 32 use Git, and 5 use none. If the number who use EXACTLY two options is 13 more than the number who use ALL three, how many use ALL three?",
+    "options": [
+      "11",
+      "14",
+      "9",
+      "13"
+    ],
+    "answer": "11",
+    "answerIndex": 0,
+    "explanation": "Let x = n(all three). Then exactly two = x + 13. Union = 85 − 5 = 80. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (44+50+32) − 80 = 46. Substituting ex2 = x + 13: 3x + 13 = 46 ⇒ x = 11."
+  },
+  {
+    "id": "venn-diagram-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 83 players, 37 play Cricket, 31 play Football, 37 play Badminton; 13 play Cricket&Football, 17 play Football&Badminton, and 14 play Badminton&Cricket. What is the MINIMUM possible number who play all three?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "13"
+    ],
+    "answer": "0",
+    "answerIndex": 2,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [0, 13]. Thus the minimum possible value is 0."
+  },
+  {
+    "id": "venn-diagram-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a survey of 71 developers, 27 use SQL, 37 use JavaScript, 32 use Java; 10 use SQL&JavaScript, 15 use JavaScript&Java, and 6 use Java&SQL. What is the MAXIMUM possible number who use all three?",
+    "options": [
+      "0",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Since all 8 atomic regions must be ≥ 0, the feasible range of x = n(A∩B∩C) is [0, 6] (bounded above by pairwise intersections and total=71). Maximum = 6."
+  },
+  {
+    "id": "venn-diagram-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 800 students: 34% know C++, 40% know Java, 42% know Python; 17% know C++&Java, 14% know Java&Python, 14% know Python&C++; and 22% know none. How many students know EXACTLY one?",
+    "options": [
+      "376",
+      "56",
+      "416",
+      "336"
+    ],
+    "answer": "376",
+    "answerIndex": 0,
+    "explanation": "Union = 100% − 22% = 78%. Triple overlap = 78% − (34+40+42)% + (17+14+14)% = 7%. Pairwise-only: AB=10%, BC=7%, CA=7%; Single-only: A=10%, B=16%, C=21%. Target (EXACTLY one) = 47% of 800 = 376."
+  },
+  {
+    "id": "venn-diagram-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 88 applicants, 46 passed Math, 34 passed Physics, 34 passed Chemistry, and 14 passed none. If the number who passed EXACTLY two is 3 times the number who passed all three, how many passed EXACTLY ONE?",
+    "options": [
+      "42",
+      "74",
+      "8",
+      "24"
+    ],
+    "answer": "42",
+    "answerIndex": 0,
+    "explanation": "Union = 88 − 14 = 74. Let x = all three; then ex2 = 3x. (nA+nB+nC) − Union = ex2 + 2x = 5x = 114 − 74 = 40 ⇒ x = 8, ex2 = 24. Therefore, exactly one = Union − ex2 − x = 74 − 24 − 8 = 42."
+  },
+  {
+    "id": "venn-diagram-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 75 employees, 40 like Tea, 32 like Coffee, 28 like Juice. Exactly 8 like Tea&Coffee only, 7 like Coffee&Juice only, 6 like Juice&Tea only, and 10 like none. What is the absolute difference between those who like EXACTLY one option and those who like AT LEAST two?",
+    "options": [
+      "13",
+      "9",
+      "16",
+      "4"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Union = 75 − 10 = 65. ex2 = 8+7+6 = 21. From (nA+nB+nC) − Union = ex2 + 2x: x = (35 − 21) / 2 = 7. At least two = 21 + 7 = 28. Exactly one = 65 − 28 = 37. |37 − 28| = 9."
+  },
+  {
+    "id": "venn-diagram-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Multiples of 6', 'Multiples of 3', and 'Multiples of 5'?",
+    "options": [
+      "Two overlapping circles, with the third circle completely separate",
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "One circle inside a second circle, with the third circle partially overlapping both"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 3,
+    "explanation": "All multiples of 6 are multiples of 3; multiples of 5 overlap multiples of 6 (30), other multiples of 3 (15), and non-multiples of 3 (10). Hence: One circle inside a second circle, with the third circle partially overlapping both."
+  },
+  {
+    "id": "venn-diagram-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of students (C++, Java, Python): Only C++=5, Only Java=8, Only Python=10, C++∩Java only=15, Java∩Python only=10, Python∩C++ only=15, All three=9. How many students are in C++ and in either Java or Python, but NOT both Java and Python?",
+    "options": [
+      "30",
+      "21",
+      "40",
+      "39"
+    ],
+    "answer": "30",
+    "answerIndex": 0,
+    "explanation": "Adding matching disjoint regions: C++∩Java only (15) + Python∩C++ only (15) = 30."
+  },
+  {
+    "id": "venn-diagram-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 74 residents (Chess, Carrom, Table Tennis) has 8 outside all circles and regions: Only Chess=2x, Only Carrom=x+3, Only Table Tennis=x+1, Chess∩Carrom only=x−1, Carrom∩Table Tennis only=x, Table Tennis∩Chess only=x+2, All three=5. Find the number in EXACTLY two groups.",
+    "options": [
+      "33",
+      "25",
+      "17",
+      "30"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "Sum of inner regions = 74 − 8 = 66 ⇒ 7x + 10 = 66 ⇒ x = 8. Then in EXACTLY two groups = (x−1) + x + (x+2) = 3x + 1 = 25."
+  },
+  {
+    "id": "venn-diagram-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for residents across Chess, Carrom, and Table Tennis: Only Chess=83, Only Carrom=12, Only Table Tennis=10, Chess∩Carrom only=9, Carrom∩Table Tennis only=14, Table Tennis∩Chess only=5, All three=3. What percentage of those in Chess are also in Carrom?",
+    "options": [
+      "7%",
+      "12%",
+      "9%",
+      "17%"
+    ],
+    "answer": "12%",
+    "answerIndex": 1,
+    "explanation": "Total in Chess = 83 + 9 + 5 + 3 = 100. In both Chess and Carrom = 9 + 3 = 12. Percentage = (12 / 100) × 100% = 12%."
+  },
+  {
+    "id": "venn-diagram-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 64 developers, 23 use SQL, 34 use JavaScript, 35 use Java, and 4 use none. If the number who use EXACTLY two options is 11 more than the number who use ALL three, how many use ALL three?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "10"
+    ],
+    "answer": "7",
+    "answerIndex": 1,
+    "explanation": "Let x = n(all three). Then exactly two = x + 11. Union = 64 − 4 = 60. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (23+34+35) − 60 = 32. Substituting ex2 = x + 11: 3x + 11 = 32 ⇒ x = 7."
+  },
+  {
+    "id": "venn-diagram-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 118 households, 51 read Newspaper A, 49 read Newspaper B, 58 read Newspaper C; 19 read Newspaper A&Newspaper B, 25 read Newspaper B&Newspaper C, and 27 read Newspaper C&Newspaper A. What is the MINIMUM possible number who read all three?",
+    "options": [
+      "1",
+      "19",
+      "2",
+      "0"
+    ],
+    "answer": "0",
+    "answerIndex": 3,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [0, 19]. Thus the minimum possible value is 0."
+  },
+  {
+    "id": "venn-diagram-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 79 students, 38 know C++, 45 know Java, 52 know Python; 24 know C++&Java, 28 know Java&Python, and 20 know Python&C++. What is the MAXIMUM possible number who know NONE of the three?",
+    "options": [
+      "11",
+      "7",
+      "0",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Neither = 79 − (63 + x). To maximize neither, minimize x = n(A∩B∩C). The feasible range of x keeping all regions ≥ 0 is [7, 16]. At x = 7, neither = 79 − (63 + 7) = 9."
+  },
+  {
+    "id": "venn-diagram-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 400 respondents: 40% enjoy Reading, 32% enjoy Music, 31% enjoy Travel; 14% enjoy Reading&Music, 9% enjoy Music&Travel, 11% enjoy Travel&Reading; and 27% enjoy none. How many respondents enjoy EXACTLY one?",
+    "options": [
+      "168",
+      "188",
+      "16",
+      "208"
+    ],
+    "answer": "188",
+    "answerIndex": 1,
+    "explanation": "Union = 100% − 27% = 73%. Triple overlap = 73% − (40+32+31)% + (14+9+11)% = 4%. Pairwise-only: AB=10%, BC=5%, CA=7%; Single-only: A=19%, B=13%, C=15%. Target (EXACTLY one) = 47% of 400 = 188."
+  },
+  {
+    "id": "venn-diagram-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 75 CDAC trainees, 35 use Linux, 33 use Docker, 31 use Git, and 4 use none. If the number who use EXACTLY two is 2 times the number who use all three, how many use EXACTLY ONE?",
+    "options": [
+      "7",
+      "14",
+      "50",
+      "71"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Union = 75 − 4 = 71. Let x = all three; then ex2 = 2x. (nA+nB+nC) − Union = ex2 + 2x = 4x = 99 − 71 = 28 ⇒ x = 7, ex2 = 14. Therefore, exactly one = Union − ex2 − x = 71 − 14 − 7 = 50."
+  },
+  {
+    "id": "venn-diagram-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 94 employees, 36 speak Hindi, 49 speak English, 46 speak Marathi. Exactly 16 speak Hindi&English only, 17 speak English&Marathi only, 5 speak Marathi&Hindi only, and 13 speak none. What is the absolute difference between those who speak EXACTLY one option and those who speak AT LEAST two?",
+    "options": [
+      "13",
+      "1",
+      "7",
+      "11"
+    ],
+    "answer": "7",
+    "answerIndex": 2,
+    "explanation": "Union = 94 − 13 = 81. ex2 = 16+17+5 = 38. From (nA+nB+nC) − Union = ex2 + 2x: x = (50 − 38) / 2 = 6. At least two = 38 + 6 = 44. Exactly one = 81 − 44 = 37. |37 − 44| = 7."
+  },
+  {
+    "id": "venn-diagram-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Multiples of 3', 'Multiples of 7', and 'Multiples of 21'?",
+    "options": [
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "Three completely separate (mutually disjoint) circles",
+      "Two overlapping circles, with the third circle completely separate",
+      "A middle circle overlapping two outer circles that do not overlap each other"
+    ],
+    "answer": "Two overlapping circles whose entire overlapping region forms the third category",
+    "answerIndex": 0,
+    "explanation": "Since lcm(3,7) = 21, multiples of 21 are precisely multiples of 3 ∩ multiples of 7. Hence: Two overlapping circles whose entire overlapping region forms the third category."
+  },
+  {
+    "id": "venn-diagram-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of CDAC trainees (Linux, Docker, Git): Only Linux=9, Only Docker=8, Only Git=19, Linux∩Docker only=13, Docker∩Git only=14, Git∩Linux only=18, All three=5. How many CDAC trainees are in Docker or Git, but NOT in Linux?",
+    "options": [
+      "46",
+      "41",
+      "45",
+      "36"
+    ],
+    "answer": "41",
+    "answerIndex": 1,
+    "explanation": "Adding matching disjoint regions: Only Docker (8) + Only Git (19) + Docker∩Git only (14) = 41."
+  },
+  {
+    "id": "venn-diagram-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 94 applicants (Math, Physics, Chemistry) has 8 outside all circles and regions: Only Math=2x, Only Physics=x+3, Only Chemistry=x+1, Math∩Physics only=x−1, Physics∩Chemistry only=x, Chemistry∩Math only=x+2, All three=4. Find the number total in Math.",
+    "options": [
+      "53",
+      "49",
+      "38",
+      "60"
+    ],
+    "answer": "49",
+    "answerIndex": 1,
+    "explanation": "Sum of inner regions = 94 − 8 = 86 ⇒ 7x + 9 = 86 ⇒ x = 11. Then total in Math = 2x + (x−1) + (x+2) + 4 = 4x + 5 = 49."
+  },
+  {
+    "id": "venn-diagram-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for employees across Hindi, English, and Marathi: Only Hindi=12, Only English=24, Only Marathi=21, Hindi∩English only=11, English∩Marathi only=15, Marathi∩Hindi only=8, All three=9. What percentage of those in Hindi are also in English?",
+    "options": [
+      "55%",
+      "60%",
+      "50%",
+      "45%"
+    ],
+    "answer": "50%",
+    "answerIndex": 2,
+    "explanation": "Total in Hindi = 12 + 11 + 8 + 9 = 40. In both Hindi and English = 11 + 9 = 20. Percentage = (20 / 40) × 100% = 50%."
+  },
+  {
+    "id": "venn-diagram-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 93 applicants, 42 passed Math, 37 passed Physics, 32 passed Chemistry, and 20 passed none. If the number who passed EXACTLY two options is 26 more than the number who passed ALL three, how many passed ALL three?",
+    "options": [
+      "2",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "Let x = n(all three). Then exactly two = x + 26. Union = 93 − 20 = 73. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (42+37+32) − 73 = 38. Substituting ex2 = x + 26: 3x + 26 = 38 ⇒ x = 4."
+  },
+  {
+    "id": "venn-diagram-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 77 developers, 40 use SQL, 47 use JavaScript, 42 use Java; 20 use SQL&JavaScript, 22 use JavaScript&Java, and 20 use Java&SQL. What is the MINIMUM possible number who use all three?",
+    "options": [
+      "10",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": "0",
+    "answerIndex": 3,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [0, 10]. Thus the minimum possible value is 0."
+  },
+  {
+    "id": "venn-diagram-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a survey of 101 employees, 44 like Tea, 56 like Coffee, 55 like Juice; 25 like Tea&Coffee, 27 like Coffee&Juice, and 24 like Juice&Tea. What is the MAXIMUM possible number who like all three?",
+    "options": [
+      "5",
+      "22",
+      "20",
+      "21"
+    ],
+    "answer": "22",
+    "answerIndex": 1,
+    "explanation": "Since all 8 atomic regions must be ≥ 0, the feasible range of x = n(A∩B∩C) is [5, 22] (bounded above by pairwise intersections and total=101). Maximum = 22."
+  },
+  {
+    "id": "venn-diagram-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 400 applicants: 35% passed Math, 48% passed Physics, 44% passed Chemistry; 15% passed Math&Physics, 16% passed Physics&Chemistry, 12% passed Chemistry&Math; and 11% passed none. How many applicants passed EXACTLY one?",
+    "options": [
+      "204",
+      "20",
+      "224",
+      "244"
+    ],
+    "answer": "224",
+    "answerIndex": 2,
+    "explanation": "Union = 100% − 11% = 89%. Triple overlap = 89% − (35+48+44)% + (15+16+12)% = 5%. Pairwise-only: AB=10%, BC=11%, CA=7%; Single-only: A=13%, B=22%, C=21%. Target (EXACTLY one) = 56% of 400 = 224."
+  },
+  {
+    "id": "venn-diagram-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 53 households, 28 read Newspaper A, 20 read Newspaper B, 16 read Newspaper C, and 5 read none. If the number who read EXACTLY two is 2 times the number who read all three, how many read EXACTLY ONE?",
+    "options": [
+      "8",
+      "4",
+      "48",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Union = 53 − 5 = 48. Let x = all three; then ex2 = 2x. (nA+nB+nC) − Union = ex2 + 2x = 4x = 64 − 48 = 16 ⇒ x = 4, ex2 = 8. Therefore, exactly one = Union − ex2 − x = 48 − 8 − 4 = 36."
+  },
+  {
+    "id": "venn-diagram-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 70 residents, 39 play Chess, 26 play Carrom, 34 play Table Tennis. Exactly 9 play Chess&Carrom only, 5 play Carrom&Table Tennis only, 14 play Table Tennis&Chess only, and 11 play none. What is the absolute difference between those who play EXACTLY one option and those who play AT LEAST two?",
+    "options": [
+      "15",
+      "3",
+      "13",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Union = 70 − 11 = 59. ex2 = 9+5+14 = 28. From (nA+nB+nC) − Union = ex2 + 2x: x = (40 − 28) / 2 = 6. At least two = 28 + 6 = 34. Exactly one = 59 − 34 = 25. |25 − 34| = 9."
+  },
+  {
+    "id": "venn-diagram-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Multiple of 4', 'Even numbers', and 'Multiple of 3'?",
+    "options": [
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "One circle inside a second circle, with the third circle partially overlapping both",
+      "Three completely separate (mutually disjoint) circles"
+    ],
+    "answer": "One circle inside a second circle, with the third circle partially overlapping both",
+    "answerIndex": 2,
+    "explanation": "Every multiple of 4 is even; multiples of 3 overlap multiples of 4 (e.g. 12), other evens (e.g. 6), and odd numbers (e.g. 9). Hence: One circle inside a second circle, with the third circle partially overlapping both."
+  },
+  {
+    "id": "venn-diagram-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of residents (Chess, Carrom, Table Tennis): Only Chess=13, Only Carrom=16, Only Table Tennis=6, Chess∩Carrom only=18, Carrom∩Table Tennis only=14, Table Tennis∩Chess only=13, All three=6. How many residents are in Carrom or Table Tennis, but NOT in Chess?",
+    "options": [
+      "45",
+      "42",
+      "30",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Adding matching disjoint regions: Only Carrom (16) + Only Table Tennis (6) + Carrom∩Table Tennis only (14) = 36."
+  },
+  {
+    "id": "venn-diagram-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 76 employees (Hindi, English, Marathi) has 10 outside all circles and regions: Only Hindi=2x, Only English=x+3, Only Marathi=x+1, Hindi∩English only=x−1, English∩Marathi only=x, Marathi∩Hindi only=x+2, All three=5. Find the number total in Hindi.",
+    "options": [
+      "38",
+      "30",
+      "46",
+      "43"
+    ],
+    "answer": "38",
+    "answerIndex": 0,
+    "explanation": "Sum of inner regions = 76 − 10 = 66 ⇒ 7x + 10 = 66 ⇒ x = 8. Then total in Hindi = 2x + (x−1) + (x+2) + 5 = 4x + 6 = 38."
+  },
+  {
+    "id": "venn-diagram-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for households across Newspaper A, Newspaper B, and Newspaper C: Only Newspaper A=81, Only Newspaper B=15, Only Newspaper C=14, Newspaper A∩Newspaper B only=5, Newspaper B∩Newspaper C only=6, Newspaper C∩Newspaper A only=10, All three=4. What percentage of those in Newspaper A are also in Newspaper B?",
+    "options": [
+      "14%",
+      "9%",
+      "4%",
+      "5%"
+    ],
+    "answer": "9%",
+    "answerIndex": 1,
+    "explanation": "Total in Newspaper A = 81 + 5 + 10 + 4 = 100. In both Newspaper A and Newspaper B = 5 + 4 = 9. Percentage = (9 / 100) × 100% = 9%."
+  },
+  {
+    "id": "venn-diagram-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 87 CDAC trainees, 41 use Linux, 50 use Docker, 39 use Git, and 13 use none. If the number who use EXACTLY two options is 23 more than the number who use ALL three, how many use ALL three?",
+    "options": [
+      "14",
+      "11",
+      "9",
+      "13"
+    ],
+    "answer": "11",
+    "answerIndex": 1,
+    "explanation": "Let x = n(all three). Then exactly two = x + 23. Union = 87 − 13 = 74. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (41+50+39) − 74 = 56. Substituting ex2 = x + 23: 3x + 23 = 56 ⇒ x = 11."
+  },
+  {
+    "id": "venn-diagram-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 73 employees, 38 speak Hindi, 35 speak English, 38 speak Marathi; 15 speak Hindi&English, 17 speak English&Marathi, and 21 speak Marathi&Hindi. What is the MINIMUM possible number who speak all three?",
+    "options": [
+      "15",
+      "0",
+      "2",
+      "1"
+    ],
+    "answer": "0",
+    "answerIndex": 1,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [0, 15]. Thus the minimum possible value is 0."
+  },
+  {
+    "id": "venn-diagram-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 96 employees, 49 like Tea, 44 like Coffee, 56 like Juice; 20 like Tea&Coffee, 23 like Coffee&Juice, and 26 like Juice&Tea. What is the MAXIMUM possible number who like NONE of the three?",
+    "options": [
+      "18",
+      "16",
+      "14",
+      "0"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Neither = 96 − (80 + x). To maximize neither, minimize x = n(A∩B∩C). The feasible range of x keeping all regions ≥ 0 is [0, 16]. At x = 0, neither = 96 − (80 + 0) = 16."
+  },
+  {
+    "id": "venn-diagram-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 500 employees: 25% like Tea, 37% like Coffee, 34% like Juice; 9% like Tea&Coffee, 12% like Coffee&Juice, 10% like Juice&Tea; and 31% like none. How many employees like EXACTLY two?",
+    "options": [
+      "20",
+      "70",
+      "120",
+      "95"
+    ],
+    "answer": "95",
+    "answerIndex": 3,
+    "explanation": "Union = 100% − 31% = 69%. Triple overlap = 69% − (25+37+34)% + (9+12+10)% = 4%. Pairwise-only: AB=5%, BC=8%, CA=6%; Single-only: A=10%, B=20%, C=16%. Target (EXACTLY two) = 19% of 500 = 95."
+  },
+  {
+    "id": "venn-diagram-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 98 developers, 61 use SQL, 52 use JavaScript, 40 use Java, and 5 use none. If the number who use EXACTLY two is 3 times the number who use all three, how many use EXACTLY ONE?",
+    "options": [
+      "45",
+      "12",
+      "93",
+      "36"
+    ],
+    "answer": "45",
+    "answerIndex": 0,
+    "explanation": "Union = 98 − 5 = 93. Let x = all three; then ex2 = 3x. (nA+nB+nC) − Union = ex2 + 2x = 5x = 153 − 93 = 60 ⇒ x = 12, ex2 = 36. Therefore, exactly one = Union − ex2 − x = 93 − 36 − 12 = 45."
+  },
+  {
+    "id": "venn-diagram-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 86 residents, 37 play Chess, 37 play Carrom, 42 play Table Tennis. Exactly 6 play Chess&Carrom only, 16 play Carrom&Table Tennis only, 4 play Table Tennis&Chess only, and 12 play none. What is the absolute difference between those who play EXACTLY one option and those who play AT LEAST two?",
+    "options": [
+      "10",
+      "14",
+      "5",
+      "6"
+    ],
+    "answer": "6",
+    "answerIndex": 3,
+    "explanation": "Union = 86 − 12 = 74. ex2 = 6+16+4 = 26. From (nA+nB+nC) − Union = ex2 + 2x: x = (42 − 26) / 2 = 8. At least two = 26 + 8 = 34. Exactly one = 74 − 34 = 40. |40 − 34| = 6."
+  },
+  {
+    "id": "venn-diagram-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Prime numbers > 2', 'Odd numbers', and 'Natural numbers'?",
+    "options": [
+      "Two completely separate circles both lying inside a third larger circle",
+      "Three mutually overlapping circles (every pair overlaps, with a central common region)",
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Three completely separate (mutually disjoint) circles"
+    ],
+    "answer": "Three concentric circles (one inside the second, which is inside the third)",
+    "answerIndex": 2,
+    "explanation": "Every prime greater than 2 is odd, and every odd number is a natural number. Hence: Three concentric circles (one inside the second, which is inside the third)."
+  },
+  {
+    "id": "venn-diagram-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of CDAC trainees (Linux, Docker, Git): Only Linux=9, Only Docker=6, Only Git=14, Linux∩Docker only=4, Docker∩Git only=18, Git∩Linux only=10, All three=10. How many CDAC trainees are in at least two groups, but NOT in Git?",
+    "options": [
+      "4",
+      "32",
+      "42",
+      "14"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Adding matching disjoint regions: Linux∩Docker only = 4."
+  },
+  {
+    "id": "venn-diagram-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 69 employees (Hindi, English, Marathi) has 4 outside all circles and regions: Only Hindi=2x, Only English=x+3, Only Marathi=x+1, Hindi∩English only=x−1, English∩Marathi only=x, Marathi∩Hindi only=x+2, All three=4. Find the number total in Hindi.",
+    "options": [
+      "29",
+      "45",
+      "37",
+      "41"
+    ],
+    "answer": "37",
+    "answerIndex": 2,
+    "explanation": "Sum of inner regions = 69 − 4 = 65 ⇒ 7x + 9 = 65 ⇒ x = 8. Then total in Hindi = 2x + (x−1) + (x+2) + 4 = 4x + 5 = 37."
+  },
+  {
+    "id": "venn-diagram-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for applicants across Math, Physics, and Chemistry: Only Math=25, Only Physics=20, Only Chemistry=11, Math∩Physics only=9, Physics∩Chemistry only=6, Chemistry∩Math only=13, All three=3. What percentage of those in Math are also in Physics?",
+    "options": [
+      "19%",
+      "24%",
+      "29%",
+      "18%"
+    ],
+    "answer": "24%",
+    "answerIndex": 1,
+    "explanation": "Total in Math = 25 + 9 + 13 + 3 = 50. In both Math and Physics = 9 + 3 = 12. Percentage = (12 / 50) × 100% = 24%."
+  },
+  {
+    "id": "venn-diagram-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 104 players, 48 play Cricket, 58 play Football, 46 play Badminton, and 10 play none. If the number who play EXACTLY two options is 43 more than the number who play ALL three, how many play ALL three?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "3"
+    ],
+    "answer": "5",
+    "answerIndex": 0,
+    "explanation": "Let x = n(all three). Then exactly two = x + 43. Union = 104 − 10 = 94. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (48+58+46) − 94 = 58. Substituting ex2 = x + 43: 3x + 43 = 58 ⇒ x = 5."
+  },
+  {
+    "id": "venn-diagram-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 81 CDAC trainees, 41 use Linux, 46 use Docker, 39 use Git; 25 use Linux&Docker, 24 use Docker&Git, and 17 use Git&Linux. What is the MINIMUM possible number who use all three?",
+    "options": [
+      "5",
+      "17",
+      "4",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [3, 17]. Thus the minimum possible value is 3."
+  },
+  {
+    "id": "venn-diagram-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a survey of 87 players, 42 play Cricket, 35 play Football, 50 play Badminton; 11 play Cricket&Football, 24 play Football&Badminton, and 23 play Badminton&Cricket. What is the MAXIMUM possible number who play all three?",
+    "options": [
+      "0",
+      "9",
+      "11",
+      "10"
+    ],
+    "answer": "11",
+    "answerIndex": 2,
+    "explanation": "Since all 8 atomic regions must be ≥ 0, the feasible range of x = n(A∩B∩C) is [0, 11] (bounded above by pairwise intersections and total=87). Maximum = 11."
+  },
+  {
+    "id": "venn-diagram-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 500 developers: 30% use SQL, 39% use JavaScript, 46% use Java; 9% use SQL&JavaScript, 14% use JavaScript&Java, 14% use Java&SQL; and 18% use none. How many developers use ONLY SQL?",
+    "options": [
+      "20",
+      "30",
+      "55",
+      "80"
+    ],
+    "answer": "55",
+    "answerIndex": 2,
+    "explanation": "Union = 100% − 18% = 82%. Triple overlap = 82% − (30+39+46)% + (9+14+14)% = 4%. Pairwise-only: AB=5%, BC=10%, CA=10%; Single-only: A=11%, B=20%, C=22%. Target (ONLY SQL) = 11% of 500 = 55."
+  },
+  {
+    "id": "venn-diagram-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 105 residents, 55 play Chess, 59 play Carrom, 38 play Table Tennis, and 13 play none. If the number who play EXACTLY two is 3 times the number who play all three, how many play EXACTLY ONE?",
+    "options": [
+      "36",
+      "44",
+      "92",
+      "12"
+    ],
+    "answer": "44",
+    "answerIndex": 1,
+    "explanation": "Union = 105 − 13 = 92. Let x = all three; then ex2 = 3x. (nA+nB+nC) − Union = ex2 + 2x = 5x = 152 − 92 = 60 ⇒ x = 12, ex2 = 36. Therefore, exactly one = Union − ex2 − x = 92 − 36 − 12 = 44."
+  },
+  {
+    "id": "venn-diagram-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 76 respondents, 36 enjoy Reading, 31 enjoy Music, 34 enjoy Travel. Exactly 4 enjoy Reading&Music only, 3 enjoy Music&Travel only, 9 enjoy Travel&Reading only, and 3 enjoy none. What is the absolute difference between those who enjoy EXACTLY one option and those who enjoy AT LEAST two?",
+    "options": [
+      "33",
+      "35",
+      "29",
+      "39"
+    ],
+    "answer": "29",
+    "answerIndex": 2,
+    "explanation": "Union = 76 − 3 = 73. ex2 = 4+3+9 = 16. From (nA+nB+nC) − Union = ex2 + 2x: x = (28 − 16) / 2 = 6. At least two = 16 + 6 = 22. Exactly one = 73 − 22 = 51. |51 − 22| = 29."
+  },
+  {
+    "id": "venn-diagram-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Primes', 'Composite numbers', and 'Positive integers > 1'?",
+    "options": [
+      "One circle completely inside a second circle, with the third circle completely separate",
+      "Two overlapping circles both lying completely inside a third larger circle",
+      "Two completely separate circles both lying inside a third larger circle",
+      "Two overlapping circles, with the third circle completely separate"
+    ],
+    "answer": "Two completely separate circles both lying inside a third larger circle",
+    "answerIndex": 2,
+    "explanation": "Primes and composites are disjoint categories inside integers greater than 1. Hence: Two completely separate circles both lying inside a third larger circle."
+  },
+  {
+    "id": "venn-diagram-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of applicants (Math, Physics, Chemistry): Only Math=17, Only Physics=9, Only Chemistry=19, Math∩Physics only=9, Physics∩Chemistry only=4, Chemistry∩Math only=15, All three=12. How many applicants are in at least two groups, but NOT in Chemistry?",
+    "options": [
+      "40",
+      "9",
+      "21",
+      "28"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Adding matching disjoint regions: Math∩Physics only = 9."
+  },
+  {
+    "id": "venn-diagram-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 77 respondents (Reading, Music, Travel) has 7 outside all circles and regions: Only Reading=2x, Only Music=x+3, Only Travel=x+1, Reading∩Music only=x−1, Music∩Travel only=x, Travel∩Reading only=x+2, All three=2. Find the number in EXACTLY two groups.",
+    "options": [
+      "28",
+      "30",
+      "19",
+      "37"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "Sum of inner regions = 77 − 7 = 70 ⇒ 7x + 7 = 70 ⇒ x = 9. Then in EXACTLY two groups = (x−1) + x + (x+2) = 3x + 1 = 28."
+  },
+  {
+    "id": "venn-diagram-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for CDAC trainees across Linux, Docker, and Git: Only Linux=16, Only Docker=16, Only Git=16, Linux∩Docker only=13, Docker∩Git only=7, Git∩Linux only=6, All three=5. What percentage of those in Linux are also in Docker?",
+    "options": [
+      "55%",
+      "45%",
+      "50%",
+      "40%"
+    ],
+    "answer": "45%",
+    "answerIndex": 1,
+    "explanation": "Total in Linux = 16 + 13 + 6 + 5 = 40. In both Linux and Docker = 13 + 5 = 18. Percentage = (18 / 40) × 100% = 45%."
+  },
+  {
+    "id": "venn-diagram-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 63 households, 33 read Newspaper A, 25 read Newspaper B, 38 read Newspaper C, and 7 read none. If the number who read EXACTLY two options is 25 more than the number who read ALL three, how many read ALL three?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Let x = n(all three). Then exactly two = x + 25. Union = 63 − 7 = 56. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (33+25+38) − 56 = 40. Substituting ex2 = x + 25: 3x + 25 = 40 ⇒ x = 5."
+  },
+  {
+    "id": "venn-diagram-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 87 CDAC trainees, 42 use Linux, 41 use Docker, 25 use Git; 20 use Linux&Docker, 8 use Docker&Git, and 12 use Git&Linux. What is the MINIMUM possible number who use all three?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "8"
+    ],
+    "answer": "0",
+    "answerIndex": 1,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [0, 8]. Thus the minimum possible value is 0."
+  },
+  {
+    "id": "venn-diagram-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a survey of 80 households, 29 read Newspaper A, 44 read Newspaper B, 39 read Newspaper C; 18 read Newspaper A&Newspaper B, 20 read Newspaper B&Newspaper C, and 16 read Newspaper C&Newspaper A. What is the MAXIMUM possible number who read all three?",
+    "options": [
+      "5",
+      "16",
+      "15",
+      "14"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Since all 8 atomic regions must be ≥ 0, the feasible range of x = n(A∩B∩C) is [5, 16] (bounded above by pairwise intersections and total=80). Maximum = 16."
+  },
+  {
+    "id": "venn-diagram-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 1000 respondents: 28% enjoy Reading, 39% enjoy Music, 27% enjoy Travel; 10% enjoy Reading&Music, 11% enjoy Music&Travel, 8% enjoy Travel&Reading; and 32% enjoy none. How many respondents enjoy EXACTLY two?",
+    "options": [
+      "200",
+      "150",
+      "250",
+      "30"
+    ],
+    "answer": "200",
+    "answerIndex": 0,
+    "explanation": "Union = 100% − 32% = 68%. Triple overlap = 68% − (28+39+27)% + (10+11+8)% = 3%. Pairwise-only: AB=7%, BC=8%, CA=5%; Single-only: A=13%, B=21%, C=11%. Target (EXACTLY two) = 20% of 1000 = 200."
+  },
+  {
+    "id": "venn-diagram-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 100 applicants, 50 passed Math, 53 passed Physics, 38 passed Chemistry, and 7 passed none. If the number who passed EXACTLY two is 2 times the number who passed all three, how many passed EXACTLY ONE?",
+    "options": [
+      "57",
+      "12",
+      "24",
+      "93"
+    ],
+    "answer": "57",
+    "answerIndex": 0,
+    "explanation": "Union = 100 − 7 = 93. Let x = all three; then ex2 = 2x. (nA+nB+nC) − Union = ex2 + 2x = 4x = 141 − 93 = 48 ⇒ x = 12, ex2 = 24. Therefore, exactly one = Union − ex2 − x = 93 − 24 − 12 = 57."
+  },
+  {
+    "id": "venn-diagram-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 103 respondents, 48 enjoy Reading, 42 enjoy Music, 39 enjoy Travel. Exactly 15 enjoy Reading&Music only, 15 enjoy Music&Travel only, 10 enjoy Travel&Reading only, and 20 enjoy none. What is the absolute difference between those who enjoy EXACTLY one option and those who enjoy AT LEAST two?",
+    "options": [
+      "6",
+      "3",
+      "0",
+      "7"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Union = 103 − 20 = 83. ex2 = 15+15+10 = 40. From (nA+nB+nC) − Union = ex2 + 2x: x = (46 − 40) / 2 = 3. At least two = 40 + 3 = 43. Exactly one = 83 − 43 = 40. |40 − 43| = 3."
+  },
+  {
+    "id": "venn-diagram-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Wives', 'Sisters', and 'Mothers'?",
+    "options": [
+      "A middle circle overlapping two outer circles that do not overlap each other",
+      "Three mutually overlapping circles (every pair overlaps, with a central common region)",
+      "Three concentric circles (one inside the second, which is inside the third)",
+      "Three completely separate (mutually disjoint) circles"
+    ],
+    "answer": "Three mutually overlapping circles (every pair overlaps, with a central common region)",
+    "answerIndex": 1,
+    "explanation": "A woman can be any combination of wife, sister, and mother — all three mutually overlap. Hence: Three mutually overlapping circles (every pair overlaps, with a central common region)."
+  },
+  {
+    "id": "venn-diagram-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of households (Newspaper A, Newspaper B, Newspaper C): Only Newspaper A=15, Only Newspaper B=16, Only Newspaper C=18, Newspaper A∩Newspaper B only=8, Newspaper B∩Newspaper C only=6, Newspaper C∩Newspaper A only=16, All three=3. How many households are in at least two groups, but NOT in Newspaper C?",
+    "options": [
+      "11",
+      "30",
+      "5",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Adding matching disjoint regions: Newspaper A∩Newspaper B only = 8."
+  },
+  {
+    "id": "venn-diagram-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 107 employees (Tea, Coffee, Juice) has 12 outside all circles and regions: Only Tea=2x, Only Coffee=x+3, Only Juice=x+1, Tea∩Coffee only=x−1, Coffee∩Juice only=x, Juice∩Tea only=x+2, All three=6. Find the number in Tea or Coffee.",
+    "options": [
+      "94",
+      "70",
+      "88",
+      "82"
+    ],
+    "answer": "82",
+    "answerIndex": 3,
+    "explanation": "Sum of inner regions = 107 − 12 = 95 ⇒ 7x + 11 = 95 ⇒ x = 12. Then in Tea or Coffee = union − Only Juice = 95 − 13 = 82."
+  },
+  {
+    "id": "venn-diagram-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for residents across Chess, Carrom, and Table Tennis: Only Chess=5, Only Carrom=13, Only Table Tennis=22, Chess∩Carrom only=18, Carrom∩Table Tennis only=12, Table Tennis∩Chess only=11, All three=6. What percentage of those in Chess are also in Carrom?",
+    "options": [
+      "60%",
+      "65%",
+      "45%",
+      "55%"
+    ],
+    "answer": "60%",
+    "answerIndex": 0,
+    "explanation": "Total in Chess = 5 + 18 + 11 + 6 = 40. In both Chess and Carrom = 18 + 6 = 24. Percentage = (24 / 40) × 100% = 60%."
+  },
+  {
+    "id": "venn-diagram-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "In a survey of 85 respondents, 29 enjoy Reading, 32 enjoy Music, 37 enjoy Travel, and 15 enjoy none. If the number who enjoy EXACTLY two options is 16 more than the number who enjoy ALL three, how many enjoy ALL three?",
+    "options": [
+      "7",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "Let x = n(all three). Then exactly two = x + 16. Union = 85 − 15 = 70. Since n(A)+n(B)+n(C) = ex1 + 2·ex2 + 3·x and Union = ex1 + ex2 + x, subtracting gives: ex2 + 2x = (29+32+37) − 70 = 28. Substituting ex2 = x + 16: 3x + 16 = 28 ⇒ x = 4."
+  },
+  {
+    "id": "venn-diagram-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a group of 70 employees, 28 like Tea, 29 like Coffee, 28 like Juice; 9 like Tea&Coffee, 15 like Coffee&Juice, and 5 like Juice&Tea. What is the MINIMUM possible number who like all three?",
+    "options": [
+      "1",
+      "5",
+      "0",
+      "2"
+    ],
+    "answer": "0",
+    "answerIndex": 2,
+    "explanation": "Testing all feasible values of x = n(A∩B∩C) so every region (only-A, only-B, only-C, pairwise-only, neither) remains ≥ 0 gives the exact feasible range [0, 5]. Thus the minimum possible value is 0."
+  },
+  {
+    "id": "venn-diagram-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Min/Max Overlap",
+    "question": "In a survey of 72 employees, 29 like Tea, 33 like Coffee, 35 like Juice; 16 like Tea&Coffee, 19 like Coffee&Juice, and 13 like Juice&Tea. What is the MAXIMUM possible number who like all three?",
+    "options": [
+      "13",
+      "11",
+      "12",
+      "2"
+    ],
+    "answer": "13",
+    "answerIndex": 0,
+    "explanation": "Since all 8 atomic regions must be ≥ 0, the feasible range of x = n(A∩B∩C) is [2, 13] (bounded above by pairwise intersections and total=72). Maximum = 13."
+  },
+  {
+    "id": "venn-diagram-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Percentage Analysis",
+    "question": "In a survey of 600 households: 39% read Newspaper A, 42% read Newspaper B, 47% read Newspaper C; 16% read Newspaper A&Newspaper B, 19% read Newspaper B&Newspaper C, 19% read Newspaper C&Newspaper A; and 18% read none. How many households read EXACTLY two?",
+    "options": [
+      "150",
+      "210",
+      "180",
+      "48"
+    ],
+    "answer": "180",
+    "answerIndex": 2,
+    "explanation": "Union = 100% − 18% = 82%. Triple overlap = 82% − (39+42+47)% + (16+19+19)% = 8%. Pairwise-only: AB=8%, BC=11%, CA=11%; Single-only: A=12%, B=15%, C=17%. Target (EXACTLY two) = 30% of 600 = 180."
+  },
+  {
+    "id": "venn-diagram-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Linear Equation",
+    "question": "Among 63 residents, 37 play Chess, 26 play Carrom, 14 play Table Tennis, and 6 play none. If the number who play EXACTLY two is 3 times the number who play all three, how many play EXACTLY ONE?",
+    "options": [
+      "12",
+      "57",
+      "41",
+      "4"
+    ],
+    "answer": "41",
+    "answerIndex": 2,
+    "explanation": "Union = 63 − 6 = 57. Let x = all three; then ex2 = 3x. (nA+nB+nC) − Union = ex2 + 2x = 5x = 77 − 57 = 20 ⇒ x = 4, ex2 = 12. Therefore, exactly one = Union − ex2 − x = 57 − 12 − 4 = 41."
+  },
+  {
+    "id": "venn-diagram-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "3-Set Multi-Step Difference",
+    "question": "In a group of 99 CDAC trainees, 49 use Linux, 31 use Docker, 51 use Git. Exactly 7 use Linux&Docker only, 7 use Docker&Git only, 15 use Git&Linux only, and 11 use none. What is the absolute difference between those who use EXACTLY one option and those who use AT LEAST two?",
+    "options": [
+      "20",
+      "16",
+      "23",
+      "14"
+    ],
+    "answer": "16",
+    "answerIndex": 1,
+    "explanation": "Union = 99 − 11 = 88. ex2 = 7+7+15 = 29. From (nA+nB+nC) − Union = ex2 + 2x: x = (43 − 29) / 2 = 7. At least two = 29 + 7 = 36. Exactly one = 88 − 36 = 52. |52 − 36| = 16."
+  },
+  {
+    "id": "venn-diagram-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Subtle Mathematical Venn Topology",
+    "question": "Which Venn diagram description best represents the relationship among: 'Rectangles', 'Rhombuses', and 'Squares'?",
+    "options": [
+      "Two completely separate circles both lying inside a third larger circle",
+      "One circle inside a second circle, with the third circle partially overlapping both",
+      "Two overlapping circles whose entire overlapping region forms the third category",
+      "A middle circle overlapping two outer circles that do not overlap each other"
+    ],
+    "answer": "Two overlapping circles whose entire overlapping region forms the third category",
+    "answerIndex": 2,
+    "explanation": "A quadrilateral is a square if and only if it is both a rectangle and a rhombus. Hence: Two overlapping circles whose entire overlapping region forms the third category."
+  },
+  {
+    "id": "venn-diagram-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Boolean Venn Region Logic",
+    "question": "In a 3-circle Venn diagram of employees (Hindi, English, Marathi): Only Hindi=17, Only English=17, Only Marathi=15, Hindi∩English only=13, English∩Marathi only=18, Marathi∩Hindi only=15, All three=6. How many employees are in at least two groups, but NOT in Marathi?",
+    "options": [
+      "7",
+      "13",
+      "46",
+      "19"
+    ],
+    "answer": "13",
+    "answerIndex": 1,
+    "explanation": "Adding matching disjoint regions: Hindi∩English only = 13."
+  },
+  {
+    "id": "venn-diagram-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Algebraic Venn Region Puzzle",
+    "question": "A 3-circle Venn diagram for 92 applicants (Math, Physics, Chemistry) has 12 outside all circles and regions: Only Math=2x, Only Physics=x+3, Only Chemistry=x+1, Math∩Physics only=x−1, Physics∩Chemistry only=x, Chemistry∩Math only=x+2, All three=5. Find the number in EXACTLY two groups.",
+    "options": [
+      "41",
+      "21",
+      "31",
+      "36"
+    ],
+    "answer": "31",
+    "answerIndex": 2,
+    "explanation": "Sum of inner regions = 92 − 12 = 80 ⇒ 7x + 10 = 80 ⇒ x = 10. Then in EXACTLY two groups = (x−1) + x + (x+2) = 3x + 1 = 31."
+  },
+  {
+    "id": "venn-diagram-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Venn Diagram",
+    "difficulty": "hard",
+    "subtopic": "Conditional Venn Percentage",
+    "question": "In a labeled 3-circle Venn diagram for employees across Hindi, English, and Marathi: Only Hindi=73, Only English=23, Only Marathi=25, Hindi∩English only=12, English∩Marathi only=4, Marathi∩Hindi only=11, All three=4. What percentage of those in Hindi are also in English?",
+    "options": [
+      "12%",
+      "21%",
+      "16%",
+      "11%"
+    ],
+    "answer": "16%",
+    "answerIndex": 2,
+    "explanation": "Total in Hindi = 73 + 12 + 11 + 4 = 100. In both Hindi and English = 12 + 4 = 16. Percentage = (16 / 100) × 100% = 16%."
+  }
+]

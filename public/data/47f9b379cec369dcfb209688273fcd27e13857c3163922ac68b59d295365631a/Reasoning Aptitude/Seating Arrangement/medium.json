@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "seating-arrangement-medium-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (A, B, C, D, E, F) sit in a straight line facing North.\nClues: F sits to the immediate right of A. E sits to the immediate right of C. B sits second to the left of A. A sits second to the left of C.\nWho are the two immediate neighbors of F?",
+    "options": [
+      "C and D",
+      "A and E",
+      "B and C",
+      "A and C"
+    ],
+    "answer": "A and C",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: B, D, A, F, C, E. The two seats adjacent to F are occupied by A and C."
+  },
+  {
+    "id": "seating-arrangement-medium-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (P, Q, R, S, T, U) sit in a straight row facing South.\nClues: R sits to the immediate right of P. Q sits second to the right of R. T sits second to the left of P. S sits to the immediate right of T.\nWhat is U's position with respect to P?",
+    "options": [
+      "Second to the right",
+      "Second to the left",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Q, U, R, P, S, T. Counting from P (S), U sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Pooja, Rajesh, Deepak, Isha, Nikhil, Bhavna) are seated around a circular table facing the center.\nClues: Nikhil sits to the immediate left of Bhavna. Pooja sits second to the left of Deepak. Pooja sits directly opposite to Rajesh.\nWhat is Nikhil's position with respect to Rajesh?",
+    "options": [
+      "Immediate left",
+      "Second to the left",
+      "Immediate right",
+      "Second to the right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Isha → Pooja → Bhavna → Nikhil → Rajesh → Deepak. Counting from Rajesh (IN), Nikhil sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: P sits to the immediate left of R. C sits diagonally opposite to P. A sits directly opposite (facing) P.\nWhat is C's position with respect to B?",
+    "options": [
+      "Immediate left",
+      "Immediate right",
+      "Second to the left",
+      "Second to the right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, B, C | Row 2 (L→R, facing North): P, R, Q. Counting from B (S), C sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (K, L, M, N, O, P) sit around a circular table. P, L, O face the center, while K, M, N face away from the center.\nClues: M sits directly opposite to N. P sits to the immediate right of L. O sits second to the right of N.\nWho sits to the immediate left of O?",
+    "options": [
+      "M",
+      "N",
+      "L",
+      "K"
+    ],
+    "answer": "M",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: N(OUT) → K(OUT) → O(IN) → M(OUT) → P(IN) → L(IN). From the arrangement, M is to the immediate left of O."
+  },
+  {
+    "id": "seating-arrangement-medium-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Nikhil, Pooja, Rajesh, Bhavna, Isha, Mansi) sit in a straight line facing North.\nClues: Nikhil sits third to the left of Pooja. Nikhil sits to the immediate right of Bhavna. Mansi sits second to the right of Bhavna. Isha sits third to the left of Mansi.\nWho sits at the extreme right end of the row?",
+    "options": [
+      "Nikhil",
+      "Rajesh",
+      "Pooja",
+      "Bhavna"
+    ],
+    "answer": "Pooja",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Isha, Bhavna, Nikhil, Mansi, Rajesh, Pooja. Seat 6 (extreme right) is occupied by Pooja."
+  },
+  {
+    "id": "seating-arrangement-medium-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (S, T, U, V, W, X) sit in a straight row facing South.\nClues: S sits third to the right of V. T sits second to the left of S. S sits second to the left of U. U sits to the immediate right of W.\nWho sits at the extreme left end of the row?",
+    "options": [
+      "V",
+      "T",
+      "S",
+      "U"
+    ],
+    "answer": "U",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: U, W, S, X, T, V. Seat 1 (extreme left) is occupied by U."
+  },
+  {
+    "id": "seating-arrangement-medium-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Nikhil, Rajesh, Mansi, Karthik, Harsh, Omkar) are seated around a circular table facing the center.\nClues: Rajesh sits to the immediate left of Harsh. Omkar sits to the immediate right of Mansi. Nikhil sits second to the right of Omkar.\nWhat is Harsh's position with respect to Omkar?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Immediate left",
+      "Second to the right"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Karthik → Omkar → Mansi → Harsh → Rajesh → Nikhil. Counting from Omkar (IN), Harsh sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Varun, Isha, Swati) faces South, and Row 2 (Gaurav, Pooja, Mansi) faces North.\nClues: Gaurav sits to the immediate left of Mansi. Mansi sits diagonally opposite to Varun. Isha sits second to the left of Varun.\nWho sits to the immediate left of Gaurav?",
+    "options": [
+      "Swati",
+      "Isha",
+      "Varun",
+      "Pooja"
+    ],
+    "answer": "Pooja",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Varun, Swati, Isha | Row 2 (L→R, facing North): Pooja, Gaurav, Mansi. From the arrangement, Pooja is to the immediate left of Gaurav."
+  },
+  {
+    "id": "seating-arrangement-medium-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Divya, Sneha, Aditi, Priya, Harsh, Gaurav) sit around a circular table. Divya, Sneha, Priya face the center, while Aditi, Harsh, Gaurav face away from the center.\nClues: Aditi sits to the immediate left of Priya. Divya sits directly opposite to Gaurav. Priya sits to the immediate left of Divya. Aditi sits directly opposite to Sneha.\nWhat is Gaurav's position with respect to Aditi?",
+    "options": [
+      "Immediate right",
+      "Immediate left",
+      "Second to the left",
+      "Second to the right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Aditi(OUT) → Gaurav(OUT) → Harsh(OUT) → Sneha(IN) → Divya(IN) → Priya(IN). Counting from Aditi (OUT), Gaurav sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Chetan, Divya, Tanvi, Varun, Isha, Komal) sit in a straight line facing North.\nClues: Isha sits to the immediate right of Komal. Tanvi sits third to the right of Varun. Tanvi sits second to the left of Chetan.\nWhat is Chetan's position with respect to Divya?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Varun, Komal, Isha, Tanvi, Divya, Chetan. Counting from Divya (N), Chetan sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Rajesh, Aditi, Sneha, Nikhil, Priya, Bhavna) sit in a straight row facing South.\nClues: Aditi sits to the immediate left of Bhavna. Sneha sits to the immediate left of Nikhil. Sneha sits third to the left of Rajesh. Rajesh sits at one of the extreme ends of the row.\nWho sits second to the right of Sneha?",
+    "options": [
+      "Aditi",
+      "Priya",
+      "Rajesh",
+      "Nikhil"
+    ],
+    "answer": "Priya",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Rajesh, Priya, Nikhil, Sneha, Bhavna, Aditi. From the arrangement, Priya is second to the right of Sneha."
+  },
+  {
+    "id": "seating-arrangement-medium-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (S, T, U, V, W, X) are seated around a circular table facing the center.\nClues: S sits second to the left of T. U sits to the immediate left of S. X sits second to the left of W.\nWhat is T's position with respect to W?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Immediate left",
+      "Second to the right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: S → U → V → W → T → X. Counting from W (IN), T sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: C sits second to the left of B. C sits directly opposite (facing) Q. A sits directly opposite (facing) R.\nWhat is C's position with respect to A?",
+    "options": [
+      "Second to the right",
+      "Second to the left",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): B, A, C | Row 2 (L→R, facing North): P, R, Q. Counting from A (S), C sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Rajesh, Omkar, Gaurav, Swati, Varun, Tanvi) sit around a circular table. Rajesh, Gaurav, Tanvi face the center, while Omkar, Swati, Varun face away from the center.\nClues: Swati sits to the immediate left of Gaurav. Varun sits second to the right of Rajesh. Gaurav sits directly opposite to Tanvi.\nWho sits to the immediate right of Tanvi?",
+    "options": [
+      "Varun",
+      "Gaurav",
+      "Rajesh",
+      "Omkar"
+    ],
+    "answer": "Varun",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Rajesh(IN) → Omkar(OUT) → Gaurav(IN) → Swati(OUT) → Varun(OUT) → Tanvi(IN). From the arrangement, Varun is to the immediate right of Tanvi."
+  },
+  {
+    "id": "seating-arrangement-medium-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (S, T, U, V, W, X) sit in a straight line facing North.\nClues: U sits second to the left of T. U sits second to the right of V. U sits to the immediate right of W. S sits third to the right of U.\nWho sits third to the right of V?",
+    "options": [
+      "T",
+      "U",
+      "X",
+      "S"
+    ],
+    "answer": "X",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: V, W, U, X, T, S. From the arrangement, X is third to the right of V."
+  },
+  {
+    "id": "seating-arrangement-medium-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Divya, Gaurav, Mansi, Sneha, Karthik, Yash) sit in a straight row facing South.\nClues: Sneha sits at one of the extreme ends of the row. Sneha sits second to the right of Mansi. Divya sits third to the left of Gaurav. Karthik sits second to the left of Gaurav.\nHow many persons sit strictly between Divya and Sneha?",
+    "options": [
+      "3",
+      "0",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Sneha, Gaurav, Mansi, Karthik, Divya, Yash. Between Divya and Sneha, there are 3 persons."
+  },
+  {
+    "id": "seating-arrangement-medium-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (A, B, C, D, E, F) are seated around a circular table facing the center.\nClues: F sits second to the right of D. E sits to the immediate right of C. C sits second to the right of B.\nWhat is A's position with respect to D?",
+    "options": [
+      "Immediate left",
+      "Immediate right",
+      "Second to the right",
+      "Second to the left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: E → C → F → B → D → A. Counting from D (IN), A sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Harsh, Tanvi, Rohan) faces South, and Row 2 (Mansi, Nikhil, Aditi) faces North.\nClues: Mansi sits to the immediate right of Aditi. Nikhil sits to the immediate left of Aditi. Tanvi sits second to the left of Harsh.\nWhat is Mansi's position with respect to Nikhil?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Immediate left",
+      "Second to the right"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Harsh, Rohan, Tanvi | Row 2 (L→R, facing North): Nikhil, Aditi, Mansi. Counting from Nikhil (N), Mansi sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (A, B, C, D, E, F) sit around a circular table. F, B, C face the center, while A, D, E face away from the center.\nClues: F sits to the immediate right of E. A sits directly opposite to E. B sits to the immediate right of D.\nWho are the two immediate neighbors of E?",
+    "options": [
+      "A and C",
+      "B and D",
+      "B and F",
+      "C and D"
+    ],
+    "answer": "B and F",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: E(OUT) → F(IN) → C(IN) → A(OUT) → D(OUT) → B(IN). The two seats adjacent to E are occupied by B and F."
+  },
+  {
+    "id": "seating-arrangement-medium-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (P, Q, R, S, T, U) sit in a straight line facing North.\nClues: R sits third to the right of P. P sits second to the left of U. S sits to the immediate left of Q. T sits second to the right of Q.\nWho are the two immediate neighbors of P?",
+    "options": [
+      "S and U",
+      "R and S",
+      "Q and T",
+      "R and T"
+    ],
+    "answer": "Q and T",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: S, Q, P, T, U, R. The two seats adjacent to P are occupied by Q and T."
+  },
+  {
+    "id": "seating-arrangement-medium-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Tanvi, Omkar, Rohan, Karthik, Yash, Aditi) sit in a straight row facing South.\nClues: Rohan sits to the immediate left of Tanvi. Aditi sits second to the left of Rohan. Yash sits third to the right of Omkar. Omkar sits at one of the extreme ends of the row.\nHow many persons sit strictly between Rohan and Aditi?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "0"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Tanvi, Rohan, Yash, Aditi, Karthik, Omkar. Between Rohan and Aditi, there is 1 person."
+  },
+  {
+    "id": "seating-arrangement-medium-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (K, L, M, N, O, P) are seated around a circular table facing the center.\nClues: K sits to the immediate right of M. P sits to the immediate right of N. M sits directly opposite to O.\nHow many persons sit between K and P when counted from the left of K?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: M → P → N → O → L → K. Counting from the left of K to P, there is 1 person between them."
+  },
+  {
+    "id": "seating-arrangement-medium-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: C sits diagonally opposite to Q. A sits diagonally opposite to R. A sits to the immediate left of B.\nWhat is R's position with respect to P?",
+    "options": [
+      "Second to the left",
+      "Immediate left",
+      "Immediate right",
+      "Second to the right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): C, B, A | Row 2 (L→R, facing North): R, P, Q. Counting from P (N), R sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (K, L, M, N, O, P) sit around a circular table. L, O, K face the center, while M, N, P face away from the center.\nClues: K sits second to the left of L. N sits second to the right of O. O sits to the immediate left of P.\nWhat is L's position with respect to M?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate right",
+      "Immediate left"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: L(IN) → N(OUT) → K(IN) → O(IN) → P(OUT) → M(OUT). Counting from M (OUT), L sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Harsh, Aditi, Deepak, Priya, Nikhil, Isha) sit in a straight line facing North.\nClues: Isha sits third to the left of Aditi. Aditi sits to the immediate left of Priya. Harsh sits third to the left of Nikhil. Aditi sits to the immediate right of Nikhil.\nWho sits second to the right of Harsh?",
+    "options": [
+      "Priya",
+      "Aditi",
+      "Deepak",
+      "Nikhil"
+    ],
+    "answer": "Deepak",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Harsh, Isha, Deepak, Nikhil, Aditi, Priya. From the arrangement, Deepak is second to the right of Harsh."
+  },
+  {
+    "id": "seating-arrangement-medium-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (A, B, C, D, E, F) sit in a straight row facing South.\nClues: B sits third to the left of D. B sits at one of the extreme ends of the row. F sits to the immediate right of D. E sits third to the right of C.\nWhich pair of persons sits at the two extreme ends of the row?",
+    "options": [
+      "B and E",
+      "D and E",
+      "E and F",
+      "A and B"
+    ],
+    "answer": "B and E",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: E, F, D, C, A, B. The extreme ends hold E and B."
+  },
+  {
+    "id": "seating-arrangement-medium-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Nitin, Pooja, Isha, Mansi, Swati, Omkar) are seated around a circular table facing the center.\nClues: Pooja sits to the immediate right of Mansi. Swati sits second to the left of Omkar. Mansi sits directly opposite to Nitin.\nWho are the two immediate neighbors of Omkar?",
+    "options": [
+      "Isha and Nitin",
+      "Nitin and Pooja",
+      "Isha and Pooja",
+      "Pooja and Swati"
+    ],
+    "answer": "Isha and Nitin",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Omkar → Nitin → Swati → Pooja → Mansi → Isha. The two seats adjacent to Omkar are occupied by Isha and Nitin."
+  },
+  {
+    "id": "seating-arrangement-medium-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: P sits to the immediate right of R. B sits directly opposite (facing) R. A sits second to the right of C.\nWho sits to the immediate left of R?",
+    "options": [
+      "A",
+      "C",
+      "Q",
+      "B"
+    ],
+    "answer": "Q",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, B, C | Row 2 (L→R, facing North): Q, R, P. From the arrangement, Q is to the immediate left of R."
+  },
+  {
+    "id": "seating-arrangement-medium-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Isha, Deepak, Karthik, Rajesh, Nikhil, Priya) sit around a circular table. Deepak, Isha, Priya face the center, while Karthik, Rajesh, Nikhil face away from the center.\nClues: Priya sits second to the right of Nikhil. Isha sits second to the right of Karthik. Nikhil sits to the immediate right of Rajesh.\nHow many persons sit between Isha and Nikhil when counted from the left of Isha?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Isha(IN) → Deepak(IN) → Rajesh(OUT) → Nikhil(OUT) → Karthik(OUT) → Priya(IN). Counting from the left of Isha to Nikhil, there are 2 persons between them."
+  },
+  {
+    "id": "seating-arrangement-medium-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (A, B, C, D, E, F) sit in a straight line facing North.\nClues: B sits at one of the extreme ends of the row. D sits to the immediate left of F. D sits third to the right of B. C sits to the immediate left of E.\nWhat is C's position with respect to D?",
+    "options": [
+      "Second to the right",
+      "Immediate right",
+      "Immediate left",
+      "Second to the left"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: B, C, E, D, F, A. Counting from D (N), C sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Yash, Tanvi, Pooja, Karthik, Sneha, Nitin) sit in a straight row facing South.\nClues: Karthik sits third to the left of Nitin. Yash sits to the immediate right of Sneha. Karthik sits at one of the extreme ends of the row. Tanvi sits third to the left of Sneha.\nWho are the two immediate neighbors of Pooja?",
+    "options": [
+      "Karthik and Yash",
+      "Nitin and Sneha",
+      "Nitin and Tanvi",
+      "Sneha and Yash"
+    ],
+    "answer": "Nitin and Tanvi",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Yash, Sneha, Nitin, Pooja, Tanvi, Karthik. The two seats adjacent to Pooja are occupied by Nitin and Tanvi."
+  },
+  {
+    "id": "seating-arrangement-medium-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (P, Q, R, S, T, U) are seated around a circular table facing the center.\nClues: U sits to the immediate left of P. S sits to the immediate left of R. S sits second to the left of T. S sits second to the right of U.\nWhat is R's position with respect to Q?",
+    "options": [
+      "Immediate right",
+      "Immediate left",
+      "Second to the left",
+      "Second to the right"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: R → S → P → U → Q → T. Counting from Q (IN), R sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Bhavna, Nikhil, Karthik) faces South, and Row 2 (Divya, Varun, Chetan) faces North.\nClues: Nikhil sits directly opposite (facing) Varun. Divya sits second to the right of Chetan. Nikhil sits to the immediate right of Karthik.\nWhat is Divya's position with respect to Varun?",
+    "options": [
+      "Second to the left",
+      "Immediate left",
+      "Immediate right",
+      "Second to the right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Bhavna, Nikhil, Karthik | Row 2 (L→R, facing North): Chetan, Varun, Divya. Counting from Varun (N), Divya sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (S, T, U, V, W, X) sit around a circular table. X, U, S face the center, while T, V, W face away from the center.\nClues: U sits to the immediate left of W. X sits second to the right of W. V sits second to the left of T.\nWho sits directly opposite to S?",
+    "options": [
+      "T",
+      "V",
+      "U",
+      "W"
+    ],
+    "answer": "V",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: U(IN) → W(OUT) → V(OUT) → X(IN) → T(OUT) → S(IN). In the solved seating, V is opposite S."
+  },
+  {
+    "id": "seating-arrangement-medium-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (S, T, U, V, W, X) sit in a straight line facing North.\nClues: S sits third to the left of T. V sits to the immediate right of S. S sits at one of the extreme ends of the row. W sits to the immediate left of U.\nWhat is X's position with respect to V?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Second to the right",
+      "Immediate left"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: S, V, X, T, W, U. Counting from V (N), X sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (K, L, M, N, O, P) sit in a straight row facing South.\nClues: K sits to the immediate right of P. O sits third to the left of K. P sits third to the left of N. L sits to the immediate left of P.\nWho sits second to the right of L?",
+    "options": [
+      "K",
+      "O",
+      "N",
+      "M"
+    ],
+    "answer": "K",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: N, M, K, P, L, O. From the arrangement, K is second to the right of L."
+  },
+  {
+    "id": "seating-arrangement-medium-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Bhavna, Sneha, Priya, Omkar, Isha, Chetan) are seated around a circular table facing the center.\nClues: Priya sits second to the left of Chetan. Isha sits second to the right of Omkar. Sneha sits to the immediate left of Isha.\nHow many persons sit between Bhavna and Omkar when counted from the right of Bhavna?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "0"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Omkar → Chetan → Bhavna → Priya → Isha → Sneha. Counting from the right of Bhavna to Omkar, there is 1 person between them."
+  },
+  {
+    "id": "seating-arrangement-medium-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: Q sits second to the left of P. A sits directly opposite (facing) Q. A sits second to the right of B.\nWho directly faces (sits opposite to) R?",
+    "options": [
+      "B",
+      "C",
+      "A",
+      "P"
+    ],
+    "answer": "C",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, C, B | Row 2 (L→R, facing North): Q, R, P. In the solved seating, C is opposite R."
+  },
+  {
+    "id": "seating-arrangement-medium-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (K, L, M, N, O, P) sit around a circular table. O, N, M face the center, while K, L, P face away from the center.\nClues: M sits directly opposite to O. O sits second to the left of N. L sits to the immediate left of O. O sits to the immediate right of K.\nWhat is M's position with respect to K?",
+    "options": [
+      "Second to the right",
+      "Immediate right",
+      "Immediate left",
+      "Second to the left"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: P(OUT) → M(IN) → N(IN) → K(OUT) → O(IN) → L(OUT). Counting from K (OUT), M sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Divya, Yash, Pooja, Omkar, Mansi, Isha) sit in a straight line facing North.\nClues: Isha sits second to the right of Omkar. Mansi sits at one of the extreme ends of the row. Omkar sits to the immediate right of Yash. Divya sits second to the left of Mansi.\nWhat is Isha's position with respect to Mansi?",
+    "options": [
+      "Immediate right",
+      "Immediate left",
+      "Second to the left",
+      "Second to the right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Pooja, Yash, Omkar, Divya, Isha, Mansi. Counting from Mansi (N), Isha sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (K, L, M, N, O, P) sit in a straight row facing South.\nClues: M sits at one of the extreme ends of the row. L sits second to the left of M. L sits to the immediate left of O. P sits second to the left of L. N sits to the immediate left of L.\nWhat is N's position with respect to M?",
+    "options": [
+      "Immediate right",
+      "Third to the left",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Third to the left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: M, O, L, N, P, K. Counting from M (S), N sits third to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Gaurav, Yash, Divya, Isha, Nitin, Priya) are seated around a circular table facing the center.\nClues: Nitin sits to the immediate left of Yash. Gaurav sits to the immediate left of Priya. Nitin sits second to the right of Isha.\nHow many persons sit between Gaurav and Divya when counted from the left of Gaurav?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Nitin → Divya → Isha → Priya → Gaurav → Yash. Counting from the left of Gaurav to Divya, there are 2 persons between them."
+  },
+  {
+    "id": "seating-arrangement-medium-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: R sits to the immediate left of P. B sits second to the left of A. Q sits second to the left of P.\nWho sits to the immediate right of B?",
+    "options": [
+      "Q",
+      "C",
+      "A",
+      "P"
+    ],
+    "answer": "C",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, C, B | Row 2 (L→R, facing North): Q, R, P. From the arrangement, C is to the immediate right of B."
+  },
+  {
+    "id": "seating-arrangement-medium-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (A, B, C, D, E, F) sit around a circular table. C, B, D face the center, while A, E, F face away from the center.\nClues: A sits directly opposite to F. C sits to the immediate left of B. E sits to the immediate right of A.\nWho sits directly opposite to C?",
+    "options": [
+      "D",
+      "E",
+      "B",
+      "A"
+    ],
+    "answer": "D",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: C(IN) → A(OUT) → E(OUT) → D(IN) → F(OUT) → B(IN). In the solved seating, D is opposite C."
+  },
+  {
+    "id": "seating-arrangement-medium-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (A, B, C, D, E, F) sit in a straight line facing North.\nClues: A sits to the immediate right of B. A sits at one of the extreme ends of the row. F sits to the immediate right of D. F sits second to the left of C.\nHow many persons sit strictly between B and F?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: D, F, E, C, B, A. Between B and F, there are 2 persons."
+  },
+  {
+    "id": "seating-arrangement-medium-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (A, B, C, D, E, F) sit in a straight row facing South.\nClues: F sits second to the left of B. A sits second to the right of C. A sits second to the left of E. A sits to the immediate right of D.\nWho are the two immediate neighbors of F?",
+    "options": [
+      "A and E",
+      "B and C",
+      "A and D",
+      "B and D"
+    ],
+    "answer": "A and E",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: B, E, F, A, D, C. The two seats adjacent to F are occupied by A and E."
+  },
+  {
+    "id": "seating-arrangement-medium-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (P, Q, R, S, T, U) are seated around a circular table facing the center.\nClues: R sits second to the right of U. Q sits to the immediate right of S. T sits to the immediate left of S.\nWho sits second to the right of Q?",
+    "options": [
+      "R",
+      "P",
+      "T",
+      "S"
+    ],
+    "answer": "P",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: R → P → U → Q → S → T. From the arrangement, P is second to the right of Q."
+  },
+  {
+    "id": "seating-arrangement-medium-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: B sits diagonally opposite to P. A sits diagonally opposite to Q. A sits second to the left of B.\nWho directly faces (sits opposite to) P?",
+    "options": [
+      "C",
+      "Q",
+      "B",
+      "A"
+    ],
+    "answer": "A",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): B, C, A | Row 2 (L→R, facing North): Q, R, P. In the solved seating, A is opposite P."
+  },
+  {
+    "id": "seating-arrangement-medium-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (K, L, M, N, O, P) sit around a circular table. N, P, O face the center, while K, L, M face away from the center.\nClues: P sits second to the left of K. O sits to the immediate right of P. M sits to the immediate left of L.\nWho sits directly opposite to K?",
+    "options": [
+      "O",
+      "L",
+      "N",
+      "M"
+    ],
+    "answer": "O",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: K(OUT) → M(OUT) → L(OUT) → O(IN) → P(IN) → N(IN). In the solved seating, O is opposite K."
+  },
+  {
+    "id": "seating-arrangement-medium-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Aditi, Harsh, Tanvi, Gaurav, Komal, Omkar) sit in a straight line facing North.\nClues: Tanvi sits third to the left of Komal. Omkar sits to the immediate left of Aditi. Gaurav sits third to the left of Omkar. Aditi sits at one of the extreme ends of the row.\nWhat is Omkar's position with respect to Komal?",
+    "options": [
+      "Second to the left",
+      "Immediate left",
+      "Immediate right",
+      "Second to the right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Tanvi, Gaurav, Harsh, Komal, Omkar, Aditi. Counting from Komal (N), Omkar sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (A, B, C, D, E, F) sit in a straight row facing South.\nClues: C sits third to the right of A. A sits second to the left of E. E sits third to the left of B. F sits to the immediate right of A.\nWho are the two immediate neighbors of E?",
+    "options": [
+      "B and C",
+      "D and F",
+      "C and F",
+      "A and D"
+    ],
+    "answer": "C and F",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: B, D, C, E, F, A. The two seats adjacent to E are occupied by C and F."
+  },
+  {
+    "id": "seating-arrangement-medium-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (A, B, C, D, E, F) are seated around a circular table facing the center.\nClues: B sits second to the right of D. E sits second to the right of C. E sits to the immediate left of A.\nWhat is F's position with respect to A?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: E → B → C → D → F → A. Counting from A (IN), F sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Harsh, Priya, Bhavna) faces South, and Row 2 (Rohan, Nikhil, Karthik) faces North.\nClues: Karthik sits directly opposite (facing) Priya. Priya sits second to the left of Bhavna. Rohan sits second to the left of Karthik.\nWho sits to the immediate left of Harsh?",
+    "options": [
+      "Nikhil",
+      "Rohan",
+      "Bhavna",
+      "Priya"
+    ],
+    "answer": "Priya",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Bhavna, Harsh, Priya | Row 2 (L→R, facing North): Rohan, Nikhil, Karthik. From the arrangement, Priya is to the immediate left of Harsh."
+  },
+  {
+    "id": "seating-arrangement-medium-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (K, L, M, N, O, P) sit around a circular table. K, P, L face the center, while M, N, O face away from the center.\nClues: M sits to the immediate left of N. K sits second to the right of N. P sits second to the left of L.\nWhat is O's position with respect to K?",
+    "options": [
+      "Second to the right",
+      "Immediate right",
+      "Immediate left",
+      "Second to the left"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: P(IN) → O(OUT) → M(OUT) → N(OUT) → L(IN) → K(IN). Counting from K (IN), O sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (K, L, M, N, O, P) sit in a straight line facing North.\nClues: O sits third to the left of L. N sits to the immediate left of O. M sits second to the right of P.\nHow many persons sit strictly between M and P?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "1",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: N, O, K, P, L, M. Between M and P, there is 1 person."
+  },
+  {
+    "id": "seating-arrangement-medium-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (P, Q, R, S, T, U) sit in a straight row facing South.\nClues: Q sits third to the left of T. Q sits to the immediate right of U. S sits second to the left of P.\nWhat is S's position with respect to U?",
+    "options": [
+      "Immediate right",
+      "Immediate left",
+      "Second to the left",
+      "Third to the right"
+    ],
+    "answer": "Third to the right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: P, T, S, R, Q, U. Counting from U (S), S sits third to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Priya, Harsh, Isha, Nitin, Deepak, Tanvi) are seated around a circular table facing the center.\nClues: Tanvi sits second to the right of Deepak. Isha sits to the immediate right of Nitin. Nitin sits second to the right of Harsh.\nWho are the two immediate neighbors of Harsh?",
+    "options": [
+      "Nitin and Tanvi",
+      "Deepak and Tanvi",
+      "Nitin and Priya",
+      "Deepak and Isha"
+    ],
+    "answer": "Deepak and Tanvi",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Isha → Nitin → Tanvi → Harsh → Deepak → Priya. The two seats adjacent to Harsh are occupied by Deepak and Tanvi."
+  },
+  {
+    "id": "seating-arrangement-medium-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: C sits directly opposite (facing) R. B sits to the immediate left of A. Q sits to the immediate right of R.\nWho sits to the immediate left of P?",
+    "options": [
+      "Q",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": "Q",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): C, A, B | Row 2 (L→R, facing North): R, Q, P. From the arrangement, Q is to the immediate left of P."
+  },
+  {
+    "id": "seating-arrangement-medium-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Harsh, Pooja, Aarav, Nikhil, Karthik, Deepak) sit around a circular table. Pooja, Aarav, Deepak face the center, while Harsh, Nikhil, Karthik face away from the center.\nClues: Nikhil sits second to the right of Pooja. Deepak sits to the immediate right of Karthik. Harsh sits second to the left of Deepak.\nWho are the two immediate neighbors of Deepak?",
+    "options": [
+      "Aarav and Karthik",
+      "Karthik and Nikhil",
+      "Nikhil and Pooja",
+      "Aarav and Harsh"
+    ],
+    "answer": "Karthik and Nikhil",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Karthik(OUT) → Deepak(IN) → Nikhil(OUT) → Harsh(OUT) → Pooja(IN) → Aarav(IN). The two seats adjacent to Deepak are occupied by Karthik and Nikhil."
+  },
+  {
+    "id": "seating-arrangement-medium-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (A, B, C, D, E, F) sit in a straight line facing North.\nClues: B sits second to the right of C. A sits to the immediate right of B. D sits at one of the extreme ends of the row. E sits third to the right of D.\nWhat is E's position with respect to F?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: D, F, C, E, B, A. Counting from F (N), E sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Deepak, Komal, Rohan, Omkar, Gaurav, Nitin) sit in a straight row facing South.\nClues: Gaurav sits to the immediate left of Nitin. Gaurav sits third to the right of Komal. Deepak sits third to the right of Omkar. Komal sits at one of the extreme ends of the row.\nWho sits at the extreme left end of the row?",
+    "options": [
+      "Rohan",
+      "Komal",
+      "Deepak",
+      "Omkar"
+    ],
+    "answer": "Deepak",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Deepak, Nitin, Gaurav, Omkar, Rohan, Komal. Seat 1 (extreme left) is occupied by Deepak."
+  },
+  {
+    "id": "seating-arrangement-medium-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (S, T, U, V, W, X) are seated around a circular table facing the center.\nClues: U sits to the immediate right of S. T sits second to the left of X. W sits to the immediate left of S.\nWho are the two immediate neighbors of U?",
+    "options": [
+      "S and W",
+      "S and T",
+      "V and W",
+      "S and V"
+    ],
+    "answer": "S and T",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: S → W → X → V → T → U. The two seats adjacent to U are occupied by S and T."
+  },
+  {
+    "id": "seating-arrangement-medium-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Aarav, Deepak, Pooja) faces South, and Row 2 (Yash, Omkar, Nikhil) faces North.\nClues: Yash sits to the immediate right of Omkar. Pooja sits second to the right of Deepak. Aarav sits directly opposite (facing) Omkar.\nWhat is Yash's position with respect to Nikhil?",
+    "options": [
+      "Second to the right",
+      "Second to the left",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Pooja, Aarav, Deepak | Row 2 (L→R, facing North): Nikhil, Omkar, Yash. Counting from Nikhil (N), Yash sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Deepak, Gaurav, Bhavna, Harsh, Isha, Varun) sit around a circular table. Harsh, Deepak, Bhavna face the center, while Gaurav, Isha, Varun face away from the center.\nClues: Bhavna sits to the immediate right of Harsh. Harsh sits to the immediate left of Gaurav. Harsh sits second to the left of Isha. Gaurav sits directly opposite to Varun.\nWho sits second to the left of Gaurav?",
+    "options": [
+      "Harsh",
+      "Deepak",
+      "Isha",
+      "Bhavna"
+    ],
+    "answer": "Bhavna",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Gaurav(OUT) → Isha(OUT) → Deepak(IN) → Varun(OUT) → Bhavna(IN) → Harsh(IN). From the arrangement, Bhavna is second to the left of Gaurav."
+  },
+  {
+    "id": "seating-arrangement-medium-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Rajesh, Tanvi, Komal, Swati, Nikhil, Varun) sit in a straight line facing North.\nClues: Tanvi sits third to the right of Swati. Swati sits second to the right of Varun. Nikhil sits third to the left of Komal.\nHow many persons sit strictly between Rajesh and Varun?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Varun, Nikhil, Swati, Rajesh, Komal, Tanvi. Between Rajesh and Varun, there are 2 persons."
+  },
+  {
+    "id": "seating-arrangement-medium-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (A, B, C, D, E, F) sit in a straight row facing South.\nClues: A sits to the immediate right of C. F sits third to the left of B. D sits at one of the extreme ends of the row. E sits to the immediate left of D.\nHow many persons sit strictly between C and E?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: D, E, B, A, C, F. Between C and E, there are 2 persons."
+  },
+  {
+    "id": "seating-arrangement-medium-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (S, T, U, V, W, X) are seated around a circular table facing the center.\nClues: V sits to the immediate left of S. S sits second to the right of X. T sits directly opposite to V. U sits to the immediate right of S.\nWhat is X's position with respect to T?",
+    "options": [
+      "Immediate right",
+      "Second to the left",
+      "Second to the right",
+      "Immediate left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: U → S → V → X → W → T. Counting from T (IN), X sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: Q sits second to the right of P. B sits directly opposite (facing) R. C sits diagonally opposite to Q.\nWhat is R's position with respect to Q?",
+    "options": [
+      "Immediate right",
+      "Second to the left",
+      "Immediate left",
+      "Second to the right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): C, B, A | Row 2 (L→R, facing North): P, R, Q. Counting from Q (N), R sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-medium-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (K, L, M, N, O, P) sit around a circular table. M, K, N face the center, while L, O, P face away from the center.\nClues: O sits second to the left of N. M sits to the immediate right of N. L sits second to the left of K.\nHow many persons sit between K and L when counted from the right of K?",
+    "options": [
+      "2",
+      "4",
+      "0",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: O(OUT) → L(OUT) → P(OUT) → M(IN) → N(IN) → K(IN). Counting from the right of K to L, there are 3 persons between them."
+  },
+  {
+    "id": "seating-arrangement-medium-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Yash, Rajesh, Chetan, Sneha, Karthik, Omkar) sit in a straight line facing North.\nClues: Yash sits to the immediate left of Rajesh. Yash sits second to the right of Omkar. Sneha sits third to the left of Karthik. Omkar sits to the immediate left of Karthik.\nWhat is Karthik's position with respect to Chetan?",
+    "options": [
+      "Second to the left",
+      "Immediate left",
+      "Second to the right",
+      "Immediate right"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Sneha, Chetan, Omkar, Karthik, Yash, Rajesh. Counting from Chetan (N), Karthik sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (A, B, C, D, E, F) sit in a straight row facing South.\nClues: E sits third to the right of B. F sits to the immediate right of C. E sits second to the left of A.\nWho sits second to the left of D?",
+    "options": [
+      "C",
+      "A",
+      "F",
+      "B"
+    ],
+    "answer": "F",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: A, D, E, F, C, B. From the arrangement, F is second to the left of D."
+  },
+  {
+    "id": "seating-arrangement-medium-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (A, B, C, D, E, F) are seated around a circular table facing the center.\nClues: E sits to the immediate right of B. D sits second to the left of B. A sits to the immediate left of F.\nWho sits directly opposite to A?",
+    "options": [
+      "E",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": "C",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: E → B → C → D → F → A. In the solved seating, C is opposite A."
+  },
+  {
+    "id": "seating-arrangement-medium-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Isha, Varun, Mansi) faces South, and Row 2 (Tanvi, Pooja, Nitin) faces North.\nClues: Varun sits to the immediate left of Mansi. Isha sits directly opposite (facing) Tanvi. Pooja sits second to the right of Tanvi.\nWho directly faces (sits opposite to) Mansi?",
+    "options": [
+      "Isha",
+      "Varun",
+      "Tanvi",
+      "Nitin"
+    ],
+    "answer": "Nitin",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Isha, Mansi, Varun | Row 2 (L→R, facing North): Tanvi, Nitin, Pooja. In the solved seating, Nitin is opposite Mansi."
+  },
+  {
+    "id": "seating-arrangement-medium-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (A, B, C, D, E, F) sit around a circular table. C, A, F face the center, while B, D, E face away from the center.\nClues: E sits second to the right of F. A sits to the immediate left of E. C sits to the immediate right of F. A sits to the immediate right of B.\nHow many persons sit between C and D when counted from the left of C?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: C(IN) → F(IN) → D(OUT) → B(OUT) → A(IN) → E(OUT). Counting from the left of C to D, there is 1 person between them."
+  },
+  {
+    "id": "seating-arrangement-medium-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (A, B, C, D, E, F) sit in a straight line facing North.\nClues: C sits third to the left of D. F sits to the immediate left of B. D sits to the immediate left of A. A sits at one of the extreme ends of the row.\nWho sits second to the right of F?",
+    "options": [
+      "B",
+      "A",
+      "D",
+      "C"
+    ],
+    "answer": "D",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: E, C, F, B, D, A. From the arrangement, D is second to the right of F."
+  },
+  {
+    "id": "seating-arrangement-medium-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Nitin, Gaurav, Rajesh, Karthik, Harsh, Divya) sit in a straight row facing South.\nClues: Divya sits third to the right of Nitin. Rajesh sits second to the right of Gaurav. Harsh sits third to the right of Rajesh.\nWhich pair of persons sits at the two extreme ends of the row?",
+    "options": [
+      "Gaurav and Harsh",
+      "Harsh and Rajesh",
+      "Harsh and Karthik",
+      "Gaurav and Nitin"
+    ],
+    "answer": "Gaurav and Harsh",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Harsh, Divya, Karthik, Rajesh, Nitin, Gaurav. The extreme ends hold Harsh and Gaurav."
+  },
+  {
+    "id": "seating-arrangement-medium-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (K, L, M, N, O, P) are seated around a circular table facing the center.\nClues: L sits to the immediate left of P. M sits directly opposite to P. N sits to the immediate left of O.\nWhat is L's position with respect to N?",
+    "options": [
+      "Immediate left",
+      "Second to the left",
+      "Immediate right",
+      "Second to the right"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: M → O → N → P → L → K. Counting from N (IN), L sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-medium-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: R sits second to the left of P. B sits to the immediate left of C. A sits to the immediate right of C.\nWho directly faces (sits opposite to) R?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "P"
+    ],
+    "answer": "A",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, C, B | Row 2 (L→R, facing North): R, Q, P. In the solved seating, A is opposite R."
+  },
+  {
+    "id": "seating-arrangement-medium-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (P, Q, R, S, T, U) sit around a circular table. T, P, R face the center, while Q, S, U face away from the center.\nClues: P sits to the immediate left of S. U sits to the immediate left of R. T sits to the immediate left of Q. P sits to the immediate right of U.\nWhat is Q's position with respect to S?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate right",
+      "Immediate left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Q(OUT) → R(IN) → U(OUT) → P(IN) → S(OUT) → T(IN). Counting from S (OUT), Q sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Divya, Bhavna, Omkar, Gaurav, Harsh, Rohan) sit in a straight line facing North.\nClues: Divya sits to the immediate left of Omkar. Harsh sits to the immediate left of Gaurav. Divya sits third to the left of Rohan. Bhavna sits third to the left of Gaurav.\nHow many persons sit strictly between Divya and Rohan?",
+    "options": [
+      "0",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Divya, Omkar, Bhavna, Rohan, Harsh, Gaurav. Between Divya and Rohan, there are 2 persons."
+  },
+  {
+    "id": "seating-arrangement-medium-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Swati, Varun, Priya, Bhavna, Aarav, Deepak) sit in a straight row facing South.\nClues: Aarav sits to the immediate left of Priya. Aarav sits second to the left of Swati. Varun sits second to the left of Deepak. Swati sits at one of the extreme ends of the row.\nWho sits third to the right of Bhavna?",
+    "options": [
+      "Swati",
+      "Varun",
+      "Aarav",
+      "Priya"
+    ],
+    "answer": "Priya",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Swati, Priya, Aarav, Deepak, Bhavna, Varun. From the arrangement, Priya is third to the right of Bhavna."
+  },
+  {
+    "id": "seating-arrangement-medium-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (S, T, U, V, W, X) are seated around a circular table facing the center.\nClues: V sits to the immediate left of X. W sits second to the left of U. X sits second to the left of T.\nWhat is T's position with respect to W?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Second to the right",
+      "Immediate left"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: X → V → S → U → T → W. Counting from W (IN), T sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: P sits second to the right of R. B sits directly opposite (facing) Q. C sits diagonally opposite to R.\nWho directly faces (sits opposite to) P?",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "Q"
+    ],
+    "answer": "C",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, B, C | Row 2 (L→R, facing North): R, Q, P. In the solved seating, C is opposite P."
+  },
+  {
+    "id": "seating-arrangement-medium-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (S, T, U, V, W, X) sit around a circular table. T, X, U face the center, while S, V, W face away from the center.\nClues: U sits to the immediate left of W. X sits to the immediate right of S. U sits second to the left of T.\nWho sits second to the right of W?",
+    "options": [
+      "T",
+      "S",
+      "X",
+      "U"
+    ],
+    "answer": "X",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: S(OUT) → X(IN) → T(IN) → V(OUT) → U(IN) → W(OUT). From the arrangement, X is second to the right of W."
+  },
+  {
+    "id": "seating-arrangement-medium-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (Isha, Chetan, Varun, Divya, Mansi, Omkar) sit in a straight line facing North.\nClues: Omkar sits to the immediate left of Varun. Divya sits third to the right of Chetan. Mansi sits to the immediate left of Divya. Varun sits to the immediate left of Chetan.\nWho are the two immediate neighbors of Varun?",
+    "options": [
+      "Divya and Omkar",
+      "Chetan and Mansi",
+      "Chetan and Omkar",
+      "Isha and Omkar"
+    ],
+    "answer": "Chetan and Omkar",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Omkar, Varun, Chetan, Isha, Mansi, Divya. The two seats adjacent to Varun are occupied by Chetan and Omkar."
+  },
+  {
+    "id": "seating-arrangement-medium-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Yash, Rohan, Gaurav, Aarav, Bhavna, Pooja) sit in a straight row facing South.\nClues: Aarav sits at one of the extreme ends of the row. Bhavna sits third to the left of Aarav. Aarav sits second to the right of Gaurav. Yash sits to the immediate left of Bhavna. Pooja sits to the immediate left of Aarav.\nWho sits third to the right of Yash?",
+    "options": [
+      "Rohan",
+      "Aarav",
+      "Gaurav",
+      "Pooja"
+    ],
+    "answer": "Pooja",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Aarav, Pooja, Gaurav, Bhavna, Yash, Rohan. From the arrangement, Pooja is third to the right of Yash."
+  },
+  {
+    "id": "seating-arrangement-medium-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (K, L, M, N, O, P) are seated around a circular table facing the center.\nClues: P sits to the immediate right of O. K sits to the immediate left of N. N sits second to the left of L.\nWho sits directly opposite to K?",
+    "options": [
+      "O",
+      "L",
+      "N",
+      "M"
+    ],
+    "answer": "L",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: P → O → L → M → N → K. In the solved seating, L is opposite K."
+  },
+  {
+    "id": "seating-arrangement-medium-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Sneha, Bhavna, Harsh) faces South, and Row 2 (Isha, Omkar, Tanvi) faces North.\nClues: Omkar sits to the immediate left of Tanvi. Harsh sits directly opposite (facing) Isha. Harsh sits to the immediate left of Sneha.\nWhat is Isha's position with respect to Omkar?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Bhavna, Sneha, Harsh | Row 2 (L→R, facing North): Omkar, Tanvi, Isha. Counting from Omkar (N), Isha sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Nitin, Gaurav, Swati, Rohan, Bhavna, Harsh) sit around a circular table. Bhavna, Nitin, Swati face the center, while Gaurav, Rohan, Harsh face away from the center.\nClues: Rohan sits to the immediate right of Swati. Nitin sits second to the left of Rohan. Harsh sits to the immediate left of Nitin. Swati sits to the immediate left of Gaurav.\nWho sits directly opposite to Bhavna?",
+    "options": [
+      "Gaurav",
+      "Nitin",
+      "Rohan",
+      "Swati"
+    ],
+    "answer": "Rohan",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Rohan(OUT) → Swati(IN) → Gaurav(OUT) → Bhavna(IN) → Nitin(IN) → Harsh(OUT). In the solved seating, Rohan is opposite Bhavna."
+  },
+  {
+    "id": "seating-arrangement-medium-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (P, Q, R, S, T, U) sit in a straight line facing North.\nClues: R sits third to the left of Q. P sits third to the right of S. U sits second to the left of S.\nWho sits to the immediate left of S?",
+    "options": [
+      "Q",
+      "T",
+      "R",
+      "P"
+    ],
+    "answer": "R",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: U, R, S, T, Q, P. From the arrangement, R is to the immediate left of S."
+  },
+  {
+    "id": "seating-arrangement-medium-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Omkar, Rajesh, Harsh, Aarav, Priya, Komal) sit in a straight row facing South.\nClues: Komal sits second to the left of Harsh. Rajesh sits second to the left of Priya. Harsh sits second to the left of Aarav. Omkar sits third to the right of Komal.\nWhat is Harsh's position with respect to Priya?",
+    "options": [
+      "Second to the right",
+      "Immediate left",
+      "Immediate right",
+      "Second to the left"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Aarav, Omkar, Harsh, Priya, Komal, Rajesh. Counting from Priya (S), Harsh sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-medium-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (P, Q, R, S, T, U) are seated around a circular table facing the center.\nClues: T sits second to the right of U. S sits second to the left of R. Q sits directly opposite to R.\nWhat is Q's position with respect to T?",
+    "options": [
+      "Second to the right",
+      "Immediate left",
+      "Immediate right",
+      "Second to the left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: P → T → R → U → S → Q. Counting from T (IN), Q sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (Isha, Nitin, Aarav) faces South, and Row 2 (Yash, Sneha, Harsh) faces North.\nClues: Nitin sits second to the left of Aarav. Sneha sits to the immediate right of Harsh. Yash sits to the immediate left of Harsh.\nWho sits to the immediate right of Isha?",
+    "options": [
+      "Aarav",
+      "Nitin",
+      "Sneha",
+      "Yash"
+    ],
+    "answer": "Aarav",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Aarav, Isha, Nitin | Row 2 (L→R, facing North): Yash, Harsh, Sneha. From the arrangement, Aarav is to the immediate right of Isha."
+  },
+  {
+    "id": "seating-arrangement-medium-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Nikhil, Aarav, Yash, Harsh, Komal, Deepak) sit around a circular table. Harsh, Aarav, Nikhil face the center, while Yash, Komal, Deepak face away from the center.\nClues: Harsh sits to the immediate left of Aarav. Deepak sits to the immediate right of Aarav. Yash sits second to the left of Aarav. Nikhil sits second to the right of Aarav.\nWho are the two immediate neighbors of Aarav?",
+    "options": [
+      "Deepak and Yash",
+      "Deepak and Harsh",
+      "Deepak and Komal",
+      "Harsh and Yash"
+    ],
+    "answer": "Deepak and Harsh",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Nikhil(IN) → Deepak(OUT) → Aarav(IN) → Harsh(IN) → Yash(OUT) → Komal(OUT). The two seats adjacent to Aarav are occupied by Deepak and Harsh."
+  },
+  {
+    "id": "seating-arrangement-medium-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing North)",
+    "question": "Six persons (A, B, C, D, E, F) sit in a straight line facing North.\nClues: B sits at one of the extreme ends of the row. A sits to the immediate left of B. E sits third to the right of F. C sits second to the left of A.\nWho sits to the immediate left of C?",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "E"
+    ],
+    "answer": "D",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: F, D, C, E, A, B. From the arrangement, D is to the immediate left of C."
+  },
+  {
+    "id": "seating-arrangement-medium-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Linear Row (6 Facing South)",
+    "question": "Six colleagues (Gaurav, Rajesh, Harsh, Omkar, Nitin, Aarav) sit in a straight row facing South.\nClues: Nitin sits to the immediate left of Gaurav. Rajesh sits to the immediate left of Omkar. Harsh sits second to the right of Omkar. Omkar sits second to the right of Gaurav.\nWho sits to the immediate right of Gaurav?",
+    "options": [
+      "Nitin",
+      "Omkar",
+      "Rajesh",
+      "Harsh"
+    ],
+    "answer": "Rajesh",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Harsh, Aarav, Omkar, Rajesh, Gaurav, Nitin. From the arrangement, Rajesh is to the immediate right of Gaurav."
+  },
+  {
+    "id": "seating-arrangement-medium-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (6 Center)",
+    "question": "Six friends (Komal, Priya, Bhavna, Nikhil, Rohan, Aarav) are seated around a circular table facing the center.\nClues: Priya sits second to the right of Rohan. Bhavna sits second to the left of Nikhil. Komal sits to the immediate right of Bhavna.\nWhat is Bhavna's position with respect to Aarav?",
+    "options": [
+      "Second to the right",
+      "Immediate left",
+      "Immediate right",
+      "Second to the left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Rohan → Nikhil → Komal → Bhavna → Priya → Aarav. Counting from Aarav (IN), Bhavna sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-medium-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Parallel Dual Row (3+3)",
+    "question": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South, and Row 2 (P, Q, R) faces North.\nClues: R sits second to the right of P. C sits to the immediate right of A. A sits directly opposite (facing) Q.\nWho sits to the immediate right of Q?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "R"
+    ],
+    "answer": "R",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): C, A, B | Row 2 (L→R, facing North): P, Q, R. From the arrangement, R is to the immediate right of Q."
+  },
+  {
+    "id": "seating-arrangement-medium-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "medium",
+    "subtopic": "Circular Table (Mixed Facing)",
+    "question": "Six persons (Rajesh, Omkar, Aarav, Tanvi, Pooja, Deepak) sit around a circular table. Deepak, Omkar, Pooja face the center, while Rajesh, Aarav, Tanvi face away from the center.\nClues: Deepak sits second to the right of Aarav. Pooja sits to the immediate right of Rajesh. Deepak sits directly opposite to Tanvi.\nWhat is Rajesh's position with respect to Tanvi?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate right",
+      "Immediate left"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Aarav(OUT) → Omkar(IN) → Deepak(IN) → Rajesh(OUT) → Pooja(IN) → Tanvi(OUT). Counting from Tanvi (OUT), Rajesh sits second to the left."
+  }
+]

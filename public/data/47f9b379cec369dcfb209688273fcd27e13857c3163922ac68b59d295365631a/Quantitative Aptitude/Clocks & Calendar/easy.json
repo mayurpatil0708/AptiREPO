@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "clocks-calendar-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 4:10?",
+    "options": [
+      "80°",
+      "65°",
+      "50°",
+      "295°"
+    ],
+    "answer": "65°",
+    "answerIndex": 1,
+    "explanation": "Angle = |30H - (11/2)M| = |30×4 - 5.5×10| → smaller angle = 65°."
+  },
+  {
+    "id": "clocks-calendar-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 12:47, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "12:13",
+      "11:13",
+      "11:23",
+      "10:13"
+    ],
+    "answer": "11:13",
+    "answerIndex": 1,
+    "explanation": "Mirror time = 11:60 - 12:47 = 11:13 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in a period of 282 consecutive days?",
+    "options": [
+      "1",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "282 = 40 weeks + 2 odd day(s). So odd days = 2."
+  },
+  {
+    "id": "clocks-calendar-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Leap Year Rule",
+    "question": "Which of the following years is a LEAP year?",
+    "options": [
+      "1990",
+      "2200",
+      "1700",
+      "2004"
+    ],
+    "answer": "2004",
+    "answerIndex": 3,
+    "explanation": "A year is a leap year if divisible by 4 (and for century years, divisible by 400). Only 2004 satisfies this."
+  },
+  {
+    "id": "clocks-calendar-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Wednesday, what day of the week was it 556 days ago?",
+    "options": [
+      "Wednesday",
+      "Tuesday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 3,
+    "explanation": "556 mod 7 = 3. Counting 3 day(s) backward from Wednesday gives Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A clock strikes once at 1 o'clock, twice at 2 o'clock, and so on up to 12 o'clock. How many times does it strike in 24 hours?",
+    "options": [
+      "156",
+      "144",
+      "162",
+      "168"
+    ],
+    "answer": "156",
+    "answerIndex": 0,
+    "explanation": "In 24 hours (two 12-hour cycles): 2 × (12 × 13 / 2) = 2 × 78 = 156 times."
+  },
+  {
+    "id": "clocks-calendar-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 5 January 2006 is a Thursday, what day of the week will fall on 5 January 2008?",
+    "options": [
+      "Monday",
+      "Saturday",
+      "Thursday",
+      "Sunday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 1,
+    "explanation": "From 5 January 2006 to 5 January 2008 is 730 days (2 odd days). So it is Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 2 hour(s) and 35 minute(s)?",
+    "options": [
+      "107.5°",
+      "62.5°",
+      "77.5°",
+      "92.5°"
+    ],
+    "answer": "77.5°",
+    "answerIndex": 2,
+    "explanation": "The hour hand moves 0.5° per minute. In 2h 35m (155 min), it turns 155 × 0.5° = 77.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 24 May 2002 is a Friday, what day of the week is 11 September 2002?",
+    "options": [
+      "Wednesday",
+      "Sunday",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": "Wednesday",
+    "answerIndex": 0,
+    "explanation": "Number of days between them = 110 (ordinary year). 110 mod 7 = 5 odd day(s) forward → Wednesday."
+  },
+  {
+    "id": "clocks-calendar-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "O'Clock Angle",
+    "question": "What is the smaller angle between the hour hand and minute hand at exactly 9:00?",
+    "options": [
+      "120°",
+      "270°",
+      "60°",
+      "90°"
+    ],
+    "answer": "90°",
+    "answerIndex": 3,
+    "explanation": "At 9:00, angle = min(270, 360-270) = 90°."
+  },
+  {
+    "id": "clocks-calendar-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 8:32?",
+    "options": [
+      "296°",
+      "64°",
+      "79°",
+      "49°"
+    ],
+    "answer": "64°",
+    "answerIndex": 1,
+    "explanation": "Angle = |30H - (11/2)M| = |30×8 - 5.5×32| → smaller angle = 64°."
+  },
+  {
+    "id": "clocks-calendar-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 10:08, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "12:52",
+      "1:52",
+      "1:02",
+      "2:52"
+    ],
+    "answer": "1:52",
+    "answerIndex": 1,
+    "explanation": "Mirror time = 11:60 - 10:08 = 1:52 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in 9 weeks and 1 days?",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+    ],
+    "answer": "1",
+    "answerIndex": 2,
+    "explanation": "9 weeks contribute 0 odd days; 1 mod 7 = 1 odd day(s)."
+  },
+  {
+    "id": "clocks-calendar-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Leap Year Rule",
+    "question": "Which of the following years is NOT a leap year?",
+    "options": [
+      "2028",
+      "2012",
+      "1200",
+      "2300"
+    ],
+    "answer": "2300",
+    "answerIndex": 3,
+    "explanation": "Century year 2300 is divisible by 100 but NOT by 400, so it is NOT a leap year."
+  },
+  {
+    "id": "clocks-calendar-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Sunday, what day of the week will it be after 498 days?",
+    "options": [
+      "Friday",
+      "Thursday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": "Monday",
+    "answerIndex": 3,
+    "explanation": "498 mod 7 = 1. Counting 1 day(s) forward from Sunday gives Monday."
+  },
+  {
+    "id": "clocks-calendar-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A grandfather clock strikes h times at h o'clock (1 at 1:00, 2 at 2:00, ..., 12 at 12:00). How many times does it strike in a full 12-hour cycle?",
+    "options": [
+      "66",
+      "78",
+      "90",
+      "84"
+    ],
+    "answer": "78",
+    "answerIndex": 1,
+    "explanation": "1 + 2 + ... + 12 = 12 × 13 / 2 = 78 times."
+  },
+  {
+    "id": "clocks-calendar-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 7 September 2029 is a Friday, what day of the week will fall on 7 September 2031?",
+    "options": [
+      "Saturday",
+      "Tuesday",
+      "Sunday",
+      "Thursday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 2,
+    "explanation": "From 7 September 2029 to 7 September 2031 is 730 days (2 odd days). So it is Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 3 hour(s) and 10 minute(s)?",
+    "options": [
+      "125°",
+      "95°",
+      "80°",
+      "110°"
+    ],
+    "answer": "95°",
+    "answerIndex": 1,
+    "explanation": "The hour hand moves 0.5° per minute. In 3h 10m (190 min), it turns 190 × 0.5° = 95°."
+  },
+  {
+    "id": "clocks-calendar-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 22 June 2002 is a Saturday, what day of the week is 28 December 2002?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Thursday",
+      "Tuesday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 1,
+    "explanation": "Number of days between them = 189 (ordinary year). 189 mod 7 = 0 odd day(s) forward → Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Relative Hand Speed",
+    "question": "In 4 hours, how many minute-spaces does the minute hand gain over the hour hand?",
+    "options": [
+      "220",
+      "200",
+      "225",
+      "240"
+    ],
+    "answer": "220",
+    "answerIndex": 0,
+    "explanation": "Every hour the minute hand moves 60 spaces and the hour hand moves 5 spaces (net gain = 55 spaces/hr). In 4 hours: 55 × 4 = 220 minute-spaces."
+  },
+  {
+    "id": "clocks-calendar-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 5:45?",
+    "options": [
+      "112.5°",
+      "97.5°",
+      "82.5°",
+      "262.5°"
+    ],
+    "answer": "97.5°",
+    "answerIndex": 1,
+    "explanation": "Angle = |30H - (11/2)M| = |30×5 - 5.5×45| → smaller angle = 97.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 10:28, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "1:42",
+      "1:32",
+      "2:32",
+      "12:32"
+    ],
+    "answer": "1:32",
+    "answerIndex": 1,
+    "explanation": "Mirror time = 11:60 - 10:28 = 1:32 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are contained in a span of 7 ordinary years and 4 leap years?",
+    "options": [
+      "1",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Ordinary year = 1 odd day, leap year = 2 odd days. Total = (7 + 2×4) mod 7 = 1."
+  },
+  {
+    "id": "clocks-calendar-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Friday, what day of the week will it be after 500 days?",
+    "options": [
+      "Friday",
+      "Wednesday",
+      "Saturday",
+      "Monday"
+    ],
+    "answer": "Monday",
+    "answerIndex": 3,
+    "explanation": "500 mod 7 = 3. Counting 3 day(s) forward from Friday gives Monday."
+  },
+  {
+    "id": "clocks-calendar-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A wall clock strikes h times at h o'clock (1 to 12) AND strikes once at every half-hour (e.g., 1:30, 2:30, ...). How many total strikes occur in 24 hours?",
+    "options": [
+      "186",
+      "168",
+      "180",
+      "192"
+    ],
+    "answer": "180",
+    "answerIndex": 2,
+    "explanation": "Full hours: 2 × (1+2+...+12) = 156. Half hours: 24 strikes. Total = 156 + 24 = 180."
+  },
+  {
+    "id": "clocks-calendar-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 23 January 2022 is a Sunday, what day of the week fell on 23 January 2021?",
+    "options": [
+      "Saturday",
+      "Thursday",
+      "Monday",
+      "Friday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 0,
+    "explanation": "From 23 January 2022 to 23 January 2021 is 365 days (1 odd days). So it is Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 4 hour(s) and 45 minute(s)?",
+    "options": [
+      "157.5°",
+      "127.5°",
+      "172.5°",
+      "142.5°"
+    ],
+    "answer": "142.5°",
+    "answerIndex": 3,
+    "explanation": "The hour hand moves 0.5° per minute. In 4h 45m (285 min), it turns 285 × 0.5° = 142.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 26 July 2011 is a Tuesday, what day of the week is 16 December 2011?",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Wednesday",
+      "Friday"
+    ],
+    "answer": "Friday",
+    "answerIndex": 3,
+    "explanation": "Number of days between them = 143 (ordinary year). 143 mod 7 = 3 odd day(s) forward → Friday."
+  },
+  {
+    "id": "clocks-calendar-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "O'Clock Angle",
+    "question": "What is the smaller angle between the hour hand and minute hand at exactly 4:00?",
+    "options": [
+      "120°",
+      "240°",
+      "150°",
+      "90°"
+    ],
+    "answer": "120°",
+    "answerIndex": 0,
+    "explanation": "At 4:00, angle = min(120, 360-120) = 120°."
+  },
+  {
+    "id": "clocks-calendar-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 10:07?",
+    "options": [
+      "83.5°",
+      "98.5°",
+      "261.5°",
+      "113.5°"
+    ],
+    "answer": "98.5°",
+    "answerIndex": 1,
+    "explanation": "Angle = |30H - (11/2)M| = |30×10 - 5.5×7| → smaller angle = 98.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 1:13, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "9:47",
+      "11:47",
+      "10:57",
+      "10:47"
+    ],
+    "answer": "10:47",
+    "answerIndex": 3,
+    "explanation": "Mirror time = 11:60 - 1:13 = 10:47 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in the first 200 years of the Gregorian calendar?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "200 years contain 48 leap years and 152 ordinary years → (200 + 48) mod 7 = 3 odd day(s)."
+  },
+  {
+    "id": "clocks-calendar-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Monday, what day of the week was it 216 days ago?",
+    "options": [
+      "Saturday",
+      "Monday",
+      "Sunday",
+      "Tuesday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 3,
+    "explanation": "216 mod 7 = 6. Counting 6 day(s) backward from Monday gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A pendulum clock strikes h times at h o'clock. How many times does it strike in total from 2:00 PM to 9:00 PM (both inclusive)?",
+    "options": [
+      "44",
+      "56",
+      "50",
+      "32"
+    ],
+    "answer": "44",
+    "answerIndex": 0,
+    "explanation": "Sum from 2 to 9 = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44."
+  },
+  {
+    "id": "clocks-calendar-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 11 April 2029 is a Wednesday, what day of the week will fall on 11 April 2030?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 0,
+    "explanation": "From 11 April 2029 to 11 April 2030 is 365 days (1 odd days). So it is Thursday."
+  },
+  {
+    "id": "clocks-calendar-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 2 hour(s) and 12 minute(s)?",
+    "options": [
+      "51°",
+      "96°",
+      "81°",
+      "66°"
+    ],
+    "answer": "66°",
+    "answerIndex": 3,
+    "explanation": "The hour hand moves 0.5° per minute. In 2h 12m (132 min), it turns 132 × 0.5° = 66°."
+  },
+  {
+    "id": "clocks-calendar-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 12 July 2023 is a Wednesday, what day of the week is 4 December 2023?",
+    "options": [
+      "Saturday",
+      "Tuesday",
+      "Friday",
+      "Monday"
+    ],
+    "answer": "Monday",
+    "answerIndex": 3,
+    "explanation": "Number of days between them = 145 (ordinary year). 145 mod 7 = 5 odd day(s) forward → Monday."
+  },
+  {
+    "id": "clocks-calendar-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "O'Clock Angle",
+    "question": "What is the smaller angle between the hour hand and minute hand at exactly 1:00?",
+    "options": [
+      "45°",
+      "330°",
+      "60°",
+      "30°"
+    ],
+    "answer": "30°",
+    "answerIndex": 3,
+    "explanation": "At 1:00, angle = min(30, 360-30) = 30°."
+  },
+  {
+    "id": "clocks-calendar-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 6:55?",
+    "options": [
+      "237.5°",
+      "107.5°",
+      "122.5°",
+      "137.5°"
+    ],
+    "answer": "122.5°",
+    "answerIndex": 2,
+    "explanation": "Angle = |30H - (11/2)M| = |30×6 - 5.5×55| → smaller angle = 122.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 6:27, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "5:33",
+      "4:33",
+      "5:43",
+      "6:33"
+    ],
+    "answer": "5:33",
+    "answerIndex": 0,
+    "explanation": "Mirror time = 11:60 - 6:27 = 5:33 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in a period of 72 consecutive days?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "1"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "72 = 10 weeks + 2 odd day(s). So odd days = 2."
+  },
+  {
+    "id": "clocks-calendar-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Thursday, what day of the week will it be after 611 days?",
+    "options": [
+      "Sunday",
+      "Tuesday",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 2,
+    "explanation": "611 mod 7 = 2. Counting 2 day(s) forward from Thursday gives Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 5 July 1999 is a Monday, what day of the week will fall on 5 July 2000?",
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Friday",
+      "Saturday"
+    ],
+    "answer": "Wednesday",
+    "answerIndex": 0,
+    "explanation": "From 5 July 1999 to 5 July 2000 is 366 days (2 odd days). So it is Wednesday."
+  },
+  {
+    "id": "clocks-calendar-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the minute hand of an accurate clock rotate in 2 hour(s) and 10 minute(s)?",
+    "options": [
+      "795°",
+      "765°",
+      "810°",
+      "780°"
+    ],
+    "answer": "780°",
+    "answerIndex": 3,
+    "explanation": "The minute hand moves 6° per minute. In 2h 10m (130 min), it turns 130 × 6° = 780°."
+  },
+  {
+    "id": "clocks-calendar-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 27 January 2026 is a Tuesday, what day of the week is 27 September 2026?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Wednesday",
+      "Saturday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 1,
+    "explanation": "Number of days between them = 243 (ordinary year). 243 mod 7 = 5 odd day(s) forward → Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "O'Clock Angle",
+    "question": "What is the smaller angle between the hour hand and minute hand at exactly 8:00?",
+    "options": [
+      "120°",
+      "150°",
+      "240°",
+      "90°"
+    ],
+    "answer": "120°",
+    "answerIndex": 0,
+    "explanation": "At 8:00, angle = min(240, 360-240) = 120°."
+  },
+  {
+    "id": "clocks-calendar-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 3:52?",
+    "options": [
+      "164°",
+      "196°",
+      "149°",
+      "179°"
+    ],
+    "answer": "164°",
+    "answerIndex": 0,
+    "explanation": "Angle = |30H - (11/2)M| = |30×3 - 5.5×52| → smaller angle = 164°."
+  },
+  {
+    "id": "clocks-calendar-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 2:35, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "10:25",
+      "9:25",
+      "9:35",
+      "8:25"
+    ],
+    "answer": "9:25",
+    "answerIndex": 1,
+    "explanation": "Mirror time = 11:60 - 2:35 = 9:25 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are contained in a span of 13 ordinary years and 2 leap years?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "answerIndex": 2,
+    "explanation": "Ordinary year = 1 odd day, leap year = 2 odd days. Total = (13 + 2×2) mod 7 = 3."
+  },
+  {
+    "id": "clocks-calendar-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Wednesday, what day of the week will it be after 143 days?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Thursday",
+      "Monday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 1,
+    "explanation": "143 mod 7 = 3. Counting 3 day(s) forward from Wednesday gives Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A pendulum clock strikes h times at h o'clock. How many times does it strike in total from 1:00 PM to 9:00 PM (both inclusive)?",
+    "options": [
+      "57",
+      "45",
+      "33",
+      "51"
+    ],
+    "answer": "45",
+    "answerIndex": 1,
+    "explanation": "Sum from 1 to 9 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45."
+  },
+  {
+    "id": "clocks-calendar-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 3 June 2005 is a Friday, what day of the week will fall on 3 June 2007?",
+    "options": [
+      "Wednesday",
+      "Saturday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 3,
+    "explanation": "From 3 June 2005 to 3 June 2007 is 730 days (2 odd days). So it is Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the minute hand of an accurate clock rotate in 4 hour(s) and 50 minute(s)?",
+    "options": [
+      "1725°",
+      "1755°",
+      "1770°",
+      "1740°"
+    ],
+    "answer": "1740°",
+    "answerIndex": 3,
+    "explanation": "The minute hand moves 6° per minute. In 4h 50m (290 min), it turns 290 × 6° = 1740°."
+  },
+  {
+    "id": "clocks-calendar-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 25 April 2015 is a Saturday, what day of the week is 14 September 2015?",
+    "options": [
+      "Wednesday",
+      "Sunday",
+      "Thursday",
+      "Monday"
+    ],
+    "answer": "Monday",
+    "answerIndex": 3,
+    "explanation": "Number of days between them = 142 (ordinary year). 142 mod 7 = 2 odd day(s) forward → Monday."
+  },
+  {
+    "id": "clocks-calendar-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 5:21?",
+    "options": [
+      "34.5°",
+      "325.5°",
+      "49.5°",
+      "19.5°"
+    ],
+    "answer": "34.5°",
+    "answerIndex": 0,
+    "explanation": "Angle = |30H - (11/2)M| = |30×5 - 5.5×21| → smaller angle = 34.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 5:16, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "7:44",
+      "6:54",
+      "6:44",
+      "5:44"
+    ],
+    "answer": "6:44",
+    "answerIndex": 2,
+    "explanation": "Mirror time = 11:60 - 5:16 = 6:44 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in 28 weeks and 2 days?",
+    "options": [
+      "2",
+      "1",
+      "6",
+      "0"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "28 weeks contribute 0 odd days; 2 mod 7 = 2 odd day(s)."
+  },
+  {
+    "id": "clocks-calendar-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Friday, what day of the week was it 304 days ago?",
+    "options": [
+      "Wednesday",
+      "Saturday",
+      "Tuesday",
+      "Friday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 2,
+    "explanation": "304 mod 7 = 3. Counting 3 day(s) backward from Friday gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 3 April 2019 is a Wednesday, what day of the week fell on 3 April 2018?",
+    "options": [
+      "Tuesday",
+      "Monday",
+      "Thursday",
+      "Wednesday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "From 3 April 2019 to 3 April 2018 is 365 days (1 odd days). So it is Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 12 April 2000 is a Wednesday, what day of the week is 10 September 2000?",
+    "options": [
+      "Thursday",
+      "Sunday",
+      "Monday",
+      "Tuesday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 1,
+    "explanation": "Number of days between them = 151 (leap year). 151 mod 7 = 4 odd day(s) forward → Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Relative Hand Speed",
+    "question": "In 3 hours, how many minute-spaces does the minute hand gain over the hour hand?",
+    "options": [
+      "150",
+      "170",
+      "165",
+      "180"
+    ],
+    "answer": "165",
+    "answerIndex": 2,
+    "explanation": "Every hour the minute hand moves 60 spaces and the hour hand moves 5 spaces (net gain = 55 spaces/hr). In 3 hours: 55 × 3 = 165 minute-spaces."
+  },
+  {
+    "id": "clocks-calendar-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 7:50?",
+    "options": [
+      "50°",
+      "65°",
+      "80°",
+      "295°"
+    ],
+    "answer": "65°",
+    "answerIndex": 1,
+    "explanation": "Angle = |30H - (11/2)M| = |30×7 - 5.5×50| → smaller angle = 65°."
+  },
+  {
+    "id": "clocks-calendar-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 8:45, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "4:15",
+      "3:15",
+      "3:25",
+      "2:15"
+    ],
+    "answer": "3:15",
+    "answerIndex": 1,
+    "explanation": "Mirror time = 11:60 - 8:45 = 3:15 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in 19 weeks and 1 days?",
+    "options": [
+      "1",
+      "0",
+      "6",
+      "4"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "19 weeks contribute 0 odd days; 1 mod 7 = 1 odd day(s)."
+  },
+  {
+    "id": "clocks-calendar-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Sunday, what day of the week will it be after 278 days?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "answer": "Friday",
+    "answerIndex": 3,
+    "explanation": "278 mod 7 = 5. Counting 5 day(s) forward from Sunday gives Friday."
+  },
+  {
+    "id": "clocks-calendar-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A pendulum clock strikes h times at h o'clock. How many times does it strike in total from 6:00 PM to 10:00 PM (both inclusive)?",
+    "options": [
+      "52",
+      "28",
+      "46",
+      "40"
+    ],
+    "answer": "40",
+    "answerIndex": 3,
+    "explanation": "Sum from 6 to 10 = 6 + 7 + 8 + 9 + 10 = 40."
+  },
+  {
+    "id": "clocks-calendar-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 14 April 2011 is a Thursday, what day of the week will fall on 14 April 2013?",
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Sunday",
+      "Saturday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 2,
+    "explanation": "From 14 April 2011 to 14 April 2013 is 731 days (3 odd days). So it is Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 0 hour(s) and 40 minute(s)?",
+    "options": [
+      "35°",
+      "50°",
+      "20°",
+      "5°"
+    ],
+    "answer": "20°",
+    "answerIndex": 2,
+    "explanation": "The hour hand moves 0.5° per minute. In 0h 40m (40 min), it turns 40 × 0.5° = 20°."
+  },
+  {
+    "id": "clocks-calendar-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 11 July 2003 is a Friday, what day of the week is 7 September 2003?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Thursday",
+      "Monday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 0,
+    "explanation": "Number of days between them = 58 (ordinary year). 58 mod 7 = 2 odd day(s) forward → Sunday."
+  },
+  {
+    "id": "clocks-calendar-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 6:30?",
+    "options": [
+      "345°",
+      "20°",
+      "30°",
+      "15°"
+    ],
+    "answer": "15°",
+    "answerIndex": 3,
+    "explanation": "Angle = |30H - (11/2)M| = |30×6 - 5.5×30| → smaller angle = 15°."
+  },
+  {
+    "id": "clocks-calendar-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 9:24, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "2:36",
+      "3:36",
+      "2:46",
+      "1:36"
+    ],
+    "answer": "2:36",
+    "answerIndex": 0,
+    "explanation": "Mirror time = 11:60 - 9:24 = 2:36 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in a period of 324 consecutive days?",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "1"
+    ],
+    "answer": "2",
+    "answerIndex": 0,
+    "explanation": "324 = 46 weeks + 2 odd day(s). So odd days = 2."
+  },
+  {
+    "id": "clocks-calendar-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Friday, what day of the week will it be after 550 days?",
+    "options": [
+      "Tuesday",
+      "Friday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "550 mod 7 = 4. Counting 4 day(s) forward from Friday gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 27 July 2017 is a Thursday, what day of the week will fall on 27 July 2019?",
+    "options": [
+      "Saturday",
+      "Thursday",
+      "Monday",
+      "Friday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 0,
+    "explanation": "From 27 July 2017 to 27 July 2019 is 730 days (2 odd days). So it is Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 3 March 2028 is a Friday, what day of the week is 18 September 2028?",
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Friday",
+      "Tuesday"
+    ],
+    "answer": "Monday",
+    "answerIndex": 1,
+    "explanation": "Number of days between them = 199 (leap year). 199 mod 7 = 3 odd day(s) forward → Monday."
+  },
+  {
+    "id": "clocks-calendar-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Relative Hand Speed",
+    "question": "In 7 hours, how many minute-spaces does the minute hand gain over the hour hand?",
+    "options": [
+      "420",
+      "390",
+      "350",
+      "385"
+    ],
+    "answer": "385",
+    "answerIndex": 3,
+    "explanation": "Every hour the minute hand moves 60 spaces and the hour hand moves 5 spaces (net gain = 55 spaces/hr). In 7 hours: 55 × 7 = 385 minute-spaces."
+  },
+  {
+    "id": "clocks-calendar-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 10:33?",
+    "options": [
+      "133.5°",
+      "118.5°",
+      "241.5°",
+      "103.5°"
+    ],
+    "answer": "118.5°",
+    "answerIndex": 1,
+    "explanation": "Angle = |30H - (11/2)M| = |30×10 - 5.5×33| → smaller angle = 118.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 6:41, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "5:19",
+      "6:19",
+      "4:19",
+      "5:29"
+    ],
+    "answer": "5:19",
+    "answerIndex": 0,
+    "explanation": "Mirror time = 11:60 - 6:41 = 5:19 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are contained in a span of 11 ordinary years and 7 leap years?",
+    "options": [
+      "1",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "Ordinary year = 1 odd day, leap year = 2 odd days. Total = (11 + 2×7) mod 7 = 4."
+  },
+  {
+    "id": "clocks-calendar-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Tuesday, what day of the week will it be after 644 days?",
+    "options": [
+      "Tuesday",
+      "Friday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "644 mod 7 = 0. Counting 0 day(s) forward from Tuesday gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 7 July 2036 is a Monday, what day of the week will fall on 7 July 2037?",
+    "options": [
+      "Thursday",
+      "Monday",
+      "Tuesday",
+      "Friday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 2,
+    "explanation": "From 7 July 2036 to 7 July 2037 is 365 days (1 odd days). So it is Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 1 hour(s) and 30 minute(s)?",
+    "options": [
+      "75°",
+      "45°",
+      "60°",
+      "30°"
+    ],
+    "answer": "45°",
+    "answerIndex": 1,
+    "explanation": "The hour hand moves 0.5° per minute. In 1h 30m (90 min), it turns 90 × 0.5° = 45°."
+  },
+  {
+    "id": "clocks-calendar-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 7 January 2018 is a Sunday, what day of the week is 17 May 2018?",
+    "options": [
+      "Monday",
+      "Sunday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 3,
+    "explanation": "Number of days between them = 130 (ordinary year). 130 mod 7 = 4 odd day(s) forward → Thursday."
+  },
+  {
+    "id": "clocks-calendar-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Relative Hand Speed",
+    "question": "In 2 hours, how many minute-spaces does the minute hand gain over the hour hand?",
+    "options": [
+      "115",
+      "120",
+      "100",
+      "110"
+    ],
+    "answer": "110",
+    "answerIndex": 3,
+    "explanation": "Every hour the minute hand moves 60 spaces and the hour hand moves 5 spaces (net gain = 55 spaces/hr). In 2 hours: 55 × 2 = 110 minute-spaces."
+  },
+  {
+    "id": "clocks-calendar-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 5:12?",
+    "options": [
+      "84°",
+      "99°",
+      "276°",
+      "69°"
+    ],
+    "answer": "84°",
+    "answerIndex": 0,
+    "explanation": "Angle = |30H - (11/2)M| = |30×5 - 5.5×12| → smaller angle = 84°."
+  },
+  {
+    "id": "clocks-calendar-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 8:10, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "3:00",
+      "2:50",
+      "3:50",
+      "4:50"
+    ],
+    "answer": "3:50",
+    "answerIndex": 2,
+    "explanation": "Mirror time = 11:60 - 8:10 = 3:50 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in 12 weeks and 8 days?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "12 weeks contribute 0 odd days; 8 mod 7 = 1 odd day(s)."
+  },
+  {
+    "id": "clocks-calendar-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Thursday, what day of the week will it be after 93 days?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Saturday",
+      "Tuesday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 2,
+    "explanation": "93 mod 7 = 2. Counting 2 day(s) forward from Thursday gives Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Strikes Count",
+    "question": "A pendulum clock strikes h times at h o'clock. How many times does it strike in total from 4:00 PM to 10:00 PM (both inclusive)?",
+    "options": [
+      "55",
+      "37",
+      "49",
+      "61"
+    ],
+    "answer": "49",
+    "answerIndex": 2,
+    "explanation": "Sum from 4 to 10 = 4 + 5 + 6 + 7 + 8 + 9 + 10 = 49."
+  },
+  {
+    "id": "clocks-calendar-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 16 August 1998 is a Sunday, what day of the week fell on 16 August 1997?",
+    "options": [
+      "Thursday",
+      "Sunday",
+      "Monday",
+      "Saturday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 3,
+    "explanation": "From 16 August 1998 to 16 August 1997 is 365 days (1 odd days). So it is Saturday."
+  },
+  {
+    "id": "clocks-calendar-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the hour hand of an accurate clock rotate in 5 hour(s) and 20 minute(s)?",
+    "options": [
+      "190°",
+      "175°",
+      "160°",
+      "145°"
+    ],
+    "answer": "160°",
+    "answerIndex": 2,
+    "explanation": "The hour hand moves 0.5° per minute. In 5h 20m (320 min), it turns 320 × 0.5° = 160°."
+  },
+  {
+    "id": "clocks-calendar-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 16 April 2013 is a Tuesday, what day of the week is 3 September 2013?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "Number of days between them = 140 (ordinary year). 140 mod 7 = 0 odd day(s) forward → Tuesday."
+  },
+  {
+    "id": "clocks-calendar-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Relative Hand Speed",
+    "question": "In 10 hours, how many minute-spaces does the minute hand gain over the hour hand?",
+    "options": [
+      "555",
+      "500",
+      "600",
+      "550"
+    ],
+    "answer": "550",
+    "answerIndex": 3,
+    "explanation": "Every hour the minute hand moves 60 spaces and the hour hand moves 5 spaces (net gain = 55 spaces/hr). In 10 hours: 55 × 10 = 550 minute-spaces."
+  },
+  {
+    "id": "clocks-calendar-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Clock Angle",
+    "question": "What is the smaller angle (≤ 180°) between the hour hand and the minute hand of a clock at 12:55?",
+    "options": [
+      "57.5°",
+      "72.5°",
+      "42.5°",
+      "302.5°"
+    ],
+    "answer": "57.5°",
+    "answerIndex": 0,
+    "explanation": "Angle = |30H - (11/2)M| = |30×0 - 5.5×55| → smaller angle = 57.5°."
+  },
+  {
+    "id": "clocks-calendar-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Mirror Image Time",
+    "question": "If a 12-hour analog clock shows 9:56, what time will it appear to show in a vertical plane mirror?",
+    "options": [
+      "1:04",
+      "2:14",
+      "2:04",
+      "3:04"
+    ],
+    "answer": "2:04",
+    "answerIndex": 2,
+    "explanation": "Mirror time = 11:60 - 9:56 = 2:04 (taking 12 as 0 where needed)."
+  },
+  {
+    "id": "clocks-calendar-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Odd Days",
+    "question": "How many odd days are there in a period of 445 consecutive days?",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "6"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "445 = 63 weeks + 4 odd day(s). So odd days = 4."
+  },
+  {
+    "id": "clocks-calendar-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Day Shift",
+    "question": "If today is Sunday, what day of the week was it 143 days ago?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 3,
+    "explanation": "143 mod 7 = 3. Counting 3 day(s) backward from Sunday gives Thursday."
+  },
+  {
+    "id": "clocks-calendar-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same Date Shift",
+    "question": "If 18 March 2030 is a Monday, what day of the week will fall on 18 March 2032?",
+    "options": [
+      "Monday",
+      "Saturday",
+      "Thursday",
+      "Wednesday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 2,
+    "explanation": "From 18 March 2030 to 18 March 2032 is 731 days (3 odd days). So it is Thursday."
+  },
+  {
+    "id": "clocks-calendar-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Hand Rotation Degrees",
+    "question": "Through how many degrees does the minute hand of an accurate clock rotate in 4 hour(s) and 15 minute(s)?",
+    "options": [
+      "1515°",
+      "1530°",
+      "1545°",
+      "1560°"
+    ],
+    "answer": "1530°",
+    "answerIndex": 1,
+    "explanation": "The minute hand moves 6° per minute. In 4h 15m (255 min), it turns 255 × 6° = 1530°."
+  },
+  {
+    "id": "clocks-calendar-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "easy",
+    "subtopic": "Same-Year Calendar Shift",
+    "question": "If 1 June 2009 is a Monday, what day of the week is 22 September 2009?",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Tuesday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 3,
+    "explanation": "Number of days between them = 113 (ordinary year). 113 mod 7 = 1 odd day(s) forward → Tuesday."
+  }
+]

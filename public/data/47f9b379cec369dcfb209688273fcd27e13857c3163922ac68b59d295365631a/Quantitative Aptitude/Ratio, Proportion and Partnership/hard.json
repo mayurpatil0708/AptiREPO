@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "ratio-partnership-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Kunal starts a business with ₹40,000; after 3 months he adds ₹10,000, and 4 months later withdraws ₹10,000. Amit invests ₹100,000 from the start but withdraws ₹20,000 after 6 months. Komal joins after 3 months with ₹60,000 and adds ₹20,000 after 5 months of joining. If the year-end profit is ₹244,200, find the difference between the highest and lowest profit shares.",
+    "options": [
+      "₹118,800",
+      "₹61,600",
+      "₹57,200",
+      "₹176,000"
+    ],
+    "answer": "₹61,600",
+    "answerIndex": 1,
+    "explanation": "Compute capital-months (in ₹):\nKunal: 40,000×3 + 50,000×4 + 40,000×5 = 520,000\nAmit: 100,000×6 + 80,000×6 = 1,080,000\nKomal: 60,000×5 + 80,000×4 = 620,000\nRatio = 26 : 54 : 31 (sum = 111). 1 part = ₹2,200.\nHence the difference between the highest and lowest profit shares = ₹61,600."
+  },
+  {
+    "id": "ratio-partnership-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Pankaj and Tanya invest ₹80,000 and ₹20,000 in a startup. Pankaj, being the active partner, receives 10% of the total annual profit as management fee, and the remaining profit is divided in the ratio of their capitals. If the annual profit is ₹2,000, what is Pankaj's total receipt?",
+    "options": [
+      "₹1,640",
+      "₹1,600",
+      "₹1,440",
+      "₹360"
+    ],
+    "answer": "₹1,640",
+    "answerIndex": 0,
+    "explanation": "Management fee to Pankaj = 10% of ₹2,000 = ₹200.\nRemaining profit = ₹1,800, shared in ratio 4 : 1 (sum = 5).\nPankaj's capital share = (4/5) × ₹1,800 = ₹1,440.\nTotal received by Pankaj = ₹200 + ₹1,440 = ₹1,640."
+  },
+  {
+    "id": "ratio-partnership-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Omkar invests ₹100,000 at the beginning of a year. After 2 months, Karthik joins the venture. At year-end, they share the profit in the ratio 12 : 7. How much capital did Karthik invest?",
+    "options": [
+      "₹60,000",
+      "₹80,000",
+      "₹70,000",
+      "₹200,000"
+    ],
+    "answer": "₹70,000",
+    "answerIndex": 2,
+    "explanation": "Karthik's capital x stays for 12 − 2 = 10 months.\n(100,000 × 12) / (x × 10) = 12 / 7 ⇒ x = (100,000 × 12 × 7) ÷ (10 × 12) = ₹70,000."
+  },
+  {
+    "id": "ratio-partnership-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹29,140 is split among Akshay, Divya, and Suresh in the harmonic ratio 1/5 : 1/3 : 1/4. What is Akshay's share?",
+    "options": [
+      "₹9,300",
+      "₹7,440",
+      "₹12,141",
+      "₹12,400"
+    ],
+    "answer": "₹7,440",
+    "answerIndex": 1,
+    "explanation": "Converting 1/5 : 1/3 : 1/4 via LCM = 60 gives 12 : 20 : 15 (sum = 47).\nAkshay's share = (12/47) × ₹29,140 = ₹7,440."
+  },
+  {
+    "id": "ratio-partnership-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Amit, Ishaan, and Ritu share business profits in the ratio 5 : 3 : 2 after donating 5% of the total profit to charity. If Ritu's share is ₹2,280, what was the total profit?",
+    "options": [
+      "₹12,600",
+      "₹11,400",
+      "₹12,000",
+      "₹2,000"
+    ],
+    "answer": "₹12,000",
+    "answerIndex": 2,
+    "explanation": "After 5% charity, 95% of profit P is divided in ratio 5 : 3 : 2 (sum = 10).\nRitu's share = (95/100) × (2/10) × P = ₹2,280.\nSolving gives P = ₹12,000."
+  },
+  {
+    "id": "ratio-partnership-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The price of a diamond is directly proportional to the square of its weight. A diamond valued at ₹44,770 breaks into three pieces with weights in the ratio 3 : 5 : 3. What is the loss in its value?",
+    "options": [
+      "₹44,770",
+      "₹28,860",
+      "₹14,430",
+      "₹15,910"
+    ],
+    "answer": "₹28,860",
+    "answerIndex": 1,
+    "explanation": "Total weight = 3 + 5 + 3 = 11 units.\nOriginal value ∝ 11² = 121; broken value ∝ 3² + 5² + 3² = 43.\nLoss = (78/121) × ₹44,770 = ₹28,860."
+  },
+  {
+    "id": "ratio-partnership-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Dhruv starts a firm with ₹60,000. Neha joins 3 months later with ₹30,000, and Meera joins 6 months after the start with ₹50,000. At year-end, Dhruv's profit share is ₹92,400 more than Meera's share. What is the total annual profit?",
+    "options": [
+      "₹283,800",
+      "₹303,800",
+      "₹376,200",
+      "₹217,800"
+    ],
+    "answer": "₹283,800",
+    "answerIndex": 0,
+    "explanation": "Capital-months ratio: 60,000×12 : 30,000×9 : 50,000×6 = 24 : 9 : 10 (sum = 43).\n|Dhruv − Meera| = 14 parts = ₹92,400 ⇒ 1 part = ₹6,600.\nTotal profit = 43 × ₹6,600 = ₹283,800."
+  },
+  {
+    "id": "ratio-partnership-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Mohit and Sneha invest ₹120,000 and ₹105,000 respectively. Mohit is a working partner and receives 25% of the profit as salary; the balance is split in their capital ratio. If Mohit receives ₹7,800 in total, what was the total profit?",
+    "options": [
+      "₹7,000",
+      "₹15,000",
+      "₹12,000",
+      "₹9,000"
+    ],
+    "answer": "₹12,000",
+    "answerIndex": 2,
+    "explanation": "As a fraction of total profit P, Mohit receives 25/100 + (75/100)×(8/15) = 13/20 of P.\nSetting 13/20·P = ₹7,800 gives P = ₹12,000."
+  },
+  {
+    "id": "ratio-partnership-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Kiran starts a business with ₹35,000. After some months, Omkar joins as a silent partner with ₹50,000. At the end of 1 year, profits are divided in the ratio 14 : 5. After how many months from the start did Omkar join?",
+    "options": [
+      "3",
+      "10",
+      "8",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Suppose Omkar stayed for t months. Then (35,000 × 12) / (50,000 × t) = 14 / 5.\nSolving gives t = 3 months.\nHence Omkar joined after 12 − 3 = 9 months."
+  },
+  {
+    "id": "ratio-partnership-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹21,080 is split among Rohan, Isha, and Ritesh in the harmonic ratio 1/6 : 1/2 : 1/7. What is Rohan's share?",
+    "options": [
+      "₹3,720",
+      "₹13,020",
+      "₹4,340",
+      "₹8,432"
+    ],
+    "answer": "₹4,340",
+    "answerIndex": 2,
+    "explanation": "Converting 1/6 : 1/2 : 1/7 via LCM = 42 gives 7 : 21 : 6 (sum = 34).\nRohan's share = (7/34) × ₹21,080 = ₹4,340."
+  },
+  {
+    "id": "ratio-partnership-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Aditi, Simran, and Shreya share profits in the ratio 5 : 3 : 1. Shreya is guaranteed a minimum share of ₹9,204, with any shortfall borne by Aditi and Simran in their mutual profit ratio (5 : 3). If total profit is ₹56,700, what is Aditi's final share?",
+    "options": [
+      "₹30,048",
+      "₹29,685",
+      "₹31,500",
+      "₹28,596"
+    ],
+    "answer": "₹29,685",
+    "answerIndex": 1,
+    "explanation": "Initial shares: ₹31,500, ₹18,900, ₹6,300.\nShortfall to Shreya = ₹9,204 − ₹6,300 = ₹2,904.\nAditi bears (5/8) × ₹2,904 = ₹1,815.\nAditi's final share = ₹31,500 − ₹1,815 = ₹29,685."
+  },
+  {
+    "id": "ratio-partnership-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A bag contains ₹1, 50 paise, and 25 paise coins whose total values are in the ratio 3 : 2 : 6. If there are 496 coins in all, what is the total monetary value?",
+    "options": [
+      "₹352",
+      "₹496",
+      "₹256",
+      "₹176"
+    ],
+    "answer": "₹176",
+    "answerIndex": 3,
+    "explanation": "Count ratio = (₹1 value × 1) : (50p value × 2) : (25p value × 4) = 3 : 4 : 24 (sum = 31).\nValue unit x = 496 ÷ 31 = 16.\nTotal value = (3 + 2 + 6) × 16 = ₹176."
+  },
+  {
+    "id": "ratio-partnership-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The price of a diamond is directly proportional to the square of its weight. A diamond valued at ₹11,270 breaks into three pieces with weights in the ratio 1 : 4 : 2. What is the loss in its value?",
+    "options": [
+      "₹11,270",
+      "₹6,440",
+      "₹3,220",
+      "₹4,830"
+    ],
+    "answer": "₹6,440",
+    "answerIndex": 1,
+    "explanation": "Total weight = 1 + 4 + 2 = 7 units.\nOriginal value ∝ 7² = 49; broken value ∝ 1² + 4² + 2² = 21.\nLoss = (28/49) × ₹11,270 = ₹6,440."
+  },
+  {
+    "id": "ratio-partnership-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Tejas starts a firm with ₹60,000. Harsh joins 3 months later with ₹80,000, and Saurabh joins 6 months after the start with ₹60,000. At year-end, Tejas's profit share is ₹6,900 more than Saurabh's share. What is the total annual profit?",
+    "options": [
+      "₹27,600",
+      "₹41,400",
+      "₹36,500",
+      "₹34,500"
+    ],
+    "answer": "₹34,500",
+    "answerIndex": 3,
+    "explanation": "Capital-months ratio: 60,000×12 : 80,000×9 : 60,000×6 = 2 : 2 : 1 (sum = 5).\n|Tejas − Saurabh| = 1 parts = ₹6,900 ⇒ 1 part = ₹6,900.\nTotal profit = 5 × ₹6,900 = ₹34,500."
+  },
+  {
+    "id": "ratio-partnership-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Komal and Omkar invest ₹50,000 and ₹75,000 respectively. Komal is a working partner and receives 25% of the profit as salary; the balance is split in their capital ratio. If Komal receives ₹3,300 in total, what was the total profit?",
+    "options": [
+      "₹6,500",
+      "₹6,000",
+      "₹4,500",
+      "₹7,500"
+    ],
+    "answer": "₹6,000",
+    "answerIndex": 1,
+    "explanation": "As a fraction of total profit P, Komal receives 25/100 + (75/100)×(2/5) = 11/20 of P.\nSetting 11/20·P = ₹3,300 gives P = ₹6,000."
+  },
+  {
+    "id": "ratio-partnership-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Yash invests ₹70,000 at the beginning of a year. After 3 months, Mansi joins the venture. At year-end, they share the profit in the ratio 7 : 6. How much capital did Mansi invest?",
+    "options": [
+      "₹60,000",
+      "₹90,000",
+      "₹70,000",
+      "₹80,000"
+    ],
+    "answer": "₹80,000",
+    "answerIndex": 3,
+    "explanation": "Mansi's capital x stays for 12 − 3 = 9 months.\n(70,000 × 12) / (x × 9) = 7 / 6 ⇒ x = (70,000 × 12 × 6) ÷ (9 × 7) = ₹80,000."
+  },
+  {
+    "id": "ratio-partnership-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹41,180 is split among Aditya, Kunal, and Shruti in the harmonic ratio 1/3 : 1/5 : 1/7. What is Shruti's share?",
+    "options": [
+      "₹20,300",
+      "₹19,217",
+      "₹8,700",
+      "₹12,180"
+    ],
+    "answer": "₹8,700",
+    "answerIndex": 2,
+    "explanation": "Converting 1/3 : 1/5 : 1/7 via LCM = 105 gives 35 : 21 : 15 (sum = 71).\nShruti's share = (15/71) × ₹41,180 = ₹8,700."
+  },
+  {
+    "id": "ratio-partnership-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Abhishek, Ritesh, and Chetan share profits in the ratio 4 : 3 : 1. Chetan is guaranteed a minimum share of ₹5,706, with any shortfall borne by Abhishek and Ritesh in their mutual profit ratio (4 : 3). If total profit is ₹25,600, what is Abhishek's final share?",
+    "options": [
+      "₹11,547",
+      "₹12,800",
+      "₹10,294",
+      "₹11,368"
+    ],
+    "answer": "₹11,368",
+    "answerIndex": 3,
+    "explanation": "Initial shares: ₹12,800, ₹9,600, ₹3,200.\nShortfall to Chetan = ₹5,706 − ₹3,200 = ₹2,506.\nAbhishek bears (4/7) × ₹2,506 = ₹1,432.\nAbhishek's final share = ₹12,800 − ₹1,432 = ₹11,368."
+  },
+  {
+    "id": "ratio-partnership-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The speed of a railway engine is 69 km/h without any wagons. The reduction in speed varies directly as the square root of the number of wagons attached. With 9 wagons attached, the speed drops to 57 km/h. What is the maximum number of wagons that can be attached so that the train just manages to move (and the train can still move)?",
+    "options": [
+      "288",
+      "290",
+      "294",
+      "289"
+    ],
+    "answer": "289",
+    "answerIndex": 3,
+    "explanation": "Reduction R = k√n. For n = 9, R = 12 = k√9 ⇒ k = 4.\nWe need 4√n < 69 ⇒ √n < 17.25 ⇒ max integer n = 289."
+  },
+  {
+    "id": "ratio-partnership-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Pooja starts a firm with ₹70,000. Arjun joins 4 months later with ₹60,000, and Isha joins 6 months after the start with ₹80,000. At year-end, Pooja's profit share is ₹6,000 more than Isha's share. What is the total annual profit?",
+    "options": [
+      "₹36,000",
+      "₹30,000",
+      "₹28,000",
+      "₹22,000"
+    ],
+    "answer": "₹30,000",
+    "answerIndex": 1,
+    "explanation": "Capital-months ratio: 70,000×12 : 60,000×8 : 80,000×6 = 7 : 4 : 4 (sum = 15).\n|Pooja − Isha| = 3 parts = ₹6,000 ⇒ 1 part = ₹2,000.\nTotal profit = 15 × ₹2,000 = ₹30,000."
+  },
+  {
+    "id": "ratio-partnership-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Redistribution Ratio Shift",
+    "question": "Money held by Isha, Sneha, and Ritu is in the ratio 7 : 6 : 3. Isha gives ₹100 to Sneha, and then Sneha gives ₹100 to Ritu. If the new ratio of their amounts becomes 13 : 12 : 7, how much did Isha initially have?",
+    "options": [
+      "₹1,200",
+      "₹1,300",
+      "₹1,400",
+      "₹1,500"
+    ],
+    "answer": "₹1,400",
+    "answerIndex": 2,
+    "explanation": "Initial amounts: 7k, 6k, 3k. Final amounts: 7k − 100, 6k + 0, 3k + 100.\nComparing Isha and Ritu: (7k − 100) / (3k + 100) = 13 / 7.\nCross-multiplying gives k = ₹200. Hence Isha initially had 7 × ₹200 = ₹1,400."
+  },
+  {
+    "id": "ratio-partnership-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Shruti starts a business with ₹80,000; after 4 months she adds ₹20,000, and 3 months later withdraws ₹20,000. Aditya invests ₹100,000 from the start but withdraws ₹20,000 after 5 months. Deepak joins after 4 months with ₹90,000 and adds ₹10,000 after 4 months of joining. If the year-end profit is ₹383,400, find Aditya's share of the profit.",
+    "options": [
+      "₹143,100",
+      "₹102,600",
+      "₹127,800",
+      "₹137,700"
+    ],
+    "answer": "₹143,100",
+    "answerIndex": 0,
+    "explanation": "Compute capital-months (in ₹):\nShruti: 80,000×4 + 100,000×3 + 80,000×5 = 1,020,000\nAditya: 100,000×5 + 80,000×7 = 1,060,000\nDeepak: 90,000×4 + 100,000×4 = 760,000\nRatio = 51 : 53 : 38 (sum = 142). 1 part = ₹2,700.\nHence Aditya's share of the profit = ₹143,100."
+  },
+  {
+    "id": "ratio-partnership-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Nisha and Manish invest ₹10,000 and ₹20,000 respectively. Nisha is a working partner and receives 25% of the profit as salary; the balance is split in their capital ratio. If Nisha receives ₹6,000 in total, what was the total profit?",
+    "options": [
+      "₹15,000",
+      "₹9,000",
+      "₹13,000",
+      "₹12,000"
+    ],
+    "answer": "₹12,000",
+    "answerIndex": 3,
+    "explanation": "As a fraction of total profit P, Nisha receives 25/100 + (75/100)×(1/3) = 1/2 of P.\nSetting 1/2·P = ₹6,000 gives P = ₹12,000."
+  },
+  {
+    "id": "ratio-partnership-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Pooja starts a business with ₹50,000. After some months, Vaishali joins as a silent partner with ₹40,000. At the end of 1 year, profits are divided in the ratio 15 : 4. After how many months from the start did Vaishali join?",
+    "options": [
+      "9",
+      "8",
+      "4",
+      "7"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Suppose Vaishali stayed for t months. Then (50,000 × 12) / (40,000 × t) = 15 / 4.\nSolving gives t = 4 months.\nHence Vaishali joined after 12 − 4 = 8 months."
+  },
+  {
+    "id": "ratio-partnership-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹20,460 is split among Tanya, Anjali, and Vikram in the harmonic ratio 1/5 : 1/2 : 1/3. What is Vikram's share?",
+    "options": [
+      "₹6,600",
+      "₹9,900",
+      "₹3,960",
+      "₹6,138"
+    ],
+    "answer": "₹6,600",
+    "answerIndex": 0,
+    "explanation": "Converting 1/5 : 1/2 : 1/3 via LCM = 30 gives 6 : 15 : 10 (sum = 31).\nVikram's share = (10/31) × ₹20,460 = ₹6,600."
+  },
+  {
+    "id": "ratio-partnership-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Ishaan, Nitin, and Tanya share profits in the ratio 6 : 3 : 1. Tanya is guaranteed a minimum share of ₹5,604, with any shortfall borne by Ishaan and Nitin in their mutual profit ratio (6 : 3). If total profit is ₹42,000, what is Ishaan's final share?",
+    "options": [
+      "₹25,200",
+      "₹24,264",
+      "₹23,796",
+      "₹24,498"
+    ],
+    "answer": "₹24,264",
+    "answerIndex": 1,
+    "explanation": "Initial shares: ₹25,200, ₹12,600, ₹4,200.\nShortfall to Tanya = ₹5,604 − ₹4,200 = ₹1,404.\nIshaan bears (6/9) × ₹1,404 = ₹936.\nIshaan's final share = ₹25,200 − ₹936 = ₹24,264."
+  },
+  {
+    "id": "ratio-partnership-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A box holds ₹1, 50 paise, and 25 paise coins whose values are in the ratio 3 : 2 : 1. Given 66 total coins, how many 25 paise coins are there?",
+    "options": [
+      "19",
+      "24",
+      "6",
+      "18"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "Count ratio = 3 : 4 : 4 (sum = 11).\n25 paise coins = (4/11) × 66 = 24."
+  },
+  {
+    "id": "ratio-partnership-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The price of a diamond is directly proportional to the square of its weight. A diamond valued at ₹42,930 breaks into three pieces with weights in the ratio 5 : 3 : 1. What is the loss in its value?",
+    "options": [
+      "₹12,190",
+      "₹18,550",
+      "₹24,380",
+      "₹42,930"
+    ],
+    "answer": "₹24,380",
+    "answerIndex": 2,
+    "explanation": "Total weight = 5 + 3 + 1 = 9 units.\nOriginal value ∝ 9² = 81; broken value ∝ 5² + 3² + 1² = 35.\nLoss = (46/81) × ₹42,930 = ₹24,380."
+  },
+  {
+    "id": "ratio-partnership-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Kavya starts a firm with ₹50,000. Dhruv joins 3 months later with ₹90,000, and Kiran joins 6 months after the start with ₹80,000. At year-end, Kavya's profit share is ₹28,800 more than Kiran's share. What is the total annual profit?",
+    "options": [
+      "₹338,400",
+      "₹443,600",
+      "₹453,600",
+      "₹482,400"
+    ],
+    "answer": "₹453,600",
+    "answerIndex": 2,
+    "explanation": "Capital-months ratio: 50,000×12 : 90,000×9 : 80,000×6 = 20 : 27 : 16 (sum = 63).\n|Kavya − Kiran| = 4 parts = ₹28,800 ⇒ 1 part = ₹7,200.\nTotal profit = 63 × ₹7,200 = ₹453,600."
+  },
+  {
+    "id": "ratio-partnership-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Redistribution Ratio Shift",
+    "question": "Money held by Ananya, Komal, and Swati is in the ratio 7 : 3 : 6. Ananya gives ₹500 to Komal, and then Komal gives ₹500 to Swati. If the new ratio of their amounts becomes 13 : 6 : 13, how much did Ananya initially have?",
+    "options": [
+      "₹7,000",
+      "₹6,500",
+      "₹7,500",
+      "₹3,000"
+    ],
+    "answer": "₹7,000",
+    "answerIndex": 0,
+    "explanation": "Initial amounts: 7k, 3k, 6k. Final amounts: 7k − 500, 3k + 0, 6k + 500.\nComparing Ananya and Swati: (7k − 500) / (6k + 500) = 13 / 13.\nCross-multiplying gives k = ₹1,000. Hence Ananya initially had 7 × ₹1,000 = ₹7,000."
+  },
+  {
+    "id": "ratio-partnership-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Divya starts a business with ₹70,000; after 4 months she adds ₹30,000, and 4 months later withdraws ₹20,000. Tanya invests ₹90,000 from the start but withdraws ₹20,000 after 6 months. Neha joins after 4 months with ₹60,000 and adds ₹30,000 after 4 months of joining. If the year-end profit is ₹224,000, find Tanya's share of the profit.",
+    "options": [
+      "₹74,666",
+      "₹52,500",
+      "₹87,500",
+      "₹84,000"
+    ],
+    "answer": "₹84,000",
+    "answerIndex": 3,
+    "explanation": "Compute capital-months (in ₹):\nDivya: 70,000×4 + 100,000×4 + 80,000×4 = 1,000,000\nTanya: 90,000×6 + 70,000×6 = 960,000\nNeha: 60,000×4 + 90,000×4 = 600,000\nRatio = 25 : 24 : 15 (sum = 64). 1 part = ₹3,500.\nHence Tanya's share of the profit = ₹84,000."
+  },
+  {
+    "id": "ratio-partnership-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Shruti and Ankit invest ₹175,000 and ₹225,000 respectively. Shruti is a working partner and receives 25% of the profit as salary; the balance is split in their capital ratio. If Shruti receives ₹10,175 in total, what was the total profit?",
+    "options": [
+      "₹22,000",
+      "₹13,200",
+      "₹22,600",
+      "₹17,600"
+    ],
+    "answer": "₹17,600",
+    "answerIndex": 3,
+    "explanation": "As a fraction of total profit P, Shruti receives 25/100 + (75/100)×(7/16) = 37/64 of P.\nSetting 37/64·P = ₹10,175 gives P = ₹17,600."
+  },
+  {
+    "id": "ratio-partnership-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Deepak, Tarun, and Vaishali share profits in the ratio 5 : 3 : 1. Vaishali is guaranteed a minimum share of ₹10,900, with any shortfall borne by Deepak and Tarun in their mutual profit ratio (5 : 3). If total profit is ₹63,900, what is Deepak's final share?",
+    "options": [
+      "₹33,125",
+      "₹31,700",
+      "₹35,500",
+      "₹33,600"
+    ],
+    "answer": "₹33,125",
+    "answerIndex": 0,
+    "explanation": "Initial shares: ₹35,500, ₹21,300, ₹7,100.\nShortfall to Vaishali = ₹10,900 − ₹7,100 = ₹3,800.\nDeepak bears (5/8) × ₹3,800 = ₹2,375.\nDeepak's final share = ₹35,500 − ₹2,375 = ₹33,125."
+  },
+  {
+    "id": "ratio-partnership-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A wallet contains 129 notes/coins of ₹10, ₹5, and ₹2 worth ₹483 in total. The count of ₹10 notes to ₹5 coins is 2 : 3. How many ₹10 notes are there?",
+    "options": [
+      "21",
+      "27",
+      "18",
+      "84"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "Let ₹10 and ₹5 counts be 2k and 3k. Then ₹2 count = 129 − 5k.\nValue: 10(2k) + 5(3k) + 2(129 − 5k) = 483.\nSolving: (25)k = 225 ⇒ k = 9.\nNumber of ₹10 notes = 2 × 9 = 18."
+  },
+  {
+    "id": "ratio-partnership-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The value of a precious stone varies as the square of its weight. When it accidentally breaks into 3 pieces in the weight ratio 2 : 5 : 4, the loss incurred is ₹32,680. Find the original value of the stone.",
+    "options": [
+      "₹71,380",
+      "₹19,350",
+      "₹52,030",
+      "₹32,680"
+    ],
+    "answer": "₹52,030",
+    "answerIndex": 2,
+    "explanation": "Total weight parts = 11. Loss proportion = (121 − 45) / 121 = 76 / 121.\nOriginal value = ₹32,680 × 121 ÷ 76 = ₹52,030."
+  },
+  {
+    "id": "ratio-partnership-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Tanvi starts a firm with ₹30,000. Kunal joins 3 months later with ₹30,000, and Tarun joins 6 months after the start with ₹80,000. At year-end, Tanvi's profit share is ₹9,600 less than Tarun's share. What is the total annual profit?",
+    "options": [
+      "₹98,400",
+      "₹78,800",
+      "₹88,800",
+      "₹50,400"
+    ],
+    "answer": "₹88,800",
+    "answerIndex": 2,
+    "explanation": "Capital-months ratio: 30,000×12 : 30,000×9 : 80,000×6 = 12 : 9 : 16 (sum = 37).\n|Tanvi − Tarun| = 4 parts = ₹9,600 ⇒ 1 part = ₹2,400.\nTotal profit = 37 × ₹2,400 = ₹88,800."
+  },
+  {
+    "id": "ratio-partnership-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Redistribution Ratio Shift",
+    "question": "Money held by Bhavna, Dev, and Tanya is in the ratio 8 : 7 : 5. Bhavna gives ₹250 to Dev, and then Dev gives ₹250 to Tanya. If the new ratio of their amounts becomes 15 : 14 : 11, how much did Bhavna initially have?",
+    "options": [
+      "₹3,500",
+      "₹3,750",
+      "₹4,000",
+      "₹4,250"
+    ],
+    "answer": "₹4,000",
+    "answerIndex": 2,
+    "explanation": "Initial amounts: 8k, 7k, 5k. Final amounts: 8k − 250, 7k + 0, 5k + 250.\nComparing Bhavna and Tanya: (8k − 250) / (5k + 250) = 15 / 11.\nCross-multiplying gives k = ₹500. Hence Bhavna initially had 8 × ₹500 = ₹4,000."
+  },
+  {
+    "id": "ratio-partnership-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Aditya starts a business with ₹80,000; after 3 months he adds ₹10,000, and 4 months later withdraws ₹20,000. Tarun invests ₹50,000 from the start but withdraws ₹10,000 after 5 months. Riya joins after 2 months with ₹80,000 and adds ₹10,000 after 6 months of joining. If the year-end profit is ₹812,000, find Tarun's share of the profit.",
+    "options": [
+      "₹270,666",
+      "₹332,500",
+      "₹185,500",
+      "₹294,000"
+    ],
+    "answer": "₹185,500",
+    "answerIndex": 2,
+    "explanation": "Compute capital-months (in ₹):\nAditya: 80,000×3 + 90,000×4 + 70,000×5 = 950,000\nTarun: 50,000×5 + 40,000×7 = 530,000\nRiya: 80,000×6 + 90,000×4 = 840,000\nRatio = 95 : 53 : 84 (sum = 232). 1 part = ₹3,500.\nHence Tarun's share of the profit = ₹185,500."
+  },
+  {
+    "id": "ratio-partnership-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Pranav and Aditi invest ₹20,000 and ₹10,000 respectively. Pranav is a working partner and receives 25% of the profit as salary; the balance is split in their capital ratio. If Pranav receives ₹9,000 in total, what was the total profit?",
+    "options": [
+      "₹12,000",
+      "₹17,000",
+      "₹15,000",
+      "₹9,000"
+    ],
+    "answer": "₹12,000",
+    "answerIndex": 0,
+    "explanation": "As a fraction of total profit P, Pranav receives 25/100 + (75/100)×(2/3) = 3/4 of P.\nSetting 3/4·P = ₹9,000 gives P = ₹12,000."
+  },
+  {
+    "id": "ratio-partnership-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Ishaan invests ₹70,000 at the beginning of a year. After 5 months, Mohit joins the venture. At year-end, they share the profit in the ratio 12 : 5. How much capital did Mohit invest?",
+    "options": [
+      "₹140,000",
+      "₹60,000",
+      "₹50,000",
+      "₹40,000"
+    ],
+    "answer": "₹50,000",
+    "answerIndex": 2,
+    "explanation": "Mohit's capital x stays for 12 − 5 = 7 months.\n(70,000 × 12) / (x × 7) = 12 / 5 ⇒ x = (70,000 × 12 × 5) ÷ (7 × 12) = ₹50,000."
+  },
+  {
+    "id": "ratio-partnership-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Income-Expenditure (Different Savings)",
+    "question": "The incomes of Ritu and Vaishali are in the ratio 4 : 3 and their expenditures are in the ratio 1 : 2. If Ritu saves ₹33,000 and Vaishali saves ₹11,000 per month, find the difference between their expenditures.",
+    "options": [
+      "₹13,000",
+      "₹22,000",
+      "₹11,000",
+      "₹9,000"
+    ],
+    "answer": "₹11,000",
+    "answerIndex": 2,
+    "explanation": "(4x − 33000) / (3x − 11000) = 1 / 2.\nCross-multiplying: 2(4x − 33000) = 1(3x − 11000) ⇒ 5x = 55000 ⇒ x = ₹11,000.\nIncomes: ₹44,000, ₹33,000; Expenditures: ₹11,000, ₹22,000. Hence the difference between their expenditures = ₹11,000."
+  },
+  {
+    "id": "ratio-partnership-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹7,200 is split among Vikram, Suresh, and Aishwarya in the harmonic ratio 1/3 : 1/4 : 1/6. What is Aishwarya's share?",
+    "options": [
+      "₹2,400",
+      "₹3,200",
+      "₹1,600",
+      "₹3,323"
+    ],
+    "answer": "₹1,600",
+    "answerIndex": 2,
+    "explanation": "Converting 1/3 : 1/4 : 1/6 via LCM = 12 gives 4 : 3 : 2 (sum = 9).\nAishwarya's share = (2/9) × ₹7,200 = ₹1,600."
+  },
+  {
+    "id": "ratio-partnership-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Harsh, Vikram, and Kriti share profits in the ratio 6 : 3 : 1. Kriti is guaranteed a minimum share of ₹6,707, with any shortfall borne by Harsh and Vikram in their mutual profit ratio (6 : 3). If total profit is ₹47,000, what is Harsh's final share?",
+    "options": [
+      "₹26,862",
+      "₹28,200",
+      "₹26,193",
+      "₹27,197"
+    ],
+    "answer": "₹26,862",
+    "answerIndex": 0,
+    "explanation": "Initial shares: ₹28,200, ₹14,100, ₹4,700.\nShortfall to Kriti = ₹6,707 − ₹4,700 = ₹2,007.\nHarsh bears (6/9) × ₹2,007 = ₹1,338.\nHarsh's final share = ₹28,200 − ₹1,338 = ₹26,862."
+  },
+  {
+    "id": "ratio-partnership-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A wallet contains 90 notes/coins of ₹10, ₹5, and ₹2 worth ₹446 in total. The count of ₹10 notes to ₹5 coins is 2 : 1. How many ₹10 notes are there?",
+    "options": [
+      "48",
+      "14",
+      "34",
+      "28"
+    ],
+    "answer": "28",
+    "answerIndex": 3,
+    "explanation": "Let ₹10 and ₹5 counts be 2k and 1k. Then ₹2 count = 90 − 3k.\nValue: 10(2k) + 5(1k) + 2(90 − 3k) = 446.\nSolving: (19)k = 266 ⇒ k = 14.\nNumber of ₹10 notes = 2 × 14 = 28."
+  },
+  {
+    "id": "ratio-partnership-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The speed of a railway engine is 66 km/h without any wagons. The reduction in speed varies directly as the square root of the number of wagons attached. With 4 wagons attached, the speed drops to 56 km/h. What is the maximum number of wagons that can be attached so that the train just manages to move (and the train can still move)?",
+    "options": [
+      "174",
+      "168",
+      "169",
+      "170"
+    ],
+    "answer": "169",
+    "answerIndex": 2,
+    "explanation": "Reduction R = k√n. For n = 4, R = 10 = k√4 ⇒ k = 5.\nWe need 5√n < 66 ⇒ √n < 13.2 ⇒ max integer n = 169."
+  },
+  {
+    "id": "ratio-partnership-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Sandeep starts a firm with ₹40,000. Ishaan joins 2 months later with ₹60,000, and Siddharth joins 7 months after the start with ₹40,000. At year-end, Sandeep's profit share is ₹30,800 more than Siddharth's share. What is the total annual profit?",
+    "options": [
+      "₹140,800",
+      "₹130,800",
+      "₹118,800",
+      "₹171,600"
+    ],
+    "answer": "₹140,800",
+    "answerIndex": 0,
+    "explanation": "Capital-months ratio: 40,000×12 : 60,000×10 : 40,000×5 = 12 : 15 : 5 (sum = 32).\n|Sandeep − Siddharth| = 7 parts = ₹30,800 ⇒ 1 part = ₹4,400.\nTotal profit = 32 × ₹4,400 = ₹140,800."
+  },
+  {
+    "id": "ratio-partnership-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Tushar starts a business with ₹50,000; after 4 months he adds ₹30,000, and 4 months later withdraws ₹10,000. Shruti invests ₹70,000 from the start but withdraws ₹10,000 after 7 months. Ritesh joins after 2 months with ₹70,000 and adds ₹20,000 after 7 months of joining. If the year-end profit is ₹399,500, find Tushar's share of the profit.",
+    "options": [
+      "₹136,000",
+      "₹134,300",
+      "₹133,166",
+      "₹129,200"
+    ],
+    "answer": "₹136,000",
+    "answerIndex": 0,
+    "explanation": "Compute capital-months (in ₹):\nTushar: 50,000×4 + 80,000×4 + 70,000×4 = 800,000\nShruti: 70,000×7 + 60,000×5 = 790,000\nRitesh: 70,000×7 + 90,000×3 = 760,000\nRatio = 80 : 79 : 76 (sum = 235). 1 part = ₹1,700.\nHence Tushar's share of the profit = ₹136,000."
+  },
+  {
+    "id": "ratio-partnership-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Income-Expenditure (Different Savings)",
+    "question": "The incomes of Rajesh and Meera are in the ratio 7 : 9 and their expenditures are in the ratio 1 : 3. If Rajesh saves ₹56,000 and Meera saves ₹60,000 per month, find the difference between their expenditures.",
+    "options": [
+      "₹21,000",
+      "₹18,000",
+      "₹7,000",
+      "₹14,000"
+    ],
+    "answer": "₹14,000",
+    "answerIndex": 3,
+    "explanation": "(7x − 56000) / (9x − 60000) = 1 / 3.\nCross-multiplying: 3(7x − 56000) = 1(9x − 60000) ⇒ 12x = 108000 ⇒ x = ₹9,000.\nIncomes: ₹63,000, ₹81,000; Expenditures: ₹7,000, ₹21,000. Hence the difference between their expenditures = ₹14,000."
+  },
+  {
+    "id": "ratio-partnership-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹8,840 is split among Kunal, Kriti, and Gaurav in the harmonic ratio 1/2 : 1/4 : 1/3. What is Kunal's share?",
+    "options": [
+      "₹2,040",
+      "₹2,720",
+      "₹1,964",
+      "₹4,080"
+    ],
+    "answer": "₹4,080",
+    "answerIndex": 3,
+    "explanation": "Converting 1/2 : 1/4 : 1/3 via LCM = 12 gives 6 : 3 : 4 (sum = 13).\nKunal's share = (6/13) × ₹8,840 = ₹4,080."
+  },
+  {
+    "id": "ratio-partnership-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Karthik, Meera, and Omkar share profits in the ratio 6 : 5 : 2. Omkar is guaranteed a minimum share of ₹12,909, with any shortfall borne by Karthik and Meera in their mutual profit ratio (6 : 5). If total profit is ₹61,100, what is Karthik's final share?",
+    "options": [
+      "₹26,446",
+      "₹24,691",
+      "₹26,286",
+      "₹28,200"
+    ],
+    "answer": "₹26,286",
+    "answerIndex": 2,
+    "explanation": "Initial shares: ₹28,200, ₹23,500, ₹9,400.\nShortfall to Omkar = ₹12,909 − ₹9,400 = ₹3,509.\nKarthik bears (6/11) × ₹3,509 = ₹1,914.\nKarthik's final share = ₹28,200 − ₹1,914 = ₹26,286."
+  },
+  {
+    "id": "ratio-partnership-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A bag contains ₹1, 50 paise, and 25 paise coins whose total values are in the ratio 5 : 2 : 6. If there are 660 coins in all, what is the total monetary value?",
+    "options": [
+      "₹260",
+      "₹520",
+      "₹660",
+      "₹400"
+    ],
+    "answer": "₹260",
+    "answerIndex": 0,
+    "explanation": "Count ratio = (₹1 value × 1) : (50p value × 2) : (25p value × 4) = 5 : 4 : 24 (sum = 33).\nValue unit x = 660 ÷ 33 = 20.\nTotal value = (5 + 2 + 6) × 20 = ₹260."
+  },
+  {
+    "id": "ratio-partnership-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The speed of a railway engine is 44 km/h without any wagons. The reduction in speed varies directly as the square root of the number of wagons attached. With 16 wagons attached, the speed drops to 32 km/h. What is the maximum number of wagons that can be attached so that the train just manages to move (and the train can still move)?",
+    "options": [
+      "201",
+      "195",
+      "196",
+      "197"
+    ],
+    "answer": "196",
+    "answerIndex": 2,
+    "explanation": "Reduction R = k√n. For n = 16, R = 12 = k√16 ⇒ k = 3.\nWe need 3√n < 44 ⇒ √n < 14.67 ⇒ max integer n = 196."
+  },
+  {
+    "id": "ratio-partnership-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Dhruv starts a firm with ₹60,000. Pranav joins 4 months later with ₹50,000, and Nitin joins 5 months after the start with ₹50,000. At year-end, Dhruv's profit share is ₹62,900 more than Nitin's share. What is the total annual profit?",
+    "options": [
+      "₹312,800",
+      "₹299,900",
+      "₹190,400",
+      "₹249,900"
+    ],
+    "answer": "₹249,900",
+    "answerIndex": 3,
+    "explanation": "Capital-months ratio: 60,000×12 : 50,000×8 : 50,000×7 = 72 : 40 : 35 (sum = 147).\n|Dhruv − Nitin| = 37 parts = ₹62,900 ⇒ 1 part = ₹1,700.\nTotal profit = 147 × ₹1,700 = ₹249,900."
+  },
+  {
+    "id": "ratio-partnership-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Vaishali starts a business with ₹60,000; after 3 months she adds ₹10,000, and 3 months later withdraws ₹10,000. Sameer invests ₹90,000 from the start but withdraws ₹10,000 after 6 months. Swati joins after 4 months with ₹70,000 and adds ₹30,000 after 5 months of joining. If the year-end profit is ₹653,400, find the difference between the highest and lowest profit shares.",
+    "options": [
+      "₹477,900",
+      "₹175,500",
+      "₹275,400",
+      "₹99,900"
+    ],
+    "answer": "₹99,900",
+    "answerIndex": 3,
+    "explanation": "Compute capital-months (in ₹):\nVaishali: 60,000×3 + 70,000×3 + 60,000×6 = 750,000\nSameer: 90,000×6 + 80,000×6 = 1,020,000\nSwati: 70,000×5 + 100,000×3 = 650,000\nRatio = 75 : 102 : 65 (sum = 242). 1 part = ₹2,700.\nHence the difference between the highest and lowest profit shares = ₹99,900."
+  },
+  {
+    "id": "ratio-partnership-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Mohit and Sneha invest ₹20,000 and ₹40,000 in a startup. Mohit, being the active partner, receives 15% of the total annual profit as management fee, and the remaining profit is divided in the ratio of their capitals. If the annual profit is ₹12,000, what is Mohit's total receipt?",
+    "options": [
+      "₹4,000",
+      "₹5,200",
+      "₹6,800",
+      "₹3,400"
+    ],
+    "answer": "₹5,200",
+    "answerIndex": 1,
+    "explanation": "Management fee to Mohit = 15% of ₹12,000 = ₹1,800.\nRemaining profit = ₹10,200, shared in ratio 1 : 2 (sum = 3).\nMohit's capital share = (1/3) × ₹10,200 = ₹3,400.\nTotal received by Mohit = ₹1,800 + ₹3,400 = ₹5,200."
+  },
+  {
+    "id": "ratio-partnership-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Income-Expenditure (Different Savings)",
+    "question": "The incomes of Ishaan and Harsh are in the ratio 5 : 9 and their expenditures are in the ratio 7 : 3. If Ishaan saves ₹29,000 and Harsh saves ₹81,000 per month, find Harsh's monthly expenditure.",
+    "options": [
+      "₹9,100",
+      "₹90,000",
+      "₹21,000",
+      "₹9,000"
+    ],
+    "answer": "₹9,000",
+    "answerIndex": 3,
+    "explanation": "(5x − 29000) / (9x − 81000) = 7 / 3.\nCross-multiplying: 3(5x − 29000) = 7(9x − 81000) ⇒ 48x = 480000 ⇒ x = ₹10,000.\nIncomes: ₹50,000, ₹90,000; Expenditures: ₹21,000, ₹9,000. Hence Harsh's monthly expenditure = ₹9,000."
+  },
+  {
+    "id": "ratio-partnership-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "₹14,300 is divided among Yash, Priya, and Tarun so that Yash : (Priya + Tarun) = 3 : 8 and Priya : (Yash + Tarun) = 7 : 15. What is Tarun's share?",
+    "options": [
+      "₹5,850",
+      "₹8,450",
+      "₹4,550",
+      "₹3,900"
+    ],
+    "answer": "₹5,850",
+    "answerIndex": 0,
+    "explanation": "Yash's fraction = 3/(3+8) = 3/11; Priya's fraction = 7/(7+15) = 7/22.\nTarun's fraction = 1 − 3/11 − 7/22 = 9/22.\nTarun's share = ₹5,850."
+  },
+  {
+    "id": "ratio-partnership-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Pankaj, Nitin, and Saurabh share business profits in the ratio 5 : 2 : 5 after donating 5% of the total profit to charity. If Saurabh's share is ₹7,125, what was the total profit?",
+    "options": [
+      "₹17,100",
+      "₹19,000",
+      "₹18,900",
+      "₹18,000"
+    ],
+    "answer": "₹18,000",
+    "answerIndex": 3,
+    "explanation": "After 5% charity, 95% of profit P is divided in ratio 5 : 2 : 5 (sum = 12).\nSaurabh's share = (95/100) × (5/12) × P = ₹7,125.\nSolving gives P = ₹18,000."
+  },
+  {
+    "id": "ratio-partnership-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A box holds ₹1, 50 paise, and 25 paise coins whose values are in the ratio 4 : 2 : 7. Given 576 total coins, how many 25 paise coins are there?",
+    "options": [
+      "112",
+      "463",
+      "64",
+      "448"
+    ],
+    "answer": "448",
+    "answerIndex": 3,
+    "explanation": "Count ratio = 4 : 4 : 28 (sum = 36).\n25 paise coins = (28/36) × 576 = 448."
+  },
+  {
+    "id": "ratio-partnership-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The value of a precious stone varies as the square of its weight. When it accidentally breaks into 3 pieces in the weight ratio 3 : 5 : 4, the loss incurred is ₹15,040. Find the original value of the stone.",
+    "options": [
+      "₹8,000",
+      "₹15,040",
+      "₹31,040",
+      "₹23,040"
+    ],
+    "answer": "₹23,040",
+    "answerIndex": 3,
+    "explanation": "Total weight parts = 12. Loss proportion = (144 − 50) / 144 = 94 / 144.\nOriginal value = ₹15,040 × 144 ÷ 94 = ₹23,040."
+  },
+  {
+    "id": "ratio-partnership-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Anjali starts a firm with ₹40,000. Shruti joins 3 months later with ₹30,000, and Chetan joins 7 months after the start with ₹30,000. At year-end, Anjali's profit share is ₹30,800 more than Chetan's share. What is the total annual profit?",
+    "options": [
+      "₹85,000",
+      "₹114,800",
+      "₹70,000",
+      "₹84,000"
+    ],
+    "answer": "₹84,000",
+    "answerIndex": 3,
+    "explanation": "Capital-months ratio: 40,000×12 : 30,000×9 : 30,000×5 = 16 : 9 : 5 (sum = 30).\n|Anjali − Chetan| = 11 parts = ₹30,800 ⇒ 1 part = ₹2,800.\nTotal profit = 30 × ₹2,800 = ₹84,000."
+  },
+  {
+    "id": "ratio-partnership-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Tanvi and Rahul invest ₹75,000 and ₹25,000 respectively. Tanvi is a working partner and receives 20% of the profit as salary; the balance is split in their capital ratio. If Tanvi receives ₹6,400 in total, what was the total profit?",
+    "options": [
+      "₹6,400",
+      "₹7,950",
+      "₹9,600",
+      "₹8,000"
+    ],
+    "answer": "₹8,000",
+    "answerIndex": 3,
+    "explanation": "As a fraction of total profit P, Tanvi receives 20/100 + (80/100)×(3/4) = 4/5 of P.\nSetting 4/5·P = ₹6,400 gives P = ₹8,000."
+  },
+  {
+    "id": "ratio-partnership-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Kavya, Amit, and Priya share profits in the ratio 5 : 3 : 1. Priya is guaranteed a minimum share of ₹10,504, with any shortfall borne by Kavya and Amit in their mutual profit ratio (5 : 3). If total profit is ₹59,400, what is Kavya's final share?",
+    "options": [
+      "₹33,000",
+      "₹29,096",
+      "₹31,048",
+      "₹30,560"
+    ],
+    "answer": "₹30,560",
+    "answerIndex": 3,
+    "explanation": "Initial shares: ₹33,000, ₹19,800, ₹6,600.\nShortfall to Priya = ₹10,504 − ₹6,600 = ₹3,904.\nKavya bears (5/8) × ₹3,904 = ₹2,440.\nKavya's final share = ₹33,000 − ₹2,440 = ₹30,560."
+  },
+  {
+    "id": "ratio-partnership-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The price of a diamond is directly proportional to the square of its weight. A diamond valued at ₹17,280 breaks into three pieces with weights in the ratio 4 : 1 : 1. What is the loss in its value?",
+    "options": [
+      "₹4,320",
+      "₹8,740",
+      "₹17,280",
+      "₹8,640"
+    ],
+    "answer": "₹8,640",
+    "answerIndex": 3,
+    "explanation": "Total weight = 4 + 1 + 1 = 6 units.\nOriginal value ∝ 6² = 36; broken value ∝ 4² + 1² + 1² = 18.\nLoss = (18/36) × ₹17,280 = ₹8,640."
+  },
+  {
+    "id": "ratio-partnership-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Aarav starts a firm with ₹50,000. Rohan joins 3 months later with ₹80,000, and Arjun joins 5 months after the start with ₹90,000. At year-end, Aarav's profit share is ₹6,300 less than Arjun's share. What is the total annual profit?",
+    "options": [
+      "₹409,500",
+      "₹277,200",
+      "₹419,500",
+      "₹415,800"
+    ],
+    "answer": "₹409,500",
+    "answerIndex": 0,
+    "explanation": "Capital-months ratio: 50,000×12 : 80,000×9 : 90,000×7 = 20 : 24 : 21 (sum = 65).\n|Aarav − Arjun| = 1 parts = ₹6,300 ⇒ 1 part = ₹6,300.\nTotal profit = 65 × ₹6,300 = ₹409,500."
+  },
+  {
+    "id": "ratio-partnership-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Varun starts a business with ₹50,000; after 4 months he adds ₹20,000, and 4 months later withdraws ₹20,000. Nitin invests ₹40,000 from the start but withdraws ₹10,000 after 6 months. Aishwarya joins after 2 months with ₹90,000 and adds ₹30,000 after 6 months of joining. If the year-end profit is ₹413,400, find the difference between the highest and lowest profit shares.",
+    "options": [
+      "₹214,500",
+      "₹81,900",
+      "₹117,000",
+      "₹198,900"
+    ],
+    "answer": "₹117,000",
+    "answerIndex": 2,
+    "explanation": "Compute capital-months (in ₹):\nVarun: 50,000×4 + 70,000×4 + 50,000×4 = 680,000\nNitin: 40,000×6 + 30,000×6 = 420,000\nAishwarya: 90,000×6 + 120,000×4 = 1,020,000\nRatio = 34 : 21 : 51 (sum = 106). 1 part = ₹3,900.\nHence the difference between the highest and lowest profit shares = ₹117,000."
+  },
+  {
+    "id": "ratio-partnership-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Pranav and Riya invest ₹90,000 and ₹40,000 in a startup. Pranav, being the active partner, receives 12% of the total annual profit as management fee, and the remaining profit is divided in the ratio of their capitals. If the annual profit is ₹195,000, what is Pranav's total receipt?",
+    "options": [
+      "₹142,200",
+      "₹135,000",
+      "₹118,800",
+      "₹52,800"
+    ],
+    "answer": "₹142,200",
+    "answerIndex": 0,
+    "explanation": "Management fee to Pranav = 12% of ₹195,000 = ₹23,400.\nRemaining profit = ₹171,600, shared in ratio 9 : 4 (sum = 13).\nPranav's capital share = (9/13) × ₹171,600 = ₹118,800.\nTotal received by Pranav = ₹23,400 + ₹118,800 = ₹142,200."
+  },
+  {
+    "id": "ratio-partnership-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "₹7,800 is divided among Pankaj, Nisha, and Vivek so that Pankaj : (Nisha + Vivek) = 1 : 4 and Nisha : (Pankaj + Vivek) = 1 : 1. What is Vivek's share?",
+    "options": [
+      "₹2,340",
+      "₹1,560",
+      "₹5,460",
+      "₹3,900"
+    ],
+    "answer": "₹2,340",
+    "answerIndex": 0,
+    "explanation": "Pankaj's fraction = 1/(1+4) = 1/5; Nisha's fraction = 1/(1+1) = 1/2.\nVivek's fraction = 1 − 1/5 − 1/2 = 3/10.\nVivek's share = ₹2,340."
+  },
+  {
+    "id": "ratio-partnership-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Yash, Shreya, and Prachi share profits in the ratio 5 : 5 : 2. Prachi is guaranteed a minimum share of ₹10,800, with any shortfall borne by Yash and Shreya in their mutual profit ratio (5 : 5). If total profit is ₹44,400, what is Yash's final share?",
+    "options": [
+      "₹18,500",
+      "₹16,800",
+      "₹21,800",
+      "₹15,100"
+    ],
+    "answer": "₹16,800",
+    "answerIndex": 1,
+    "explanation": "Initial shares: ₹18,500, ₹18,500, ₹7,400.\nShortfall to Prachi = ₹10,800 − ₹7,400 = ₹3,400.\nYash bears (5/10) × ₹3,400 = ₹1,700.\nYash's final share = ₹18,500 − ₹1,700 = ₹16,800."
+  },
+  {
+    "id": "ratio-partnership-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A wallet contains 259 notes/coins of ₹10, ₹5, and ₹2 worth ₹1,174 in total. The count of ₹10 notes to ₹5 coins is 4 : 3. How many ₹10 notes are there?",
+    "options": [
+      "67",
+      "64",
+      "147",
+      "48"
+    ],
+    "answer": "64",
+    "answerIndex": 1,
+    "explanation": "Let ₹10 and ₹5 counts be 4k and 3k. Then ₹2 count = 259 − 7k.\nValue: 10(4k) + 5(3k) + 2(259 − 7k) = 1174.\nSolving: (41)k = 656 ⇒ k = 16.\nNumber of ₹10 notes = 4 × 16 = 64."
+  },
+  {
+    "id": "ratio-partnership-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The price of a diamond is directly proportional to the square of its weight. A diamond valued at ₹5,600 breaks into three pieces with weights in the ratio 1 : 2 : 1. What is the loss in its value?",
+    "options": [
+      "₹3,500",
+      "₹5,600",
+      "₹2,100",
+      "₹1,750"
+    ],
+    "answer": "₹3,500",
+    "answerIndex": 0,
+    "explanation": "Total weight = 1 + 2 + 1 = 4 units.\nOriginal value ∝ 4² = 16; broken value ∝ 1² + 2² + 1² = 6.\nLoss = (10/16) × ₹5,600 = ₹3,500."
+  },
+  {
+    "id": "ratio-partnership-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Ritu starts a firm with ₹30,000. Komal joins 3 months later with ₹40,000, and Divya joins 7 months after the start with ₹40,000. At year-end, Ritu's profit share is ₹20,000 more than Divya's share. What is the total annual profit?",
+    "options": [
+      "₹90,000",
+      "₹135,000",
+      "₹15,000",
+      "₹115,000"
+    ],
+    "answer": "₹115,000",
+    "answerIndex": 3,
+    "explanation": "Capital-months ratio: 30,000×12 : 40,000×9 : 40,000×5 = 9 : 9 : 5 (sum = 23).\n|Ritu − Divya| = 4 parts = ₹20,000 ⇒ 1 part = ₹5,000.\nTotal profit = 23 × ₹5,000 = ₹115,000."
+  },
+  {
+    "id": "ratio-partnership-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Sakshi and Saurabh invest ₹30,000 and ₹105,000 in a startup. Sakshi, being the active partner, receives 15% of the total annual profit as management fee, and the remaining profit is divided in the ratio of their capitals. If the annual profit is ₹144,000, what is Sakshi's total receipt?",
+    "options": [
+      "₹32,000",
+      "₹27,200",
+      "₹95,200",
+      "₹48,800"
+    ],
+    "answer": "₹48,800",
+    "answerIndex": 3,
+    "explanation": "Management fee to Sakshi = 15% of ₹144,000 = ₹21,600.\nRemaining profit = ₹122,400, shared in ratio 2 : 7 (sum = 9).\nSakshi's capital share = (2/9) × ₹122,400 = ₹27,200.\nTotal received by Sakshi = ₹21,600 + ₹27,200 = ₹48,800."
+  },
+  {
+    "id": "ratio-partnership-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Sameer invests ₹50,000 at the beginning of a year. After 3 months, Pallavi joins the venture. At year-end, they share the profit in the ratio 10 : 9. How much capital did Pallavi invest?",
+    "options": [
+      "₹60,000",
+      "₹45,000",
+      "₹70,000",
+      "₹50,000"
+    ],
+    "answer": "₹60,000",
+    "answerIndex": 0,
+    "explanation": "Pallavi's capital x stays for 12 − 3 = 9 months.\n(50,000 × 12) / (x × 9) = 10 / 9 ⇒ x = (50,000 × 12 × 9) ÷ (9 × 10) = ₹60,000."
+  },
+  {
+    "id": "ratio-partnership-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Income-Expenditure (Different Savings)",
+    "question": "The incomes of Vaishali and Yash are in the ratio 9 : 8 and their expenditures are in the ratio 5 : 7. If Vaishali saves ₹38,000 and Yash saves ₹21,000 per month, find their combined monthly income.",
+    "options": [
+      "₹119,000",
+      "₹81,000",
+      "₹60,000",
+      "₹7,000"
+    ],
+    "answer": "₹119,000",
+    "answerIndex": 0,
+    "explanation": "(9x − 38000) / (8x − 21000) = 5 / 7.\nCross-multiplying: 7(9x − 38000) = 5(8x − 21000) ⇒ 23x = 161000 ⇒ x = ₹7,000.\nIncomes: ₹63,000, ₹56,000; Expenditures: ₹25,000, ₹35,000. Hence their combined monthly income = ₹119,000."
+  },
+  {
+    "id": "ratio-partnership-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "₹7,200 is divided among Saurabh, Harsh, and Nisha so that Saurabh : (Harsh + Nisha) = 2 : 7 and Harsh : (Saurabh + Nisha) = 1 : 1. What is Nisha's share?",
+    "options": [
+      "₹3,600",
+      "₹5,200",
+      "₹1,600",
+      "₹2,000"
+    ],
+    "answer": "₹2,000",
+    "answerIndex": 3,
+    "explanation": "Saurabh's fraction = 2/(2+7) = 2/9; Harsh's fraction = 1/(1+1) = 1/2.\nNisha's fraction = 1 − 2/9 − 1/2 = 5/18.\nNisha's share = ₹2,000."
+  },
+  {
+    "id": "ratio-partnership-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Shruti, Pranav, and Tarun share profits in the ratio 4 : 5 : 1. Tarun is guaranteed a minimum share of ₹9,206, with any shortfall borne by Shruti and Pranav in their mutual profit ratio (4 : 5). If total profit is ₹71,000, what is Shruti's final share?",
+    "options": [
+      "₹26,294",
+      "₹28,400",
+      "₹27,347",
+      "₹27,464"
+    ],
+    "answer": "₹27,464",
+    "answerIndex": 3,
+    "explanation": "Initial shares: ₹28,400, ₹35,500, ₹7,100.\nShortfall to Tarun = ₹9,206 − ₹7,100 = ₹2,106.\nShruti bears (4/9) × ₹2,106 = ₹936.\nShruti's final share = ₹28,400 − ₹936 = ₹27,464."
+  },
+  {
+    "id": "ratio-partnership-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A box holds ₹1, 50 paise, and 25 paise coins whose values are in the ratio 3 : 5 : 7. Given 287 total coins, how many 25 paise coins are there?",
+    "options": [
+      "196",
+      "49",
+      "21",
+      "70"
+    ],
+    "answer": "196",
+    "answerIndex": 0,
+    "explanation": "Count ratio = 3 : 10 : 28 (sum = 41).\n25 paise coins = (28/41) × 287 = 196."
+  },
+  {
+    "id": "ratio-partnership-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The speed of a railway engine is 65 km/h without any wagons. The reduction in speed varies directly as the square root of the number of wagons attached. With 9 wagons attached, the speed drops to 53 km/h. What is the maximum number of wagons that can be attached so that the train just manages to move (and the train can still move)?",
+    "options": [
+      "256",
+      "257",
+      "255",
+      "261"
+    ],
+    "answer": "256",
+    "answerIndex": 0,
+    "explanation": "Reduction R = k√n. For n = 9, R = 12 = k√9 ⇒ k = 4.\nWe need 4√n < 65 ⇒ √n < 16.25 ⇒ max integer n = 256."
+  },
+  {
+    "id": "ratio-partnership-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Aishwarya starts a firm with ₹40,000. Pooja joins 3 months later with ₹50,000, and Rajesh joins 5 months after the start with ₹80,000. At year-end, Aishwarya's profit share is ₹17,600 less than Rajesh's share. What is the total annual profit?",
+    "options": [
+      "₹327,800",
+      "₹345,400",
+      "₹307,800",
+      "₹204,600"
+    ],
+    "answer": "₹327,800",
+    "answerIndex": 0,
+    "explanation": "Capital-months ratio: 40,000×12 : 50,000×9 : 80,000×7 = 48 : 45 : 56 (sum = 149).\n|Aishwarya − Rajesh| = 8 parts = ₹17,600 ⇒ 1 part = ₹2,200.\nTotal profit = 149 × ₹2,200 = ₹327,800."
+  },
+  {
+    "id": "ratio-partnership-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Redistribution Ratio Shift",
+    "question": "Money held by Rajesh, Riya, and Sakshi is in the ratio 9 : 4 : 6. Rajesh gives ₹150 to Riya, and then Riya gives ₹75 to Sakshi. If the new ratio of their amounts becomes 34 : 17 : 25, how much did Rajesh initially have?",
+    "options": [
+      "₹1,200",
+      "₹2,700",
+      "₹2,850",
+      "₹2,550"
+    ],
+    "answer": "₹2,700",
+    "answerIndex": 1,
+    "explanation": "Initial amounts: 9k, 4k, 6k. Final amounts: 9k − 150, 4k + 75, 6k + 75.\nComparing Rajesh and Sakshi: (9k − 150) / (6k + 75) = 34 / 25.\nCross-multiplying gives k = ₹300. Hence Rajesh initially had 9 × ₹300 = ₹2,700."
+  },
+  {
+    "id": "ratio-partnership-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Neha and Dev invest ₹30,000 and ₹135,000 respectively. Neha is a working partner and receives 15% of the profit as salary; the balance is split in their capital ratio. If Neha receives ₹67,000 in total, what was the total profit?",
+    "options": [
+      "₹253,000",
+      "₹220,000",
+      "₹187,000",
+      "₹270,000"
+    ],
+    "answer": "₹220,000",
+    "answerIndex": 1,
+    "explanation": "As a fraction of total profit P, Neha receives 15/100 + (85/100)×(2/11) = 67/220 of P.\nSetting 67/220·P = ₹67,000 gives P = ₹220,000."
+  },
+  {
+    "id": "ratio-partnership-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Shreya invests ₹90,000 at the beginning of a year. After 3 months, Kiran joins the venture. At year-end, they share the profit in the ratio 12 : 7. How much capital did Kiran invest?",
+    "options": [
+      "₹52,500",
+      "₹70,000",
+      "₹80,000",
+      "₹60,000"
+    ],
+    "answer": "₹70,000",
+    "answerIndex": 1,
+    "explanation": "Kiran's capital x stays for 12 − 3 = 9 months.\n(90,000 × 12) / (x × 9) = 12 / 7 ⇒ x = (90,000 × 12 × 7) ÷ (9 × 12) = ₹70,000."
+  },
+  {
+    "id": "ratio-partnership-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "₹14,220 is divided among Nandini, Varun, and Sakshi so that Nandini : (Varun + Sakshi) = 1 : 1 and Varun : (Nandini + Sakshi) = 5 : 13. What is Sakshi's share?",
+    "options": [
+      "₹3,950",
+      "₹3,160",
+      "₹11,060",
+      "₹7,110"
+    ],
+    "answer": "₹3,160",
+    "answerIndex": 1,
+    "explanation": "Nandini's fraction = 1/(1+1) = 1/2; Varun's fraction = 5/(5+13) = 5/18.\nSakshi's fraction = 1 − 1/2 − 5/18 = 2/9.\nSakshi's share = ₹3,160."
+  },
+  {
+    "id": "ratio-partnership-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Aditi, Siddharth, and Nikhil share business profits in the ratio 3 : 5 : 3 after donating 5% of the total profit to charity. If Aditi's share is ₹4,560, what was the total profit?",
+    "options": [
+      "₹18,480",
+      "₹16,720",
+      "₹17,600",
+      "₹27,600"
+    ],
+    "answer": "₹17,600",
+    "answerIndex": 2,
+    "explanation": "After 5% charity, 95% of profit P is divided in ratio 3 : 5 : 3 (sum = 11).\nAditi's share = (95/100) × (3/11) × P = ₹4,560.\nSolving gives P = ₹17,600."
+  },
+  {
+    "id": "ratio-partnership-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A wallet contains 255 notes/coins of ₹10, ₹5, and ₹2 worth ₹1,384 in total. The count of ₹10 notes to ₹5 coins is 5 : 2. How many ₹10 notes are there?",
+    "options": [
+      "103",
+      "38",
+      "122",
+      "95"
+    ],
+    "answer": "95",
+    "answerIndex": 3,
+    "explanation": "Let ₹10 and ₹5 counts be 5k and 2k. Then ₹2 count = 255 − 7k.\nValue: 10(5k) + 5(2k) + 2(255 − 7k) = 1384.\nSolving: (46)k = 874 ⇒ k = 19.\nNumber of ₹10 notes = 5 × 19 = 95."
+  },
+  {
+    "id": "ratio-partnership-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The value of a precious stone varies as the square of its weight. When it accidentally breaks into 3 pieces in the weight ratio 2 : 5 : 2, the loss incurred is ₹16,800. Find the original value of the stone.",
+    "options": [
+      "₹28,350",
+      "₹16,800",
+      "₹39,900",
+      "₹11,550"
+    ],
+    "answer": "₹28,350",
+    "answerIndex": 0,
+    "explanation": "Total weight parts = 9. Loss proportion = (81 − 33) / 81 = 48 / 81.\nOriginal value = ₹16,800 × 81 ÷ 48 = ₹28,350."
+  },
+  {
+    "id": "ratio-partnership-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Pankaj starts a firm with ₹30,000. Mansi joins 3 months later with ₹70,000, and Sneha joins 6 months after the start with ₹70,000. At year-end, Pankaj's profit share is ₹12,600 less than Sneha's share. What is the total annual profit?",
+    "options": [
+      "₹207,900",
+      "₹296,100",
+      "₹396,100",
+      "₹308,700"
+    ],
+    "answer": "₹296,100",
+    "answerIndex": 1,
+    "explanation": "Capital-months ratio: 30,000×12 : 70,000×9 : 70,000×6 = 12 : 21 : 14 (sum = 47).\n|Pankaj − Sneha| = 2 parts = ₹12,600 ⇒ 1 part = ₹6,300.\nTotal profit = 47 × ₹6,300 = ₹296,100."
+  },
+  {
+    "id": "ratio-partnership-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Redistribution Ratio Shift",
+    "question": "Money held by Pooja, Manish, and Omkar is in the ratio 9 : 7 : 6. Pooja gives ₹200 to Manish, and then Manish gives ₹200 to Omkar. If the new ratio of their amounts becomes 35 : 28 : 25, how much did Pooja initially have?",
+    "options": [
+      "₹7,400",
+      "₹5,600",
+      "₹7,000",
+      "₹7,200"
+    ],
+    "answer": "₹7,200",
+    "answerIndex": 3,
+    "explanation": "Initial amounts: 9k, 7k, 6k. Final amounts: 9k − 200, 7k + 0, 6k + 200.\nComparing Pooja and Omkar: (9k − 200) / (6k + 200) = 35 / 25.\nCross-multiplying gives k = ₹800. Hence Pooja initially had 9 × ₹800 = ₹7,200."
+  },
+  {
+    "id": "ratio-partnership-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Sandeep starts a business with ₹60,000; after 3 months he adds ₹10,000, and 4 months later withdraws ₹10,000. Ishaan invests ₹80,000 from the start but withdraws ₹10,000 after 6 months. Simran joins after 4 months with ₹70,000 and adds ₹20,000 after 4 months of joining. If the year-end profit is ₹207,000, find the difference between the highest and lowest profit shares.",
+    "options": [
+      "₹149,400",
+      "₹81,000",
+      "₹57,600",
+      "₹23,400"
+    ],
+    "answer": "₹23,400",
+    "answerIndex": 3,
+    "explanation": "Compute capital-months (in ₹):\nSandeep: 60,000×3 + 70,000×4 + 60,000×5 = 760,000\nIshaan: 80,000×6 + 70,000×6 = 900,000\nSimran: 70,000×4 + 90,000×4 = 640,000\nRatio = 38 : 45 : 32 (sum = 115). 1 part = ₹1,800.\nHence the difference between the highest and lowest profit shares = ₹23,400."
+  },
+  {
+    "id": "ratio-partnership-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Kavya and Abhishek invest ₹100,000 and ₹75,000 in a startup. Kavya, being the active partner, receives 25% of the total annual profit as management fee, and the remaining profit is divided in the ratio of their capitals. If the annual profit is ₹33,600, what is Kavya's total receipt?",
+    "options": [
+      "₹10,800",
+      "₹22,800",
+      "₹14,400",
+      "₹19,200"
+    ],
+    "answer": "₹22,800",
+    "answerIndex": 1,
+    "explanation": "Management fee to Kavya = 25% of ₹33,600 = ₹8,400.\nRemaining profit = ₹25,200, shared in ratio 4 : 3 (sum = 7).\nKavya's capital share = (4/7) × ₹25,200 = ₹14,400.\nTotal received by Kavya = ₹8,400 + ₹14,400 = ₹22,800."
+  },
+  {
+    "id": "ratio-partnership-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Sakshi invests ₹60,000 at the beginning of a year. After 6 months, Shruti joins the venture. At year-end, they share the profit in the ratio 12 : 11. How much capital did Shruti invest?",
+    "options": [
+      "₹110,000",
+      "₹55,000",
+      "₹120,000",
+      "₹100,000"
+    ],
+    "answer": "₹110,000",
+    "answerIndex": 0,
+    "explanation": "Shruti's capital x stays for 12 − 6 = 6 months.\n(60,000 × 12) / (x × 6) = 12 / 11 ⇒ x = (60,000 × 12 × 11) ÷ (6 × 12) = ₹110,000."
+  },
+  {
+    "id": "ratio-partnership-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Complex & Harmonic Ratio Division",
+    "question": "A bonus of ₹14,880 is split among Ishaan, Akshay, and Pankaj in the harmonic ratio 1/2 : 1/5 : 1/3. What is Ishaan's share?",
+    "options": [
+      "₹2,976",
+      "₹7,200",
+      "₹4,800",
+      "₹2,880"
+    ],
+    "answer": "₹7,200",
+    "answerIndex": 1,
+    "explanation": "Converting 1/2 : 1/5 : 1/3 via LCM = 30 gives 15 : 6 : 10 (sum = 31).\nIshaan's share = (15/31) × ₹14,880 = ₹7,200."
+  },
+  {
+    "id": "ratio-partnership-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Charity Deduction & Profit Guarantee",
+    "question": "Pranav, Chetan, and Anjali share profits in the ratio 5 : 5 : 2. Anjali is guaranteed a minimum share of ₹15,400, with any shortfall borne by Pranav and Chetan in their mutual profit ratio (5 : 5). If total profit is ₹70,800, what is Pranav's final share?",
+    "options": [
+      "₹27,700",
+      "₹26,700",
+      "₹29,500",
+      "₹25,900"
+    ],
+    "answer": "₹27,700",
+    "answerIndex": 0,
+    "explanation": "Initial shares: ₹29,500, ₹29,500, ₹11,800.\nShortfall to Anjali = ₹15,400 − ₹11,800 = ₹3,600.\nPranav bears (5/10) × ₹3,600 = ₹1,800.\nPranav's final share = ₹29,500 − ₹1,800 = ₹27,700."
+  },
+  {
+    "id": "ratio-partnership-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "3-Denomination Coin Constraints",
+    "question": "A box holds ₹1, 50 paise, and 25 paise coins whose values are in the ratio 2 : 1 : 1. Given 120 total coins, how many 25 paise coins are there?",
+    "options": [
+      "70",
+      "15",
+      "30",
+      "60"
+    ],
+    "answer": "60",
+    "answerIndex": 3,
+    "explanation": "Count ratio = 2 : 2 : 4 (sum = 8).\n25 paise coins = (4/8) × 120 = 60."
+  },
+  {
+    "id": "ratio-partnership-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Compound Variation (Square / Root Law)",
+    "question": "The value of a precious stone varies as the square of its weight. When it accidentally breaks into 3 pieces in the weight ratio 3 : 3 : 2, the loss incurred is ₹26,040. Find the original value of the stone.",
+    "options": [
+      "₹13,640",
+      "₹26,040",
+      "₹53,320",
+      "₹39,680"
+    ],
+    "answer": "₹39,680",
+    "answerIndex": 3,
+    "explanation": "Total weight parts = 8. Loss proportion = (64 − 22) / 64 = 42 / 64.\nOriginal value = ₹26,040 × 64 ÷ 42 = ₹39,680."
+  },
+  {
+    "id": "ratio-partnership-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Staggered Entry Partnership",
+    "question": "Rohan starts a firm with ₹50,000. Dev joins 4 months later with ₹30,000, and Tejas joins 7 months after the start with ₹40,000. At year-end, Rohan's profit share is ₹44,000 more than Tejas's share. What is the total annual profit?",
+    "options": [
+      "₹114,400",
+      "₹124,400",
+      "₹92,400",
+      "₹158,400"
+    ],
+    "answer": "₹114,400",
+    "answerIndex": 0,
+    "explanation": "Capital-months ratio: 50,000×12 : 30,000×8 : 40,000×5 = 15 : 6 : 5 (sum = 26).\n|Rohan − Tejas| = 10 parts = ₹44,000 ⇒ 1 part = ₹4,400.\nTotal profit = 26 × ₹4,400 = ₹114,400."
+  },
+  {
+    "id": "ratio-partnership-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Dynamic 3-Partner Capital Changes",
+    "question": "Komal starts a business with ₹60,000; after 4 months she adds ₹10,000, and 4 months later withdraws ₹10,000. Aishwarya invests ₹40,000 from the start but withdraws ₹10,000 after 5 months. Rohan joins after 3 months with ₹60,000 and adds ₹10,000 after 5 months of joining. If the year-end profit is ₹490,000, find the difference between the highest and lowest profit shares.",
+    "options": [
+      "₹327,600",
+      "₹212,800",
+      "₹114,800",
+      "₹98,000"
+    ],
+    "answer": "₹98,000",
+    "answerIndex": 3,
+    "explanation": "Compute capital-months (in ₹):\nKomal: 60,000×4 + 70,000×4 + 60,000×4 = 760,000\nAishwarya: 40,000×5 + 30,000×7 = 410,000\nRohan: 60,000×5 + 70,000×4 = 580,000\nRatio = 76 : 41 : 58 (sum = 175). 1 part = ₹2,800.\nHence the difference between the highest and lowest profit shares = ₹98,000."
+  },
+  {
+    "id": "ratio-partnership-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Working Partner Management Share",
+    "question": "Priya and Siddharth invest ₹100,000 and ₹75,000 respectively. Priya is a working partner and receives 25% of the profit as salary; the balance is split in their capital ratio. If Priya receives ₹15,200 in total, what was the total profit?",
+    "options": [
+      "₹22,400",
+      "₹16,800",
+      "₹28,000",
+      "₹17,400"
+    ],
+    "answer": "₹22,400",
+    "answerIndex": 0,
+    "explanation": "As a fraction of total profit P, Priya receives 25/100 + (75/100)×(4/7) = 19/28 of P.\nSetting 19/28·P = ₹15,200 gives P = ₹22,400."
+  },
+  {
+    "id": "ratio-partnership-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Ratio, Proportion and Partnership",
+    "difficulty": "hard",
+    "subtopic": "Reverse-Engineering Capital/Time",
+    "question": "Nitin starts a business with ₹60,000. After some months, Bhavna joins as a silent partner with ₹50,000. At the end of 1 year, profits are divided in the ratio 8 : 5. After how many months from the start did Bhavna join?",
+    "options": [
+      "2",
+      "4",
+      "9",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "Suppose Bhavna stayed for t months. Then (60,000 × 12) / (50,000 × t) = 8 / 5.\nSolving gives t = 9 months.\nHence Bhavna joined after 12 − 9 = 3 months."
+  }
+]

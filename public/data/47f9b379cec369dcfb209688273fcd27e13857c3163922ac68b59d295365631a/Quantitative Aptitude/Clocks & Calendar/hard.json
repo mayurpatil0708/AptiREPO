@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "clocks-calendar-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 5:00 and 6:00 do the hands of a clock form an angle of 30° for the second time?",
+    "options": [
+      "33 8/11 min past 5",
+      "31 8/11 min past 5",
+      "21 9/11 min past 5",
+      "32 8/11 min past 5"
+    ],
+    "answer": "32 8/11 min past 5",
+    "answerIndex": 3,
+    "explanation": "Solving |30×5 - (11/2)M| = 30° (mod 360°) gives M = 360/11 = 32 8/11 min past 5 → 32 8/11 min past 5."
+  },
+  {
+    "id": "clocks-calendar-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 62 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "loses 80 80/341 min",
+      "gains 80 80/341 min",
+      "gains 90 80/341 min",
+      "gains 82 10/11 min"
+    ],
+    "answer": "gains 80 80/341 min",
+    "answerIndex": 1,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 62 min it gains |720/11 - 62| = 3 5/11 min. Over 24h (1440 min): 3 5/11 × (1440/62) = 80 80/341 min (gains)."
+  },
+  {
+    "id": "clocks-calendar-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Clock A gains 2 min every hour and Clock B loses 9 min every hour. Both are set correctly together at noon. After how many days will BOTH simultaneously display the exact CORRECT time again?",
+    "options": [
+      "35 days",
+      "30 days",
+      "15 days",
+      "60 days"
+    ],
+    "answer": "30 days",
+    "answerIndex": 1,
+    "explanation": "Clock A shows correct time every 720/2 = 360 hr; Clock B every 720/9 = 80 hr. LCM = 720 hr = 30 days."
+  },
+  {
+    "id": "clocks-calendar-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 4 November 2173?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Thursday",
+      "Monday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 2,
+    "explanation": "Century odd days up to 2100 = 5. Adding odd days for remaining years and months in 2173 gives Thursday."
+  },
+  {
+    "id": "clocks-calendar-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 24 seconds to strike 5 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 11 times?",
+    "options": [
+      "60",
+      "66",
+      "54",
+      "53"
+    ],
+    "answer": "60",
+    "answerIndex": 0,
+    "explanation": "5 strikes have 4 intervals, so each interval = 24/4 = 6 s. 11 strikes have 10 intervals → 10 × 6 = 60 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 2nd Monday of August 2017?",
+    "options": [
+      "14",
+      "7",
+      "21",
+      "15"
+    ],
+    "answer": "14",
+    "answerIndex": 0,
+    "explanation": "1 August 2017 is a Tuesday. All Mondays fall on: 7, 14, 21, 28. Thus the 2nd Monday is 14 August."
+  },
+  {
+    "id": "clocks-calendar-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the leap year 2008, which of the following months begins on the EXACT same day of the week as February?",
+    "options": [
+      "June",
+      "November",
+      "August",
+      "September"
+    ],
+    "answer": "August",
+    "answerIndex": 2,
+    "explanation": "1 February 2008 falls on a Friday. Among the choices, only August also starts on Friday."
+  },
+  {
+    "id": "clocks-calendar-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 6:00 and 7:00 is the minute hand exactly 4 minute-spaces ahead of the hour hand?",
+    "options": [
+      "37 1/11 min past 6",
+      "38 1/11 min past 6",
+      "36 1/11 min past 6",
+      "37 3/11 min past 6"
+    ],
+    "answer": "37 1/11 min past 6",
+    "answerIndex": 0,
+    "explanation": "4 minute-spaces = 24°. Solving (11/2)M - 30×6 = +24° (mod 360°) gives M = 37 1/11 min past 6 → 37 1/11 min past 6."
+  },
+  {
+    "id": "clocks-calendar-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century Leap Count",
+    "question": "How many leap years occur between the years 1800 and 2050 (both inclusive)?",
+    "options": [
+      "61",
+      "60",
+      "63",
+      "62"
+    ],
+    "answer": "61",
+    "answerIndex": 0,
+    "explanation": "Count multiples of 4 in [1800, 2050], exclude century years not divisible by 400 (like 1700, 1800, 1900, 2100, 2200, 2300). Exact count = 61."
+  },
+  {
+    "id": "clocks-calendar-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 4 o'clock and 5 o'clock and returns between 10 o'clock and 11 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he leave home?",
+    "options": [
+      "53 4/143 min past 4",
+      "52 4/143 min past 4",
+      "52 15/143 min past 4",
+      "24 48/143 min past 4"
+    ],
+    "answer": "52 4/143 min past 4",
+    "answerIndex": 1,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×10+4)/143 = 52 4/143 min past 4, m₂ = 60(12×4+10)/143 = 24 48/143 min past 10. So leave home: 52 4/143 min past 4."
+  },
+  {
+    "id": "clocks-calendar-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 9:00 and 10:00 do the hands of a clock form an angle of 60°?",
+    "options": [
+      "38 4/11 min past 9",
+      "38 2/11 min past 9",
+      "37 2/11 min past 9",
+      "39 2/11 min past 9"
+    ],
+    "answer": "38 2/11 min past 9",
+    "answerIndex": 1,
+    "explanation": "Solving |30×9 - (11/2)M| = 60° (mod 360°) gives M = 420/11 = 38 2/11 min past 9 → 38 2/11 min past 9."
+  },
+  {
+    "id": "clocks-calendar-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Slow-to-Fast Clock",
+    "question": "A clock which gains uniformly is 4 minutes slow at 12:00 PM on Thursday, and 6 minutes fast at 12:00 PM on Tuesday (120 hours later). When did it show the exact correct time?",
+    "options": [
+      "Saturday 12:00 PM",
+      "Sunday 12:00 PM",
+      "Saturday 2:00 PM",
+      "Saturday 10:00 PM"
+    ],
+    "answer": "Saturday 12:00 PM",
+    "answerIndex": 0,
+    "explanation": "Total gain of 4 + 6 = 10 min takes 120 hours. Time to gain 4 min = 120 × 4/10 = 48 hours after start → Saturday 12:00 PM."
+  },
+  {
+    "id": "clocks-calendar-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 60 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "gains 130 10/11 min",
+      "loses 134 10/11 min",
+      "loses 130 10/11 min",
+      "gains 140 10/11 min"
+    ],
+    "answer": "gains 130 10/11 min",
+    "answerIndex": 0,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 60 min it gains |720/11 - 60| = 5 5/11 min. Over 24h (1440 min): 5 5/11 × (1440/60) = 130 10/11 min (gains)."
+  },
+  {
+    "id": "clocks-calendar-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Clock A gains 5 min every hour and Clock B loses 8 min every hour. Both are set correctly together at noon. After how many days will BOTH simultaneously display the exact CORRECT time again?",
+    "options": [
+      "15 days",
+      "35 days",
+      "30 days",
+      "60 days"
+    ],
+    "answer": "30 days",
+    "answerIndex": 2,
+    "explanation": "Clock A shows correct time every 720/5 = 144 hr; Clock B every 720/8 = 90 hr. LCM = 720 hr = 30 days."
+  },
+  {
+    "id": "clocks-calendar-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 17 January 2158?",
+    "options": [
+      "Tuesday",
+      "Saturday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "Century odd days up to 2100 = 5. Adding odd days for remaining years and months in 2158 gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 35 seconds to strike 8 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 12 times?",
+    "options": [
+      "60",
+      "55",
+      "50",
+      "52"
+    ],
+    "answer": "55",
+    "answerIndex": 1,
+    "explanation": "8 strikes have 7 intervals, so each interval = 35/7 = 5 s. 12 strikes have 11 intervals → 11 × 5 = 55 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 4th Wednesday of February 2008?",
+    "options": [
+      "13",
+      "27",
+      "28",
+      "20"
+    ],
+    "answer": "27",
+    "answerIndex": 1,
+    "explanation": "1 February 2008 is a Friday. All Wednesdays fall on: 6, 13, 20, 27. Thus the 4th Wednesday is 27 February."
+  },
+  {
+    "id": "clocks-calendar-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 2010, which of the following months begins on the EXACT same day of the week as April?",
+    "options": [
+      "June",
+      "July",
+      "November",
+      "December"
+    ],
+    "answer": "July",
+    "answerIndex": 1,
+    "explanation": "1 April 2010 falls on a Thursday. Among the choices, only July also starts on Thursday."
+  },
+  {
+    "id": "clocks-calendar-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 5:00 and 6:00 is the minute hand exactly 7 minute-spaces behind the hour hand?",
+    "options": [
+      "20 7/11 min past 5",
+      "19 9/11 min past 5",
+      "18 7/11 min past 5",
+      "19 7/11 min past 5"
+    ],
+    "answer": "19 7/11 min past 5",
+    "answerIndex": 3,
+    "explanation": "7 minute-spaces = 42°. Solving (11/2)M - 30×5 = -42° (mod 360°) gives M = 19 7/11 min past 5 → 19 7/11 min past 5."
+  },
+  {
+    "id": "clocks-calendar-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century Leap Count",
+    "question": "How many leap years occur between the years 1896 and 2096 (both inclusive)?",
+    "options": [
+      "51",
+      "52",
+      "50",
+      "49"
+    ],
+    "answer": "50",
+    "answerIndex": 2,
+    "explanation": "Count multiples of 4 in [1896, 2096], exclude century years not divisible by 400 (like 1700, 1800, 1900, 2100, 2200, 2300). Exact count = 50."
+  },
+  {
+    "id": "clocks-calendar-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 8 o'clock and 9 o'clock and returns between 11 o'clock and 12 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he return home?",
+    "options": [
+      "45 128/143 min past 11",
+      "58 106/143 min past 11",
+      "44 139/143 min past 11",
+      "44 128/143 min past 11"
+    ],
+    "answer": "44 128/143 min past 11",
+    "answerIndex": 3,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×11+8)/143 = 58 106/143 min past 8, m₂ = 60(12×8+11)/143 = 44 128/143 min past 11. So return home: 44 128/143 min past 11."
+  },
+  {
+    "id": "clocks-calendar-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 5:00 and 6:00 do the hands of a clock form an angle of 120° for the second time?",
+    "options": [
+      "5 5/11 min past 5",
+      "49 1/11 min past 5",
+      "50 1/11 min past 5",
+      "48 1/11 min past 5"
+    ],
+    "answer": "49 1/11 min past 5",
+    "answerIndex": 1,
+    "explanation": "Solving |30×5 - (11/2)M| = 120° (mod 360°) gives M = 540/11 = 49 1/11 min past 5 → 49 1/11 min past 5."
+  },
+  {
+    "id": "clocks-calendar-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 63 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "gains 58 10/11 min",
+      "gains 56 8/77 min",
+      "gains 66 8/77 min",
+      "loses 56 8/77 min"
+    ],
+    "answer": "gains 56 8/77 min",
+    "answerIndex": 1,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 63 min it gains |720/11 - 63| = 2 5/11 min. Over 24h (1440 min): 2 5/11 × (1440/63) = 56 8/77 min (gains)."
+  },
+  {
+    "id": "clocks-calendar-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Clock A gains 6 min every hour and Clock B loses 4 min every hour. Both are set correctly together at noon. After how many days will BOTH simultaneously display the exact CORRECT time again?",
+    "options": [
+      "30 days",
+      "20 days",
+      "7 1/2 days",
+      "15 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 3,
+    "explanation": "Clock A shows correct time every 720/6 = 120 hr; Clock B every 720/4 = 180 hr. LCM = 360 hr = 15 days."
+  },
+  {
+    "id": "clocks-calendar-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 29 June 1653?",
+    "options": [
+      "Saturday",
+      "Wednesday",
+      "Thursday",
+      "Sunday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 3,
+    "explanation": "Century odd days up to 1600 = 0. Adding odd days for remaining years and months in 1653 gives Sunday."
+  },
+  {
+    "id": "clocks-calendar-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the last Friday of January 1991?",
+    "options": [
+      "25",
+      "11",
+      "18",
+      "26"
+    ],
+    "answer": "25",
+    "answerIndex": 0,
+    "explanation": "1 January 1991 is a Tuesday. All Fridays fall on: 4, 11, 18, 25. Thus the last Friday is 25 January."
+  },
+  {
+    "id": "clocks-calendar-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 2018, which of the following months begins on the EXACT same day of the week as March?",
+    "options": [
+      "November",
+      "January",
+      "September",
+      "May"
+    ],
+    "answer": "November",
+    "answerIndex": 0,
+    "explanation": "1 March 2018 falls on a Thursday. Among the choices, only November also starts on Thursday."
+  },
+  {
+    "id": "clocks-calendar-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 2:00 and 3:00 is the minute hand exactly 10 minute-spaces ahead of the hour hand?",
+    "options": [
+      "21 9/11 min past 2",
+      "2:22",
+      "22 9/11 min past 2",
+      "20 9/11 min past 2"
+    ],
+    "answer": "21 9/11 min past 2",
+    "answerIndex": 0,
+    "explanation": "10 minute-spaces = 60°. Solving (11/2)M - 30×2 = +60° (mod 360°) gives M = 21 9/11 min past 2 → 21 9/11 min past 2."
+  },
+  {
+    "id": "clocks-calendar-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century Leap Count",
+    "question": "How many leap years occur between the years 2050 and 2150 (both inclusive)?",
+    "options": [
+      "25",
+      "26",
+      "24",
+      "23"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Count multiples of 4 in [2050, 2150], exclude century years not divisible by 400 (like 1700, 1800, 1900, 2100, 2200, 2300). Exact count = 24."
+  },
+  {
+    "id": "clocks-calendar-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 9 o'clock and 10 o'clock and returns between 10 o'clock and 11 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he return home?",
+    "options": [
+      "49 84/143 min past 10",
+      "54 18/143 min past 10",
+      "49 73/143 min past 10",
+      "50 73/143 min past 10"
+    ],
+    "answer": "49 73/143 min past 10",
+    "answerIndex": 2,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×10+9)/143 = 54 18/143 min past 9, m₂ = 60(12×9+10)/143 = 49 73/143 min past 10. So return home: 49 73/143 min past 10."
+  },
+  {
+    "id": "clocks-calendar-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 9:00 and 10:00 do the hands of a clock form an angle of 150° for the first time?",
+    "options": [
+      "9 10/11 min past 9",
+      "21 9/11 min past 9",
+      "10 10/11 min past 9",
+      "11 10/11 min past 9"
+    ],
+    "answer": "10 10/11 min past 9",
+    "answerIndex": 2,
+    "explanation": "Solving |30×9 - (11/2)M| = 150° (mod 360°) gives M = 120/11 = 10 10/11 min past 9 → 10 10/11 min past 9."
+  },
+  {
+    "id": "clocks-calendar-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 64 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "gains 42 8/11 min",
+      "gains 32 8/11 min",
+      "loses 32 8/11 min",
+      "gains 34 10/11 min"
+    ],
+    "answer": "gains 32 8/11 min",
+    "answerIndex": 1,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 64 min it gains |720/11 - 64| = 1 5/11 min. Over 24h (1440 min): 1 5/11 × (1440/64) = 32 8/11 min (gains)."
+  },
+  {
+    "id": "clocks-calendar-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Two 12-hour clocks A and B are synchronized at 12:00. Clock A gains 5 min/hr and Clock B loses 5 min/hr. After how many hours will both clocks show the exact same time again?",
+    "options": [
+      "144 hours",
+      "36 hours",
+      "72 hours",
+      "84 hours"
+    ],
+    "answer": "72 hours",
+    "answerIndex": 2,
+    "explanation": "Relative drift = 5 + 5 = 10 min/hr. They match again at 720 min apart: 720 / 10 = 72 hours."
+  },
+  {
+    "id": "clocks-calendar-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 7 June 1650?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Sunday",
+      "Saturday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "Century odd days up to 1600 = 0. Adding odd days for remaining years and months in 1650 gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 24 seconds to strike 7 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 12 times?",
+    "options": [
+      "40",
+      "44",
+      "48",
+      "41"
+    ],
+    "answer": "44",
+    "answerIndex": 1,
+    "explanation": "7 strikes have 6 intervals, so each interval = 24/6 = 4 s. 12 strikes have 11 intervals → 11 × 4 = 44 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 4th Tuesday of July 2029?",
+    "options": [
+      "17",
+      "24",
+      "31",
+      "25"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "1 July 2029 is a Sunday. All Tuesdays fall on: 3, 10, 17, 24, 31. Thus the 4th Tuesday is 24 July."
+  },
+  {
+    "id": "clocks-calendar-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 2015, which of the following months begins on the EXACT same day of the week as January?",
+    "options": [
+      "December",
+      "May",
+      "November",
+      "October"
+    ],
+    "answer": "October",
+    "answerIndex": 3,
+    "explanation": "1 January 2015 falls on a Thursday. Among the choices, only October also starts on Thursday."
+  },
+  {
+    "id": "clocks-calendar-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Multi-Day Faulty Clock",
+    "question": "A clock loses 10 minutes in every 24 true hours. It is set right at 6:00 AM on Tuesday. When the clock shows 2:00 PM on Saturday (104 clock hours later), what is the exact TRUE time?",
+    "options": [
+      "Saturday 41 7/11 min past 2 PM",
+      "Saturday 43 7/11 min past 2 PM",
+      "Saturday 45 7/11 min past 2 PM",
+      "Saturday 3:43 PM"
+    ],
+    "answer": "Saturday 43 7/11 min past 2 PM",
+    "answerIndex": 1,
+    "explanation": "Clock rate = 23 5/6 clock hr per 24 true hr. True elapsed = 104 / (143/144) hr → Saturday 43 7/11 min past 2 PM."
+  },
+  {
+    "id": "clocks-calendar-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Last Day of Century",
+    "question": "Which of the following days of the week CANNOT be the last day of a Gregorian century (e.g., 31 Dec 1700, 1800, 1900, 2000, ...)?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Sunday",
+      "Friday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 0,
+    "explanation": "Century odd days cycle as 5 (Fri), 3 (Wed), 1 (Mon), 0 (Sun). Therefore Tuesday, Thursday, and Saturday can never end a century."
+  },
+  {
+    "id": "clocks-calendar-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 9 o'clock and 10 o'clock and returns between 11 o'clock and 12 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he return home?",
+    "options": [
+      "59 23/143 min past 11",
+      "49 133/143 min past 11",
+      "50 1/143 min past 11",
+      "50 133/143 min past 11"
+    ],
+    "answer": "49 133/143 min past 11",
+    "answerIndex": 1,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×11+9)/143 = 59 23/143 min past 9, m₂ = 60(12×9+11)/143 = 49 133/143 min past 11. So return home: 49 133/143 min past 11."
+  },
+  {
+    "id": "clocks-calendar-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 11:00 and 12:00 do the hands of a clock form an angle of 75° for the second time?",
+    "options": [
+      "8 2/11 min past 11",
+      "47 4/11 min past 11",
+      "46 4/11 min past 11",
+      "45 4/11 min past 11"
+    ],
+    "answer": "46 4/11 min past 11",
+    "answerIndex": 2,
+    "explanation": "Solving |30×11 - (11/2)M| = 75° (mod 360°) gives M = 510/11 = 46 4/11 min past 11 → 46 4/11 min past 11."
+  },
+  {
+    "id": "clocks-calendar-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Slow-to-Fast Clock",
+    "question": "A clock which gains uniformly is 5 minutes slow at 12:00 PM on Friday, and 7 minutes fast at 12:00 PM on Monday (72 hours later). When did it show the exact correct time?",
+    "options": [
+      "Saturday 6:00 PM",
+      "Sunday 6:00 PM",
+      "Saturday 8:00 PM",
+      "Saturday 4:00 PM"
+    ],
+    "answer": "Saturday 6:00 PM",
+    "answerIndex": 0,
+    "explanation": "Total gain of 5 + 7 = 12 min takes 72 hours. Time to gain 5 min = 72 × 5/12 = 30 hours after start → Saturday 6:00 PM."
+  },
+  {
+    "id": "clocks-calendar-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 70 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "loses 93 39/77 min",
+      "loses 109 1/11 min",
+      "loses 103 39/77 min",
+      "gains 93 39/77 min"
+    ],
+    "answer": "loses 93 39/77 min",
+    "answerIndex": 0,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 70 min it loses |720/11 - 70| = 4 6/11 min. Over 24h (1440 min): 4 6/11 × (1440/70) = 93 39/77 min (loses)."
+  },
+  {
+    "id": "clocks-calendar-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Clock A gains 6 min every hour and Clock B loses 20 min every hour. Both are set correctly together at noon. After how many days will BOTH simultaneously display the exact CORRECT time again?",
+    "options": [
+      "15 days",
+      "20 days",
+      "30 days",
+      "7 1/2 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 0,
+    "explanation": "Clock A shows correct time every 720/6 = 120 hr; Clock B every 720/20 = 36 hr. LCM = 360 hr = 15 days."
+  },
+  {
+    "id": "clocks-calendar-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 27 August 2217?",
+    "options": [
+      "Friday",
+      "Tuesday",
+      "Monday",
+      "Wednesday"
+    ],
+    "answer": "Wednesday",
+    "answerIndex": 3,
+    "explanation": "Century odd days up to 2200 = 3. Adding odd days for remaining years and months in 2217 gives Wednesday."
+  },
+  {
+    "id": "clocks-calendar-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 30 seconds to strike 6 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 12 times?",
+    "options": [
+      "66",
+      "60",
+      "68",
+      "72"
+    ],
+    "answer": "66",
+    "answerIndex": 0,
+    "explanation": "6 strikes have 5 intervals, so each interval = 30/5 = 6 s. 12 strikes have 11 intervals → 11 × 6 = 66 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the last Monday of April 2003?",
+    "options": [
+      "21",
+      "14",
+      "29",
+      "28"
+    ],
+    "answer": "28",
+    "answerIndex": 3,
+    "explanation": "1 April 2003 is a Tuesday. All Mondays fall on: 7, 14, 21, 28. Thus the last Monday is 28 April."
+  },
+  {
+    "id": "clocks-calendar-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 1997, which of the following months begins on the EXACT same day of the week as September?",
+    "options": [
+      "March",
+      "June",
+      "December",
+      "October"
+    ],
+    "answer": "December",
+    "answerIndex": 2,
+    "explanation": "1 September 1997 falls on a Monday. Among the choices, only December also starts on Monday."
+  },
+  {
+    "id": "clocks-calendar-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 9:00 and 10:00 is the minute hand exactly 4 minute-spaces ahead of the hour hand?",
+    "options": [
+      "53 5/11 min past 9",
+      "52 5/11 min past 9",
+      "54 5/11 min past 9",
+      "53 7/11 min past 9"
+    ],
+    "answer": "53 5/11 min past 9",
+    "answerIndex": 0,
+    "explanation": "4 minute-spaces = 24°. Solving (11/2)M - 30×9 = +24° (mod 360°) gives M = 53 5/11 min past 9 → 53 5/11 min past 9."
+  },
+  {
+    "id": "clocks-calendar-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century Leap Count",
+    "question": "How many leap years occur between the years 1650 and 1800 (both inclusive)?",
+    "options": [
+      "36",
+      "38",
+      "37",
+      "35"
+    ],
+    "answer": "36",
+    "answerIndex": 0,
+    "explanation": "Count multiples of 4 in [1650, 1800], exclude century years not divisible by 400 (like 1700, 1800, 1900, 2100, 2200, 2300). Exact count = 36."
+  },
+  {
+    "id": "clocks-calendar-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 5 o'clock and 6 o'clock and returns between 9 o'clock and 10 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he return home?",
+    "options": [
+      "29 4/143 min past 9",
+      "28 136/143 min past 9",
+      "47 59/143 min past 9",
+      "29 136/143 min past 9"
+    ],
+    "answer": "28 136/143 min past 9",
+    "answerIndex": 1,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×9+5)/143 = 47 59/143 min past 5, m₂ = 60(12×5+9)/143 = 28 136/143 min past 9. So return home: 28 136/143 min past 9."
+  },
+  {
+    "id": "clocks-calendar-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 5:00 and 6:00 do the hands of a clock form an angle of 120° for the first time?",
+    "options": [
+      "5 5/11 min past 5",
+      "49 1/11 min past 5",
+      "4 5/11 min past 5",
+      "6 5/11 min past 5"
+    ],
+    "answer": "5 5/11 min past 5",
+    "answerIndex": 0,
+    "explanation": "Solving |30×5 - (11/2)M| = 120° (mod 360°) gives M = 60/11 = 5 5/11 min past 5 → 5 5/11 min past 5."
+  },
+  {
+    "id": "clocks-calendar-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 65 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "loses 10 10/143 min",
+      "gains 20 10/143 min",
+      "gains 10 10/11 min",
+      "gains 10 10/143 min"
+    ],
+    "answer": "gains 10 10/143 min",
+    "answerIndex": 3,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 65 min it gains |720/11 - 65| = 5/11 min. Over 24h (1440 min): 5/11 × (1440/65) = 10 10/143 min (gains)."
+  },
+  {
+    "id": "clocks-calendar-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Two 12-hour clocks A and B are set correctly at noon. Clock A gains 5 min/hr while Clock B gains 7 min/hr. After how many hours will they next show the EXACT same time on their dials?",
+    "options": [
+      "372 hours",
+      "360 hours",
+      "180 hours",
+      "720 hours"
+    ],
+    "answer": "360 hours",
+    "answerIndex": 1,
+    "explanation": "Relative drift = |5 - 7| = 2 min/hr. They agree again when difference reaches 12 hours (720 min): 720 / 2 = 360 hours."
+  },
+  {
+    "id": "clocks-calendar-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 18 June 2051?",
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": "Sunday",
+    "answerIndex": 2,
+    "explanation": "Century odd days up to 2000 = 0. Adding odd days for remaining years and months in 2051 gives Sunday."
+  },
+  {
+    "id": "clocks-calendar-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 18 seconds to strike 4 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 9 times?",
+    "options": [
+      "48",
+      "40",
+      "42",
+      "54"
+    ],
+    "answer": "48",
+    "answerIndex": 0,
+    "explanation": "4 strikes have 3 intervals, so each interval = 18/3 = 6 s. 9 strikes have 8 intervals → 8 × 6 = 48 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 2nd Sunday of February 2016?",
+    "options": [
+      "7",
+      "21",
+      "14",
+      "15"
+    ],
+    "answer": "14",
+    "answerIndex": 2,
+    "explanation": "1 February 2016 is a Monday. All Sundays fall on: 7, 14, 21, 28. Thus the 2nd Sunday is 14 February."
+  },
+  {
+    "id": "clocks-calendar-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 2033, which of the following months begins on the EXACT same day of the week as January?",
+    "options": [
+      "June",
+      "February",
+      "October",
+      "March"
+    ],
+    "answer": "October",
+    "answerIndex": 2,
+    "explanation": "1 January 2033 falls on a Saturday. Among the choices, only October also starts on Saturday."
+  },
+  {
+    "id": "clocks-calendar-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 7:00 and 8:00 is the minute hand exactly 8 minute-spaces ahead of the hour hand?",
+    "options": [
+      "46 10/11 min past 7",
+      "47 10/11 min past 7",
+      "45 10/11 min past 7",
+      "47 1/11 min past 7"
+    ],
+    "answer": "46 10/11 min past 7",
+    "answerIndex": 0,
+    "explanation": "8 minute-spaces = 48°. Solving (11/2)M - 30×7 = +48° (mod 360°) gives M = 46 10/11 min past 7 → 46 10/11 min past 7."
+  },
+  {
+    "id": "clocks-calendar-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century Leap Count",
+    "question": "How many leap years occur between the years 1850 and 1950 (both inclusive)?",
+    "options": [
+      "26",
+      "24",
+      "23",
+      "25"
+    ],
+    "answer": "24",
+    "answerIndex": 1,
+    "explanation": "Count multiples of 4 in [1850, 1950], exclude century years not divisible by 400 (like 1700, 1800, 1900, 2100, 2200, 2300). Exact count = 24."
+  },
+  {
+    "id": "clocks-calendar-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 7 o'clock and 8 o'clock and returns between 11 o'clock and 12 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he return home?",
+    "options": [
+      "39 123/143 min past 11",
+      "58 46/143 min past 11",
+      "40 123/143 min past 11",
+      "39 134/143 min past 11"
+    ],
+    "answer": "39 123/143 min past 11",
+    "answerIndex": 0,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×11+7)/143 = 58 46/143 min past 7, m₂ = 60(12×7+11)/143 = 39 123/143 min past 11. So return home: 39 123/143 min past 11."
+  },
+  {
+    "id": "clocks-calendar-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 8:00 and 9:00 do the hands of a clock form an angle of 75° for the second time?",
+    "options": [
+      "56 3/11 min past 8",
+      "58 3/11 min past 8",
+      "8:30",
+      "57 3/11 min past 8"
+    ],
+    "answer": "57 3/11 min past 8",
+    "answerIndex": 3,
+    "explanation": "Solving |30×8 - (11/2)M| = 75° (mod 360°) gives M = 630/11 = 57 3/11 min past 8 → 57 3/11 min past 8."
+  },
+  {
+    "id": "clocks-calendar-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Slow-to-Fast Clock",
+    "question": "A clock which gains uniformly is 7 minutes slow at 8:00 AM on Friday, and 5 minutes fast at 8:00 AM on Wednesday (120 hours later). When did it show the exact correct time?",
+    "options": [
+      "Tuesday 6:00 AM",
+      "Monday 4:00 AM",
+      "Monday 6:00 AM",
+      "Monday 8:00 AM"
+    ],
+    "answer": "Monday 6:00 AM",
+    "answerIndex": 2,
+    "explanation": "Total gain of 7 + 5 = 12 min takes 120 hours. Time to gain 7 min = 120 × 7/12 = 70 hours after start → Monday 6:00 AM."
+  },
+  {
+    "id": "clocks-calendar-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Hand Overtake Gain/Loss",
+    "question": "In a defective clock, the minute hand overtakes the hour hand at intervals of 68 minutes of correct time. How much does the clock gain or lose in 24 hours?",
+    "options": [
+      "loses 63 169/187 min",
+      "gains 53 169/187 min",
+      "loses 53 169/187 min",
+      "loses 61 1/11 min"
+    ],
+    "answer": "loses 53 169/187 min",
+    "answerIndex": 2,
+    "explanation": "In a true clock, hands coincide every 65 5/11 (720/11) min. In 68 min it loses |720/11 - 68| = 2 6/11 min. Over 24h (1440 min): 2 6/11 × (1440/68) = 53 169/187 min (loses)."
+  },
+  {
+    "id": "clocks-calendar-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 26 March 1772?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 1,
+    "explanation": "Century odd days up to 1700 = 5. Adding odd days for remaining years and months in 1772 gives Thursday."
+  },
+  {
+    "id": "clocks-calendar-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 49 seconds to strike 8 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 13 times?",
+    "options": [
+      "77",
+      "84",
+      "80",
+      "91"
+    ],
+    "answer": "84",
+    "answerIndex": 1,
+    "explanation": "8 strikes have 7 intervals, so each interval = 49/7 = 7 s. 13 strikes have 12 intervals → 12 × 7 = 84 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 2nd Saturday of April 2016?",
+    "options": [
+      "16",
+      "9",
+      "2",
+      "10"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "1 April 2016 is a Friday. All Saturdays fall on: 2, 9, 16, 23, 30. Thus the 2nd Saturday is 9 April."
+  },
+  {
+    "id": "clocks-calendar-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 2017, which of the following months begins on the EXACT same day of the week as April?",
+    "options": [
+      "October",
+      "November",
+      "February",
+      "July"
+    ],
+    "answer": "July",
+    "answerIndex": 3,
+    "explanation": "1 April 2017 falls on a Saturday. Among the choices, only July also starts on Saturday."
+  },
+  {
+    "id": "clocks-calendar-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 7:00 and 8:00 is the minute hand exactly 4 minute-spaces ahead of the hour hand?",
+    "options": [
+      "41 6/11 min past 7",
+      "42 8/11 min past 7",
+      "43 6/11 min past 7",
+      "42 6/11 min past 7"
+    ],
+    "answer": "42 6/11 min past 7",
+    "answerIndex": 3,
+    "explanation": "4 minute-spaces = 24°. Solving (11/2)M - 30×7 = +24° (mod 360°) gives M = 42 6/11 min past 7 → 42 6/11 min past 7."
+  },
+  {
+    "id": "clocks-calendar-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 8 o'clock and 9 o'clock and returns between 9 o'clock and 10 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he leave home?",
+    "options": [
+      "49 96/143 min past 8",
+      "44 8/143 min past 8",
+      "48 107/143 min past 8",
+      "48 96/143 min past 8"
+    ],
+    "answer": "48 96/143 min past 8",
+    "answerIndex": 3,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×9+8)/143 = 48 96/143 min past 8, m₂ = 60(12×8+9)/143 = 44 8/143 min past 9. So leave home: 48 96/143 min past 8."
+  },
+  {
+    "id": "clocks-calendar-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 1:00 and 2:00 do the hands of a clock form an angle of 30°?",
+    "options": [
+      "10 10/11 min past 1",
+      "11 1/11 min past 1",
+      "9 10/11 min past 1",
+      "11 10/11 min past 1"
+    ],
+    "answer": "10 10/11 min past 1",
+    "answerIndex": 0,
+    "explanation": "Solving |30×1 - (11/2)M| = 30° (mod 360°) gives M = 120/11 = 10 10/11 min past 1 → 10 10/11 min past 1."
+  },
+  {
+    "id": "clocks-calendar-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Slow-to-Fast Clock",
+    "question": "A clock which gains uniformly is 3 minutes slow at 10:00 AM on Wednesday, and 5 minutes fast at 10:00 AM on Friday (60 hours later). When did it show the exact correct time?",
+    "options": [
+      "Thursday 6:30 AM",
+      "Thursday 10:30 AM",
+      "Friday 8:30 AM",
+      "Thursday 8:30 AM"
+    ],
+    "answer": "Thursday 8:30 AM",
+    "answerIndex": 3,
+    "explanation": "Total gain of 3 + 5 = 8 min takes 60 hours. Time to gain 3 min = 60 × 3/8 = 22 1/2 hours after start → Thursday 8:30 AM."
+  },
+  {
+    "id": "clocks-calendar-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Two 12-hour clocks A and B are set correctly at noon. Clock A gains 2 min/hr while Clock B gains 1 min/hr. After how many hours will they next show the EXACT same time on their dials?",
+    "options": [
+      "360 hours",
+      "732 hours",
+      "720 hours",
+      "1440 hours"
+    ],
+    "answer": "720 hours",
+    "answerIndex": 2,
+    "explanation": "Relative drift = |2 - 1| = 1 min/hr. They agree again when difference reaches 12 hours (720 min): 720 / 1 = 720 hours."
+  },
+  {
+    "id": "clocks-calendar-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 23 December 1846?",
+    "options": [
+      "Wednesday",
+      "Tuesday",
+      "Thursday",
+      "Sunday"
+    ],
+    "answer": "Wednesday",
+    "answerIndex": 0,
+    "explanation": "Century odd days up to 1800 = 3. Adding odd days for remaining years and months in 1846 gives Wednesday."
+  },
+  {
+    "id": "clocks-calendar-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 32 seconds to strike 9 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 11 times?",
+    "options": [
+      "40",
+      "39",
+      "36",
+      "44"
+    ],
+    "answer": "40",
+    "answerIndex": 0,
+    "explanation": "9 strikes have 8 intervals, so each interval = 32/8 = 4 s. 11 strikes have 10 intervals → 10 × 4 = 40 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 3rd Saturday of February 2000?",
+    "options": [
+      "20",
+      "26",
+      "12",
+      "19"
+    ],
+    "answer": "19",
+    "answerIndex": 3,
+    "explanation": "1 February 2000 is a Tuesday. All Saturdays fall on: 5, 12, 19, 26. Thus the 3rd Saturday is 19 February."
+  },
+  {
+    "id": "clocks-calendar-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the leap year 2020, which of the following months begins on the EXACT same day of the week as February?",
+    "options": [
+      "April",
+      "July",
+      "August",
+      "October"
+    ],
+    "answer": "August",
+    "answerIndex": 2,
+    "explanation": "1 February 2020 falls on a Saturday. Among the choices, only August also starts on Saturday."
+  },
+  {
+    "id": "clocks-calendar-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 2 o'clock and 3 o'clock and returns between 8 o'clock and 9 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he leave home?",
+    "options": [
+      "41 28/143 min past 2",
+      "41 17/143 min past 2",
+      "42 17/143 min past 2",
+      "13 61/143 min past 2"
+    ],
+    "answer": "41 17/143 min past 2",
+    "answerIndex": 1,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×8+2)/143 = 41 17/143 min past 2, m₂ = 60(12×2+8)/143 = 13 61/143 min past 8. So leave home: 41 17/143 min past 2."
+  },
+  {
+    "id": "clocks-calendar-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 1:00 and 2:00 do the hands of a clock form an angle of 45°?",
+    "options": [
+      "12 7/11 min past 1",
+      "14 7/11 min past 1",
+      "13 7/11 min past 1",
+      "13 9/11 min past 1"
+    ],
+    "answer": "13 7/11 min past 1",
+    "answerIndex": 2,
+    "explanation": "Solving |30×1 - (11/2)M| = 45° (mod 360°) gives M = 150/11 = 13 7/11 min past 1 → 13 7/11 min past 1."
+  },
+  {
+    "id": "clocks-calendar-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Two 12-hour clocks A and B are synchronized at 12:00. Clock A gains 5 min/hr and Clock B loses 6 min/hr. After how many hours will both clocks show the exact same time again?",
+    "options": [
+      "32 8/11 hours",
+      "130 10/11 hours",
+      "65 5/11 hours",
+      "77 5/11 hours"
+    ],
+    "answer": "65 5/11 hours",
+    "answerIndex": 2,
+    "explanation": "Relative drift = 5 + 6 = 11 min/hr. They match again at 720 min apart: 720 / 11 = 65 5/11 hours."
+  },
+  {
+    "id": "clocks-calendar-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 3 September 2052?",
+    "options": [
+      "Wednesday",
+      "Tuesday",
+      "Sunday",
+      "Thursday"
+    ],
+    "answer": "Tuesday",
+    "answerIndex": 1,
+    "explanation": "Century odd days up to 2000 = 0. Adding odd days for remaining years and months in 2052 gives Tuesday."
+  },
+  {
+    "id": "clocks-calendar-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 28 seconds to strike 5 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 10 times?",
+    "options": [
+      "67",
+      "56",
+      "63",
+      "70"
+    ],
+    "answer": "63",
+    "answerIndex": 2,
+    "explanation": "5 strikes have 4 intervals, so each interval = 28/4 = 7 s. 10 strikes have 9 intervals → 9 × 7 = 63 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 2nd Thursday of February 2013?",
+    "options": [
+      "7",
+      "21",
+      "14",
+      "15"
+    ],
+    "answer": "14",
+    "answerIndex": 2,
+    "explanation": "1 February 2013 is a Friday. All Thursdays fall on: 7, 14, 21, 28. Thus the 2nd Thursday is 14 February."
+  },
+  {
+    "id": "clocks-calendar-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the ordinary year 1999, which of the following months begins on the EXACT same day of the week as March?",
+    "options": [
+      "December",
+      "April",
+      "August",
+      "November"
+    ],
+    "answer": "November",
+    "answerIndex": 3,
+    "explanation": "1 March 1999 falls on a Monday. Among the choices, only November also starts on Monday."
+  },
+  {
+    "id": "clocks-calendar-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 3:00 and 4:00 is the minute hand exactly 12 minute-spaces behind the hour hand?",
+    "options": [
+      "4 3/11 min past 3",
+      "2 3/11 min past 3",
+      "3 5/11 min past 3",
+      "3 3/11 min past 3"
+    ],
+    "answer": "3 3/11 min past 3",
+    "answerIndex": 3,
+    "explanation": "12 minute-spaces = 72°. Solving (11/2)M - 30×3 = -72° (mod 360°) gives M = 3 3/11 min past 3 → 3 3/11 min past 3."
+  },
+  {
+    "id": "clocks-calendar-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 6 o'clock and 7 o'clock and returns between 11 o'clock and 12 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he leave home?",
+    "options": [
+      "58 129/143 min past 6",
+      "57 129/143 min past 6",
+      "57 140/143 min past 6",
+      "34 118/143 min past 6"
+    ],
+    "answer": "57 129/143 min past 6",
+    "answerIndex": 1,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×11+6)/143 = 57 129/143 min past 6, m₂ = 60(12×6+11)/143 = 34 118/143 min past 11. So leave home: 57 129/143 min past 6."
+  },
+  {
+    "id": "clocks-calendar-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Arbitrary Clock Angle Time",
+    "question": "At what exact time between 4:00 and 5:00 do the hands of a clock form an angle of 60° for the second time?",
+    "options": [
+      "31 8/11 min past 4",
+      "10 10/11 min past 4",
+      "33 8/11 min past 4",
+      "32 8/11 min past 4"
+    ],
+    "answer": "32 8/11 min past 4",
+    "answerIndex": 3,
+    "explanation": "Solving |30×4 - (11/2)M| = 60° (mod 360°) gives M = 360/11 = 32 8/11 min past 4 → 32 8/11 min past 4."
+  },
+  {
+    "id": "clocks-calendar-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Two 12-hour clocks A and B are set correctly at noon. Clock A gains 5 min/hr while Clock B gains 2 min/hr. After how many hours will they next show the EXACT same time on their dials?",
+    "options": [
+      "480 hours",
+      "120 hours",
+      "240 hours",
+      "252 hours"
+    ],
+    "answer": "240 hours",
+    "answerIndex": 2,
+    "explanation": "Relative drift = |5 - 2| = 3 min/hr. They agree again when difference reaches 12 hours (720 min): 720 / 3 = 240 hours."
+  },
+  {
+    "id": "clocks-calendar-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 21 October 2088?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answer": "Thursday",
+    "answerIndex": 3,
+    "explanation": "Century odd days up to 2000 = 0. Adding odd days for remaining years and months in 2088 gives Thursday."
+  },
+  {
+    "id": "clocks-calendar-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 49 seconds to strike 8 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 11 times?",
+    "options": [
+      "70",
+      "67",
+      "63",
+      "77"
+    ],
+    "answer": "70",
+    "answerIndex": 0,
+    "explanation": "8 strikes have 7 intervals, so each interval = 49/7 = 7 s. 11 strikes have 10 intervals → 10 × 7 = 70 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 3rd Tuesday of April 2003?",
+    "options": [
+      "16",
+      "8",
+      "22",
+      "15"
+    ],
+    "answer": "15",
+    "answerIndex": 3,
+    "explanation": "1 April 2003 is a Tuesday. All Tuesdays fall on: 1, 8, 15, 22, 29. Thus the 3rd Tuesday is 15 April."
+  },
+  {
+    "id": "clocks-calendar-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Matching Month Calendars",
+    "question": "In the leap year 2012, which of the following months begins on the EXACT same day of the week as September?",
+    "options": [
+      "October",
+      "December",
+      "May",
+      "January"
+    ],
+    "answer": "December",
+    "answerIndex": 1,
+    "explanation": "1 September 2012 falls on a Saturday. Among the choices, only December also starts on Saturday."
+  },
+  {
+    "id": "clocks-calendar-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Minute-Spaces Apart",
+    "question": "At what exact time between 11:00 and 12:00 is the minute hand exactly 8 minute-spaces behind the hour hand?",
+    "options": [
+      "51 5/11 min past 11",
+      "50 3/11 min past 11",
+      "52 3/11 min past 11",
+      "51 3/11 min past 11"
+    ],
+    "answer": "51 3/11 min past 11",
+    "answerIndex": 3,
+    "explanation": "8 minute-spaces = 48°. Solving (11/2)M - 30×11 = -48° (mod 360°) gives M = 51 3/11 min past 11 → 51 3/11 min past 11."
+  },
+  {
+    "id": "clocks-calendar-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century Leap Count",
+    "question": "How many leap years occur between the years 1700 and 1850 (both inclusive)?",
+    "options": [
+      "35",
+      "37",
+      "36",
+      "38"
+    ],
+    "answer": "36",
+    "answerIndex": 2,
+    "explanation": "Count multiples of 4 in [1700, 1850], exclude century years not divisible by 400 (like 1700, 1800, 1900, 2100, 2200, 2300). Exact count = 36."
+  },
+  {
+    "id": "clocks-calendar-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Interchanged Clock Hands",
+    "question": "A man leaves home between 10 o'clock and 11 o'clock and returns between 11 o'clock and 12 o'clock, noticing that the hour and minute hands have exactly interchanged their positions. At what exact time did he leave home?",
+    "options": [
+      "59 83/143 min past 10",
+      "59 94/143 min past 10",
+      "60 83/143 min past 10",
+      "54 138/143 min past 10"
+    ],
+    "answer": "59 83/143 min past 10",
+    "answerIndex": 0,
+    "explanation": "Total angle swept by both hands together is a multiple of 360° → m₁ = 60(12×11+10)/143 = 59 83/143 min past 10, m₂ = 60(12×10+11)/143 = 54 138/143 min past 11. So leave home: 59 83/143 min past 10."
+  },
+  {
+    "id": "clocks-calendar-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Slow-to-Fast Clock",
+    "question": "A clock which gains uniformly is 2 minutes slow at 12:00 PM on Thursday, and 6 minutes fast at 12:00 PM on Friday (36 hours later). When did it show the exact correct time?",
+    "options": [
+      "Thursday 9:00 PM",
+      "Friday 9:00 PM",
+      "Thursday 7:00 PM",
+      "Thursday 11:00 PM"
+    ],
+    "answer": "Thursday 9:00 PM",
+    "answerIndex": 0,
+    "explanation": "Total gain of 2 + 6 = 8 min takes 36 hours. Time to gain 2 min = 36 × 2/8 = 9 hours after start → Thursday 9:00 PM."
+  },
+  {
+    "id": "clocks-calendar-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Two Faulty Clocks",
+    "question": "Clock A gains 12 min every hour and Clock B loses 20 min every hour. Both are set correctly together at noon. After how many days will BOTH simultaneously display the exact CORRECT time again?",
+    "options": [
+      "7 1/2 days",
+      "15 days",
+      "3 3/4 days",
+      "12 1/2 days"
+    ],
+    "answer": "7 1/2 days",
+    "answerIndex": 0,
+    "explanation": "Clock A shows correct time every 720/12 = 60 hr; Clock B every 720/20 = 36 hr. LCM = 180 hr = 7 1/2 days."
+  },
+  {
+    "id": "clocks-calendar-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Century-Spanning Date",
+    "question": "Using the Gregorian calendar, what day of the week corresponds to 11 March 1752?",
+    "options": [
+      "Saturday",
+      "Tuesday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": "Saturday",
+    "answerIndex": 0,
+    "explanation": "Century odd days up to 1700 = 5. Adding odd days for remaining years and months in 1752 gives Saturday."
+  },
+  {
+    "id": "clocks-calendar-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Clock Strike Intervals",
+    "question": "A church bell takes 35 seconds to strike 8 times (with equal intervals between consecutive strikes). How many seconds will it take to strike 10 times?",
+    "options": [
+      "44",
+      "40",
+      "45",
+      "50"
+    ],
+    "answer": "45",
+    "answerIndex": 2,
+    "explanation": "8 strikes have 7 intervals, so each interval = 35/7 = 5 s. 10 strikes have 9 intervals → 9 × 5 = 45 seconds."
+  },
+  {
+    "id": "clocks-calendar-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Clocks & Calendar",
+    "difficulty": "hard",
+    "subtopic": "Nth Weekday of Month",
+    "question": "What is the exact date of the 3rd Thursday of December 1993?",
+    "options": [
+      "16",
+      "23",
+      "17",
+      "9"
+    ],
+    "answer": "16",
+    "answerIndex": 0,
+    "explanation": "1 December 1993 is a Wednesday. All Thursdays fall on: 2, 9, 16, 23, 30. Thus the 3rd Thursday is 16 December."
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "seating-arrangement-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (S, T, U, V, W, X, Y) sit in a straight row. U, V, W face North, while S, T, X, Y face South.\nClues: W sits second to the left of Y. T sits to the immediate left of U. T sits second to the right of W. X sits to the immediate left of W. S sits second to the right of X.\nWho sits to the immediate right of V?",
+    "options": [
+      "W",
+      "T",
+      "S",
+      "U"
+    ],
+    "answer": "T",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: S(S), Y(S), X(S), W(N), V(N), T(S), U(N). From the arrangement, T is to the immediate right of V."
+  },
+  {
+    "id": "seating-arrangement-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Rohan, Aditi, Varun, Isha, Divya, Bhavna, Mansi, Nikhil) sit around a circular table. Aditi, Bhavna, Divya, Isha face the center, while Rohan, Varun, Mansi, Nikhil face outward (away from the center).\nClues: Divya sits third to the right of Rohan. Rohan sits second to the right of Mansi. Mansi sits to the immediate left of Nikhil. Varun sits third to the right of Isha. Nikhil sits third to the left of Aditi.\nWhat is Aditi's position with respect to Divya?",
+    "options": [
+      "Immediate left",
+      "Second to the right",
+      "Immediate right",
+      "Second to the left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Isha(IN) → Mansi(OUT) → Nikhil(OUT) → Rohan(OUT) → Bhavna(IN) → Varun(OUT) → Divya(IN) → Aditi(IN). Counting from Divya (IN), Aditi sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Isha, Deepak, Chetan, Rajesh) faces South, and Row 2 (Omkar, Swati, Komal, Nikhil) faces North.\nClues: Omkar sits third to the left of Swati. Chetan sits to the immediate left of Isha. Nikhil sits directly opposite (facing) Rajesh. Rajesh sits to the immediate right of Deepak.\nWho sits to the immediate left of Nikhil?",
+    "options": [
+      "Chetan",
+      "Isha",
+      "Deepak",
+      "Komal"
+    ],
+    "answer": "Komal",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Isha, Chetan, Rajesh, Deepak | Row 2 (L→R, facing North): Omkar, Komal, Nikhil, Swati. From the arrangement, Komal is to the immediate left of Nikhil."
+  },
+  {
+    "id": "seating-arrangement-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (S, T, U, V, W, X, Y, Z) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: Y sits second to the left of W. W sits third to the left of U. Z sits third to the right of X. Z sits to the immediate left of T. S sits third to the right of U. X sits in the middle of a side.\nWhat is S's position with respect to T?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): W(C,OUT) → V(M,IN) → S(C,OUT) → T(M,IN) → Z(C,OUT) → U(M,IN) → Y(C,OUT) → X(M,IN). Counting from T (IN), S sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (S, T, U, V, W, X, Y, Z) sit in a straight row. U, W, X, Y face North, while S, T, V, Z face South.\nClues: W sits second to the right of S. X sits third to the right of Z. V sits to the immediate left of Y. T sits third to the right of W. Z sits at one of the extreme ends of the row. Y sits third to the right of S.\nWho sits to the immediate right of T?",
+    "options": [
+      "W",
+      "S",
+      "U",
+      "V"
+    ],
+    "answer": "S",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: U(N), V(S), Y(N), W(N), X(N), S(S), T(S), Z(S). From the arrangement, S is to the immediate right of T."
+  },
+  {
+    "id": "seating-arrangement-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (A, B, C, D, E, F, G, H) sit around a circular table. A, C, E, H face the center, while B, D, F, G face outward (away from the center).\nClues: H sits second to the left of A. E sits third to the left of A. D sits to the immediate left of B. C sits to the immediate right of B. A sits to the immediate right of F.\nWho sits third to the left of G?",
+    "options": [
+      "D",
+      "C",
+      "A",
+      "B"
+    ],
+    "answer": "C",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: B(OUT) → C(IN) → F(OUT) → A(IN) → G(OUT) → H(IN) → E(IN) → D(OUT). From the arrangement, C is third to the left of G."
+  },
+  {
+    "id": "seating-arrangement-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Pooja, Bhavna, Sneha, Tanvi) faces South, and Row 2 (Karthik, Varun, Isha, Gaurav) faces North.\nClues: Bhavna sits third to the right of Pooja. Karthik sits second to the right of Isha. Tanvi sits second to the left of Bhavna. Gaurav sits directly opposite (facing) Tanvi.\nWho sits to the immediate right of Varun?",
+    "options": [
+      "Pooja",
+      "Bhavna",
+      "Isha",
+      "Sneha"
+    ],
+    "answer": "Isha",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Bhavna, Sneha, Tanvi, Pooja | Row 2 (L→R, facing North): Varun, Isha, Gaurav, Karthik. From the arrangement, Isha is to the immediate right of Varun."
+  },
+  {
+    "id": "seating-arrangement-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Rajesh, Chetan, Mansi, Bhavna, Harsh, Priya, Yash, Karthik) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: Priya sits second to the right of Karthik. Chetan sits to the immediate right of Harsh. Karthik sits third to the right of Mansi. Bhavna sits diagonally opposite to Karthik. Mansi sits in the middle of a side. Rajesh sits to the immediate left of Chetan.\nWho sits second to the right of Chetan?",
+    "options": [
+      "Bhavna",
+      "Mansi",
+      "Rajesh",
+      "Karthik"
+    ],
+    "answer": "Karthik",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Karthik(C,IN) → Harsh(M,OUT) → Chetan(C,IN) → Rajesh(M,OUT) → Bhavna(C,IN) → Mansi(M,OUT) → Priya(C,IN) → Yash(M,OUT). From the arrangement, Karthik is second to the right of Chetan."
+  },
+  {
+    "id": "seating-arrangement-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (K, L, M, N, O, P, Q) sit in a straight row. L, M, N face North, while K, O, P, Q face South.\nClues: Q sits to the immediate right of K. P sits second to the left of N. O sits to the immediate left of M. Q sits at one of the extreme ends of the row. K sits second to the left of M.\nWho are the two immediate neighbors of L?",
+    "options": [
+      "O and P",
+      "N and P",
+      "N and Q",
+      "M and N"
+    ],
+    "answer": "N and P",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Q(S), K(S), O(S), M(N), P(S), L(N), N(N). The two seats adjacent to L are occupied by N and P."
+  },
+  {
+    "id": "seating-arrangement-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (S, T, U, V, W, X, Y, Z) sit around a circular table. S, T, V, X face the center, while U, W, Y, Z face outward (away from the center).\nClues: U sits second to the right of T. W sits second to the right of Y. S sits directly opposite to X. V sits third to the left of W. W sits third to the right of S.\nWho sits second to the left of Z?",
+    "options": [
+      "U",
+      "S",
+      "X",
+      "T"
+    ],
+    "answer": "X",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: S(IN) → T(IN) → V(IN) → Y(OUT) → X(IN) → W(OUT) → Z(OUT) → U(OUT). From the arrangement, X is second to the left of Z."
+  },
+  {
+    "id": "seating-arrangement-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Aarav, Rohan, Mansi, Isha) faces South, and Row 2 (Sneha, Varun, Yash, Nitin) faces North.\nClues: Isha sits diagonally opposite to Yash. Sneha sits third to the left of Yash. Nitin sits to the immediate left of Varun. Aarav sits second to the left of Mansi.\nWho sits second to the right of Rohan?",
+    "options": [
+      "Isha",
+      "Sneha",
+      "Mansi",
+      "Aarav"
+    ],
+    "answer": "Isha",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Isha, Mansi, Rohan, Aarav | Row 2 (L→R, facing North): Sneha, Nitin, Varun, Yash. From the arrangement, Isha is second to the right of Rohan."
+  },
+  {
+    "id": "seating-arrangement-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (A, B, C, D, E, F, G, H) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: B sits third to the left of G. E sits second to the left of A. F sits third to the left of D. D sits at a corner of the table. H sits third to the left of A. F sits third to the right of B. E sits to the immediate right of F.\nHow many persons sit between F and G when counted from the right of F?",
+    "options": [
+      "1",
+      "5",
+      "2",
+      "4"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): B(C,IN) → C(M,OUT) → D(C,IN) → G(M,OUT) → A(C,IN) → F(M,OUT) → E(C,IN) → H(M,OUT). Counting from the right of F to G, there are 5 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (Nikhil, Omkar, Harsh, Tanvi, Mansi, Deepak, Karthik, Bhavna) sit in a straight row. Bhavna, Deepak, Nikhil, Omkar face North, while Harsh, Tanvi, Mansi, Karthik face South.\nClues: Nikhil sits second to the left of Omkar. Karthik sits second to the left of Harsh. Tanvi sits third to the left of Bhavna. Bhavna sits at one of the extreme ends of the row. Deepak sits to the immediate left of Harsh.\nWho sits to the immediate right of Nikhil?",
+    "options": [
+      "Harsh",
+      "Omkar",
+      "Mansi",
+      "Tanvi"
+    ],
+    "answer": "Tanvi",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Harsh(S), Deepak(N), Karthik(S), Nikhil(N), Tanvi(S), Omkar(N), Mansi(S), Bhavna(N). From the arrangement, Tanvi is to the immediate right of Nikhil."
+  },
+  {
+    "id": "seating-arrangement-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (S, T, U, V, W, X, Y, Z) sit around a circular table. S, U, W, X face the center, while T, V, Y, Z face outward (away from the center).\nClues: T sits second to the right of Y. V sits second to the left of S. T sits to the immediate left of X. W sits second to the left of Z. X sits second to the right of V.\nWhat is S's position with respect to Z?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: W(IN) → S(IN) → Z(OUT) → V(OUT) → Y(OUT) → X(IN) → T(OUT) → U(IN). Counting from Z (OUT), S sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: B sits second to the right of C. Q sits second to the right of R. D sits directly opposite (facing) Q. R sits third to the left of S.\nWho directly faces (sits opposite to) R?",
+    "options": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "answer": "A",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, B, D, C | Row 2 (L→R, facing North): R, P, Q, S. In the solved seating, A is opposite R."
+  },
+  {
+    "id": "seating-arrangement-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (K, L, M, N, O, P, Q, R) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: Q sits second to the right of K. N sits in the middle of a side. R sits second to the left of P. O sits to the immediate right of M. L sits second to the right of P. Q sits third to the left of O.\nHow many persons sit between O and Q when counted from the right of O?",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "5"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): R(C,OUT) → N(M,IN) → P(C,OUT) → Q(M,IN) → L(C,OUT) → K(M,IN) → O(C,OUT) → M(M,IN). Counting from the right of O to Q, there are 4 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Aarav, Yash, Rohan, Pooja, Divya, Varun, Bhavna) sit in a straight row. Aarav, Bhavna, Varun face North, while Yash, Rohan, Pooja, Divya face South.\nClues: Pooja sits second to the left of Divya. Varun sits second to the left of Aarav. Pooja sits to the immediate right of Aarav. Pooja sits second to the right of Rohan. Bhavna sits second to the right of Yash.\nWho sits to the immediate right of Rohan?",
+    "options": [
+      "Bhavna",
+      "Pooja",
+      "Yash",
+      "Aarav"
+    ],
+    "answer": "Bhavna",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Varun(N), Divya(S), Aarav(N), Pooja(S), Bhavna(N), Rohan(S), Yash(S). From the arrangement, Bhavna is to the immediate right of Rohan."
+  },
+  {
+    "id": "seating-arrangement-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Chetan, Gaurav, Aditi, Divya, Isha, Sneha, Nikhil, Mansi) sit around a circular table. Divya, Isha, Nikhil, Sneha face the center, while Chetan, Gaurav, Aditi, Mansi face outward (away from the center).\nClues: Mansi sits third to the left of Gaurav. Nikhil sits to the immediate right of Chetan. Gaurav sits third to the right of Isha. Aditi sits to the immediate left of Sneha. Nikhil sits third to the right of Aditi.\nWhat is Mansi's position with respect to Sneha?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Isha(IN) → Divya(IN) → Mansi(OUT) → Sneha(IN) → Aditi(OUT) → Gaurav(OUT) → Chetan(OUT) → Nikhil(IN). Counting from Sneha (IN), Mansi sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: R sits to the immediate left of S. D sits third to the right of C. S sits second to the left of P. B sits to the immediate left of D.\nWhat is C's position with respect to B?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Immediate left",
+      "Second to the left"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): D, B, A, C | Row 2 (L→R, facing North): R, S, Q, P. Counting from B (S), C sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Rohan, Isha, Aarav, Deepak, Omkar, Mansi, Yash, Sneha) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: Rohan sits second to the right of Omkar. Rohan sits second to the left of Aarav. Omkar sits in the middle of a side. Isha sits to the immediate left of Yash. Sneha sits third to the left of Rohan. Mansi sits second to the right of Isha.\nWhat is Yash's position with respect to Sneha?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Immediate left",
+      "Second to the left"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Deepak(C,IN) → Rohan(M,OUT) → Mansi(C,IN) → Aarav(M,OUT) → Isha(C,IN) → Yash(M,OUT) → Sneha(C,IN) → Omkar(M,OUT). Counting from Sneha (IN), Yash sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (A, B, C, D, E, F, G) sit in a straight row. C, D, F face North, while A, B, E, G face South.\nClues: B sits to the immediate right of F. A sits to the immediate right of E. C sits third to the left of G. F sits to the immediate right of C. B sits at one of the extreme ends of the row.\nWho sits third to the left of A?",
+    "options": [
+      "B",
+      "C",
+      "F",
+      "D"
+    ],
+    "answer": "F",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: D(N), G(S), A(S), E(S), C(N), F(N), B(S). From the arrangement, F is third to the left of A."
+  },
+  {
+    "id": "seating-arrangement-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (A, B, C, D, E, F, G, H) sit around a circular table. D, E, G, H face the center, while A, B, C, F face outward (away from the center).\nClues: D sits to the immediate right of H. C sits second to the left of G. E sits directly opposite to H. E sits second to the right of F. H sits third to the right of A.\nWho sits to the immediate right of E?",
+    "options": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "answer": "C",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: H(IN) → G(IN) → F(OUT) → C(OUT) → E(IN) → A(OUT) → B(OUT) → D(IN). From the arrangement, C is to the immediate right of E."
+  },
+  {
+    "id": "seating-arrangement-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: C sits to the immediate right of A. Q sits at one of the extreme ends of the row. A sits directly opposite (facing) S. A sits second to the left of D. S sits second to the right of Q. P sits to the immediate right of Q.\nWho sits third to the left of D?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "P"
+    ],
+    "answer": "B",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): D, C, A, B | Row 2 (L→R, facing North): Q, P, S, R. From the arrangement, B is third to the left of D."
+  },
+  {
+    "id": "seating-arrangement-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (P, Q, R, S, T, U, V, W) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: T sits second to the right of V. U sits third to the right of R. W sits second to the right of Q. T sits third to the left of U. T sits at a corner of the table. W sits third to the left of S.\nWho sits to the immediate right of R?",
+    "options": [
+      "Q",
+      "P",
+      "T",
+      "S"
+    ],
+    "answer": "Q",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): S(C,IN) → Q(M,OUT) → R(C,IN) → W(M,OUT) → T(C,IN) → P(M,OUT) → V(C,IN) → U(M,OUT). From the arrangement, Q is to the immediate right of R."
+  },
+  {
+    "id": "seating-arrangement-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (Mansi, Aarav, Bhavna, Harsh, Nikhil, Deepak, Pooja, Isha) sit in a straight row. Aarav, Bhavna, Mansi, Nikhil face North, while Harsh, Deepak, Pooja, Isha face South.\nClues: Pooja sits second to the left of Isha. Bhavna sits to the immediate left of Harsh. Isha sits third to the left of Mansi. Bhavna sits second to the right of Aarav. Aarav sits at one of the extreme ends of the row. Deepak sits to the immediate right of Bhavna.\nHow many persons sit strictly between Aarav and Nikhil?",
+    "options": [
+      "0",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "4",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Aarav(N), Harsh(S), Bhavna(N), Deepak(S), Isha(S), Nikhil(N), Pooja(S), Mansi(N). Between Aarav and Nikhil, there are 4 persons."
+  },
+  {
+    "id": "seating-arrangement-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (K, L, M, N, O, P, Q, R) sit around a circular table. N, O, Q, R face the center, while K, L, M, P face outward (away from the center).\nClues: M sits second to the left of K. L sits to the immediate left of M. L sits second to the left of R. Q sits third to the left of P. N sits second to the left of P.\nWho sits third to the left of R?",
+    "options": [
+      "L",
+      "M",
+      "K",
+      "N"
+    ],
+    "answer": "M",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Q(IN) → N(IN) → R(IN) → P(OUT) → L(OUT) → M(OUT) → O(IN) → K(OUT). From the arrangement, M is third to the left of R."
+  },
+  {
+    "id": "seating-arrangement-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: A sits diagonally opposite to Q. S sits second to the left of R. A sits to the immediate left of D. B sits third to the right of A.\nWho sits second to the left of C?",
+    "options": [
+      "B",
+      "D",
+      "A",
+      "P"
+    ],
+    "answer": "A",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): B, C, D, A | Row 2 (L→R, facing North): Q, S, P, R. From the arrangement, A is second to the left of C."
+  },
+  {
+    "id": "seating-arrangement-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (P, Q, R, S, T, U, V, W) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: S sits second to the right of W. R sits second to the left of U. R sits diagonally opposite to T. S sits third to the left of Q. T sits third to the right of V. S sits in the middle of a side.\nWhat is T's position with respect to P?",
+    "options": [
+      "Third to the left",
+      "Second to the left",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Third to the left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Q(C,IN) → W(M,OUT) → T(C,IN) → S(M,OUT) → U(C,IN) → P(M,OUT) → R(C,IN) → V(M,OUT). Counting from P (OUT), T sits third to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (S, T, U, V, W, X, Y) sit in a straight row. S, W, Y face North, while T, U, V, X face South.\nClues: S sits at one of the extreme ends of the row. X sits second to the left of S. T sits second to the right of W. V sits to the immediate left of S. U sits second to the right of V.\nWho sits to the immediate right of X?",
+    "options": [
+      "T",
+      "U",
+      "S",
+      "V"
+    ],
+    "answer": "U",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: W(N), Y(N), T(S), U(S), X(S), V(S), S(N). From the arrangement, U is to the immediate right of X."
+  },
+  {
+    "id": "seating-arrangement-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Komal, Swati, Tanvi, Deepak, Gaurav, Nitin, Isha, Omkar) sit around a circular table. Deepak, Nitin, Omkar, Tanvi face the center, while Komal, Swati, Gaurav, Isha face outward (away from the center).\nClues: Swati sits second to the right of Gaurav. Tanvi sits second to the right of Swati. Swati sits third to the left of Nitin. Omkar sits to the immediate right of Komal. Swati sits to the immediate right of Deepak.\nWhat is Komal's position with respect to Swati?",
+    "options": [
+      "Third to the right",
+      "Immediate right",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Third to the right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Omkar(IN) → Nitin(IN) → Gaurav(OUT) → Isha(OUT) → Swati(OUT) → Deepak(IN) → Tanvi(IN) → Komal(OUT). Counting from Swati (OUT), Komal sits third to the right."
+  },
+  {
+    "id": "seating-arrangement-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Pooja, Chetan, Karthik, Rohan) faces South, and Row 2 (Deepak, Tanvi, Nikhil, Aarav) faces North.\nClues: Deepak sits directly opposite (facing) Pooja. Nikhil sits second to the left of Tanvi. Karthik sits to the immediate left of Chetan. Chetan sits second to the left of Pooja.\nWho directly faces (sits opposite to) Nikhil?",
+    "options": [
+      "Chetan",
+      "Rohan",
+      "Pooja",
+      "Karthik"
+    ],
+    "answer": "Rohan",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Pooja, Rohan, Chetan, Karthik | Row 2 (L→R, facing North): Deepak, Nikhil, Aarav, Tanvi. In the solved seating, Rohan is opposite Nikhil."
+  },
+  {
+    "id": "seating-arrangement-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (S, T, U, V, W, X, Y, Z) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: T sits second to the right of W. S sits second to the right of T. V sits third to the right of X. S sits third to the right of Y. U sits second to the left of V. Z sits in the middle of a side.\nWhat is Z's position with respect to U?",
+    "options": [
+      "Second to the right",
+      "Second to the left",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): S(C,IN) → U(M,OUT) → T(C,IN) → V(M,OUT) → W(C,IN) → Y(M,OUT) → X(C,IN) → Z(M,OUT). Counting from U (OUT), Z sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Harsh, Gaurav, Rohan, Pooja, Deepak, Varun, Tanvi) sit in a straight row. Deepak, Pooja, Rohan face North, while Harsh, Gaurav, Varun, Tanvi face South.\nClues: Varun sits third to the left of Deepak. Tanvi sits third to the left of Gaurav. Gaurav sits at one of the extreme ends of the row. Harsh sits to the immediate right of Pooja.\nWho sits to the immediate right of Rohan?",
+    "options": [
+      "Gaurav",
+      "Tanvi",
+      "Pooja",
+      "Harsh"
+    ],
+    "answer": "Tanvi",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Gaurav(S), Varun(S), Rohan(N), Tanvi(S), Deepak(N), Pooja(N), Harsh(S). From the arrangement, Tanvi is to the immediate right of Rohan."
+  },
+  {
+    "id": "seating-arrangement-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (A, B, C, D, E, F, G, H) sit around a circular table. A, D, G, H face the center, while B, C, E, F face outward (away from the center).\nClues: E sits third to the right of C. A sits to the immediate left of F. D sits third to the left of H. A sits third to the left of G. F sits to the immediate left of E.\nHow many persons sit between E and G when counted from the left of E?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: C(OUT) → A(IN) → F(OUT) → E(OUT) → H(IN) → B(OUT) → G(IN) → D(IN). Counting from the left of E to G, there are 4 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Nikhil, Rohan, Mansi, Yash) faces South, and Row 2 (Divya, Aditi, Chetan, Tanvi) faces North.\nClues: Tanvi sits to the immediate right of Aditi. Divya sits directly opposite (facing) Mansi. Divya sits to the immediate right of Chetan. Nikhil sits at one of the extreme ends of the row. Rohan sits second to the right of Mansi.\nWhat is Rohan's position with respect to Nikhil?",
+    "options": [
+      "Immediate left",
+      "Second to the right",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Nikhil, Rohan, Yash, Mansi | Row 2 (L→R, facing North): Aditi, Tanvi, Chetan, Divya. Counting from Nikhil (S), Rohan sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (A, B, C, D, E, F, G, H) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: H sits at a corner of the table. A sits third to the right of E. F sits to the immediate left of G. D sits third to the left of B. A sits third to the left of F. G sits second to the right of B. H sits to the immediate right of G.\nWho sits second to the right of H?",
+    "options": [
+      "B",
+      "C",
+      "F",
+      "A"
+    ],
+    "answer": "F",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): E(C,IN) → B(M,OUT) → F(C,IN) → G(M,OUT) → H(C,IN) → A(M,OUT) → D(C,IN) → C(M,OUT). From the arrangement, F is second to the right of H."
+  },
+  {
+    "id": "seating-arrangement-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Aarav, Rajesh, Yash, Komal, Sneha, Divya, Tanvi) sit in a straight row. Divya, Rajesh, Yash face North, while Aarav, Komal, Sneha, Tanvi face South.\nClues: Divya sits second to the left of Sneha. Aarav sits to the immediate right of Yash. Rajesh sits at one of the extreme ends of the row. Rajesh sits second to the right of Aarav. Komal sits second to the left of Aarav.\nWhat is Aarav's position with respect to Sneha?",
+    "options": [
+      "Second to the right",
+      "Immediate left",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Rajesh(N), Yash(N), Aarav(S), Sneha(S), Komal(S), Divya(N), Tanvi(S). Counting from Sneha (S), Aarav sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (P, Q, R, S, T, U, V, W) sit around a circular table. T, U, V, W face the center, while P, Q, R, S face outward (away from the center).\nClues: V sits third to the left of S. W sits third to the left of Q. V sits third to the left of T. V sits directly opposite to W. P sits third to the right of U.\nHow many persons sit between Q and V when counted from the left of Q?",
+    "options": [
+      "6",
+      "5",
+      "1",
+      "2"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: U(IN) → R(OUT) → S(OUT) → W(IN) → T(IN) → P(OUT) → Q(OUT) → V(IN). Counting from the left of Q to V, there are 6 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: A sits diagonally opposite to P. S sits to the immediate left of P. C sits diagonally opposite to R. D sits directly opposite (facing) Q.\nWhat is B's position with respect to D?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Second to the left",
+      "Immediate left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, D, B, C | Row 2 (L→R, facing North): R, Q, S, P. Counting from D (S), B sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Gaurav, Priya, Rohan, Aarav, Chetan, Karthik, Harsh, Deepak) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: Deepak sits third to the left of Chetan. Karthik sits third to the left of Aarav. Chetan sits at a corner of the table. Karthik sits second to the right of Rohan. Harsh sits third to the right of Rohan. Gaurav sits to the immediate right of Deepak.\nWhat is Deepak's position with respect to Aarav?",
+    "options": [
+      "Immediate left",
+      "Second to the left",
+      "Third to the right",
+      "Immediate right"
+    ],
+    "answer": "Third to the right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Aarav(C,IN) → Rohan(M,OUT) → Chetan(C,IN) → Karthik(M,OUT) → Harsh(C,IN) → Deepak(M,OUT) → Gaurav(C,IN) → Priya(M,OUT). Counting from Aarav (IN), Deepak sits third to the right."
+  },
+  {
+    "id": "seating-arrangement-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (K, L, M, N, O, P, Q, R) sit in a straight row. M, O, P, Q face North, while K, L, N, R face South.\nClues: R sits to the immediate left of K. O sits second to the right of K. K sits to the immediate right of Q. M sits at one of the extreme ends of the row. N sits third to the right of M. N sits second to the right of P.\nWho sits third to the left of Q?",
+    "options": [
+      "N",
+      "K",
+      "L",
+      "M"
+    ],
+    "answer": "L",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: M(N), P(N), L(S), N(S), O(N), Q(N), K(S), R(S). From the arrangement, L is third to the left of Q."
+  },
+  {
+    "id": "seating-arrangement-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Aditi, Bhavna, Karthik, Yash, Rohan, Harsh, Omkar, Chetan) sit around a circular table. Aditi, Bhavna, Chetan, Yash face the center, while Karthik, Rohan, Harsh, Omkar face outward (away from the center).\nClues: Omkar sits third to the right of Chetan. Omkar sits to the immediate right of Yash. Rohan sits second to the right of Harsh. Bhavna sits to the immediate right of Aditi. Yash sits third to the left of Bhavna.\nWhat is Harsh's position with respect to Karthik?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Third to the left",
+      "Immediate left"
+    ],
+    "answer": "Third to the left",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Harsh(OUT) → Chetan(IN) → Rohan(OUT) → Karthik(OUT) → Bhavna(IN) → Aditi(IN) → Omkar(OUT) → Yash(IN). Counting from Karthik (OUT), Harsh sits third to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: C sits diagonally opposite to R. S sits second to the left of R. A sits to the immediate left of C. B sits to the immediate left of D. S sits to the immediate left of Q.\nWho sits to the immediate left of R?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "Q"
+    ],
+    "answer": "Q",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): C, A, D, B | Row 2 (L→R, facing North): P, S, Q, R. From the arrangement, Q is to the immediate left of R."
+  },
+  {
+    "id": "seating-arrangement-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Komal, Yash, Pooja, Aarav, Bhavna, Rajesh, Varun, Harsh) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: Bhavna sits at a corner of the table. Aarav sits third to the left of Pooja. Yash sits second to the right of Pooja. Harsh sits second to the left of Varun. Yash sits to the immediate right of Harsh. Bhavna sits second to the right of Komal.\nWho sits directly opposite to Komal?",
+    "options": [
+      "Bhavna",
+      "Aarav",
+      "Yash",
+      "Pooja"
+    ],
+    "answer": "Pooja",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Bhavna(C,IN) → Aarav(M,OUT) → Komal(C,IN) → Harsh(M,OUT) → Yash(C,IN) → Varun(M,OUT) → Pooja(C,IN) → Rajesh(M,OUT). In the solved seating, Pooja is opposite Komal."
+  },
+  {
+    "id": "seating-arrangement-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (Karthik, Rohan, Aditi, Divya, Varun, Gaurav, Chetan, Priya) sit in a straight row. Aditi, Chetan, Priya, Rohan face North, while Karthik, Divya, Varun, Gaurav face South.\nClues: Priya sits third to the left of Aditi. Chetan sits third to the right of Divya. Rohan sits third to the left of Gaurav. Aditi sits to the immediate right of Varun. Karthik sits to the immediate left of Chetan.\nWho sits second to the right of Divya?",
+    "options": [
+      "Aditi",
+      "Karthik",
+      "Gaurav",
+      "Rohan"
+    ],
+    "answer": "Gaurav",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Karthik(S), Chetan(N), Gaurav(S), Priya(N), Divya(S), Rohan(N), Aditi(N), Varun(S). From the arrangement, Gaurav is second to the right of Divya."
+  },
+  {
+    "id": "seating-arrangement-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (S, T, U, V, W, X, Y, Z) sit around a circular table. S, U, W, X face the center, while T, V, Y, Z face outward (away from the center).\nClues: U sits to the immediate left of V. Y sits second to the left of V. W sits third to the left of T. X sits second to the left of W. U sits third to the left of Z.\nWho are the two immediate neighbors of T?",
+    "options": [
+      "S and V",
+      "V and Y",
+      "S and X",
+      "S and W"
+    ],
+    "answer": "S and X",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: X(IN) → T(OUT) → S(IN) → Y(OUT) → U(IN) → V(OUT) → W(IN) → Z(OUT). The two seats adjacent to T are occupied by S and X."
+  },
+  {
+    "id": "seating-arrangement-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Harsh, Nikhil, Bhavna, Chetan) faces South, and Row 2 (Isha, Swati, Aditi, Gaurav) faces North.\nClues: Harsh sits to the immediate left of Chetan. Aditi sits third to the right of Gaurav. Chetan sits second to the right of Bhavna. Chetan sits directly opposite (facing) Swati.\nWhat is Bhavna's position with respect to Nikhil?",
+    "options": [
+      "Third to the left",
+      "Second to the left",
+      "Immediate left",
+      "Immediate right"
+    ],
+    "answer": "Third to the left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Nikhil, Chetan, Harsh, Bhavna | Row 2 (L→R, facing North): Gaurav, Swati, Isha, Aditi. Counting from Nikhil (S), Bhavna sits third to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (S, T, U, V, W, X, Y, Z) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: S sits third to the right of Z. U sits in the middle of a side. T sits to the immediate left of V. W sits to the immediate right of Y. S sits directly opposite to U. W sits third to the left of T.\nWhat is W's position with respect to S?",
+    "options": [
+      "Immediate left",
+      "Immediate right",
+      "Second to the right",
+      "Second to the left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): X(C,IN) → Y(M,OUT) → W(C,IN) → S(M,OUT) → V(C,IN) → T(M,OUT) → Z(C,IN) → U(M,OUT). Counting from S (OUT), W sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Komal, Pooja, Aditi, Varun, Yash, Rohan, Swati) sit in a straight row. Aditi, Pooja, Varun face North, while Komal, Yash, Rohan, Swati face South.\nClues: Yash sits second to the right of Aditi. Aditi sits third to the right of Komal. Komal sits second to the right of Pooja. Aditi sits to the immediate left of Swati. Aditi sits third to the left of Rohan.\nWhat is Komal's position with respect to Yash?",
+    "options": [
+      "Immediate left",
+      "Second to the right",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Rohan(S), Varun(N), Swati(S), Aditi(N), Pooja(N), Yash(S), Komal(S). Counting from Yash (S), Komal sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Sneha, Rajesh, Nikhil, Aarav, Harsh, Bhavna, Mansi, Pooja) sit around a circular table. Aarav, Bhavna, Nikhil, Pooja face the center, while Sneha, Rajesh, Harsh, Mansi face outward (away from the center).\nClues: Sneha sits third to the left of Pooja. Rajesh sits third to the right of Aarav. Harsh sits to the immediate right of Aarav. Mansi sits second to the left of Nikhil. Pooja sits to the immediate right of Rajesh.\nWhat is Pooja's position with respect to Mansi?",
+    "options": [
+      "Immediate left",
+      "Second to the right",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Aarav(IN) → Sneha(OUT) → Nikhil(IN) → Bhavna(IN) → Mansi(OUT) → Rajesh(OUT) → Pooja(IN) → Harsh(OUT). Counting from Mansi (OUT), Pooja sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Swati, Chetan, Omkar, Karthik) faces South, and Row 2 (Nikhil, Aditi, Tanvi, Gaurav) faces North.\nClues: Tanvi sits second to the right of Gaurav. Swati sits third to the right of Chetan. Omkar sits to the immediate left of Swati. Aditi sits directly opposite (facing) Karthik.\nWho sits to the immediate right of Gaurav?",
+    "options": [
+      "Chetan",
+      "Omkar",
+      "Swati",
+      "Aditi"
+    ],
+    "answer": "Aditi",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Swati, Omkar, Karthik, Chetan | Row 2 (L→R, facing North): Nikhil, Gaurav, Aditi, Tanvi. From the arrangement, Aditi is to the immediate right of Gaurav."
+  },
+  {
+    "id": "seating-arrangement-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Swati, Harsh, Omkar, Divya, Isha, Komal, Varun, Aarav) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: Komal sits second to the right of Varun. Isha sits to the immediate left of Komal. Harsh sits at a corner of the table. Divya sits second to the left of Omkar. Aarav sits diagonally opposite to Harsh. Varun sits third to the right of Harsh.\nHow many persons sit between Komal and Varun when counted from the left of Komal?",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "0"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Isha(C,OUT) → Varun(M,IN) → Aarav(C,OUT) → Omkar(M,IN) → Swati(C,OUT) → Divya(M,IN) → Harsh(C,OUT) → Komal(M,IN). Counting from the left of Komal to Varun, there is 1 person between them."
+  },
+  {
+    "id": "seating-arrangement-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (P, Q, R, S, T, U, V) sit in a straight row. R, S, V face North, while P, Q, T, U face South.\nClues: T sits second to the left of V. S sits to the immediate right of U. R sits third to the right of P. P sits third to the left of V.\nWho are the two immediate neighbors of T?",
+    "options": [
+      "S and U",
+      "U and V",
+      "P and Q",
+      "Q and R"
+    ],
+    "answer": "P and Q",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: R(N), S(N), U(S), P(S), T(S), Q(S), V(N). The two seats adjacent to T are occupied by P and Q."
+  },
+  {
+    "id": "seating-arrangement-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Aarav, Swati, Harsh, Mansi, Omkar, Pooja, Gaurav, Yash) sit around a circular table. Harsh, Mansi, Omkar, Yash face the center, while Aarav, Swati, Pooja, Gaurav face outward (away from the center).\nClues: Pooja sits third to the left of Yash. Gaurav sits to the immediate left of Harsh. Pooja sits second to the right of Swati. Yash sits to the immediate left of Mansi. Omkar sits second to the right of Harsh.\nWho sits third to the left of Gaurav?",
+    "options": [
+      "Omkar",
+      "Harsh",
+      "Swati",
+      "Aarav"
+    ],
+    "answer": "Omkar",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Swati(OUT) → Omkar(IN) → Pooja(OUT) → Harsh(IN) → Gaurav(OUT) → Aarav(OUT) → Mansi(IN) → Yash(IN). From the arrangement, Omkar is third to the left of Gaurav."
+  },
+  {
+    "id": "seating-arrangement-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: C sits directly opposite (facing) S. B sits to the immediate left of D. C sits second to the right of B. Q sits third to the left of P.\nWho sits to the immediate right of S?",
+    "options": [
+      "A",
+      "R",
+      "B",
+      "C"
+    ],
+    "answer": "R",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): A, C, D, B | Row 2 (L→R, facing North): Q, S, R, P. From the arrangement, R is to the immediate right of S."
+  },
+  {
+    "id": "seating-arrangement-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (P, Q, R, S, T, U, V, W) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: W sits to the immediate right of U. P sits second to the right of R. S sits second to the right of U. V sits at a corner of the table. S sits third to the left of Q. T sits second to the left of W.\nWho are the two immediate neighbors of R?",
+    "options": [
+      "U and W",
+      "Q and S",
+      "V and W",
+      "T and V"
+    ],
+    "answer": "T and V",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): T(C,IN) → R(M,OUT) → V(C,IN) → P(M,OUT) → Q(C,IN) → U(M,OUT) → W(C,IN) → S(M,OUT). The two seats adjacent to R are occupied by T and V."
+  },
+  {
+    "id": "seating-arrangement-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Aarav, Rohan, Tanvi, Swati, Komal, Harsh, Mansi) sit in a straight row. Harsh, Rohan, Tanvi face North, while Aarav, Swati, Komal, Mansi face South.\nClues: Mansi sits third to the left of Tanvi. Swati sits second to the left of Rohan. Aarav sits to the immediate right of Komal. Tanvi sits second to the left of Harsh.\nWhat is Harsh's position with respect to Komal?",
+    "options": [
+      "Second to the left",
+      "Immediate right",
+      "Immediate left",
+      "Third to the left"
+    ],
+    "answer": "Third to the left",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Mansi(S), Aarav(S), Komal(S), Tanvi(N), Swati(S), Harsh(N), Rohan(N). Counting from Komal (S), Harsh sits third to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (S, T, U, V, W, X, Y, Z) sit around a circular table. S, U, X, Z face the center, while T, V, W, Y face outward (away from the center).\nClues: U sits second to the left of X. V sits third to the right of Y. S sits to the immediate left of Y. T sits second to the left of Y. W sits to the immediate right of Y.\nWho sits to the immediate right of S?",
+    "options": [
+      "T",
+      "W",
+      "U",
+      "V"
+    ],
+    "answer": "T",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: U(IN) → Z(IN) → T(OUT) → S(IN) → Y(OUT) → W(OUT) → X(IN) → V(OUT). From the arrangement, T is to the immediate right of S."
+  },
+  {
+    "id": "seating-arrangement-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Gaurav, Isha, Aditi, Rohan) faces South, and Row 2 (Sneha, Varun, Pooja, Divya) faces North.\nClues: Divya sits diagonally opposite to Gaurav. Varun sits to the immediate left of Pooja. Gaurav sits to the immediate left of Rohan. Sneha sits to the immediate left of Varun. Aditi sits second to the right of Gaurav.\nWhat is Isha's position with respect to Gaurav?",
+    "options": [
+      "Immediate right",
+      "Second to the left",
+      "Third to the right",
+      "Immediate left"
+    ],
+    "answer": "Third to the right",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Isha, Aditi, Rohan, Gaurav | Row 2 (L→R, facing North): Divya, Sneha, Varun, Pooja. Counting from Gaurav (S), Isha sits third to the right."
+  },
+  {
+    "id": "seating-arrangement-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Harsh, Isha, Karthik, Aditi, Priya, Chetan, Nitin, Sneha) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: Priya sits third to the right of Sneha. Isha sits diagonally opposite to Karthik. Nitin sits to the immediate right of Aditi. Sneha sits second to the left of Chetan. Isha sits second to the left of Nitin. Harsh sits in the middle of a side.\nWho sits to the immediate left of Sneha?",
+    "options": [
+      "Karthik",
+      "Isha",
+      "Nitin",
+      "Harsh"
+    ],
+    "answer": "Nitin",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Priya(C,OUT) → Chetan(M,IN) → Isha(C,OUT) → Sneha(M,IN) → Nitin(C,OUT) → Aditi(M,IN) → Karthik(C,OUT) → Harsh(M,IN). From the arrangement, Nitin is to the immediate left of Sneha."
+  },
+  {
+    "id": "seating-arrangement-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (K, L, M, N, O, P, Q, R) sit in a straight row. L, O, P, Q face North, while K, M, N, R face South.\nClues: P sits to the immediate right of Q. L sits third to the right of M. R sits second to the right of K. N sits to the immediate left of M. O sits second to the left of L.\nWhat is M's position with respect to Q?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate right",
+      "Immediate left"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: R(S), O(N), K(S), L(N), Q(N), P(N), M(S), N(S). Counting from Q (N), M sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (K, L, M, N, O, P, Q, R) sit around a circular table. L, N, P, R face the center, while K, M, O, Q face outward (away from the center).\nClues: Q sits to the immediate right of P. O sits to the immediate left of K. L sits second to the right of P. L sits directly opposite to R. M sits directly opposite to Q.\nHow many persons sit between M and Q when counted from the right of M?",
+    "options": [
+      "1",
+      "2",
+      "6",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: L(IN) → Q(OUT) → P(IN) → N(IN) → R(IN) → M(OUT) → O(OUT) → K(OUT). Counting from the right of M to Q, there are 3 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: C sits diagonally opposite to Q. R sits third to the left of Q. D sits diagonally opposite to R. P sits to the immediate right of S. B sits directly opposite (facing) P.\nWho sits second to the right of R?",
+    "options": [
+      "A",
+      "P",
+      "B",
+      "C"
+    ],
+    "answer": "P",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): C, A, B, D | Row 2 (L→R, facing North): R, S, P, Q. From the arrangement, P is second to the right of R."
+  },
+  {
+    "id": "seating-arrangement-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (P, Q, R, S, T, U, V, W) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: Q sits diagonally opposite to S. U sits to the immediate left of T. P sits second to the right of S. U sits in the middle of a side. W sits third to the right of S. V sits second to the left of U.\nHow many persons sit between S and U when counted from the right of S?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": "4",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): S(C,OUT) → R(M,IN) → P(C,OUT) → W(M,IN) → Q(C,OUT) → U(M,IN) → T(C,OUT) → V(M,IN). Counting from the right of S to U, there are 4 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Komal, Rohan, Nikhil, Aarav, Isha, Sneha, Bhavna) sit in a straight row. Isha, Komal, Nikhil face North, while Rohan, Aarav, Sneha, Bhavna face South.\nClues: Aarav sits second to the left of Nikhil. Isha sits to the immediate left of Bhavna. Bhavna sits to the immediate right of Komal. Nikhil sits at one of the extreme ends of the row. Bhavna sits second to the left of Sneha.\nWho sits to the immediate right of Isha?",
+    "options": [
+      "Komal",
+      "Aarav",
+      "Rohan",
+      "Nikhil"
+    ],
+    "answer": "Aarav",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Sneha(S), Komal(N), Bhavna(S), Isha(N), Aarav(S), Rohan(S), Nikhil(N). From the arrangement, Aarav is to the immediate right of Isha."
+  },
+  {
+    "id": "seating-arrangement-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Karthik, Pooja, Rohan, Tanvi, Isha, Nitin, Deepak, Aarav) sit around a circular table. Aarav, Isha, Karthik, Tanvi face the center, while Pooja, Rohan, Nitin, Deepak face outward (away from the center).\nClues: Isha sits directly opposite to Karthik. Isha sits to the immediate left of Tanvi. Nitin sits second to the left of Deepak. Rohan sits to the immediate left of Pooja. Rohan sits second to the left of Tanvi.\nWhat is Pooja's position with respect to Isha?",
+    "options": [
+      "Second to the left",
+      "Second to the right",
+      "Immediate right",
+      "Immediate left"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Deepak(OUT) → Aarav(IN) → Tanvi(IN) → Isha(IN) → Rohan(OUT) → Pooja(OUT) → Nitin(OUT) → Karthik(IN). Counting from Isha (IN), Pooja sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: B sits directly opposite (facing) S. C sits to the immediate left of D. S sits second to the right of R. R sits third to the left of Q.\nWhat is R's position with respect to P?",
+    "options": [
+      "Immediate left",
+      "Second to the right",
+      "Immediate right",
+      "Second to the left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): D, C, B, A | Row 2 (L→R, facing North): R, P, S, Q. Counting from P (N), R sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (A, B, C, D, E, F, G, H) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: D sits diagonally opposite to F. D sits second to the left of G. A sits second to the left of C. E sits to the immediate left of F. C sits in the middle of a side. B sits directly opposite to C.\nWhat is G's position with respect to B?",
+    "options": [
+      "Immediate right",
+      "Second to the right",
+      "Immediate left",
+      "Second to the left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): D(C,IN) → A(M,OUT) → H(C,IN) → C(M,OUT) → F(C,IN) → E(M,OUT) → G(C,IN) → B(M,OUT). Counting from B (OUT), G sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (A, B, C, D, E, F, G) sit in a straight row. A, E, F face North, while B, C, D, G face South.\nClues: D sits to the immediate right of A. A sits third to the left of C. E sits third to the left of B. B sits at one of the extreme ends of the row. G sits to the immediate left of E.\nWho sits second to the left of E?",
+    "options": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "answer": "C",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: B(S), C(S), G(S), E(N), A(N), D(S), F(N). From the arrangement, C is second to the left of E."
+  },
+  {
+    "id": "seating-arrangement-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Aditi, Komal, Priya, Omkar, Tanvi, Sneha, Divya, Bhavna) sit around a circular table. Aditi, Bhavna, Divya, Priya face the center, while Komal, Omkar, Tanvi, Sneha face outward (away from the center).\nClues: Komal sits second to the left of Aditi. Tanvi sits third to the right of Omkar. Komal sits third to the left of Priya. Sneha sits third to the left of Bhavna. Bhavna sits to the immediate left of Komal.\nWho sits second to the left of Bhavna?",
+    "options": [
+      "Aditi",
+      "Priya",
+      "Komal",
+      "Omkar"
+    ],
+    "answer": "Omkar",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Sneha(OUT) → Divya(IN) → Tanvi(OUT) → Priya(IN) → Aditi(IN) → Bhavna(IN) → Komal(OUT) → Omkar(OUT). From the arrangement, Omkar is second to the left of Bhavna."
+  },
+  {
+    "id": "seating-arrangement-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: R sits second to the left of Q. R sits to the immediate right of P. C sits to the immediate left of B. A sits directly opposite (facing) S.\nWhat is D's position with respect to A?",
+    "options": [
+      "Immediate left",
+      "Second to the right",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): B, C, A, D | Row 2 (L→R, facing North): P, R, S, Q. Counting from A (S), D sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Rajesh, Varun, Karthik, Aarav, Deepak, Tanvi, Mansi, Yash) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: Aarav sits second to the left of Karthik. Mansi sits at a corner of the table. Aarav sits directly opposite to Tanvi. Rajesh sits third to the left of Yash. Varun sits second to the left of Mansi. Rajesh sits to the immediate left of Deepak.\nWhat is Tanvi's position with respect to Karthik?",
+    "options": [
+      "Second to the right",
+      "Immediate left",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Second to the right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Varun(C,OUT) → Aarav(M,IN) → Mansi(C,OUT) → Rajesh(M,IN) → Deepak(C,OUT) → Tanvi(M,IN) → Yash(C,OUT) → Karthik(M,IN). Counting from Karthik (IN), Tanvi sits second to the right."
+  },
+  {
+    "id": "seating-arrangement-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (P, Q, R, S, T, U, V, W) sit in a straight row. Q, R, U, W face North, while P, S, T, V face South.\nClues: W sits second to the right of P. V sits third to the right of U. Q sits third to the left of P. S sits third to the left of U. Q sits to the immediate right of T.\nWho sits second to the left of R?",
+    "options": [
+      "Q",
+      "P",
+      "T",
+      "S"
+    ],
+    "answer": "S",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: W(N), S(S), P(S), R(N), U(N), Q(N), T(S), V(S). From the arrangement, S is second to the left of R."
+  },
+  {
+    "id": "seating-arrangement-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Priya, Aditi, Isha, Deepak, Komal, Swati, Tanvi, Rajesh) sit around a circular table. Isha, Komal, Priya, Rajesh face the center, while Aditi, Deepak, Swati, Tanvi face outward (away from the center).\nClues: Aditi sits third to the right of Tanvi. Swati sits second to the left of Aditi. Deepak sits to the immediate left of Komal. Aditi sits to the immediate left of Isha. Komal sits third to the right of Priya.\nWho sits to the immediate left of Swati?",
+    "options": [
+      "Aditi",
+      "Priya",
+      "Tanvi",
+      "Isha"
+    ],
+    "answer": "Tanvi",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Aditi(OUT) → Komal(IN) → Deepak(OUT) → Rajesh(IN) → Priya(IN) → Tanvi(OUT) → Swati(OUT) → Isha(IN). From the arrangement, Tanvi is to the immediate left of Swati."
+  },
+  {
+    "id": "seating-arrangement-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Sneha, Komal, Deepak, Nikhil) faces South, and Row 2 (Aditi, Yash, Rajesh, Bhavna) faces North.\nClues: Yash sits to the immediate right of Rajesh. Komal sits at one of the extreme ends of the row. Bhavna sits third to the right of Aditi. Deepak sits to the immediate left of Komal. Komal sits second to the right of Sneha.\nWho directly faces (sits opposite to) Aditi?",
+    "options": [
+      "Nikhil",
+      "Sneha",
+      "Komal",
+      "Deepak"
+    ],
+    "answer": "Komal",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Komal, Deepak, Sneha, Nikhil | Row 2 (L→R, facing North): Aditi, Rajesh, Yash, Bhavna. In the solved seating, Komal is opposite Aditi."
+  },
+  {
+    "id": "seating-arrangement-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (S, T, U, V, W, X, Y, Z) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: S sits second to the left of W. X sits third to the left of Z. Y sits second to the left of Z. V sits in the middle of a side. U sits to the immediate right of T. U sits third to the left of Y.\nWhat is S's position with respect to T?",
+    "options": [
+      "Immediate left",
+      "Immediate right",
+      "Second to the right",
+      "Second to the left"
+    ],
+    "answer": "Immediate left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): U(C,OUT) → T(M,IN) → S(C,OUT) → Z(M,IN) → W(C,OUT) → Y(M,IN) → X(C,OUT) → V(M,IN). Counting from T (IN), S sits to the immediate left."
+  },
+  {
+    "id": "seating-arrangement-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (S, T, U, V, W, X, Y) sit in a straight row. S, V, Y face North, while T, U, W, X face South.\nClues: Y sits second to the left of W. U sits to the immediate right of X. T sits third to the left of W. X sits second to the left of T. W sits to the immediate right of S.\nWhat is S's position with respect to Y?",
+    "options": [
+      "Second to the left",
+      "Third to the left",
+      "Immediate right",
+      "Immediate left"
+    ],
+    "answer": "Third to the left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: S(N), W(S), V(N), Y(N), T(S), U(S), X(S). Counting from Y (N), S sits third to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Bhavna, Pooja, Isha, Harsh, Gaurav, Komal, Divya, Omkar) sit around a circular table. Divya, Harsh, Isha, Pooja face the center, while Bhavna, Gaurav, Komal, Omkar face outward (away from the center).\nClues: Divya sits second to the left of Bhavna. Harsh sits second to the right of Isha. Gaurav sits to the immediate right of Omkar. Isha sits to the immediate left of Bhavna. Bhavna sits directly opposite to Pooja. Bhavna sits third to the left of Gaurav.\nWhat is Divya's position with respect to Pooja?",
+    "options": [
+      "Immediate right",
+      "Second to the left",
+      "Immediate left",
+      "Second to the right"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Divya(IN) → Isha(IN) → Bhavna(OUT) → Komal(OUT) → Omkar(OUT) → Gaurav(OUT) → Pooja(IN) → Harsh(IN). Counting from Pooja (IN), Divya sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Chetan, Isha, Aditi, Komal) faces South, and Row 2 (Rohan, Gaurav, Bhavna, Deepak) faces North.\nClues: Komal sits to the immediate right of Isha. Chetan sits at one of the extreme ends of the row. Chetan sits to the immediate left of Isha. Rohan sits to the immediate left of Gaurav. Bhavna sits third to the right of Rohan.\nWho sits to the immediate right of Deepak?",
+    "options": [
+      "Isha",
+      "Bhavna",
+      "Chetan",
+      "Aditi"
+    ],
+    "answer": "Bhavna",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Aditi, Komal, Isha, Chetan | Row 2 (L→R, facing North): Rohan, Gaurav, Deepak, Bhavna. From the arrangement, Bhavna is to the immediate right of Deepak."
+  },
+  {
+    "id": "seating-arrangement-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Aditi, Karthik, Pooja, Mansi, Nikhil, Isha, Chetan, Gaurav) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: Chetan sits third to the left of Isha. Mansi sits second to the left of Aditi. Karthik sits at a corner of the table. Mansi sits second to the right of Pooja. Nikhil sits second to the right of Karthik. Karthik sits to the immediate right of Isha.\nHow many persons sit between Isha and Chetan when counted from the right of Isha?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Chetan(C,IN) → Aditi(M,OUT) → Nikhil(C,IN) → Isha(M,OUT) → Karthik(C,IN) → Pooja(M,OUT) → Gaurav(C,IN) → Mansi(M,OUT). Counting from the right of Isha to Chetan, there are 4 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Rajesh, Pooja, Bhavna, Swati, Komal, Nitin, Deepak) sit in a straight row. Komal, Nitin, Rajesh face North, while Pooja, Bhavna, Swati, Deepak face South.\nClues: Swati sits third to the left of Bhavna. Nitin sits second to the right of Bhavna. Pooja sits second to the right of Rajesh. Bhavna sits to the immediate left of Deepak.\nWho sits second to the left of Rajesh?",
+    "options": [
+      "Swati",
+      "Komal",
+      "Pooja",
+      "Bhavna"
+    ],
+    "answer": "Bhavna",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Nitin(N), Deepak(S), Bhavna(S), Komal(N), Rajesh(N), Swati(S), Pooja(S). From the arrangement, Bhavna is second to the left of Rajesh."
+  },
+  {
+    "id": "seating-arrangement-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (A, B, C, D, E, F, G, H) sit around a circular table. A, B, D, G face the center, while C, E, F, H face outward (away from the center).\nClues: B sits third to the right of A. A sits second to the left of G. C sits third to the right of E. D sits directly opposite to G. H sits to the immediate left of C.\nWho sits second to the left of B?",
+    "options": [
+      "F",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": "F",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: A(IN) → E(OUT) → D(IN) → H(OUT) → C(OUT) → B(IN) → G(IN) → F(OUT). From the arrangement, F is second to the left of B."
+  },
+  {
+    "id": "seating-arrangement-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Rajesh, Tanvi, Aarav, Priya) faces South, and Row 2 (Chetan, Gaurav, Deepak, Mansi) faces North.\nClues: Aarav sits third to the right of Priya. Aarav sits diagonally opposite to Deepak. Tanvi sits to the immediate left of Rajesh. Chetan sits second to the left of Gaurav.\nWhat is Mansi's position with respect to Deepak?",
+    "options": [
+      "Second to the left",
+      "Immediate left",
+      "Immediate right",
+      "Second to the right"
+    ],
+    "answer": "Second to the left",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Aarav, Rajesh, Tanvi, Priya | Row 2 (L→R, facing North): Chetan, Mansi, Gaurav, Deepak. Counting from Deepak (N), Mansi sits second to the left."
+  },
+  {
+    "id": "seating-arrangement-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (K, L, M, N, O, P, Q, R) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: N sits directly opposite to R. L sits directly opposite to M. N sits to the immediate right of O. Q sits third to the left of M. L sits in the middle of a side. Q sits second to the left of K.\nWho sits second to the left of L?",
+    "options": [
+      "N",
+      "R",
+      "K",
+      "M"
+    ],
+    "answer": "R",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Q(C,IN) → N(M,OUT) → O(C,IN) → M(M,OUT) → P(C,IN) → R(M,OUT) → K(C,IN) → L(M,OUT). From the arrangement, R is second to the left of L."
+  },
+  {
+    "id": "seating-arrangement-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Priya, Divya, Rajesh, Nitin, Yash, Tanvi, Bhavna) sit in a straight row. Bhavna, Nitin, Priya face North, while Divya, Rajesh, Yash, Tanvi face South.\nClues: Bhavna sits at one of the extreme ends of the row. Priya sits to the immediate left of Yash. Divya sits second to the left of Tanvi. Bhavna sits to the immediate right of Yash. Nitin sits third to the left of Yash.\nHow many persons sit strictly between Rajesh and Yash?",
+    "options": [
+      "4",
+      "0",
+      "2",
+      "5"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Bhavna(N), Yash(S), Priya(N), Tanvi(S), Nitin(N), Divya(S), Rajesh(S). Between Rajesh and Yash, there are 4 persons."
+  },
+  {
+    "id": "seating-arrangement-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Pooja, Karthik, Rohan, Yash, Mansi, Nitin, Deepak, Varun) sit around a circular table. Deepak, Nitin, Rohan, Yash face the center, while Pooja, Karthik, Mansi, Varun face outward (away from the center).\nClues: Varun sits to the immediate right of Mansi. Nitin sits second to the left of Rohan. Pooja sits third to the right of Nitin. Karthik sits to the immediate left of Deepak. Karthik sits second to the right of Varun.\nHow many persons sit between Yash and Varun when counted from the left of Yash?",
+    "options": [
+      "5",
+      "0",
+      "4",
+      "2"
+    ],
+    "answer": "2",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Mansi(OUT) → Varun(OUT) → Deepak(IN) → Karthik(OUT) → Pooja(OUT) → Rohan(IN) → Yash(IN) → Nitin(IN). Counting from the left of Yash to Varun, there are 2 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Nikhil, Mansi, Omkar, Varun) faces South, and Row 2 (Bhavna, Aarav, Chetan, Gaurav) faces North.\nClues: Gaurav sits second to the left of Chetan. Aarav sits directly opposite (facing) Omkar. Varun sits to the immediate left of Omkar. Aarav sits to the immediate right of Gaurav. Mansi sits second to the left of Omkar.\nWho sits second to the left of Nikhil?",
+    "options": [
+      "Varun",
+      "Bhavna",
+      "Omkar",
+      "Mansi"
+    ],
+    "answer": "Varun",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Nikhil, Omkar, Varun, Mansi | Row 2 (L→R, facing North): Gaurav, Aarav, Chetan, Bhavna. From the arrangement, Varun is second to the left of Nikhil."
+  },
+  {
+    "id": "seating-arrangement-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (Chetan, Priya, Nitin, Isha, Mansi, Karthik, Divya, Aditi) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: Divya sits second to the right of Mansi. Divya sits to the immediate left of Priya. Nitin sits third to the right of Karthik. Isha sits third to the left of Aditi. Isha sits in the middle of a side. Isha sits to the immediate left of Karthik.\nWho sits second to the right of Nitin?",
+    "options": [
+      "Mansi",
+      "Isha",
+      "Priya",
+      "Chetan"
+    ],
+    "answer": "Chetan",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Divya(C,IN) → Priya(M,OUT) → Mansi(C,IN) → Nitin(M,OUT) → Aditi(C,IN) → Chetan(M,OUT) → Karthik(C,IN) → Isha(M,OUT). From the arrangement, Chetan is second to the right of Nitin."
+  },
+  {
+    "id": "seating-arrangement-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (P, Q, R, S, T, U, V, W) sit in a straight row. P, Q, R, S face North, while T, U, V, W face South.\nClues: W sits to the immediate left of T. R sits third to the left of T. P sits third to the right of U. V sits second to the right of T. W sits to the immediate left of S.\nHow many persons sit strictly between S and U?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: P(N), Q(N), V(S), U(S), T(S), W(S), S(N), R(N). Between S and U, there are 2 persons."
+  },
+  {
+    "id": "seating-arrangement-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (Mansi, Gaurav, Sneha, Pooja, Bhavna, Tanvi, Varun, Aarav) sit around a circular table. Aarav, Bhavna, Mansi, Varun face the center, while Gaurav, Sneha, Pooja, Tanvi face outward (away from the center).\nClues: Pooja sits to the immediate right of Tanvi. Aarav sits third to the left of Bhavna. Mansi sits second to the right of Pooja. Gaurav sits to the immediate right of Sneha. Mansi sits to the immediate left of Sneha.\nWho sits directly opposite to Bhavna?",
+    "options": [
+      "Pooja",
+      "Mansi",
+      "Sneha",
+      "Gaurav"
+    ],
+    "answer": "Mansi",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: Gaurav(OUT) → Varun(IN) → Bhavna(IN) → Tanvi(OUT) → Pooja(OUT) → Aarav(IN) → Mansi(IN) → Sneha(OUT). In the solved seating, Mansi is opposite Bhavna."
+  },
+  {
+    "id": "seating-arrangement-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Karthik, Chetan, Aditi, Rajesh) faces South, and Row 2 (Omkar, Gaurav, Varun, Harsh) faces North.\nClues: Gaurav sits second to the right of Omkar. Harsh sits at one of the extreme ends of the row. Harsh sits second to the left of Varun. Karthik sits third to the right of Aditi. Rajesh sits to the immediate left of Karthik.\nWho sits second to the left of Karthik?",
+    "options": [
+      "Omkar",
+      "Aditi",
+      "Chetan",
+      "Rajesh"
+    ],
+    "answer": "Chetan",
+    "answerIndex": 2,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Karthik, Rajesh, Chetan, Aditi | Row 2 (L→R, facing North): Harsh, Omkar, Varun, Gaurav. From the arrangement, Chetan is second to the left of Karthik."
+  },
+  {
+    "id": "seating-arrangement-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (A, B, C, D, E, F, G, H) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face outward, while those at the middle of each side face the center.\nClues: H sits to the immediate right of C. A sits to the immediate right of B. A sits to the immediate left of D. G sits third to the right of D. D sits at a corner of the table. F sits third to the right of H.\nWho sits to the immediate left of F?",
+    "options": [
+      "E",
+      "A",
+      "C",
+      "B"
+    ],
+    "answer": "E",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): D(C,OUT) → E(M,IN) → F(C,OUT) → G(M,IN) → C(C,OUT) → H(M,IN) → B(C,OUT) → A(M,IN). From the arrangement, E is to the immediate left of F."
+  },
+  {
+    "id": "seating-arrangement-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "8 individuals (A, B, C, D, E, F, G, H) sit in a straight row. A, C, D, F face North, while B, E, G, H face South.\nClues: C sits third to the right of G. A sits at one of the extreme ends of the row. E sits third to the left of D. A sits third to the right of B. H sits to the immediate left of C.\nWho sits second to the right of C?",
+    "options": [
+      "A",
+      "D",
+      "B",
+      "E"
+    ],
+    "answer": "E",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: A(N), H(S), C(N), B(S), E(S), G(S), F(N), D(N). From the arrangement, E is second to the right of C."
+  },
+  {
+    "id": "seating-arrangement-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (P, Q, R, S, T, U, V, W) sit around a circular table. R, U, V, W face the center, while P, Q, S, T face outward (away from the center).\nClues: Q sits to the immediate left of U. V sits to the immediate left of S. W sits to the immediate right of T. V sits second to the right of U. W sits third to the left of R.\nHow many persons sit between R and U when counted from the left of R?",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "3"
+    ],
+    "answer": "5",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: R(IN) → P(OUT) → T(OUT) → W(IN) → V(IN) → S(OUT) → U(IN) → Q(OUT). Counting from the left of R to U, there are 5 persons between them."
+  },
+  {
+    "id": "seating-arrangement-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (A, B, C, D) faces South, and Row 2 (P, Q, R, S) faces North.\nClues: S sits to the immediate right of Q. C sits directly opposite (facing) S. B sits at one of the extreme ends of the row. P sits third to the right of Q. D sits directly opposite (facing) P.\nWho sits second to the left of C?",
+    "options": [
+      "P",
+      "A",
+      "B",
+      "D"
+    ],
+    "answer": "D",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): B, C, A, D | Row 2 (L→R, facing North): Q, S, R, P. From the arrangement, D is second to the left of C."
+  },
+  {
+    "id": "seating-arrangement-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (S, T, U, V, W, X, Y, Z) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: W sits to the immediate right of T. Y sits to the immediate left of T. S sits directly opposite to U. Y sits at a corner of the table. W sits to the immediate left of U. X sits second to the left of Z.\nWhat is Y's position with respect to S?",
+    "options": [
+      "Second to the right",
+      "Immediate left",
+      "Second to the left",
+      "Immediate right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): Z(C,IN) → V(M,OUT) → X(C,IN) → S(M,OUT) → Y(C,IN) → T(M,OUT) → W(C,IN) → U(M,OUT). Counting from S (OUT), Y sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Linear Row (Mixed N/S)",
+    "question": "7 individuals (Yash, Harsh, Bhavna, Nikhil, Chetan, Rajesh, Omkar) sit in a straight row. Harsh, Rajesh, Yash face North, while Bhavna, Nikhil, Chetan, Omkar face South.\nClues: Chetan sits third to the left of Bhavna. Bhavna sits at one of the extreme ends of the row. Yash sits third to the right of Harsh. Nikhil sits to the immediate right of Yash. Nikhil sits third to the right of Rajesh.\nWho sits to the immediate right of Harsh?",
+    "options": [
+      "Yash",
+      "Nikhil",
+      "Bhavna",
+      "Rajesh"
+    ],
+    "answer": "Rajesh",
+    "answerIndex": 3,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Left to Right: Bhavna(S), Harsh(N), Rajesh(N), Chetan(S), Yash(N), Nikhil(S), Omkar(S). From the arrangement, Rajesh is to the immediate right of Harsh."
+  },
+  {
+    "id": "seating-arrangement-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Circular Table (8 Mixed Facing)",
+    "question": "Eight friends (A, B, C, D, E, F, G, H) sit around a circular table. A, B, D, F face the center, while C, E, G, H face outward (away from the center).\nClues: H sits third to the left of A. A sits second to the left of D. F sits third to the left of C. A sits to the immediate left of G. F sits second to the right of B.\nHow many persons sit between A and F when counted from the left of A?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise: C(OUT) → D(IN) → E(OUT) → A(IN) → G(OUT) → F(IN) → H(OUT) → B(IN). Counting from the left of A to F, there is 1 person between them."
+  },
+  {
+    "id": "seating-arrangement-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Parallel Dual Row (4+4)",
+    "question": "Eight persons sit in two parallel rows of 4 each, facing each other. Row 1 (Pooja, Rohan, Swati, Tanvi) faces South, and Row 2 (Deepak, Karthik, Omkar, Harsh) faces North.\nClues: Swati sits third to the left of Tanvi. Tanvi sits second to the right of Pooja. Harsh sits directly opposite (facing) Pooja. Karthik sits third to the right of Omkar.\nWhat is Harsh's position with respect to Deepak?",
+    "options": [
+      "Immediate right",
+      "Immediate left",
+      "Second to the left",
+      "Second to the right"
+    ],
+    "answer": "Immediate right",
+    "answerIndex": 0,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Row 1 (L→R, facing South): Tanvi, Rohan, Pooja, Swati | Row 2 (L→R, facing North): Omkar, Deepak, Harsh, Karthik. Counting from Deepak (N), Harsh sits to the immediate right."
+  },
+  {
+    "id": "seating-arrangement-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Seating Arrangement",
+    "difficulty": "hard",
+    "subtopic": "Square Table (8 Corners/Middles)",
+    "question": "Eight persons (A, B, C, D, E, F, G, H) sit around a square table (4 at the corners and 4 at the middle of the four sides). Those at the four corners face the center, while those at the middle of each side face outward.\nClues: C sits second to the left of H. E sits in the middle of a side. D sits diagonally opposite to H. A sits third to the left of F. E sits to the immediate right of A. G sits to the immediate right of H.\nWho are the two immediate neighbors of G?",
+    "options": [
+      "E and H",
+      "A and H",
+      "D and H",
+      "A and B"
+    ],
+    "answer": "A and H",
+    "answerIndex": 1,
+    "explanation": "Step-by-step solving uniquely fixes every seat. Final arrangement — Clockwise (C=corner, M=middle): D(C,IN) → E(M,OUT) → A(C,IN) → G(M,OUT) → H(C,IN) → F(M,OUT) → C(C,IN) → B(M,OUT). The two seats adjacent to G are occupied by A and H."
+  }
+]

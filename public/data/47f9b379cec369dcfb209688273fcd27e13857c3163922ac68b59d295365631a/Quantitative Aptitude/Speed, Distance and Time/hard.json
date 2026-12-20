@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "tsd-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "A train meets with an accident after 70 km and proceeds at 5/6 of its original speed, arriving 50 minutes late. If the accident had happened 100 km later, it would have arrived 30 minutes late. Find the original speed of the train.",
+    "options": [
+      "50 km/h",
+      "60 km/h",
+      "61 km/h",
+      "70 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 1,
+    "explanation": "Over 100 km, delay difference = 50 − 30 = 20 min = 1/3 hr.\n100/(5/6·S) − 100/S = 1/3 ⇒ (6/5 − 1)×100/S = 1/3 ⇒ S = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Two runners start together from the same point on a 600 m circular track at 6 m/s and 4 m/s in opposite directions. After how much time will they meet again at the starting point?",
+    "options": [
+      "1 min",
+      "5 min",
+      "6 min",
+      "4 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 1,
+    "explanation": "Lap times: 100 s and 150 s.\nMeeting at starting point = LCM of lap times = 300 sec = 5 min."
+  },
+  {
+    "id": "tsd-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "Bhavna walks down a downward-moving escalator taking 35 steps in 19 seconds. Returning up against the same escalator, Bhavna takes 230 steps in 46 seconds. Find the total number of steps visible on the escalator when stopped.",
+    "options": [
+      "92 steps",
+      "132 steps",
+      "104 steps",
+      "80 steps"
+    ],
+    "answer": "92 steps",
+    "answerIndex": 0,
+    "explanation": "Down: N = 35 + 19e; Up: N = 230 − 46e.\nEquating: (19 + 46)e = 230 − 35 ⇒ e = 3 steps/s.\nN = 35 + 19 × 3 = 92 steps."
+  },
+  {
+    "id": "tsd-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Aditya plans to cover 255 km from Chennai to Hyderabad in 5 hours. After driving at 60 km/h for 2 hr 30 min, Aditya is delayed by a 60-minute stoppage. At what speed must Aditya drive the remaining distance to reach Hyderabad on time?",
+    "options": [
+      "80 km/h",
+      "42 km/h",
+      "70 km/h",
+      "10 km/h"
+    ],
+    "answer": "70 km/h",
+    "answerIndex": 2,
+    "explanation": "Distance covered = 60 × 5/2 = 150 km; Remaining = 105 km.\nTime left = 5 hr − 2 hr 30 min − 60 min = 1 hr 30 min.\nRequired speed = 105 ÷ 3/2 = 70 km/h."
+  },
+  {
+    "id": "tsd-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "A route from town A to town B has 36 km uphill and 36 km level road. Neha rides uphill at 6 km/h, on level road at 8 km/h, and downhill at 12 km/h. Find the average speed for the complete A → B → A round trip.",
+    "options": [
+      "10 km/h",
+      "8 km/h",
+      "3 km/h",
+      "8.67 km/h"
+    ],
+    "answer": "8 km/h",
+    "answerIndex": 1,
+    "explanation": "Total distance = 2 × (36 + 36) = 144 km.\nThe 36 km slope is climbed once uphill (6 km/h) and descended once downhill (12 km/h); the 36 km level road is ridden twice (8 km/h).\nTotal time = 36/6 + 36/12 + 72/8 = 18 hr.\nAverage speed = 144 ÷ 18 = 8 km/h."
+  },
+  {
+    "id": "tsd-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 340 km apart head towards each other at 45 km/h and 40 km/h. A bird starts from the first train at 60 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "240 km",
+      "300 km",
+      "453 km",
+      "4080 km"
+    ],
+    "answer": "240 km",
+    "answerIndex": 0,
+    "explanation": "Relative speed of trains = 45 + 40 = 85 km/h.\nTime until they meet = 340 ÷ 85 = 4 hr.\nDistance flown by bird = 60 × 4 = 240 km."
+  },
+  {
+    "id": "tsd-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Chennai and Bhopal at the same time towards each other. After meeting, the first reaches Bhopal in 4 hr 30 min and the second reaches Chennai in 2 hr. After how much time from the start did they meet?",
+    "options": [
+      "3 hr 15 min",
+      "3 hr 30 min",
+      "3 hr",
+      "2 hr 30 min"
+    ],
+    "answer": "3 hr",
+    "answerIndex": 2,
+    "explanation": "Meeting time T = √(t1 × t2) = √(9/2 × 2) = 3 hr = 3 hr.\n(Common trap: taking the average (t1 + t2)/2 = 3 hr 15 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Two-Station Shuttling (2nd Meeting)",
+    "question": "Varun starts from Mysuru at 9 km/h and Rahul simultaneously starts from Delhi at 5 km/h towards each other. The distance between Mysuru and Delhi is 154 km. Both keep shuttling back and forth without stopping. How far from Mysuru do they meet for the second time?",
+    "options": [
+      "11 km",
+      "44 km",
+      "143 km",
+      "99 km"
+    ],
+    "answer": "11 km",
+    "answerIndex": 0,
+    "explanation": "At the 1st meeting, combined distance = 154 km, so Varun covers 9/(9+5) × 154 = 99 km.\nAt the 2nd meeting, combined distance = 3 × 154 = 462 km, so Varun covers 3 × 99 = 297 km.\nReflecting across the 154 km shuttle, Varun's position from Mysuru is 11 km."
+  },
+  {
+    "id": "tsd-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Three joggers start simultaneously from the same point on a 360 m circular track running in the same direction at 4 m/s, 8 m/s, and 3 m/s. After how long will all three meet at the starting point for the first time?",
+    "options": [
+      "12 min",
+      "7 min",
+      "3 min",
+      "6 min"
+    ],
+    "answer": "6 min",
+    "answerIndex": 3,
+    "explanation": "Lap times: 90 s, 45 s, 120 s.\nLCM of fractions = LCM(90,45,120) ÷ GCD(1,1,1) = 360 sec = 6 min."
+  },
+  {
+    "id": "tsd-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "Shruti walks down a downward-moving escalator taking 40 steps in 22 seconds. Returning up against the same escalator, Shruti takes 95 steps in 33 seconds. Find the total number of steps visible on the escalator when stopped.",
+    "options": [
+      "62 steps",
+      "74 steps",
+      "67 steps",
+      "50 steps"
+    ],
+    "answer": "62 steps",
+    "answerIndex": 0,
+    "explanation": "Down: N = 40 + 22e; Up: N = 95 − 33e.\nEquating: (22 + 33)e = 95 − 40 ⇒ e = 1 step/s.\nN = 40 + 22 × 1 = 62 steps."
+  },
+  {
+    "id": "tsd-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Shruti plans to cover 135 km from Nagpur to Kochi in 5 hours. After driving at 30 km/h for 3 hr, Shruti is delayed by a 60-minute stoppage. At what speed must Shruti drive the remaining distance to reach Kochi on time?",
+    "options": [
+      "45 km/h",
+      "22.5 km/h",
+      "55 km/h",
+      "15 km/h"
+    ],
+    "answer": "45 km/h",
+    "answerIndex": 0,
+    "explanation": "Distance covered = 30 × 3 = 90 km; Remaining = 45 km.\nTime left = 5 hr − 3 hr − 60 min = 1 hr.\nRequired speed = 45 ÷ 1 = 45 km/h."
+  },
+  {
+    "id": "tsd-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 60% faster than a car. Both start from Lucknow at the same time and reach Hyderabad, 260 km away, simultaneously. On the way, the train stops for 90 minutes at stations. Find the speed of the car.",
+    "options": [
+      "104 km/h",
+      "65 km/h",
+      "75 km/h",
+      "26 km/h"
+    ],
+    "answer": "65 km/h",
+    "answerIndex": 1,
+    "explanation": "Train speed = 8/5 × Car speed (S).\n260/S − 260/(8/5·S) = 90/60 ⇒ (260/S)(1 − 5/8) = 3/2.\nSolving gives S = 65 km/h."
+  },
+  {
+    "id": "tsd-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "A route from town A to town B has 12 km uphill and 12 km level road. Tanvi rides uphill at 20 km/h, on level road at 24 km/h, and downhill at 30 km/h. Find the average speed for the complete A → B → A round trip.",
+    "options": [
+      "26 km/h",
+      "24.67 km/h",
+      "24 km/h",
+      "22 km/h"
+    ],
+    "answer": "24 km/h",
+    "answerIndex": 2,
+    "explanation": "Total distance = 2 × (12 + 12) = 48 km.\nThe 12 km slope is climbed once uphill (20 km/h) and descended once downhill (30 km/h); the 12 km level road is ridden twice (24 km/h).\nTotal time = 12/20 + 12/30 + 24/24 = 2 hr.\nAverage speed = 48 ÷ 2 = 24 km/h."
+  },
+  {
+    "id": "tsd-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 110 km apart head towards each other at 60 km/h and 50 km/h. A bird starts from the first train at 60 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "110 km",
+      "120 km",
+      "60 km",
+      "660 km"
+    ],
+    "answer": "60 km",
+    "answerIndex": 2,
+    "explanation": "Relative speed of trains = 60 + 50 = 110 km/h.\nTime until they meet = 110 ÷ 110 = 1 hr.\nDistance flown by bird = 60 × 1 = 60 km."
+  },
+  {
+    "id": "tsd-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Chandigarh and Coimbatore at the same time towards each other. After meeting, the first reaches Coimbatore in 2 hr 15 min and the second reaches Chandigarh in 6 hr 15 min. After how much time from the start did they meet?",
+    "options": [
+      "4 hr 15 min",
+      "3 hr 40 min",
+      "3 hr 15 min",
+      "3 hr 45 min"
+    ],
+    "answer": "3 hr 45 min",
+    "answerIndex": 3,
+    "explanation": "Meeting time T = √(t1 × t2) = √(9/4 × 25/4) = 15/4 hr = 3 hr 45 min.\n(Common trap: taking the average (t1 + t2)/2 = 4 hr 15 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "A train meets with an accident after 70 km and proceeds at 5/6 of its original speed, arriving 44 minutes late. If the accident had happened 180 km later, it would have arrived 20 minutes late. Find the original speed of the train.",
+    "options": [
+      "90 km/h",
+      "80 km/h",
+      "100 km/h",
+      "75 km/h"
+    ],
+    "answer": "90 km/h",
+    "answerIndex": 0,
+    "explanation": "Over 180 km, delay difference = 44 − 20 = 24 min = 2/5 hr.\n180/(5/6·S) − 180/S = 2/5 ⇒ (6/5 − 1)×180/S = 2/5 ⇒ S = 90 km/h."
+  },
+  {
+    "id": "tsd-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Two-Station Shuttling (2nd Meeting)",
+    "question": "Tushar starts from Surat at 7 km/h and Pooja simultaneously starts from Chandigarh at 12 km/h towards each other. The distance between Surat and Chandigarh is 57 km. Both keep shuttling back and forth without stopping. How far from Surat do they meet for the second time?",
+    "options": [
+      "51 km",
+      "6 km",
+      "21 km",
+      "42 km"
+    ],
+    "answer": "51 km",
+    "answerIndex": 0,
+    "explanation": "At the 1st meeting, combined distance = 57 km, so Tushar covers 7/(7+12) × 57 = 21 km.\nAt the 2nd meeting, combined distance = 3 × 57 = 171 km, so Tushar covers 3 × 21 = 63 km.\nReflecting across the 57 km shuttle, Tushar's position from Surat is 51 km."
+  },
+  {
+    "id": "tsd-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Two runners start together from the same point on a 900 m circular track at 8 m/s and 2 m/s in the same direction. After how much time will they meet again at the starting point?",
+    "options": [
+      "6 min 30 sec",
+      "7 min 30 sec",
+      "8 min 30 sec",
+      "2 min 30 sec"
+    ],
+    "answer": "7 min 30 sec",
+    "answerIndex": 1,
+    "explanation": "Lap times: 225/2 s and 450 s.\nMeeting at starting point = LCM of lap times = 450 sec = 7 min 30 sec."
+  },
+  {
+    "id": "tsd-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "Komal walks down a downward-moving escalator taking 26 steps in 11 seconds. Returning up against the same escalator, Komal takes 124 steps in 38 seconds. Find the total number of steps visible on the escalator when stopped.",
+    "options": [
+      "75 steps",
+      "48 steps",
+      "36 steps",
+      "60 steps"
+    ],
+    "answer": "48 steps",
+    "answerIndex": 1,
+    "explanation": "Down: N = 26 + 11e; Up: N = 124 − 38e.\nEquating: (11 + 38)e = 124 − 26 ⇒ e = 2 steps/s.\nN = 26 + 11 × 2 = 48 steps."
+  },
+  {
+    "id": "tsd-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Aditi plans to cover 465 km from Kochi to Pune in 7 hours. After driving at 60 km/h for 2 hr 30 min, Aditi is delayed by a 60-minute stoppage. At what speed must Aditi drive the remaining distance to reach Pune on time?",
+    "options": [
+      "30 km/h",
+      "70 km/h",
+      "90 km/h",
+      "100 km/h"
+    ],
+    "answer": "90 km/h",
+    "answerIndex": 2,
+    "explanation": "Distance covered = 60 × 5/2 = 150 km; Remaining = 315 km.\nTime left = 7 hr − 2 hr 30 min − 60 min = 3 hr 30 min.\nRequired speed = 315 ÷ 7/2 = 90 km/h."
+  },
+  {
+    "id": "tsd-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 25% faster than a car. Both start from Surat at the same time and reach Pune, 240 km away, simultaneously. On the way, the train stops for 48 minutes at stations. Find the speed of the car.",
+    "options": [
+      "60 km/h",
+      "75 km/h",
+      "70 km/h",
+      "45 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 0,
+    "explanation": "Train speed = 5/4 × Car speed (S).\n240/S − 240/(5/4·S) = 48/60 ⇒ (240/S)(1 − 4/5) = 4/5.\nSolving gives S = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "A route from town A to town B has 24 km uphill and 48 km level road. Sneha rides uphill at 12 km/h, on level road at 16 km/h, and downhill at 24 km/h. Find the average speed for the complete A → B → A round trip.",
+    "options": [
+      "21 km/h",
+      "18 km/h",
+      "16 km/h",
+      "17.33 km/h"
+    ],
+    "answer": "16 km/h",
+    "answerIndex": 2,
+    "explanation": "Total distance = 2 × (24 + 48) = 144 km.\nThe 24 km slope is climbed once uphill (12 km/h) and descended once downhill (24 km/h); the 48 km level road is ridden twice (16 km/h).\nTotal time = 24/12 + 24/24 + 96/16 = 9 hr.\nAverage speed = 144 ÷ 9 = 16 km/h."
+  },
+  {
+    "id": "tsd-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 250 km apart head towards each other at 45 km/h and 80 km/h. A bird starts from the first train at 100 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "556 km",
+      "300 km",
+      "200 km",
+      "714 km"
+    ],
+    "answer": "200 km",
+    "answerIndex": 2,
+    "explanation": "Relative speed of trains = 45 + 80 = 125 km/h.\nTime until they meet = 250 ÷ 125 = 2 hr.\nDistance flown by bird = 100 × 2 = 200 km."
+  },
+  {
+    "id": "tsd-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two trains start simultaneously from Bhopal and Bengaluru towards each other. After crossing each other, they take 16 hr and 9 hr respectively to reach Bengaluru and Bhopal. If the first train runs at 60 km/h, find the speed of the second train.",
+    "options": [
+      "86 km/h",
+      "33.8 km/h",
+      "80 km/h",
+      "45 km/h"
+    ],
+    "answer": "80 km/h",
+    "answerIndex": 2,
+    "explanation": "Formula: S1 ÷ S2 = √(t2 ÷ t1) = √(9 ÷ 16) = 3/4.\nSo 60 ÷ S2 = 3/4 ⇒ S2 = 60 × 4/3 = 80 km/h."
+  },
+  {
+    "id": "tsd-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "After travelling 90 km, a train meets with an accident and continues at 5/6 of its usual speed, reaching its destination 65 minutes late. Had the accident occurred 180 km further, it would have been only 45 minutes late. Find the total distance of the journey.",
+    "options": [
+      "675 km",
+      "680 km",
+      "855 km",
+      "585 km"
+    ],
+    "answer": "675 km",
+    "answerIndex": 0,
+    "explanation": "Time saved over 180 km by moving at normal speed instead of 5/6 speed = 65 − 45 = 20 min.\nSince speed ratio = 5:6, time ratio = 6:5 → normal time for 180 km = 5×(20)/1 = 100 min.\nSo usual speed = 108 km/h. Remaining distance after first accident = (65/20) × 180 = 585 km.\nTotal distance = 90 + 585 = 675 km."
+  },
+  {
+    "id": "tsd-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Sound / Bus-Interval Relative Speed",
+    "question": "Two guns are fired from the same place at an interval of 39 sec. A person in a train approaching that place hears the two shots 33 sec apart. If sound travels at 330 m/s, find the speed of the train (in m/s).",
+    "options": [
+      "55 m/s",
+      "50.77 m/s",
+      "65 m/s",
+      "60 m/s"
+    ],
+    "answer": "60 m/s",
+    "answerIndex": 3,
+    "explanation": "In 33 sec, the train covers the distance sound covers in (39 − 33) = 6 sec.\nSpeed of train = 330 × 6 ÷ 33 = 60 m/s.\n(Trap: dividing by 39 gives 50.77 m/s, which is incorrect.)"
+  },
+  {
+    "id": "tsd-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Two runners start together from the same point on a 1500 m circular track at 15 m/s and 5 m/s in the same direction. After how much time will they meet again at the starting point?",
+    "options": [
+      "4 min",
+      "5 min",
+      "2 min 30 sec",
+      "6 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 1,
+    "explanation": "Lap times: 100 s and 300 s.\nMeeting at starting point = LCM of lap times = 300 sec = 5 min."
+  },
+  {
+    "id": "tsd-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "While walking down a downward-moving escalator, Saurabh takes 96 steps in 21 seconds to reach the bottom. When walking faster on the same escalator, Saurabh takes 104 steps in 13 seconds. How many steps are visible on the stationary escalator?",
+    "options": [
+      "127 steps",
+      "117 steps",
+      "107 steps",
+      "200 steps"
+    ],
+    "answer": "117 steps",
+    "answerIndex": 1,
+    "explanation": "Let escalator speed = e steps/s and total steps = N.\nN = 96 + 21e = 104 + 13e ⇒ 8e = 8 ⇒ e = 1 step/s.\nN = 96 + 21 × 1 = 117 steps."
+  },
+  {
+    "id": "tsd-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Pallavi plans to cover 270 km from Jaipur to Ahmedabad in 6 hours. After driving at 30 km/h for 2 hr, Pallavi is delayed by a 30-minute stoppage. At what speed must Pallavi drive the remaining distance to reach Ahmedabad on time?",
+    "options": [
+      "52.5 km/h",
+      "60 km/h",
+      "30 km/h",
+      "70 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 1,
+    "explanation": "Distance covered = 30 × 2 = 60 km; Remaining = 210 km.\nTime left = 6 hr − 2 hr − 30 min = 3 hr 30 min.\nRequired speed = 210 ÷ 7/2 = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 25% faster than a car. Both start from Jaipur at the same time and reach Indore, 225 km away, simultaneously. On the way, the train stops for 45 minutes at stations. Find the speed of the car.",
+    "options": [
+      "45 km/h",
+      "60 km/h",
+      "75 km/h",
+      "70 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 1,
+    "explanation": "Train speed = 5/4 × Car speed (S).\n225/S − 225/(5/4·S) = 45/60 ⇒ (225/S)(1 − 4/5) = 3/4.\nSolving gives S = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "A route from town A to town B has 18 km uphill and 24 km level road. Dev rides uphill at 4 km/h, on level road at 6 km/h, and downhill at 12 km/h. Find the average speed for the complete A → B → A round trip.",
+    "options": [
+      "6 km/h",
+      "7.33 km/h",
+      "9 km/h",
+      "8 km/h"
+    ],
+    "answer": "6 km/h",
+    "answerIndex": 0,
+    "explanation": "Total distance = 2 × (18 + 24) = 84 km.\nThe 18 km slope is climbed once uphill (4 km/h) and descended once downhill (12 km/h); the 24 km level road is ridden twice (6 km/h).\nTotal time = 18/4 + 18/12 + 48/6 = 14 hr.\nAverage speed = 84 ÷ 14 = 6 km/h."
+  },
+  {
+    "id": "tsd-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 330 km apart head towards each other at 60 km/h and 50 km/h. A bird starts from the first train at 90 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "2970 km",
+      "270 km",
+      "360 km",
+      "495 km"
+    ],
+    "answer": "270 km",
+    "answerIndex": 1,
+    "explanation": "Relative speed of trains = 60 + 50 = 110 km/h.\nTime until they meet = 330 ÷ 110 = 3 hr.\nDistance flown by bird = 90 × 3 = 270 km."
+  },
+  {
+    "id": "tsd-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Catching a Moving Bus / Train",
+    "question": "A bus leaves a stop at 30 km/h. 12 minutes later, Dev chases the bus on a motorbike at 45 km/h. How far from the stop will Dev catch up with the bus?",
+    "options": [
+      "3.6 km",
+      "6 km",
+      "18 km",
+      "23 km"
+    ],
+    "answer": "18 km",
+    "answerIndex": 2,
+    "explanation": "Head start of bus = 30 × 12/60 = 6 km.\nRelative speed = 45 − 30 = 15 km/h.\nTime to catch = 6 ÷ 15 = 2/5 hr = 24 min.\nDistance from stop = 45 × 24/60 = 18 km."
+  },
+  {
+    "id": "tsd-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Noida and Hyderabad at the same time towards each other. After meeting, the first reaches Hyderabad in 18 hr 45 min and the second reaches Noida in 6 hr 45 min. After how much time from the start did they meet?",
+    "options": [
+      "12 hr 45 min",
+      "10 hr 45 min",
+      "11 hr 15 min",
+      "11 hr 45 min"
+    ],
+    "answer": "11 hr 15 min",
+    "answerIndex": 2,
+    "explanation": "Meeting time T = √(t1 × t2) = √(75/4 × 27/4) = 45/4 hr = 11 hr 15 min.\n(Common trap: taking the average (t1 + t2)/2 = 12 hr 45 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "A train meets with an accident after 140 km and proceeds at 4/5 of its original speed, arriving 60 minutes late. If the accident had happened 120 km later, it would have arrived 30 minutes late. Find the original speed of the train.",
+    "options": [
+      "50 km/h",
+      "48 km/h",
+      "60 km/h",
+      "70 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 2,
+    "explanation": "Over 120 km, delay difference = 60 − 30 = 30 min = 1/2 hr.\n120/(4/5·S) − 120/S = 1/2 ⇒ (5/4 − 1)×120/S = 1/2 ⇒ S = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Sound / Bus-Interval Relative Speed",
+    "question": "Two guns are fired from the same place at an interval of 2 min 12 sec. A person in a train approaching that place hears the two shots 2 min apart. If sound travels at 330 m/s, find the speed of the train (in m/s).",
+    "options": [
+      "33 m/s",
+      "38 m/s",
+      "28 m/s",
+      "30 m/s"
+    ],
+    "answer": "33 m/s",
+    "answerIndex": 0,
+    "explanation": "In 120 sec, the train covers the distance sound covers in (132 − 120) = 12 sec.\nSpeed of train = 330 × 12 ÷ 120 = 33 m/s.\n(Trap: dividing by 132 gives 30 m/s, which is incorrect.)"
+  },
+  {
+    "id": "tsd-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "While walking down a downward-moving escalator, Arjun takes 55 steps in 28 seconds to reach the bottom. When walking faster on the same escalator, Arjun takes 60 steps in 18 seconds. How many steps are visible on the stationary escalator?",
+    "options": [
+      "59 steps",
+      "69 steps",
+      "115 steps",
+      "79 steps"
+    ],
+    "answer": "69 steps",
+    "answerIndex": 1,
+    "explanation": "Let escalator speed = e steps/s and total steps = N.\nN = 55 + 28e = 60 + 18e ⇒ 10e = 5 ⇒ e = 1/2 steps/s.\nN = 55 + 28 × 1/2 = 69 steps."
+  },
+  {
+    "id": "tsd-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Tanvi plans to cover 320 km from Jaipur to Bhopal in 6 hours. After driving at 50 km/h for 1 hr 30 min, Tanvi is delayed by a 60-minute stoppage. At what speed must Tanvi drive the remaining distance to reach Bhopal on time?",
+    "options": [
+      "70 km/h",
+      "20 km/h",
+      "80 km/h",
+      "54.4 km/h"
+    ],
+    "answer": "70 km/h",
+    "answerIndex": 0,
+    "explanation": "Distance covered = 50 × 3/2 = 75 km; Remaining = 245 km.\nTime left = 6 hr − 1 hr 30 min − 60 min = 3 hr 30 min.\nRequired speed = 245 ÷ 7/2 = 70 km/h."
+  },
+  {
+    "id": "tsd-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "Pooja treks uphill to a viewpoint at 4 km/h and returns downhill along the same trail at 12 km/h. If the total round trip takes 8 hr, find the one-way distance to the viewpoint.",
+    "options": [
+      "24 km",
+      "48 km",
+      "64 km",
+      "29 km"
+    ],
+    "answer": "24 km",
+    "answerIndex": 0,
+    "explanation": "d/4 + d/12 = 8 ⇒ d = 8 × (4×12) ÷ (4+12) = 24 km."
+  },
+  {
+    "id": "tsd-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 330 km apart head towards each other at 30 km/h and 80 km/h. A bird starts from the first train at 90 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "990 km",
+      "360 km",
+      "270 km",
+      "594 km"
+    ],
+    "answer": "270 km",
+    "answerIndex": 2,
+    "explanation": "Relative speed of trains = 30 + 80 = 110 km/h.\nTime until they meet = 330 ÷ 110 = 3 hr.\nDistance flown by bird = 90 × 3 = 270 km."
+  },
+  {
+    "id": "tsd-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Catching a Moving Bus / Train",
+    "question": "A bus leaves a stop at 36 km/h. 40 minutes later, Meera chases the bus on a motorbike at 48 km/h. How far from the stop will Meera catch up with the bus?",
+    "options": [
+      "13.7 km",
+      "101 km",
+      "96 km",
+      "24 km"
+    ],
+    "answer": "96 km",
+    "answerIndex": 2,
+    "explanation": "Head start of bus = 36 × 40/60 = 24 km.\nRelative speed = 48 − 36 = 12 km/h.\nTime to catch = 24 ÷ 12 = 2 hr = 120 min.\nDistance from stop = 48 × 120/60 = 96 km."
+  },
+  {
+    "id": "tsd-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Nagpur and Ahmedabad at the same time towards each other. After meeting, the first reaches Ahmedabad in 2 hr and the second reaches Nagpur in 4 hr 30 min. After how much time from the start did they meet?",
+    "options": [
+      "3 hr 30 min",
+      "3 hr",
+      "3 hr 15 min",
+      "2 hr 30 min"
+    ],
+    "answer": "3 hr",
+    "answerIndex": 1,
+    "explanation": "Meeting time T = √(t1 × t2) = √(2 × 9/2) = 3 hr = 3 hr.\n(Common trap: taking the average (t1 + t2)/2 = 3 hr 15 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "After travelling 110 km, a train meets with an accident and continues at 5/6 of its usual speed, reaching its destination 25 minutes late. Had the accident occurred 40 km further, it would have been only 15 minutes late. Find the total distance of the journey.",
+    "options": [
+      "210 km",
+      "100 km",
+      "190 km",
+      "250 km"
+    ],
+    "answer": "210 km",
+    "answerIndex": 0,
+    "explanation": "Time saved over 40 km by moving at normal speed instead of 5/6 speed = 25 − 15 = 10 min.\nSince speed ratio = 5:6, time ratio = 6:5 → normal time for 40 km = 5×(10)/1 = 50 min.\nSo usual speed = 48 km/h. Remaining distance after first accident = (25/10) × 40 = 100 km.\nTotal distance = 110 + 100 = 210 km."
+  },
+  {
+    "id": "tsd-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "Vikram walks down a downward-moving escalator taking 36 steps in 15 seconds. Returning up against the same escalator, Vikram takes 86 steps in 35 seconds. Find the total number of steps visible on the escalator when stopped.",
+    "options": [
+      "51 steps",
+      "61 steps",
+      "39 steps",
+      "63 steps"
+    ],
+    "answer": "51 steps",
+    "answerIndex": 0,
+    "explanation": "Down: N = 36 + 15e; Up: N = 86 − 35e.\nEquating: (15 + 35)e = 86 − 36 ⇒ e = 1 step/s.\nN = 36 + 15 × 1 = 51 steps."
+  },
+  {
+    "id": "tsd-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Sneha plans to cover 240 km from Coimbatore to Nagpur in 5 hours. After driving at 45 km/h for 1 hr, Sneha is delayed by a 60-minute stoppage. At what speed must Sneha drive the remaining distance to reach Nagpur on time?",
+    "options": [
+      "48.8 km/h",
+      "20 km/h",
+      "65 km/h",
+      "75 km/h"
+    ],
+    "answer": "65 km/h",
+    "answerIndex": 2,
+    "explanation": "Distance covered = 45 × 1 = 45 km; Remaining = 195 km.\nTime left = 5 hr − 1 hr − 60 min = 3 hr.\nRequired speed = 195 ÷ 3 = 65 km/h."
+  },
+  {
+    "id": "tsd-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "Mansi treks uphill to a viewpoint at 12 km/h and returns downhill along the same trail at 24 km/h. If the total round trip takes 3 hr, find the one-way distance to the viewpoint.",
+    "options": [
+      "54 km",
+      "24 km",
+      "48 km",
+      "29 km"
+    ],
+    "answer": "24 km",
+    "answerIndex": 1,
+    "explanation": "d/12 + d/24 = 3 ⇒ d = 3 × (12×24) ÷ (12+24) = 24 km."
+  },
+  {
+    "id": "tsd-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 400 km apart head towards each other at 50 km/h and 50 km/h. A bird starts from the first train at 60 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "340 km",
+      "240 km",
+      "300 km",
+      "480 km"
+    ],
+    "answer": "240 km",
+    "answerIndex": 1,
+    "explanation": "Relative speed of trains = 50 + 50 = 100 km/h.\nTime until they meet = 400 ÷ 100 = 4 hr.\nDistance flown by bird = 60 × 4 = 240 km."
+  },
+  {
+    "id": "tsd-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two trains start simultaneously from Pune and Mysuru towards each other. After crossing each other, they take 18 hr and 8 hr respectively to reach Mysuru and Pune. If the first train runs at 36 km/h, find the speed of the second train.",
+    "options": [
+      "60 km/h",
+      "16 km/h",
+      "24 km/h",
+      "54 km/h"
+    ],
+    "answer": "54 km/h",
+    "answerIndex": 3,
+    "explanation": "Formula: S1 ÷ S2 = √(t2 ÷ t1) = √(8 ÷ 18) = 2/3.\nSo 36 ÷ S2 = 2/3 ⇒ S2 = 36 × 3/2 = 54 km/h."
+  },
+  {
+    "id": "tsd-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "A train meets with an accident after 130 km and proceeds at 3/5 of its original speed, arriving 132 minutes late. If the accident had happened 120 km later, it would have arrived 72 minutes late. Find the original speed of the train.",
+    "options": [
+      "48 km/h",
+      "70 km/h",
+      "80 km/h",
+      "90 km/h"
+    ],
+    "answer": "80 km/h",
+    "answerIndex": 2,
+    "explanation": "Over 120 km, delay difference = 132 − 72 = 60 min = 1 hr.\n120/(3/5·S) − 120/S = 1 ⇒ (5/3 − 1)×120/S = 1 ⇒ S = 80 km/h."
+  },
+  {
+    "id": "tsd-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Two runners start together from the same point on a 1500 m circular track at 12 m/s and 8 m/s in opposite directions. When will they meet for the first time anywhere on the track?",
+    "options": [
+      "1 min 35 sec",
+      "1 min 15 sec",
+      "6 min 15 sec",
+      "55 sec"
+    ],
+    "answer": "1 min 15 sec",
+    "answerIndex": 1,
+    "explanation": "Relative speed = 12 + 8 = 20 m/s.\nFirst meeting time = 1500 ÷ 20 = 75 sec = 1 min 15 sec."
+  },
+  {
+    "id": "tsd-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "While walking down a downward-moving escalator, Sakshi takes 54 steps in 31 seconds to reach the bottom. When walking faster on the same escalator, Sakshi takes 104 steps in 6 seconds. How many steps are visible on the stationary escalator?",
+    "options": [
+      "106 steps",
+      "158 steps",
+      "116 steps",
+      "126 steps"
+    ],
+    "answer": "116 steps",
+    "answerIndex": 2,
+    "explanation": "Let escalator speed = e steps/s and total steps = N.\nN = 54 + 31e = 104 + 6e ⇒ 25e = 50 ⇒ e = 2 steps/s.\nN = 54 + 31 × 2 = 116 steps."
+  },
+  {
+    "id": "tsd-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Prachi plans to cover 145 km from Chandigarh to Chennai in 3 hours. After driving at 50 km/h for 1 hr 30 min, Prachi is delayed by a 30-minute stoppage. At what speed must Prachi drive the remaining distance to reach Chennai on time?",
+    "options": [
+      "46.7 km/h",
+      "70 km/h",
+      "80 km/h",
+      "20 km/h"
+    ],
+    "answer": "70 km/h",
+    "answerIndex": 1,
+    "explanation": "Distance covered = 50 × 3/2 = 75 km; Remaining = 70 km.\nTime left = 3 hr − 1 hr 30 min − 30 min = 1 hr.\nRequired speed = 70 ÷ 1 = 70 km/h."
+  },
+  {
+    "id": "tsd-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 20% faster than a car. Both start from Pune at the same time and reach Noida, 130 km away, simultaneously. On the way, the train stops for 20 minutes at stations. Find the speed of the car.",
+    "options": [
+      "65 km/h",
+      "75 km/h",
+      "78 km/h",
+      "52 km/h"
+    ],
+    "answer": "65 km/h",
+    "answerIndex": 0,
+    "explanation": "Train speed = 6/5 × Car speed (S).\n130/S − 130/(6/5·S) = 20/60 ⇒ (130/S)(1 − 5/6) = 1/3.\nSolving gives S = 65 km/h."
+  },
+  {
+    "id": "tsd-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "Aditya treks uphill to a viewpoint at 12 km/h and returns downhill along the same trail at 24 km/h. If the total round trip takes 9 hr, find the one-way distance to the viewpoint.",
+    "options": [
+      "77 km",
+      "144 km",
+      "162 km",
+      "72 km"
+    ],
+    "answer": "72 km",
+    "answerIndex": 3,
+    "explanation": "d/12 + d/24 = 9 ⇒ d = 9 × (12×24) ÷ (12+24) = 72 km."
+  },
+  {
+    "id": "tsd-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 300 km apart head towards each other at 40 km/h and 60 km/h. A bird starts from the first train at 100 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "400 km",
+      "1500 km",
+      "750 km",
+      "300 km"
+    ],
+    "answer": "300 km",
+    "answerIndex": 3,
+    "explanation": "Relative speed of trains = 40 + 60 = 100 km/h.\nTime until they meet = 300 ÷ 100 = 3 hr.\nDistance flown by bird = 100 × 3 = 300 km."
+  },
+  {
+    "id": "tsd-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Pune and Lucknow at the same time towards each other. After meeting, the first reaches Lucknow in 6 hr 15 min and the second reaches Pune in 4 hr. After how much time from the start did they meet?",
+    "options": [
+      "4 hr 30 min",
+      "5 hr 30 min",
+      "5 hr",
+      "5 hr 8 min"
+    ],
+    "answer": "5 hr",
+    "answerIndex": 2,
+    "explanation": "Meeting time T = √(t1 × t2) = √(25/4 × 4) = 5 hr = 5 hr.\n(Common trap: taking the average (t1 + t2)/2 = 5 hr 8 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Three joggers start simultaneously from the same point on a 800 m circular track running in the same direction at 4 m/s, 12 m/s, and 3 m/s. After how long will all three meet at the starting point for the first time?",
+    "options": [
+      "6 min 40 sec",
+      "13 min 20 sec",
+      "26 min 40 sec",
+      "14 min 20 sec"
+    ],
+    "answer": "13 min 20 sec",
+    "answerIndex": 1,
+    "explanation": "Lap times: 200 s, 200/3 s, 800/3 s.\nLCM of fractions = LCM(200,200,800) ÷ GCD(1,3,3) = 800 sec = 13 min 20 sec."
+  },
+  {
+    "id": "tsd-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "Saurabh walks down a downward-moving escalator taking 41 steps in 12 seconds. Returning up against the same escalator, Saurabh takes 80 steps in 27 seconds. Find the total number of steps visible on the escalator when stopped.",
+    "options": [
+      "60 steps",
+      "65 steps",
+      "41 steps",
+      "53 steps"
+    ],
+    "answer": "53 steps",
+    "answerIndex": 3,
+    "explanation": "Down: N = 41 + 12e; Up: N = 80 − 27e.\nEquating: (12 + 27)e = 80 − 41 ⇒ e = 1 step/s.\nN = 41 + 12 × 1 = 53 steps."
+  },
+  {
+    "id": "tsd-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Sneha plans to cover 205 km from Bengaluru to Jaipur in 4 hours. After driving at 50 km/h for 2 hr 30 min, Sneha is delayed by a 30-minute stoppage. At what speed must Sneha drive the remaining distance to reach Jaipur on time?",
+    "options": [
+      "90 km/h",
+      "30 km/h",
+      "80 km/h",
+      "53.3 km/h"
+    ],
+    "answer": "80 km/h",
+    "answerIndex": 2,
+    "explanation": "Distance covered = 50 × 5/2 = 125 km; Remaining = 80 km.\nTime left = 4 hr − 2 hr 30 min − 30 min = 1 hr.\nRequired speed = 80 ÷ 1 = 80 km/h."
+  },
+  {
+    "id": "tsd-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 20% faster than a car. Both start from Ahmedabad at the same time and reach Delhi, 180 km away, simultaneously. On the way, the train stops for 30 minutes at stations. Find the speed of the car.",
+    "options": [
+      "70 km/h",
+      "60 km/h",
+      "72 km/h",
+      "48 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 1,
+    "explanation": "Train speed = 6/5 × Car speed (S).\n180/S − 180/(6/5·S) = 30/60 ⇒ (180/S)(1 − 5/6) = 1/2.\nSolving gives S = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 170 km apart head towards each other at 45 km/h and 40 km/h. A bird starts from the first train at 75 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "150 km",
+      "283 km",
+      "225 km",
+      "2550 km"
+    ],
+    "answer": "150 km",
+    "answerIndex": 0,
+    "explanation": "Relative speed of trains = 45 + 40 = 85 km/h.\nTime until they meet = 170 ÷ 85 = 2 hr.\nDistance flown by bird = 75 × 2 = 150 km."
+  },
+  {
+    "id": "tsd-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Catching a Moving Bus / Train",
+    "question": "A bus leaves a stop at 30 km/h. 24 minutes later, Karthik chases the bus on a motorbike at 36 km/h. How far from the stop will Karthik catch up with the bus?",
+    "options": [
+      "77 km",
+      "72 km",
+      "6.5 km",
+      "12 km"
+    ],
+    "answer": "72 km",
+    "answerIndex": 1,
+    "explanation": "Head start of bus = 30 × 24/60 = 12 km.\nRelative speed = 36 − 30 = 6 km/h.\nTime to catch = 12 ÷ 6 = 2 hr = 120 min.\nDistance from stop = 36 × 120/60 = 72 km."
+  },
+  {
+    "id": "tsd-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two trains start simultaneously from Kolkata and Bengaluru towards each other. After crossing each other, they take 3 hr and 6.75 hr respectively to reach Bengaluru and Kolkata. If the first train runs at 36 km/h, find the speed of the second train.",
+    "options": [
+      "54 km/h",
+      "81 km/h",
+      "24 km/h",
+      "30 km/h"
+    ],
+    "answer": "24 km/h",
+    "answerIndex": 2,
+    "explanation": "Formula: S1 ÷ S2 = √(t2 ÷ t1) = √(27/4 ÷ 3) = 3/2.\nSo 36 ÷ S2 = 3/2 ⇒ S2 = 36 × 2/3 = 24 km/h."
+  },
+  {
+    "id": "tsd-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "A train meets with an accident after 80 km and proceeds at 4/5 of its original speed, arriving 27 minutes late. If the accident had happened 64 km later, it would have arrived 15 minutes late. Find the original speed of the train.",
+    "options": [
+      "64 km/h",
+      "70 km/h",
+      "80 km/h",
+      "90 km/h"
+    ],
+    "answer": "80 km/h",
+    "answerIndex": 2,
+    "explanation": "Over 64 km, delay difference = 27 − 15 = 12 min = 1/5 hr.\n64/(4/5·S) − 64/S = 1/5 ⇒ (5/4 − 1)×64/S = 1/5 ⇒ S = 80 km/h."
+  },
+  {
+    "id": "tsd-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Three joggers start simultaneously from the same point on a 600 m circular track running in the same direction at 5 m/s, 10 m/s, and 4 m/s. After how long will all three meet at the starting point for the first time?",
+    "options": [
+      "5 min",
+      "11 min",
+      "20 min",
+      "10 min"
+    ],
+    "answer": "10 min",
+    "answerIndex": 3,
+    "explanation": "Lap times: 120 s, 60 s, 150 s.\nLCM of fractions = LCM(120,60,150) ÷ GCD(1,1,1) = 600 sec = 10 min."
+  },
+  {
+    "id": "tsd-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "While walking down a downward-moving escalator, Kriti takes 14 steps in 34 seconds to reach the bottom. When walking faster on the same escalator, Kriti takes 44 steps in 14 seconds. How many steps are visible on the stationary escalator?",
+    "options": [
+      "55 steps",
+      "65 steps",
+      "58 steps",
+      "75 steps"
+    ],
+    "answer": "65 steps",
+    "answerIndex": 1,
+    "explanation": "Let escalator speed = e steps/s and total steps = N.\nN = 14 + 34e = 44 + 14e ⇒ 20e = 30 ⇒ e = 3/2 steps/s.\nN = 14 + 34 × 3/2 = 65 steps."
+  },
+  {
+    "id": "tsd-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Aarav plans to cover 285 km from Chennai to Delhi in 7 hours. After driving at 40 km/h for 3 hr, Aarav is delayed by a 60-minute stoppage. At what speed must Aarav drive the remaining distance to reach Delhi on time?",
+    "options": [
+      "15 km/h",
+      "65 km/h",
+      "55 km/h",
+      "41.2 km/h"
+    ],
+    "answer": "55 km/h",
+    "answerIndex": 2,
+    "explanation": "Distance covered = 40 × 3 = 120 km; Remaining = 165 km.\nTime left = 7 hr − 3 hr − 60 min = 3 hr.\nRequired speed = 165 ÷ 3 = 55 km/h."
+  },
+  {
+    "id": "tsd-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 20% faster than a car. Both start from Delhi at the same time and reach Indore, 105 km away, simultaneously. On the way, the train stops for 15 minutes at stations. Find the speed of the car.",
+    "options": [
+      "56 km/h",
+      "80 km/h",
+      "84 km/h",
+      "70 km/h"
+    ],
+    "answer": "70 km/h",
+    "answerIndex": 3,
+    "explanation": "Train speed = 6/5 × Car speed (S).\n105/S − 105/(6/5·S) = 15/60 ⇒ (105/S)(1 − 5/6) = 1/4.\nSolving gives S = 70 km/h."
+  },
+  {
+    "id": "tsd-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "A route from town A to town B has 24 km uphill and 18 km level road. Kiran rides uphill at 6 km/h, on level road at 8 km/h, and downhill at 12 km/h. Find the average speed for the complete A → B → A round trip.",
+    "options": [
+      "10 km/h",
+      "8.67 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "answer": "8 km/h",
+    "answerIndex": 2,
+    "explanation": "Total distance = 2 × (24 + 18) = 84 km.\nThe 24 km slope is climbed once uphill (6 km/h) and descended once downhill (12 km/h); the 18 km level road is ridden twice (8 km/h).\nTotal time = 24/6 + 24/12 + 36/8 = 21/2 hr.\nAverage speed = 84 ÷ 21/2 = 8 km/h."
+  },
+  {
+    "id": "tsd-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 390 km apart head towards each other at 60 km/h and 70 km/h. A bird starts from the first train at 80 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "240 km",
+      "3120 km",
+      "520 km",
+      "320 km"
+    ],
+    "answer": "240 km",
+    "answerIndex": 0,
+    "explanation": "Relative speed of trains = 60 + 70 = 130 km/h.\nTime until they meet = 390 ÷ 130 = 3 hr.\nDistance flown by bird = 80 × 3 = 240 km."
+  },
+  {
+    "id": "tsd-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Catching a Moving Bus / Train",
+    "question": "A bus leaves a stop at 24 km/h. 30 minutes later, Amit chases the bus on a motorbike at 44 km/h. How far from the stop will Amit catch up with the bus?",
+    "options": [
+      "31.4 km",
+      "26.4 km",
+      "7.8 km",
+      "12 km"
+    ],
+    "answer": "26.4 km",
+    "answerIndex": 1,
+    "explanation": "Head start of bus = 24 × 30/60 = 12 km.\nRelative speed = 44 − 24 = 20 km/h.\nTime to catch = 12 ÷ 20 = 3/5 hr = 36 min.\nDistance from stop = 44 × 36/60 = 26.4 km."
+  },
+  {
+    "id": "tsd-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two trains start simultaneously from Noida and Ahmedabad towards each other. After crossing each other, they take 16 hr and 9 hr respectively to reach Ahmedabad and Noida. If the first train runs at 36 km/h, find the speed of the second train.",
+    "options": [
+      "27 km/h",
+      "48 km/h",
+      "20.2 km/h",
+      "54 km/h"
+    ],
+    "answer": "48 km/h",
+    "answerIndex": 1,
+    "explanation": "Formula: S1 ÷ S2 = √(t2 ÷ t1) = √(9 ÷ 16) = 3/4.\nSo 36 ÷ S2 = 3/4 ⇒ S2 = 36 × 4/3 = 48 km/h."
+  },
+  {
+    "id": "tsd-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Sound / Bus-Interval Relative Speed",
+    "question": "Two guns are fired from the same place at an interval of 2 min 5 sec. A person in a train approaching that place hears the two shots 1 min 50 sec apart. If sound travels at 330 m/s, find the speed of the train (in m/s).",
+    "options": [
+      "39.6 m/s",
+      "40 m/s",
+      "50 m/s",
+      "45 m/s"
+    ],
+    "answer": "45 m/s",
+    "answerIndex": 3,
+    "explanation": "In 110 sec, the train covers the distance sound covers in (125 − 110) = 15 sec.\nSpeed of train = 330 × 15 ÷ 110 = 45 m/s.\n(Trap: dividing by 125 gives 39.6 m/s, which is incorrect.)"
+  },
+  {
+    "id": "tsd-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Three joggers start simultaneously from the same point on a 800 m circular track running in the same direction at 9 m/s, 5 m/s, and 12 m/s. After how long will all three meet at the starting point for the first time?",
+    "options": [
+      "14 min 20 sec",
+      "6 min 40 sec",
+      "26 min 40 sec",
+      "13 min 20 sec"
+    ],
+    "answer": "13 min 20 sec",
+    "answerIndex": 3,
+    "explanation": "Lap times: 800/9 s, 160 s, 200/3 s.\nLCM of fractions = LCM(800,160,200) ÷ GCD(9,1,3) = 800 sec = 13 min 20 sec."
+  },
+  {
+    "id": "tsd-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "Saurabh walks down a downward-moving escalator taking 43 steps in 11 seconds. Returning up against the same escalator, Saurabh takes 135 steps in 35 seconds. Find the total number of steps visible on the escalator when stopped.",
+    "options": [
+      "65 steps",
+      "89 steps",
+      "53 steps",
+      "77 steps"
+    ],
+    "answer": "65 steps",
+    "answerIndex": 0,
+    "explanation": "Down: N = 43 + 11e; Up: N = 135 − 35e.\nEquating: (11 + 35)e = 135 − 43 ⇒ e = 2 steps/s.\nN = 43 + 11 × 2 = 65 steps."
+  },
+  {
+    "id": "tsd-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Kiran plans to cover 265 km from Lucknow to Hyderabad in 5 hours. After driving at 50 km/h for 2 hr 30 min, Kiran is delayed by a 30-minute stoppage. At what speed must Kiran drive the remaining distance to reach Hyderabad on time?",
+    "options": [
+      "80 km/h",
+      "20 km/h",
+      "56 km/h",
+      "70 km/h"
+    ],
+    "answer": "70 km/h",
+    "answerIndex": 3,
+    "explanation": "Distance covered = 50 × 5/2 = 125 km; Remaining = 140 km.\nTime left = 5 hr − 2 hr 30 min − 30 min = 2 hr.\nRequired speed = 140 ÷ 2 = 70 km/h."
+  },
+  {
+    "id": "tsd-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 25% faster than a car. Both start from Jaipur at the same time and reach Delhi, 144 km away, simultaneously. On the way, the train stops for 48 minutes at stations. Find the speed of the car.",
+    "options": [
+      "45 km/h",
+      "27 km/h",
+      "46 km/h",
+      "36 km/h"
+    ],
+    "answer": "36 km/h",
+    "answerIndex": 3,
+    "explanation": "Train speed = 5/4 × Car speed (S).\n144/S − 144/(5/4·S) = 48/60 ⇒ (144/S)(1 − 4/5) = 4/5.\nSolving gives S = 36 km/h."
+  },
+  {
+    "id": "tsd-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "A route from town A to town B has 18 km uphill and 18 km level road. Kriti rides uphill at 10 km/h, on level road at 15 km/h, and downhill at 30 km/h. Find the average speed for the complete A → B → A round trip.",
+    "options": [
+      "18.33 km/h",
+      "10 km/h",
+      "17 km/h",
+      "15 km/h"
+    ],
+    "answer": "15 km/h",
+    "answerIndex": 3,
+    "explanation": "Total distance = 2 × (18 + 18) = 72 km.\nThe 18 km slope is climbed once uphill (10 km/h) and descended once downhill (30 km/h); the 18 km level road is ridden twice (15 km/h).\nTotal time = 18/10 + 18/30 + 36/15 = 24/5 hr.\nAverage speed = 72 ÷ 24/5 = 15 km/h."
+  },
+  {
+    "id": "tsd-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 180 km apart head towards each other at 60 km/h and 30 km/h. A bird starts from the first train at 90 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "270 km",
+      "540 km",
+      "165 km",
+      "180 km"
+    ],
+    "answer": "180 km",
+    "answerIndex": 3,
+    "explanation": "Relative speed of trains = 60 + 30 = 90 km/h.\nTime until they meet = 180 ÷ 90 = 2 hr.\nDistance flown by bird = 90 × 2 = 180 km."
+  },
+  {
+    "id": "tsd-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Mysuru and Noida at the same time towards each other. After meeting, the first reaches Noida in 25 hr and the second reaches Mysuru in 16 hr. After how much time from the start did they meet?",
+    "options": [
+      "20 hr",
+      "20 hr 30 min",
+      "19 hr 30 min",
+      "20 hr 20 min"
+    ],
+    "answer": "20 hr",
+    "answerIndex": 0,
+    "explanation": "Meeting time T = √(t1 × t2) = √(25 × 16) = 20 hr = 20 hr.\n(Common trap: taking the average (t1 + t2)/2 = 20 hr 30 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Simran plans to cover 225 km from Nashik to Bhopal in 5 hours. After driving at 40 km/h for 1 hr 30 min, Simran is delayed by a 30-minute stoppage. At what speed must Simran drive the remaining distance to reach Bhopal on time?",
+    "options": [
+      "55 km/h",
+      "47.1 km/h",
+      "15 km/h",
+      "65 km/h"
+    ],
+    "answer": "55 km/h",
+    "answerIndex": 0,
+    "explanation": "Distance covered = 40 × 3/2 = 60 km; Remaining = 165 km.\nTime left = 5 hr − 1 hr 30 min − 30 min = 3 hr.\nRequired speed = 165 ÷ 3 = 55 km/h."
+  },
+  {
+    "id": "tsd-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 25% faster than a car. Both start from Hyderabad at the same time and reach Chennai, 75 km away, simultaneously. On the way, the train stops for 15 minutes at stations. Find the speed of the car.",
+    "options": [
+      "75 km/h",
+      "60 km/h",
+      "70 km/h",
+      "45 km/h"
+    ],
+    "answer": "60 km/h",
+    "answerIndex": 1,
+    "explanation": "Train speed = 5/4 × Car speed (S).\n75/S − 75/(5/4·S) = 15/60 ⇒ (75/S)(1 − 4/5) = 1/4.\nSolving gives S = 60 km/h."
+  },
+  {
+    "id": "tsd-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "Akshay treks uphill to a viewpoint at 3 km/h and returns downhill along the same trail at 9 km/h. If the total round trip takes 6 hr, find the one-way distance to the viewpoint.",
+    "options": [
+      "13.5 km",
+      "36 km",
+      "27 km",
+      "18.5 km"
+    ],
+    "answer": "13.5 km",
+    "answerIndex": 0,
+    "explanation": "d/3 + d/9 = 6 ⇒ d = 6 × (3×9) ÷ (3+9) = 13.5 km."
+  },
+  {
+    "id": "tsd-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 75 km apart head towards each other at 45 km/h and 30 km/h. A bird starts from the first train at 100 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "167 km",
+      "500 km",
+      "100 km",
+      "200 km"
+    ],
+    "answer": "100 km",
+    "answerIndex": 2,
+    "explanation": "Relative speed of trains = 45 + 30 = 75 km/h.\nTime until they meet = 75 ÷ 75 = 1 hr.\nDistance flown by bird = 100 × 1 = 100 km."
+  },
+  {
+    "id": "tsd-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Bengaluru and Mysuru at the same time towards each other. After meeting, the first reaches Mysuru in 4 hr 30 min and the second reaches Bengaluru in 8 hr. After how much time from the start did they meet?",
+    "options": [
+      "6 hr 15 min",
+      "6 hr 30 min",
+      "6 hr",
+      "5 hr 30 min"
+    ],
+    "answer": "6 hr",
+    "answerIndex": 2,
+    "explanation": "Meeting time T = √(t1 × t2) = √(9/2 × 8) = 6 hr = 6 hr.\n(Common trap: taking the average (t1 + t2)/2 = 6 hr 15 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "After travelling 140 km, a train meets with an accident and continues at 5/6 of its usual speed, reaching its destination 57 minutes late. Had the accident occurred 60 km further, it would have been only 45 minutes late. Find the total distance of the journey.",
+    "options": [
+      "285 km",
+      "425 km",
+      "405 km",
+      "485 km"
+    ],
+    "answer": "425 km",
+    "answerIndex": 1,
+    "explanation": "Time saved over 60 km by moving at normal speed instead of 5/6 speed = 57 − 45 = 12 min.\nSince speed ratio = 5:6, time ratio = 6:5 → normal time for 60 km = 5×(12)/1 = 60 min.\nSo usual speed = 60 km/h. Remaining distance after first accident = (57/12) × 60 = 285 km.\nTotal distance = 140 + 285 = 425 km."
+  },
+  {
+    "id": "tsd-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Two-Station Shuttling (2nd Meeting)",
+    "question": "Nitin starts from Noida at 10 km/h and Arjun simultaneously starts from Pune at 7 km/h towards each other. The distance between Noida and Pune is 68 km. Both keep shuttling back and forth without stopping. How far from Noida do they meet for the second time?",
+    "options": [
+      "40 km",
+      "12 km",
+      "16 km",
+      "52 km"
+    ],
+    "answer": "16 km",
+    "answerIndex": 2,
+    "explanation": "At the 1st meeting, combined distance = 68 km, so Nitin covers 10/(10+7) × 68 = 40 km.\nAt the 2nd meeting, combined distance = 3 × 68 = 204 km, so Nitin covers 3 × 40 = 120 km.\nReflecting across the 68 km shuttle, Nitin's position from Noida is 16 km."
+  },
+  {
+    "id": "tsd-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Three joggers start simultaneously from the same point on a 600 m circular track running in the same direction at 12 m/s, 10 m/s, and 4 m/s. After how long will all three meet at the starting point for the first time?",
+    "options": [
+      "6 min",
+      "2 min 30 sec",
+      "5 min",
+      "10 min"
+    ],
+    "answer": "5 min",
+    "answerIndex": 2,
+    "explanation": "Lap times: 50 s, 60 s, 150 s.\nLCM of fractions = LCM(50,60,150) ÷ GCD(1,1,1) = 300 sec = 5 min."
+  },
+  {
+    "id": "tsd-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Escalator Problems",
+    "question": "While walking down a downward-moving escalator, Neha takes 38 steps in 22 seconds to reach the bottom. When walking faster on the same escalator, Neha takes 54 steps in 6 seconds. How many steps are visible on the stationary escalator?",
+    "options": [
+      "60 steps",
+      "92 steps",
+      "70 steps",
+      "50 steps"
+    ],
+    "answer": "60 steps",
+    "answerIndex": 0,
+    "explanation": "Let escalator speed = e steps/s and total steps = N.\nN = 38 + 22e = 54 + 6e ⇒ 16e = 16 ⇒ e = 1 step/s.\nN = 38 + 22 × 1 = 60 steps."
+  },
+  {
+    "id": "tsd-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Deepak plans to cover 115 km from Kochi to Lucknow in 4 hours. After driving at 30 km/h for 2 hr 30 min, Deepak is delayed by a 30-minute stoppage. At what speed must Deepak drive the remaining distance to reach Lucknow on time?",
+    "options": [
+      "50 km/h",
+      "26.7 km/h",
+      "10 km/h",
+      "40 km/h"
+    ],
+    "answer": "40 km/h",
+    "answerIndex": 3,
+    "explanation": "Distance covered = 30 × 5/2 = 75 km; Remaining = 40 km.\nTime left = 4 hr − 2 hr 30 min − 30 min = 1 hr.\nRequired speed = 40 ÷ 1 = 40 km/h."
+  },
+  {
+    "id": "tsd-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "Suresh treks uphill to a viewpoint at 20 km/h and returns downhill along the same trail at 30 km/h. If the total round trip takes 4 hr, find the one-way distance to the viewpoint.",
+    "options": [
+      "100 km",
+      "53 km",
+      "96 km",
+      "48 km"
+    ],
+    "answer": "48 km",
+    "answerIndex": 3,
+    "explanation": "d/20 + d/30 = 4 ⇒ d = 4 × (20×30) ÷ (20+30) = 48 km."
+  },
+  {
+    "id": "tsd-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Bird Between Approaching Trains",
+    "question": "Two trains 125 km apart head towards each other at 45 km/h and 80 km/h. A bird starts from the first train at 80 km/h and flies back and forth between the two trains until they meet. What total distance does the bird fly?",
+    "options": [
+      "160 km",
+      "80 km",
+      "222 km",
+      "286 km"
+    ],
+    "answer": "80 km",
+    "answerIndex": 1,
+    "explanation": "Relative speed of trains = 45 + 80 = 125 km/h.\nTime until they meet = 125 ÷ 125 = 1 hr.\nDistance flown by bird = 80 × 1 = 80 km."
+  },
+  {
+    "id": "tsd-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Time After Meeting Formula",
+    "question": "Two cars leave Bhopal and Lucknow at the same time towards each other. After meeting, the first reaches Lucknow in 4 hr and the second reaches Bhopal in 6 hr 15 min. After how much time from the start did they meet?",
+    "options": [
+      "5 hr 8 min",
+      "5 hr",
+      "4 hr 30 min",
+      "5 hr 30 min"
+    ],
+    "answer": "5 hr",
+    "answerIndex": 1,
+    "explanation": "Meeting time T = √(t1 × t2) = √(4 × 25/4) = 5 hr = 5 hr.\n(Common trap: taking the average (t1 + t2)/2 = 5 hr 8 min is wrong.)"
+  },
+  {
+    "id": "tsd-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Train Accident / Mid-Journey Delay",
+    "question": "After travelling 50 km, a train meets with an accident and continues at 3/5 of its usual speed, reaching its destination 68 minutes late. Had the accident occurred 25 km further, it would have been only 48 minutes late. Find the total distance of the journey.",
+    "options": [
+      "110 km",
+      "160 km",
+      "135 km",
+      "85 km"
+    ],
+    "answer": "135 km",
+    "answerIndex": 2,
+    "explanation": "Time saved over 25 km by moving at normal speed instead of 3/5 speed = 68 − 48 = 20 min.\nSince speed ratio = 3:5, time ratio = 5:3 → normal time for 25 km = 3×(20)/2 = 30 min.\nSo usual speed = 50 km/h. Remaining distance after first accident = (68/20) × 25 = 85 km.\nTotal distance = 50 + 85 = 135 km."
+  },
+  {
+    "id": "tsd-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Two-Station Shuttling (2nd Meeting)",
+    "question": "Kavya starts from Mumbai at 10 km/h and Sameer simultaneously starts from Jaipur at 11 km/h towards each other. The distance between Mumbai and Jaipur is 168 km. Both keep shuttling back and forth without stopping. How far from Mumbai do they meet for the second time?",
+    "options": [
+      "96 km",
+      "80 km",
+      "72 km",
+      "160 km"
+    ],
+    "answer": "96 km",
+    "answerIndex": 0,
+    "explanation": "At the 1st meeting, combined distance = 168 km, so Kavya covers 10/(10+11) × 168 = 80 km.\nAt the 2nd meeting, combined distance = 3 × 168 = 504 km, so Kavya covers 3 × 80 = 240 km.\nReflecting across the 168 km shuttle, Kavya's position from Mumbai is 96 km."
+  },
+  {
+    "id": "tsd-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Sound / Bus-Interval Relative Speed",
+    "question": "Two guns are fired from the same place at an interval of 5 min 36 sec. A person in a train approaching that place hears the two shots 5 min 30 sec apart. If sound travels at 330 m/s, find the speed of the train (in m/s).",
+    "options": [
+      "6 m/s",
+      "11 m/s",
+      "5.89 m/s",
+      "2 m/s"
+    ],
+    "answer": "6 m/s",
+    "answerIndex": 0,
+    "explanation": "In 330 sec, the train covers the distance sound covers in (336 − 330) = 6 sec.\nSpeed of train = 330 × 6 ÷ 330 = 6 m/s.\n(Trap: dividing by 336 gives 5.89 m/s, which is incorrect.)"
+  },
+  {
+    "id": "tsd-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Circular Track (2 / 3 Runners)",
+    "question": "Two runners start together from the same point on a 900 m circular track at 12 m/s and 10 m/s in the same direction. When will they meet for the first time anywhere on the track?",
+    "options": [
+      "7 min 20 sec",
+      "7 min 50 sec",
+      "7 min 30 sec",
+      "41 sec"
+    ],
+    "answer": "7 min 30 sec",
+    "answerIndex": 2,
+    "explanation": "Relative speed = 12 − 10 = 2 m/s.\nFirst meeting time = 900 ÷ 2 = 450 sec = 7 min 30 sec."
+  },
+  {
+    "id": "tsd-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Partial Trip with Wait Time",
+    "question": "Ishaan plans to cover 270 km from Surat to Bengaluru in 5 hours. After driving at 50 km/h for 1 hr 30 min, Ishaan is delayed by a 30-minute stoppage. At what speed must Ishaan drive the remaining distance to reach Bengaluru on time?",
+    "options": [
+      "75 km/h",
+      "15 km/h",
+      "65 km/h",
+      "55.7 km/h"
+    ],
+    "answer": "65 km/h",
+    "answerIndex": 2,
+    "explanation": "Distance covered = 50 × 3/2 = 75 km; Remaining = 195 km.\nTime left = 5 hr − 1 hr 30 min − 30 min = 3 hr.\nRequired speed = 195 ÷ 3 = 65 km/h."
+  },
+  {
+    "id": "tsd-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Car & Train Simultaneous Journey",
+    "question": "A train travels 50% faster than a car. Both start from Ahmedabad at the same time and reach Lucknow, 68 km away, simultaneously. On the way, the train stops for 40 minutes at stations. Find the speed of the car.",
+    "options": [
+      "17 km/h",
+      "44 km/h",
+      "34 km/h",
+      "51 km/h"
+    ],
+    "answer": "34 km/h",
+    "answerIndex": 2,
+    "explanation": "Train speed = 3/2 × Car speed (S).\n68/S − 68/(3/2·S) = 40/60 ⇒ (68/S)(1 − 2/3) = 2/3.\nSolving gives S = 34 km/h."
+  },
+  {
+    "id": "tsd-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed, Distance and Time",
+    "difficulty": "hard",
+    "subtopic": "Uphill, Level & Downhill Trip",
+    "question": "Sandeep treks uphill to a viewpoint at 20 km/h and returns downhill along the same trail at 30 km/h. If the total round trip takes 5 hr, find the one-way distance to the viewpoint.",
+    "options": [
+      "120 km",
+      "65 km",
+      "125 km",
+      "60 km"
+    ],
+    "answer": "60 km",
+    "answerIndex": 3,
+    "explanation": "d/20 + d/30 = 5 ⇒ d = 5 × (20×30) ÷ (20+30) = 60 km."
+  }
+]

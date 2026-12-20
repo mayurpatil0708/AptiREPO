@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "direction-sense-hard-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P #(n) Q' means 'P is n m to the East of Q'; 'P &(n) Q' means 'P is n m to the North of Q'; 'P @(n) Q' means 'P is n m to the West of Q'; 'P ~(n) Q' means 'P is n m to the South of Q'.\nGiven: P #(10) Q, Q ~(7) R, S #(16) T, R @(14) S, T &(14) U.\nWhat is the shortest distance between Q and S, and in which direction is Q with respect to S?",
+    "options": [
+      "7√5 m, South-West",
+      "7√5 m, East",
+      "8√5 m, South-West",
+      "6√5 m, North"
+    ],
+    "answer": "7√5 m, South-West",
+    "answerIndex": 0,
+    "explanation": "Decoding coordinates with U at (0, 0): P=(12, 7), Q=(2, 7), R=(2, 14), S=(16, 14), T=(0, 14), U=(0, 0). From S to Q, displacement is (-14, -7), giving distance √245 = 7√5 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Vaishali walks 18 m towards North. Then turns 135° clockwise and walks 3√2 m. Finally, turns 135° clockwise and walks 11 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "15 m, East",
+      "17 m, North",
+      "19 m, North-West",
+      "17 m, North-West"
+    ],
+    "answer": "17 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (18 m North): (0, 0) -> (0, 18). Leg 2 (3√2 m South-East = 3 along x, -3 along y): (0, 18) -> (3, 15). Leg 3 (11 m West): (3, 15) -> (-8, 15). Distance = √((-8)² + (15)²) = √289 = 17 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Aditi walks 14 m straight, then turns right and walks 9 m, then turns left and walks 18 m, then turns right and walks 9 m. At the final spot, Aditi's shadow falls directly to Aditi's right. In which direction did Aditi originally start walking?",
+    "options": [
+      "West",
+      "East",
+      "South",
+      "North"
+    ],
+    "answer": "East",
+    "answerIndex": 1,
+    "explanation": "In the morning, shadow falls towards West. Since this is to Aditi's right at the end, final facing must be South. Reversing the turns (right, left, right) gives initial direction East."
+  },
+  {
+    "id": "direction-sense-hard-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North-East is called North. Nitin actually walks 14 m East, turns right and walks 20 m, then turns right and walks 3 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-West",
+      "West",
+      "South-West",
+      "East"
+    ],
+    "answer": "East",
+    "answerIndex": 3,
+    "explanation": "Actual coordinates from (0, 0) are (11, -20), so the true direction is South-East. The faulty compass rotates every direction by 45° anticlockwise, turning South-East into East."
+  },
+  {
+    "id": "direction-sense-hard-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point F is 8 m to the South of point E. Point E is 14 m to the East of point C. Point B is 10 m to the West of point A. Point D is 7 m to the North of point B. Point C is 14 m to the South of point B. What is the shortest distance between point A and point F, and in which direction is A with respect to F?",
+    "options": [
+      "10√5 m, South-West",
+      "10√5 m, North-West",
+      "11√5 m, North-West",
+      "9√5 m, North-East"
+    ],
+    "answer": "10√5 m, North-West",
+    "answerIndex": 1,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(-10, 0), C=(-10, -14), D=(-10, 7), E=(4, -14), F=(4, -22). Displacement from F to A is (-4, 22) -> distance √(-4² + 22²) = √500 = 10√5 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Aditi walks 16 m towards North. Then turns 135° anticlockwise and walks 12√2 m. Finally, turns 45° anticlockwise and walks 13 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "15 m, East",
+      "13 m, West",
+      "17 m, South-West",
+      "15 m, South-West"
+    ],
+    "answer": "15 m, South-West",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (16 m North): (0, 0) -> (0, 16). Leg 2 (12√2 m South-West = -12 along x, -12 along y): (0, 16) -> (-12, 4). Leg 3 (13 m South): (-12, 4) -> (-12, -9). Distance = √((-12)² + (-9)²) = √225 = 15 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Riya walks 16 m straight, then turns right and walks 18 m, then turns left and walks 13 m. At the final spot, Riya's shadow falls directly to Riya's right. In which direction did Riya originally start walking?",
+    "options": [
+      "South",
+      "West",
+      "North",
+      "East"
+    ],
+    "answer": "North",
+    "answerIndex": 2,
+    "explanation": "In the evening, shadow falls towards East. Since this is to Riya's right at the end, final facing must be North. Reversing the turns (right, left) gives initial direction North."
+  },
+  {
+    "id": "direction-sense-hard-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, East is called North. Manish actually walks 19 m West, turns right and walks 7 m, then turns right and walks 9 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "South",
+      "North-West",
+      "South-West"
+    ],
+    "answer": "South-West",
+    "answerIndex": 3,
+    "explanation": "Actual coordinates from (0, 0) are (-10, 7), so the true direction is North-West. The faulty compass rotates every direction by 90° anticlockwise, turning North-West into South-West."
+  },
+  {
+    "id": "direction-sense-hard-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point E is 12 m to the South of point A. Point C is 3 m to the East of point B. Point D is 9 m to the North of point B. Point F is 12 m to the South of point C. Point B is 11 m to the West of point A. What is the shortest distance between point C and point D, and in which direction is C with respect to D?",
+    "options": [
+      "2√10 m, West",
+      "4√10 m, South-East",
+      "3√10 m, South-East",
+      "3√10 m, North-West"
+    ],
+    "answer": "3√10 m, South-East",
+    "answerIndex": 2,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(-11, 0), C=(-8, 0), D=(-11, 9), E=(0, -12), F=(-8, -12). Displacement from D to C is (3, -9) -> distance √(3² + -9²) = √90 = 3√10 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P ~(n) Q' means 'P is n m to the East of Q'; 'P @(n) Q' means 'P is n m to the North of Q'; 'P #(n) Q' means 'P is n m to the West of Q'; 'P *(n) Q' means 'P is n m to the South of Q'.\nGiven: D @(13) E, C @(16) D, B #(15) C, A ~(7) B, E #(11) F.\nWhat is the shortest distance between A and D, and in which direction is A with respect to D?",
+    "options": [
+      "8√5 m, South-East",
+      "9√5 m, North-West",
+      "7√5 m, West",
+      "8√5 m, North-West"
+    ],
+    "answer": "8√5 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Decoding coordinates with F at (0, 0): A=(-19, 29), B=(-26, 29), C=(-11, 29), D=(-11, 13), E=(-11, 0), F=(0, 0). From D to A, displacement is (-8, 16), giving distance √320 = 8√5 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Divya walks 18 m towards North. Then turns 135° anticlockwise and walks 5√2 m. Finally, turns 135° anticlockwise and walks 5 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "13 m, North",
+      "13 m, North-West",
+      "11 m, South-West",
+      "15 m, North"
+    ],
+    "answer": "13 m, North",
+    "answerIndex": 0,
+    "explanation": "Leg 1 (18 m North): (0, 0) -> (0, 18). Leg 2 (5√2 m South-West = -5 along x, -5 along y): (0, 18) -> (-5, 13). Leg 3 (5 m East): (-5, 13) -> (0, 13). Distance = √((0)² + (13)²) = √169 = 13 m, direction North."
+  },
+  {
+    "id": "direction-sense-hard-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Amit walks 5 m straight, then turns left and walks 11 m, then turns right and walks 14 m. At the final spot, Amit's shadow falls directly to Amit's left. In which direction is Amit's ending point with respect to the starting point?",
+    "options": [
+      "West",
+      "North",
+      "East",
+      "South-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 3,
+    "explanation": "From the evening shadow falling to Amit's left, Amit ends facing South. Reversing the turns (left, right) gives starting direction South. Simulating coordinates yields endpoint (11, -19), which is South-East of the start."
+  },
+  {
+    "id": "direction-sense-hard-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-East is called South. Harsh actually walks 12 m East, turns right and walks 7 m, then turns left and walks 3 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South-East",
+      "West",
+      "South",
+      "South-West"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "Actual coordinates from (0, 0) are (15, -7), so the true direction is South-East. The faulty compass rotates every direction by 45° clockwise, turning South-East into South."
+  },
+  {
+    "id": "direction-sense-hard-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point M is 7 m to the South of point L. Point Q is 9 m to the South of point P. Point O is 3 m to the South of point L. Point P is 11 m to the West of point K. Point N is 3 m to the East of point M. Point L is 12 m to the West of point K. What is the shortest distance between point N and point O, and in which direction is N with respect to O?",
+    "options": [
+      "3 m, North",
+      "5 m, North-East",
+      "7 m, South-East",
+      "5 m, South-East"
+    ],
+    "answer": "5 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Placing K at (0, 0): K=(0, 0), L=(-12, 0), M=(-12, -7), N=(-9, -7), O=(-12, -3), P=(-11, 0), Q=(-11, -9). Displacement from O to N is (3, -4) -> distance √(3² + -4²) = √25 = 5 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P %(n) Q' means 'P is n m to the West of Q'; 'P #(n) Q' means 'P is n m to the South of Q'; 'P &(n) Q' means 'P is n m to the North of Q'; 'P @(n) Q' means 'P is n m to the East of Q'.\nGiven: A %(8) B, D @(6) E, C #(12) D, B %(13) C.\nWhat is the shortest distance between C and E, and in which direction is C with respect to E?",
+    "options": [
+      "5√5 m, South-West",
+      "6√5 m, South",
+      "7√5 m, South-East",
+      "6√5 m, South-East"
+    ],
+    "answer": "6√5 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Decoding coordinates with E at (0, 0): A=(-15, -12), B=(-7, -12), C=(6, -12), D=(6, 0), E=(0, 0). From E to C, displacement is (6, -12), giving distance √180 = 6√5 m and direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Kiran walks 7 m towards East. Then turns 45° clockwise and walks 7√2 m. Finally, turns 45° anticlockwise and walks 7 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "8√10 m, South-East",
+      "7√10 m, West",
+      "7√10 m, South-East",
+      "6√10 m, North-West"
+    ],
+    "answer": "7√10 m, South-East",
+    "answerIndex": 2,
+    "explanation": "Leg 1 (7 m East): (0, 0) -> (7, 0). Leg 2 (7√2 m South-East = 7 along x, -7 along y): (7, 0) -> (14, -7). Leg 3 (7 m East): (14, -7) -> (21, -7). Distance = √((21)² + (-7)²) = √490 = 7√10 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Radhika walks 8 m straight, then turns left and walks 15 m, then turns left and walks 14 m. At the final spot, Radhika's shadow falls directly to Radhika's left. In which direction did Radhika originally start walking?",
+    "options": [
+      "East",
+      "North",
+      "West",
+      "South"
+    ],
+    "answer": "North",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadow falls towards East. Since this is to Radhika's left at the end, final facing must be South. Reversing the turns (left, left) gives initial direction North."
+  },
+  {
+    "id": "direction-sense-hard-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-East is called East. Isha actually walks 10 m West, turns right and walks 20 m, then turns left and walks 8 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South-West",
+      "West",
+      "North-East",
+      "South-East"
+    ],
+    "answer": "West",
+    "answerIndex": 1,
+    "explanation": "Actual coordinates from (0, 0) are (-18, 20), so the true direction is North-West. The faulty compass rotates every direction by 45° anticlockwise, turning North-West into West."
+  },
+  {
+    "id": "direction-sense-hard-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point B is 6 m to the North of point A. Point D is 5 m to the East of point C. Point E is 10 m to the South of point D. Point G is 3 m to the South of point C. Point F is 9 m to the South of point D. Point C is 13 m to the East of point A. What is the shortest distance between point B and point D, and in which direction is B with respect to D?",
+    "options": [
+      "7√10 m, North-West",
+      "5√10 m, North-East",
+      "6√10 m, North-West",
+      "6√10 m, South-East"
+    ],
+    "answer": "6√10 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(0, 6), C=(13, 0), D=(18, 0), E=(18, -10), F=(18, -9), G=(13, -3). Displacement from D to B is (-18, 6) -> distance √(-18² + 6²) = √360 = 6√10 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Tanya walks 4 m towards North. Then turns 135° clockwise and walks 7√2 m. Finally, turns 135° clockwise and walks 13 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "3√5 m, South-West",
+      "2√5 m, North",
+      "3√5 m, East",
+      "4√5 m, South-West"
+    ],
+    "answer": "3√5 m, South-West",
+    "answerIndex": 0,
+    "explanation": "Leg 1 (4 m North): (0, 0) -> (0, 4). Leg 2 (7√2 m South-East = 7 along x, -7 along y): (0, 4) -> (7, -3). Leg 3 (13 m West): (7, -3) -> (-6, -3). Distance = √((-6)² + (-3)²) = √45 = 3√5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Tanvi walks 17 m straight, then turns right and walks 13 m, then turns left and walks 16 m. At the final spot, Tanvi's shadow falls directly to Tanvi's right. In which direction did Tanvi originally start walking?",
+    "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "In the morning, shadow falls towards West. Since this is to Tanvi's right at the end, final facing must be South. Reversing the turns (right, left) gives initial direction South."
+  },
+  {
+    "id": "direction-sense-hard-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-West is called West. Harsh actually walks 13 m West, turns left and walks 12 m, then turns left and walks 10 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "West",
+      "South",
+      "North-East",
+      "South-East"
+    ],
+    "answer": "West",
+    "answerIndex": 0,
+    "explanation": "Actual coordinates from (0, 0) are (-3, -12), so the true direction is South-West. The faulty compass rotates every direction by 45° clockwise, turning South-West into West."
+  },
+  {
+    "id": "direction-sense-hard-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point X is 15 m to the East of point S. Point T is 9 m to the South of point S. Point U is 10 m to the West of point S. Point V is 6 m to the East of point T. Point W is 13 m to the East of point S. What is the shortest distance between point S and point V, and in which direction is S with respect to V?",
+    "options": [
+      "3√13 m, North",
+      "3√13 m, North-West",
+      "2√13 m, South",
+      "4√13 m, North-West"
+    ],
+    "answer": "3√13 m, North-West",
+    "answerIndex": 1,
+    "explanation": "Placing S at (0, 0): S=(0, 0), T=(0, -9), U=(-10, 0), V=(6, -9), W=(13, 0), X=(15, 0). Displacement from V to S is (-6, 9) -> distance √(-6² + 9²) = √117 = 3√13 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Mohit walks 8 m towards North. Then turns 45° clockwise and walks 8√2 m. Finally, turns 135° anticlockwise and walks 8 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "18 m, North",
+      "14 m, West",
+      "16 m, North",
+      "16 m, South-West"
+    ],
+    "answer": "16 m, North",
+    "answerIndex": 2,
+    "explanation": "Leg 1 (8 m North): (0, 0) -> (0, 8). Leg 2 (8√2 m North-East = 8 along x, 8 along y): (0, 8) -> (8, 16). Leg 3 (8 m West): (8, 16) -> (0, 16). Distance = √((0)² + (16)²) = √256 = 16 m, direction North."
+  },
+  {
+    "id": "direction-sense-hard-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Saurabh walks 7 m straight, then turns left and walks 9 m, then turns left and walks 16 m, then turns left and walks 16 m. At the final spot, Saurabh's shadow falls directly to Saurabh's right. In which direction is Saurabh's ending point with respect to the starting point?",
+    "options": [
+      "North",
+      "South-West",
+      "East",
+      "South-East"
+    ],
+    "answer": "South-West",
+    "answerIndex": 1,
+    "explanation": "From the morning shadow falling to Saurabh's right, Saurabh ends facing South. Reversing the turns (left, left, left) gives starting direction East. Simulating coordinates yields endpoint (-9, -7), which is South-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-East is called South-West. Tanvi actually walks 16 m East, turns left and walks 9 m, then turns right and walks 7 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North",
+      "South-East",
+      "South-West",
+      "North-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 1,
+    "explanation": "Actual coordinates from (0, 0) are (23, 9), so the true direction is North-East. The faulty compass rotates every direction by 90° clockwise, turning North-East into South-East."
+  },
+  {
+    "id": "direction-sense-hard-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point S is 8 m to the West of point Q. Point R is 11 m to the East of point Q. Point V is 9 m to the South of point R. Point T is 12 m to the North of point P. Point Q is 4 m to the South of point P. Point U is 11 m to the East of point R. What is the shortest distance between point S and point T, and in which direction is S with respect to T?",
+    "options": [
+      "8√5 m, South-West",
+      "8√5 m, East",
+      "7√5 m, North-West",
+      "9√5 m, South-West"
+    ],
+    "answer": "8√5 m, South-West",
+    "answerIndex": 0,
+    "explanation": "Placing P at (0, 0): P=(0, 0), Q=(0, -4), R=(11, -4), S=(-8, -4), T=(0, 12), U=(22, -4), V=(11, -13). Displacement from T to S is (-8, -16) -> distance √(-8² + -16²) = √320 = 8√5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Deepak walks 4 m towards North. Then turns 135° anticlockwise and walks 11√2 m. Finally, turns 135° anticlockwise and walks 4 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "7√2 m, West",
+      "7√2 m, South-West",
+      "8√2 m, South-West",
+      "6√2 m, North-East"
+    ],
+    "answer": "7√2 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Leg 1 (4 m North): (0, 0) -> (0, 4). Leg 2 (11√2 m South-West = -11 along x, -11 along y): (0, 4) -> (-11, -7). Leg 3 (4 m East): (-11, -7) -> (-7, -7). Distance = √((-7)² + (-7)²) = √98 = 7√2 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Shreya walks 14 m straight, then turns right and walks 18 m, then turns left and walks 11 m. At the final spot, Shreya's shadow falls directly to Shreya's left. In which direction is Shreya's ending point with respect to the starting point?",
+    "options": [
+      "South-West",
+      "South",
+      "West",
+      "North"
+    ],
+    "answer": "South-West",
+    "answerIndex": 0,
+    "explanation": "From the evening shadow falling to Shreya's left, Shreya ends facing South. Reversing the turns (right, left) gives starting direction South. Simulating coordinates yields endpoint (-18, -25), which is South-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North-West is called South. Nikhil actually walks 18 m North, turns left and walks 11 m, then turns right and walks 10 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South-West",
+      "South-East",
+      "South",
+      "East"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "Actual coordinates from (0, 0) are (-11, 28), so the true direction is North-West. The faulty compass rotates every direction by 135° anticlockwise, turning North-West into South."
+  },
+  {
+    "id": "direction-sense-hard-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point M is 5 m to the North of point K. Point O is 15 m to the East of point L. Point N is 10 m to the West of point M. Point P is 14 m to the East of point M. Point L is 4 m to the West of point K. What is the shortest distance between point K and point N, and in which direction is K with respect to N?",
+    "options": [
+      "5√5 m, North-East",
+      "5√5 m, South-East",
+      "4√5 m, East",
+      "6√5 m, South-East"
+    ],
+    "answer": "5√5 m, South-East",
+    "answerIndex": 1,
+    "explanation": "Placing K at (0, 0): K=(0, 0), L=(-4, 0), M=(0, 5), N=(-10, 5), O=(11, 0), P=(14, 5). Displacement from N to K is (10, -5) -> distance √(10² + -5²) = √125 = 5√5 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P !(n) Q' means 'P is n m to the East of Q'; 'P @(n) Q' means 'P is n m to the West of Q'; 'P %(n) Q' means 'P is n m to the South of Q'; 'P &(n) Q' means 'P is n m to the North of Q'.\nGiven: O &(9) P, N %(12) O, K !(16) L, L &(10) M, M &(6) N.\nWhat is the shortest distance between K and N, and in which direction is K with respect to N?",
+    "options": [
+      "16√2 m, North-East",
+      "17√2 m, North-East",
+      "15√2 m, South-West",
+      "16√2 m, South-East"
+    ],
+    "answer": "16√2 m, North-East",
+    "answerIndex": 0,
+    "explanation": "Decoding coordinates with P at (0, 0): K=(16, 13), L=(0, 13), M=(0, 3), N=(0, -3), O=(0, 9), P=(0, 0). From N to K, displacement is (16, 16), giving distance √512 = 16√2 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Rohan walks 13 m towards West. Then turns 45° clockwise and walks 4√2 m. Finally, turns 135° clockwise and walks 11 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "2√13 m, South",
+      "√13 m, North",
+      "3√13 m, North-West",
+      "2√13 m, North-West"
+    ],
+    "answer": "2√13 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (13 m West): (0, 0) -> (-13, 0). Leg 2 (4√2 m North-West = -4 along x, 4 along y): (-13, 0) -> (-17, 4). Leg 3 (11 m East): (-17, 4) -> (-6, 4). Distance = √((-6)² + (4)²) = √52 = 2√13 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Tejas walks 13 m straight, then turns right and walks 14 m, then turns left and walks 7 m. At the final spot, Tejas's shadow falls directly to Tejas's left. In which direction is Tejas's ending point with respect to the starting point?",
+    "options": [
+      "North-East",
+      "North-West",
+      "West",
+      "East"
+    ],
+    "answer": "North-East",
+    "answerIndex": 0,
+    "explanation": "From the morning shadow falling to Tejas's left, Tejas ends facing North. Reversing the turns (right, left) gives starting direction North. Simulating coordinates yields endpoint (14, 20), which is North-East of the start."
+  },
+  {
+    "id": "direction-sense-hard-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North is called South-West. Aditi actually walks 18 m South, turns left and walks 9 m, then turns left and walks 3 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-East",
+      "South",
+      "North",
+      "West"
+    ],
+    "answer": "North",
+    "answerIndex": 2,
+    "explanation": "Actual coordinates from (0, 0) are (9, -15), so the true direction is South-East. The faulty compass rotates every direction by 135° anticlockwise, turning South-East into North."
+  },
+  {
+    "id": "direction-sense-hard-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point T is 9 m to the North of point Q. Point U is 3 m to the North of point R. Point Q is 3 m to the South of point P. Point R is 10 m to the East of point P. Point S is 4 m to the West of point P. What is the shortest distance between point Q and point S, and in which direction is Q with respect to S?",
+    "options": [
+      "5 m, South-East",
+      "3 m, North-West",
+      "7 m, South-East",
+      "5 m, South-West"
+    ],
+    "answer": "5 m, South-East",
+    "answerIndex": 0,
+    "explanation": "Placing P at (0, 0): P=(0, 0), Q=(0, -3), R=(10, 0), S=(-4, 0), T=(0, 6), U=(10, 3). Displacement from S to Q is (4, -3) -> distance √(4² + -3²) = √25 = 5 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P !(n) Q' means 'P is n m to the South of Q'; 'P #(n) Q' means 'P is n m to the West of Q'; 'P @(n) Q' means 'P is n m to the North of Q'; 'P &(n) Q' means 'P is n m to the East of Q'.\nGiven: S @(8) T, Q #(6) R, R &(12) S, P !(11) Q.\nWhat is the shortest distance between Q and T, and in which direction is Q with respect to T?",
+    "options": [
+      "10 m, North-East",
+      "12 m, North-East",
+      "10 m, North",
+      "8 m, South-West"
+    ],
+    "answer": "10 m, North-East",
+    "answerIndex": 0,
+    "explanation": "Decoding coordinates with T at (0, 0): P=(6, -3), Q=(6, 8), R=(12, 8), S=(0, 8), T=(0, 0). From T to Q, displacement is (6, 8), giving distance √100 = 10 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Abhishek walks 4 m towards South. Then turns 45° clockwise and walks 4√2 m. Finally, turns 135° clockwise and walks 6 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "2√5 m, West",
+      "√5 m, North-East",
+      "3√5 m, South-West",
+      "2√5 m, South-West"
+    ],
+    "answer": "2√5 m, South-West",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (4 m South): (0, 0) -> (0, -4). Leg 2 (4√2 m South-West = -4 along x, -4 along y): (0, -4) -> (-4, -8). Leg 3 (6 m North): (-4, -8) -> (-4, -2). Distance = √((-4)² + (-2)²) = √20 = 2√5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Kiran walks 17 m straight, then turns right and walks 8 m, then turns right and walks 7 m, then turns right and walks 9 m. At the final spot, Kiran's shadow falls directly to Kiran's left. In which direction did Kiran originally start walking?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "answer": "West",
+    "answerIndex": 1,
+    "explanation": "In the evening, shadow falls towards East. Since this is to Kiran's left at the end, final facing must be South. Reversing the turns (right, right, right) gives initial direction West."
+  },
+  {
+    "id": "direction-sense-hard-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-East is called West. Pankaj actually walks 13 m South, turns right and walks 18 m, then turns right and walks 5 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-West",
+      "North-East",
+      "North",
+      "South-West"
+    ],
+    "answer": "North",
+    "answerIndex": 2,
+    "explanation": "Actual coordinates from (0, 0) are (-18, -8), so the true direction is South-West. The faulty compass rotates every direction by 135° clockwise, turning South-West into North."
+  },
+  {
+    "id": "direction-sense-hard-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point P is 6 m to the East of point O. Point O is 8 m to the North of point N. Point Q is 7 m to the East of point M. Point N is 12 m to the West of point L. Point L is 15 m to the West of point K. Point M is 10 m to the West of point K. What is the shortest distance between point L and point P, and in which direction is L with respect to P?",
+    "options": [
+      "12 m, South-East",
+      "10 m, West",
+      "8 m, East",
+      "10 m, South-East"
+    ],
+    "answer": "10 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Placing K at (0, 0): K=(0, 0), L=(-15, 0), M=(-10, 0), N=(-27, 0), O=(-27, 8), P=(-21, 8), Q=(-3, 0). Displacement from P to L is (6, -8) -> distance √(6² + -8²) = √100 = 10 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Rahul walks 4 m towards East. Then turns 135° clockwise and walks 9√2 m. Finally, turns 135° clockwise and walks 4 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "5√2 m, North-West",
+      "6√2 m, South-West",
+      "5√2 m, South-West",
+      "4√2 m, North"
+    ],
+    "answer": "5√2 m, South-West",
+    "answerIndex": 2,
+    "explanation": "Leg 1 (4 m East): (0, 0) -> (4, 0). Leg 2 (9√2 m South-West = -9 along x, -9 along y): (4, 0) -> (-5, -9). Leg 3 (4 m North): (-5, -9) -> (-5, -5). Distance = √((-5)² + (-5)²) = √50 = 5√2 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Kiran walks 14 m straight, then turns right and walks 18 m, then turns left and walks 13 m. At the final spot, Kiran's shadow falls directly to Kiran's right. In which direction is Kiran's ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "North-East",
+      "South-West",
+      "North"
+    ],
+    "answer": "North-East",
+    "answerIndex": 1,
+    "explanation": "From the evening shadow falling to Kiran's right, Kiran ends facing North. Reversing the turns (right, left) gives starting direction North. Simulating coordinates yields endpoint (18, 27), which is North-East of the start."
+  },
+  {
+    "id": "direction-sense-hard-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, West is called North-West. Sneha actually walks 6 m East, turns left and walks 18 m, then turns right and walks 9 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-East",
+      "South",
+      "North-West",
+      "East"
+    ],
+    "answer": "East",
+    "answerIndex": 3,
+    "explanation": "Actual coordinates from (0, 0) are (15, 18), so the true direction is North-East. The faulty compass rotates every direction by 45° clockwise, turning North-East into East."
+  },
+  {
+    "id": "direction-sense-hard-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Harsh walks 7 m towards North. Then turns 45° anticlockwise and walks 9√2 m. Finally, turns 45° anticlockwise and walks 3 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "18 m, North-East",
+      "20 m, North-West",
+      "22 m, North-West",
+      "20 m, West"
+    ],
+    "answer": "20 m, North-West",
+    "answerIndex": 1,
+    "explanation": "Leg 1 (7 m North): (0, 0) -> (0, 7). Leg 2 (9√2 m North-West = -9 along x, 9 along y): (0, 7) -> (-9, 16). Leg 3 (3 m West): (-9, 16) -> (-12, 16). Distance = √((-12)² + (16)²) = √400 = 20 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Pranav walks 9 m straight, then turns right and walks 17 m, then turns right and walks 10 m. At the final spot, Pranav's shadow falls directly to Pranav's right. In which direction is Pranav's ending point with respect to the starting point?",
+    "options": [
+      "South-East",
+      "North-West",
+      "West",
+      "North-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "From the morning shadow falling to Pranav's right, Pranav ends facing South. Reversing the turns (right, right) gives starting direction North. Simulating coordinates yields endpoint (17, -1), which is South-East of the start."
+  },
+  {
+    "id": "direction-sense-hard-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-East is called East. Ananya actually walks 8 m East, turns right and walks 18 m, then turns left and walks 11 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "South-East",
+      "North",
+      "South"
+    ],
+    "answer": "East",
+    "answerIndex": 0,
+    "explanation": "Actual coordinates from (0, 0) are (19, -18), so the true direction is South-East. The faulty compass rotates every direction by 45° anticlockwise, turning South-East into East."
+  },
+  {
+    "id": "direction-sense-hard-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point Q is 3 m to the West of point P. Point V is 6 m to the South of point R. Point T is 11 m to the East of point R. Point S is 7 m to the West of point Q. Point R is 8 m to the East of point Q. Point U is 6 m to the West of point P. What is the shortest distance between point Q and point V, and in which direction is Q with respect to V?",
+    "options": [
+      "12 m, North-West",
+      "10 m, East",
+      "8 m, North-East",
+      "10 m, North-West"
+    ],
+    "answer": "10 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Placing P at (0, 0): P=(0, 0), Q=(-3, 0), R=(5, 0), S=(-10, 0), T=(16, 0), U=(-6, 0), V=(5, -6). Displacement from V to Q is (-8, 6) -> distance √(-8² + 6²) = √100 = 10 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Sameer walks 12 m towards North. Then turns 135° clockwise and walks 4√2 m. Finally, turns 135° clockwise and walks 12 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "9√2 m, North-West",
+      "8√2 m, South-East",
+      "7√2 m, North-East",
+      "8√2 m, North-West"
+    ],
+    "answer": "8√2 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (12 m North): (0, 0) -> (0, 12). Leg 2 (4√2 m South-East = 4 along x, -4 along y): (0, 12) -> (4, 8). Leg 3 (12 m West): (4, 8) -> (-8, 8). Distance = √((-8)² + (8)²) = √128 = 8√2 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Neha walks 14 m straight, then turns right and walks 17 m, then turns left and walks 18 m. At the final spot, Neha's shadow falls directly to Neha's right. In which direction did Neha originally start walking?",
+    "options": [
+      "South",
+      "West",
+      "North",
+      "East"
+    ],
+    "answer": "South",
+    "answerIndex": 0,
+    "explanation": "In the morning, shadow falls towards West. Since this is to Neha's right at the end, final facing must be South. Reversing the turns (right, left) gives initial direction South."
+  },
+  {
+    "id": "direction-sense-hard-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South is called South-West. Rahul actually walks 9 m South, turns left and walks 11 m, then turns left and walks 8 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South-East",
+      "South",
+      "North",
+      "North-West"
+    ],
+    "answer": "South",
+    "answerIndex": 1,
+    "explanation": "Actual coordinates from (0, 0) are (11, -1), so the true direction is South-East. The faulty compass rotates every direction by 45° clockwise, turning South-East into South."
+  },
+  {
+    "id": "direction-sense-hard-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P &(n) Q' means 'P is n m to the West of Q'; 'P *(n) Q' means 'P is n m to the East of Q'; 'P #(n) Q' means 'P is n m to the North of Q'; 'P ~(n) Q' means 'P is n m to the South of Q'.\nGiven: C &(10) D, A #(8) B, B ~(5) C, D #(15) E.\nWhat is the shortest distance between C and E, and in which direction is C with respect to E?",
+    "options": [
+      "5√13 m, East",
+      "6√13 m, North-West",
+      "4√13 m, South-East",
+      "5√13 m, North-West"
+    ],
+    "answer": "5√13 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Decoding coordinates with E at (0, 0): A=(-10, 18), B=(-10, 10), C=(-10, 15), D=(0, 15), E=(0, 0). From E to C, displacement is (-10, 15), giving distance √325 = 5√13 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Swati walks 4 m towards West. Then turns 135° clockwise and walks 9√2 m. Finally, turns 45° anticlockwise and walks 6 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "5√10 m, North",
+      "5√10 m, North-East",
+      "6√10 m, North-East",
+      "4√10 m, East"
+    ],
+    "answer": "5√10 m, North-East",
+    "answerIndex": 1,
+    "explanation": "Leg 1 (4 m West): (0, 0) -> (-4, 0). Leg 2 (9√2 m North-East = 9 along x, 9 along y): (-4, 0) -> (5, 9). Leg 3 (6 m North): (5, 9) -> (5, 15). Distance = √((5)² + (15)²) = √250 = 5√10 m, direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Dhruv walks 8 m straight, then turns right and walks 5 m, then turns left and walks 13 m. At the final spot, Dhruv's shadow falls directly to Dhruv's left. In which direction is Dhruv's ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "South-West",
+      "North-East",
+      "South"
+    ],
+    "answer": "South-West",
+    "answerIndex": 1,
+    "explanation": "From the evening shadow falling to Dhruv's left, Dhruv ends facing South. Reversing the turns (right, left) gives starting direction South. Simulating coordinates yields endpoint (-5, -21), which is South-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North is called South-West. Deepak actually walks 16 m South, turns right and walks 8 m, then turns left and walks 6 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South-East",
+      "East",
+      "North",
+      "South"
+    ],
+    "answer": "East",
+    "answerIndex": 1,
+    "explanation": "Actual coordinates from (0, 0) are (-8, -22), so the true direction is South-West. The faulty compass rotates every direction by 135° anticlockwise, turning South-West into East."
+  },
+  {
+    "id": "direction-sense-hard-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point U is 11 m to the North of point S. Point T is 14 m to the South of point S. Point Y is 11 m to the West of point S. Point X is 4 m to the South of point W. Point W is 10 m to the East of point U. Point V is 12 m to the West of point S. What is the shortest distance between point V and point W, and in which direction is V with respect to W?",
+    "options": [
+      "11√5 m, South-East",
+      "12√5 m, South-West",
+      "10√5 m, South",
+      "11√5 m, South-West"
+    ],
+    "answer": "11√5 m, South-West",
+    "answerIndex": 3,
+    "explanation": "Placing S at (0, 0): S=(0, 0), T=(0, -14), U=(0, 11), V=(-12, 0), W=(10, 11), X=(10, 7), Y=(-11, 0). Displacement from W to V is (-22, -11) -> distance √(-22² + -11²) = √605 = 11√5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P !(n) Q' means 'P is n m to the North of Q'; 'P ~(n) Q' means 'P is n m to the East of Q'; 'P &(n) Q' means 'P is n m to the West of Q'; 'P *(n) Q' means 'P is n m to the South of Q'.\nGiven: D !(11) E, B !(4) C, E !(8) F, A !(16) B, C &(15) D.\nWhat is the shortest distance between A and D, and in which direction is A with respect to D?",
+    "options": [
+      "27 m, North-West",
+      "25 m, South-West",
+      "23 m, South",
+      "25 m, North-West"
+    ],
+    "answer": "25 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Decoding coordinates with F at (0, 0): A=(-15, 39), B=(-15, 23), C=(-15, 19), D=(0, 19), E=(0, 8), F=(0, 0). From D to A, displacement is (-15, 20), giving distance √625 = 25 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Nandini walks 5 m towards East. Then turns 135° anticlockwise and walks 4√2 m. Finally, turns 45° anticlockwise and walks 3 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "2√5 m, South",
+      "3√5 m, North-West",
+      "√5 m, South-West",
+      "2√5 m, North-West"
+    ],
+    "answer": "2√5 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (5 m East): (0, 0) -> (5, 0). Leg 2 (4√2 m North-West = -4 along x, 4 along y): (5, 0) -> (1, 4). Leg 3 (3 m West): (1, 4) -> (-2, 4). Distance = √((-2)² + (4)²) = √20 = 2√5 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Aarav walks 11 m straight, then turns right and walks 8 m, then turns right and walks 17 m. At the final spot, Aarav's shadow falls directly to Aarav's left. In which direction is Aarav's ending point with respect to the starting point?",
+    "options": [
+      "West",
+      "North-West",
+      "South",
+      "South-West"
+    ],
+    "answer": "North-West",
+    "answerIndex": 1,
+    "explanation": "From the morning shadow falling to Aarav's left, Aarav ends facing North. Reversing the turns (right, right) gives starting direction South. Simulating coordinates yields endpoint (-8, 6), which is North-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North-East is called East. Anjali actually walks 9 m East, turns right and walks 14 m, then turns right and walks 8 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "South-West",
+      "South",
+      "South-East"
+    ],
+    "answer": "South",
+    "answerIndex": 2,
+    "explanation": "Actual coordinates from (0, 0) are (1, -14), so the true direction is South-East. The faulty compass rotates every direction by 45° clockwise, turning South-East into South."
+  },
+  {
+    "id": "direction-sense-hard-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point X is 10 m to the North of point W. Point V is 7 m to the South of point U. Point T is 13 m to the East of point S. Point Y is 4 m to the North of point U. Point U is 10 m to the South of point S. Point W is 8 m to the West of point U. What is the shortest distance between point X and point Y, and in which direction is X with respect to Y?",
+    "options": [
+      "10 m, South-East",
+      "8 m, West",
+      "10 m, North-West",
+      "12 m, North-West"
+    ],
+    "answer": "10 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Placing S at (0, 0): S=(0, 0), T=(13, 0), U=(0, -10), V=(0, -17), W=(-8, -10), X=(-8, 0), Y=(0, -6). Displacement from Y to X is (-8, 6) -> distance √(-8² + 6²) = √100 = 10 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P &(n) Q' means 'P is n m to the North of Q'; 'P ~(n) Q' means 'P is n m to the East of Q'; 'P @(n) Q' means 'P is n m to the West of Q'; 'P #(n) Q' means 'P is n m to the South of Q'.\nGiven: U &(12) V, S @(11) T, T @(12) U, V &(4) W.\nWhat is the shortest distance between T and W, and in which direction is T with respect to W?",
+    "options": [
+      "20 m, North-West",
+      "20 m, South",
+      "22 m, North-West",
+      "18 m, West"
+    ],
+    "answer": "20 m, North-West",
+    "answerIndex": 0,
+    "explanation": "Decoding coordinates with W at (0, 0): S=(-23, 16), T=(-12, 16), U=(0, 16), V=(0, 4), W=(0, 0). From W to T, displacement is (-12, 16), giving distance √400 = 20 m and direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Sameer walks 11 m towards North. Then turns 45° anticlockwise and walks 5√2 m. Finally, turns 135° clockwise and walks 13 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "7√5 m, South-East",
+      "8√5 m, North-East",
+      "9√5 m, North-East",
+      "8√5 m, South"
+    ],
+    "answer": "8√5 m, North-East",
+    "answerIndex": 1,
+    "explanation": "Leg 1 (11 m North): (0, 0) -> (0, 11). Leg 2 (5√2 m North-West = -5 along x, 5 along y): (0, 11) -> (-5, 16). Leg 3 (13 m East): (-5, 16) -> (8, 16). Distance = √((8)² + (16)²) = √320 = 8√5 m, direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Karthik walks 6 m straight, then turns left and walks 15 m, then turns left and walks 11 m. At the final spot, Karthik's shadow falls directly to Karthik's left. In which direction did Karthik originally start walking?",
+    "options": [
+      "South",
+      "West",
+      "North",
+      "East"
+    ],
+    "answer": "South",
+    "answerIndex": 0,
+    "explanation": "In the morning, shadow falls towards West. Since this is to Karthik's left at the end, final facing must be North. Reversing the turns (left, left) gives initial direction South."
+  },
+  {
+    "id": "direction-sense-hard-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North-East is called South. Kriti actually walks 11 m South, turns right and walks 8 m, then turns left and walks 10 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-West",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": "North",
+    "answerIndex": 2,
+    "explanation": "Actual coordinates from (0, 0) are (-8, -21), so the true direction is South-West. The faulty compass rotates every direction by 135° clockwise, turning South-West into North."
+  },
+  {
+    "id": "direction-sense-hard-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point E is 7 m to the South of point D. Point C is 15 m to the West of point A. Point B is 13 m to the West of point A. Point G is 10 m to the South of point B. Point F is 13 m to the West of point E. Point D is 10 m to the South of point C. What is the shortest distance between point A and point D, and in which direction is A with respect to D?",
+    "options": [
+      "5√13 m, East",
+      "4√13 m, North",
+      "6√13 m, North-East",
+      "5√13 m, North-East"
+    ],
+    "answer": "5√13 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(-13, 0), C=(-15, 0), D=(-15, -10), E=(-15, -17), F=(-28, -17), G=(-13, -10). Displacement from D to A is (15, 10) -> distance √(15² + 10²) = √325 = 5√13 m, direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P %(n) Q' means 'P is n m to the East of Q'; 'P &(n) Q' means 'P is n m to the West of Q'; 'P *(n) Q' means 'P is n m to the North of Q'; 'P ~(n) Q' means 'P is n m to the South of Q'.\nGiven: U *(10) V, T %(5) U, V *(7) W, S %(9) T.\nWhat is the shortest distance between T and V, and in which direction is T with respect to V?",
+    "options": [
+      "6√5 m, North-East",
+      "5√5 m, North-East",
+      "4√5 m, West",
+      "5√5 m, South"
+    ],
+    "answer": "5√5 m, North-East",
+    "answerIndex": 1,
+    "explanation": "Decoding coordinates with W at (0, 0): S=(14, 17), T=(5, 17), U=(0, 17), V=(0, 7), W=(0, 0). From V to T, displacement is (5, 10), giving distance √125 = 5√5 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Manish walks 7 m towards West. Then turns 45° clockwise and walks 10√2 m. Finally, turns 135° anticlockwise and walks 4 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "6√13 m, North-West",
+      "5√13 m, South-West",
+      "5√13 m, North-West",
+      "4√13 m, South-East"
+    ],
+    "answer": "5√13 m, North-West",
+    "answerIndex": 2,
+    "explanation": "Leg 1 (7 m West): (0, 0) -> (-7, 0). Leg 2 (10√2 m North-West = -10 along x, 10 along y): (-7, 0) -> (-17, 10). Leg 3 (4 m South): (-17, 10) -> (-17, 6). Distance = √((-17)² + (6)²) = √325 = 5√13 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Amit walks 8 m straight, then turns right and walks 13 m, then turns right and walks 6 m, then turns left and walks 16 m. At the final spot, Amit's shadow falls directly to Amit's left. In which direction is Amit's ending point with respect to the starting point?",
+    "options": [
+      "North-West",
+      "North",
+      "West",
+      "North-East"
+    ],
+    "answer": "North-West",
+    "answerIndex": 0,
+    "explanation": "From the morning shadow falling to Amit's left, Amit ends facing North. Reversing the turns (right, right, left) gives starting direction West. Simulating coordinates yields endpoint (-2, 29), which is North-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North is called South-West. Abhishek actually walks 8 m East, turns right and walks 20 m, then turns left and walks 8 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-East",
+      "South",
+      "North-West",
+      "North"
+    ],
+    "answer": "North",
+    "answerIndex": 3,
+    "explanation": "Actual coordinates from (0, 0) are (16, -20), so the true direction is South-East. The faulty compass rotates every direction by 135° anticlockwise, turning South-East into North."
+  },
+  {
+    "id": "direction-sense-hard-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point P is 4 m to the East of point N. Point M is 14 m to the East of point L. Point N is 14 m to the North of point L. Point O is 7 m to the West of point N. Point L is 8 m to the South of point K. Point Q is 9 m to the South of point M. What is the shortest distance between point K and point P, and in which direction is K with respect to P?",
+    "options": [
+      "3√13 m, South-West",
+      "2√13 m, North-West",
+      "√13 m, West",
+      "2√13 m, South-West"
+    ],
+    "answer": "2√13 m, South-West",
+    "answerIndex": 3,
+    "explanation": "Placing K at (0, 0): K=(0, 0), L=(0, -8), M=(14, -8), N=(0, 6), O=(-7, 6), P=(4, 6), Q=(14, -17). Displacement from P to K is (-4, -6) -> distance √(-4² + -6²) = √52 = 2√13 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Neha walks 17 m towards South. Then turns 135° clockwise and walks 11√2 m. Finally, turns 135° clockwise and walks 14 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "3√5 m, South-East",
+      "4√5 m, South-East",
+      "2√5 m, West",
+      "3√5 m, South"
+    ],
+    "answer": "3√5 m, South-East",
+    "answerIndex": 0,
+    "explanation": "Leg 1 (17 m South): (0, 0) -> (0, -17). Leg 2 (11√2 m North-West = -11 along x, 11 along y): (0, -17) -> (-11, -6). Leg 3 (14 m East): (-11, -6) -> (3, -6). Distance = √((3)² + (-6)²) = √45 = 3√5 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Kunal walks 16 m straight, then turns left and walks 15 m, then turns left and walks 10 m, then turns left and walks 16 m. At the final spot, Kunal's shadow falls directly to Kunal's left. In which direction is Kunal's ending point with respect to the starting point?",
+    "options": [
+      "West",
+      "East",
+      "South-West",
+      "South-East"
+    ],
+    "answer": "South-East",
+    "answerIndex": 3,
+    "explanation": "From the evening shadow falling to Kunal's left, Kunal ends facing South. Reversing the turns (left, left, left) gives starting direction East. Simulating coordinates yields endpoint (6, -1), which is South-East of the start."
+  },
+  {
+    "id": "direction-sense-hard-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, South-East is called South-West. Tanya actually walks 7 m South, turns left and walks 18 m, then turns left and walks 11 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South-East",
+      "North",
+      "North-East",
+      "West"
+    ],
+    "answer": "South-East",
+    "answerIndex": 0,
+    "explanation": "Actual coordinates from (0, 0) are (18, 4), so the true direction is North-East. The faulty compass rotates every direction by 90° clockwise, turning North-East into South-East."
+  },
+  {
+    "id": "direction-sense-hard-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point T is 13 m to the East of point P. Point S is 11 m to the West of point R. Point Q is 10 m to the North of point P. Point V is 15 m to the West of point Q. Point R is 8 m to the North of point Q. Point U is 8 m to the West of point R. What is the shortest distance between point S and point T, and in which direction is S with respect to T?",
+    "options": [
+      "32 m, North-West",
+      "28 m, East",
+      "30 m, West",
+      "30 m, North-West"
+    ],
+    "answer": "30 m, North-West",
+    "answerIndex": 3,
+    "explanation": "Placing P at (0, 0): P=(0, 0), Q=(0, 10), R=(0, 18), S=(-11, 18), T=(13, 0), U=(-8, 18), V=(-15, 10). Displacement from T to S is (-24, 18) -> distance √(-24² + 18²) = √900 = 30 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P %(n) Q' means 'P is n m to the South of Q'; 'P ~(n) Q' means 'P is n m to the West of Q'; 'P *(n) Q' means 'P is n m to the East of Q'; 'P !(n) Q' means 'P is n m to the North of Q'.\nGiven: U !(12) V, W *(9) X, T *(4) U, V *(13) W, S !(9) T.\nWhat is the shortest distance between T and V, and in which direction is T with respect to V?",
+    "options": [
+      "4√10 m, West",
+      "5√10 m, North-East",
+      "3√10 m, South",
+      "4√10 m, North-East"
+    ],
+    "answer": "4√10 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Decoding coordinates with X at (0, 0): S=(26, 21), T=(26, 12), U=(22, 12), V=(22, 0), W=(9, 0), X=(0, 0). From V to T, displacement is (4, 12), giving distance √160 = 4√10 m and direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Shruti walks 12 m towards North. Then turns 45° clockwise and walks 3√2 m. Finally, turns 135° anticlockwise and walks 3 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "17 m, North",
+      "15 m, East",
+      "13 m, South-East",
+      "15 m, North"
+    ],
+    "answer": "15 m, North",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (12 m North): (0, 0) -> (0, 12). Leg 2 (3√2 m North-East = 3 along x, 3 along y): (0, 12) -> (3, 15). Leg 3 (3 m West): (3, 15) -> (0, 15). Distance = √((0)² + (15)²) = √225 = 15 m, direction North."
+  },
+  {
+    "id": "direction-sense-hard-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Ritesh walks 15 m straight, then turns right and walks 10 m, then turns left and walks 7 m, then turns right and walks 15 m. At the final spot, Ritesh's shadow falls directly to Ritesh's left. In which direction is Ritesh's ending point with respect to the starting point?",
+    "options": [
+      "North-West",
+      "North",
+      "South-East",
+      "South-West"
+    ],
+    "answer": "South-East",
+    "answerIndex": 2,
+    "explanation": "From the evening shadow falling to Ritesh's left, Ritesh ends facing South. Reversing the turns (right, left, right) gives starting direction East. Simulating coordinates yields endpoint (22, -25), which is South-East of the start."
+  },
+  {
+    "id": "direction-sense-hard-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, West is called North-West. Siddharth actually walks 15 m West, turns right and walks 8 m, then turns left and walks 10 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North",
+      "West",
+      "South-East",
+      "North-East"
+    ],
+    "answer": "North",
+    "answerIndex": 0,
+    "explanation": "Actual coordinates from (0, 0) are (-25, 8), so the true direction is North-West. The faulty compass rotates every direction by 45° clockwise, turning North-West into North."
+  },
+  {
+    "id": "direction-sense-hard-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point V is 14 m to the East of point Q. Point T is 9 m to the North of point R. Point R is 9 m to the East of point Q. Point Q is 12 m to the West of point P. Point S is 5 m to the West of point Q. Point U is 13 m to the West of point S. What is the shortest distance between point Q and point T, and in which direction is Q with respect to T?",
+    "options": [
+      "10√2 m, South-West",
+      "9√2 m, South-West",
+      "9√2 m, South-East",
+      "8√2 m, North-West"
+    ],
+    "answer": "9√2 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Placing P at (0, 0): P=(0, 0), Q=(-12, 0), R=(-3, 0), S=(-17, 0), T=(-3, 9), U=(-30, 0), V=(2, 0). Displacement from T to Q is (-9, -9) -> distance √(-9² + -9²) = √162 = 9√2 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Aditya walks 4 m towards East. Then turns 135° anticlockwise and walks 9√2 m. Finally, turns 135° clockwise and walks 2 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "3√10 m, North-West",
+      "3√10 m, South-East",
+      "2√10 m, North-East",
+      "4√10 m, North-West"
+    ],
+    "answer": "3√10 m, North-West",
+    "answerIndex": 0,
+    "explanation": "Leg 1 (4 m East): (0, 0) -> (4, 0). Leg 2 (9√2 m North-West = -9 along x, 9 along y): (4, 0) -> (-5, 9). Leg 3 (2 m East): (-5, 9) -> (-3, 9). Distance = √((-3)² + (9)²) = √90 = 3√10 m, direction North-West."
+  },
+  {
+    "id": "direction-sense-hard-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Dev walks 16 m straight, then turns left and walks 12 m, then turns left and walks 8 m. At the final spot, Dev's shadow falls directly to Dev's right. In which direction is Dev's ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "North-West",
+      "West",
+      "North-East"
+    ],
+    "answer": "North-West",
+    "answerIndex": 1,
+    "explanation": "From the morning shadow falling to Dev's right, Dev ends facing South. Reversing the turns (left, left) gives starting direction North. Simulating coordinates yields endpoint (-12, 8), which is North-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, North is called South-West. Ishaan actually walks 9 m North, turns right and walks 15 m, then turns left and walks 11 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "West",
+      "North",
+      "North-West",
+      "East"
+    ],
+    "answer": "West",
+    "answerIndex": 0,
+    "explanation": "Actual coordinates from (0, 0) are (15, 20), so the true direction is North-East. The faulty compass rotates every direction by 135° anticlockwise, turning North-East into West."
+  },
+  {
+    "id": "direction-sense-hard-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point D is 12 m to the North of point C. Point G is 4 m to the East of point F. Point F is 11 m to the North of point A. Point B is 13 m to the East of point A. Point E is 4 m to the West of point B. Point C is 3 m to the West of point A. What is the shortest distance between point B and point D, and in which direction is B with respect to D?",
+    "options": [
+      "18 m, West",
+      "20 m, South-East",
+      "22 m, South-East",
+      "20 m, South"
+    ],
+    "answer": "20 m, South-East",
+    "answerIndex": 1,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(13, 0), C=(-3, 0), D=(-3, 12), E=(9, 0), F=(0, 11), G=(4, 11). Displacement from D to B is (16, -12) -> distance √(16² + -12²) = √400 = 20 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P *(n) Q' means 'P is n m to the West of Q'; 'P ~(n) Q' means 'P is n m to the South of Q'; 'P &(n) Q' means 'P is n m to the North of Q'; 'P #(n) Q' means 'P is n m to the East of Q'.\nGiven: S #(12) T, T #(9) U, U #(4) V, V ~(12) W.\nWhat is the shortest distance between U and W, and in which direction is U with respect to W?",
+    "options": [
+      "5√10 m, South-East",
+      "3√10 m, East",
+      "4√10 m, South-East",
+      "4√10 m, South-West"
+    ],
+    "answer": "4√10 m, South-East",
+    "answerIndex": 2,
+    "explanation": "Decoding coordinates with W at (0, 0): S=(25, -12), T=(13, -12), U=(4, -12), V=(0, -12), W=(0, 0). From W to U, displacement is (4, -12), giving distance √160 = 4√10 m and direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Pankaj walks 5 m towards West. Then turns 45° clockwise and walks 5√2 m. Finally, turns 135° anticlockwise and walks 10 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "6√5 m, South-West",
+      "5√5 m, South-West",
+      "5√5 m, East",
+      "4√5 m, West"
+    ],
+    "answer": "5√5 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Leg 1 (5 m West): (0, 0) -> (-5, 0). Leg 2 (5√2 m North-West = -5 along x, 5 along y): (-5, 0) -> (-10, 5). Leg 3 (10 m South): (-10, 5) -> (-10, -5). Distance = √((-10)² + (-5)²) = √125 = 5√5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Gaurav walks 5 m straight, then turns left and walks 16 m, then turns right and walks 11 m, then turns left and walks 13 m. At the final spot, Gaurav's shadow falls directly to Gaurav's left. In which direction is Gaurav's ending point with respect to the starting point?",
+    "options": [
+      "East",
+      "North",
+      "South-West",
+      "South"
+    ],
+    "answer": "South-West",
+    "answerIndex": 2,
+    "explanation": "From the evening shadow falling to Gaurav's left, Gaurav ends facing South. Reversing the turns (left, right, left) gives starting direction West. Simulating coordinates yields endpoint (-16, -29), which is South-West of the start."
+  },
+  {
+    "id": "direction-sense-hard-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, West is called North-East. Divya actually walks 7 m East, turns right and walks 15 m, then turns left and walks 11 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "South-West"
+    ],
+    "answer": "West",
+    "answerIndex": 1,
+    "explanation": "Actual coordinates from (0, 0) are (18, -15), so the true direction is South-East. The faulty compass rotates every direction by 135° clockwise, turning South-East into West."
+  },
+  {
+    "id": "direction-sense-hard-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point U is 3 m to the East of point P. Point Q is 7 m to the South of point P. Point T is 10 m to the North of point S. Point S is 4 m to the South of point P. Point R is 12 m to the South of point P. What is the shortest distance between point S and point U, and in which direction is S with respect to U?",
+    "options": [
+      "7 m, South-West",
+      "5 m, East",
+      "3 m, North-East",
+      "5 m, South-West"
+    ],
+    "answer": "5 m, South-West",
+    "answerIndex": 3,
+    "explanation": "Placing P at (0, 0): P=(0, 0), Q=(0, -7), R=(0, -12), S=(0, -4), T=(0, 6), U=(3, 0). Displacement from U to S is (-3, -4) -> distance √(-3² + -4²) = √25 = 5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Isha walks 18 m towards South. Then turns 45° clockwise and walks 6√2 m. Finally, turns 135° clockwise and walks 6 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "7√10 m, South-West",
+      "6√10 m, South-West",
+      "6√10 m, North-East",
+      "5√10 m, West"
+    ],
+    "answer": "6√10 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Leg 1 (18 m South): (0, 0) -> (0, -18). Leg 2 (6√2 m South-West = -6 along x, -6 along y): (0, -18) -> (-6, -24). Leg 3 (6 m North): (-6, -24) -> (-6, -18). Distance = √((-6)² + (-18)²) = √360 = 6√10 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One morning (after sunrise), Sandeep walks 5 m straight, then turns left and walks 13 m, then turns left and walks 13 m, then turns left and walks 14 m. At the final spot, Sandeep's shadow falls directly to Sandeep's right. In which direction did Sandeep originally start walking?",
+    "options": [
+      "East",
+      "South",
+      "North",
+      "West"
+    ],
+    "answer": "East",
+    "answerIndex": 0,
+    "explanation": "In the morning, shadow falls towards West. Since this is to Sandeep's right at the end, final facing must be South. Reversing the turns (left, left, left) gives initial direction East."
+  },
+  {
+    "id": "direction-sense-hard-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, West is called South. Kiran actually walks 19 m South, turns left and walks 6 m, then turns left and walks 4 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North-East",
+      "North-West",
+      "South",
+      "North"
+    ],
+    "answer": "North-East",
+    "answerIndex": 0,
+    "explanation": "Actual coordinates from (0, 0) are (6, -15), so the true direction is South-East. The faulty compass rotates every direction by 90° anticlockwise, turning South-East into North-East."
+  },
+  {
+    "id": "direction-sense-hard-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point D is 3 m to the West of point B. Point C is 11 m to the South of point B. Point B is 5 m to the North of point A. Point F is 6 m to the North of point D. Point E is 11 m to the North of point A. What is the shortest distance between point D and point E, and in which direction is D with respect to E?",
+    "options": [
+      "3√5 m, West",
+      "3√5 m, South-West",
+      "4√5 m, South-West",
+      "2√5 m, North-East"
+    ],
+    "answer": "3√5 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(0, 5), C=(0, -6), D=(-3, 5), E=(0, 11), F=(-3, 11). Displacement from E to D is (-3, -6) -> distance √(-3² + -6²) = √45 = 3√5 m, direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P *(n) Q' means 'P is n m to the North of Q'; 'P #(n) Q' means 'P is n m to the South of Q'; 'P &(n) Q' means 'P is n m to the West of Q'; 'P %(n) Q' means 'P is n m to the East of Q'.\nGiven: D #(5) E, A %(12) B, B %(5) C, C &(10) D.\nWhat is the shortest distance between C and E, and in which direction is C with respect to E?",
+    "options": [
+      "5√5 m, East",
+      "5√5 m, South-West",
+      "6√5 m, South-West",
+      "4√5 m, North-East"
+    ],
+    "answer": "5√5 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Decoding coordinates with E at (0, 0): A=(7, -5), B=(-5, -5), C=(-10, -5), D=(0, -5), E=(0, 0). From E to C, displacement is (-10, -5), giving distance √125 = 5√5 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Mansi walks 16 m towards East. Then turns 45° clockwise and walks 5√2 m. Finally, turns 45° clockwise and walks 2 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "6√10 m, South",
+      "8√10 m, South-East",
+      "7√10 m, North-East",
+      "7√10 m, South-East"
+    ],
+    "answer": "7√10 m, South-East",
+    "answerIndex": 3,
+    "explanation": "Leg 1 (16 m East): (0, 0) -> (16, 0). Leg 2 (5√2 m South-East = 5 along x, -5 along y): (16, 0) -> (21, -5). Leg 3 (2 m South): (21, -5) -> (21, -7). Distance = √((21)² + (-7)²) = √490 = 7√10 m, direction South-East."
+  },
+  {
+    "id": "direction-sense-hard-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Shadow + Reverse Walk",
+    "question": "One evening (before sunset), Kunal walks 11 m straight, then turns right and walks 9 m, then turns left and walks 14 m, then turns right and walks 9 m. At the final spot, Kunal's shadow falls directly to Kunal's right. In which direction did Kunal originally start walking?",
+    "options": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "answer": "West",
+    "answerIndex": 3,
+    "explanation": "In the evening, shadow falls towards East. Since this is to Kunal's right at the end, final facing must be North. Reversing the turns (right, left, right) gives initial direction West."
+  },
+  {
+    "id": "direction-sense-hard-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Rotated Compass + Walk",
+    "question": "In a faulty compass system, East is called South. Siddharth actually walks 17 m South, turns right and walks 17 m, then turns right and walks 8 m. According to the faulty compass, in which direction is the ending point with respect to the starting point?",
+    "options": [
+      "North",
+      "North-West",
+      "West",
+      "East"
+    ],
+    "answer": "North-West",
+    "answerIndex": 1,
+    "explanation": "Actual coordinates from (0, 0) are (-17, -9), so the true direction is South-West. The faulty compass rotates every direction by 90° clockwise, turning South-West into North-West."
+  },
+  {
+    "id": "direction-sense-hard-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Multi-Point Grid Puzzle",
+    "question": "Point F is 7 m to the East of point C. Point E is 13 m to the East of point B. Point B is 11 m to the East of point A. Point C is 13 m to the North of point A. Point G is 7 m to the South of point A. Point D is 8 m to the South of point C. What is the shortest distance between point E and point G, and in which direction is E with respect to G?",
+    "options": [
+      "25 m, West",
+      "23 m, East",
+      "27 m, North-East",
+      "25 m, North-East"
+    ],
+    "answer": "25 m, North-East",
+    "answerIndex": 3,
+    "explanation": "Placing A at (0, 0): A=(0, 0), B=(11, 0), C=(0, 13), D=(0, 5), E=(24, 0), F=(7, 13), G=(0, -7). Displacement from G to E is (24, 7) -> distance √(24² + 7²) = √625 = 25 m, direction North-East."
+  },
+  {
+    "id": "direction-sense-hard-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Coded Direction Sense",
+    "question": "If 'P &(n) Q' means 'P is n m to the East of Q'; 'P !(n) Q' means 'P is n m to the North of Q'; 'P ~(n) Q' means 'P is n m to the West of Q'; 'P %(n) Q' means 'P is n m to the South of Q'.\nGiven: B %(6) C, C &(12) D, D !(5) E, A ~(8) B.\nWhat is the shortest distance between A and C, and in which direction is A with respect to C?",
+    "options": [
+      "10 m, West",
+      "10 m, South-West",
+      "12 m, South-West",
+      "8 m, East"
+    ],
+    "answer": "10 m, South-West",
+    "answerIndex": 1,
+    "explanation": "Decoding coordinates with E at (0, 0): A=(4, -1), B=(12, -1), C=(12, 5), D=(0, 5), E=(0, 0). From C to A, displacement is (-8, -6), giving distance √100 = 10 m and direction South-West."
+  },
+  {
+    "id": "direction-sense-hard-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Direction Sense",
+    "difficulty": "hard",
+    "subtopic": "Diagonal & Degree Walk",
+    "question": "Simran walks 6 m towards South. Then turns 45° clockwise and walks 5√2 m. Finally, turns 135° clockwise and walks 6 m. What is the exact shortest distance between the starting and ending points, and the direction of the ending point with respect to the start?",
+    "options": [
+      "4√2 m, South-East",
+      "5√2 m, West",
+      "5√2 m, South-West",
+      "6√2 m, South-West"
+    ],
+    "answer": "5√2 m, South-West",
+    "answerIndex": 2,
+    "explanation": "Leg 1 (6 m South): (0, 0) -> (0, -6). Leg 2 (5√2 m South-West = -5 along x, -5 along y): (0, -6) -> (-5, -11). Leg 3 (6 m North): (-5, -11) -> (-5, -5). Distance = √((-5)² + (-5)²) = √50 = 5√2 m, direction South-West."
+  }
+]

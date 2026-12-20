@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "speed-maths-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 93 × 110.",
+    "options": [
+      "10330",
+      "10130",
+      "10230",
+      "10370"
+    ],
+    "answer": "10230",
+    "answerIndex": 2,
+    "explanation": "Base 100 mixed: 93 (−7) × 110 (+10). Cross sum: 93 + 10 = 103 → 10300. Product of deviations: (−7)(+10) = −70. Result = 10300 − 70 = 10230."
+  },
+  {
+    "id": "speed-maths-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 43³ = ?",
+    "options": [
+      "80507",
+      "79507",
+      "79607",
+      "79407"
+    ],
+    "answer": "79507",
+    "answerIndex": 1,
+    "explanation": "Split 43 = 40 + 3: 40³ + 3×40²×3 + 3×40×3² + 3³ = 64000 + 14400 + 1080 + 27 = 79,507."
+  },
+  {
+    "id": "speed-maths-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 35.02% of 479.8 + 24.97 × 15.03 ≈ ?",
+    "options": [
+      "588",
+      "498",
+      "633",
+      "543"
+    ],
+    "answer": "543",
+    "answerIndex": 3,
+    "explanation": "Round to nearest clean numbers: 35% of 480 + 25 × 15 = 168 + 375 = 543."
+  },
+  {
+    "id": "speed-maths-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Simplify: (4.3² − 2.2²) ÷ (4.3 − 2.2)",
+    "options": [
+      "6.5",
+      "5.5",
+      "2.1",
+      "7.5"
+    ],
+    "answer": "6.5",
+    "answerIndex": 0,
+    "explanation": "(a² − b²) ÷ (a − b) = a + b = 4.3 + 2.2 = 6.5."
+  },
+  {
+    "id": "speed-maths-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: (66 + 45)² + (66 − 45)² = ?",
+    "options": [
+      "18702",
+      "6381",
+      "12762",
+      "11880"
+    ],
+    "answer": "12762",
+    "answerIndex": 2,
+    "explanation": "Use (a + b)² + (a − b)² = 2(a² + b²) = 2(4356 + 2025) = 2 × 6381 = 12,762."
+  },
+  {
+    "id": "speed-maths-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (48³ + 13³) ÷ (48² − 48×13 + 13²)",
+    "options": [
+      "71",
+      "35",
+      "51",
+      "61"
+    ],
+    "answer": "61",
+    "answerIndex": 3,
+    "explanation": "Using a³ + b³ = (a + b)(a² − ab + b²), the expression simplifies directly to a + b = 48 + 13 = 61."
+  },
+  {
+    "id": "speed-maths-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "If 49 × 537 = 263★3, find the missing digit ★ (0 < ★ < 9) using the digital sum method.",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Use casting out 9s (digital sum): DS(49) = 4, DS(537) = 6, so DS(product) ≡ 4 × 6 ≡ 6 (mod 9). Sum of known digits in 263★3 is 14, so ★ = 1 (since 1 ≤ ★ ≤ 8 uniquely)."
+  },
+  {
+    "id": "speed-maths-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 10 × (1/2 + 1/2) + [11 + (6 ÷ 2)]",
+    "options": [
+      "24",
+      "27",
+      "21",
+      "20"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "Inside brackets: 1/2 + 1/2 = 1, times 10 = 10. Square bracket: 11 + 3 = 14. Total = 24."
+  },
+  {
+    "id": "speed-maths-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.32323… as a fraction in lowest terms.",
+    "options": [
+      "320/999",
+      "32/99",
+      "323/990",
+      "323/999"
+    ],
+    "answer": "32/99",
+    "answerIndex": 1,
+    "explanation": "Let x = 0.32323…. Then 1000x − 10x = 990x = 323 − 3 = 320. Thus x = 320/990 = 32/99."
+  },
+  {
+    "id": "speed-maths-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 459 × 999 = ?",
+    "options": [
+      "459459",
+      "459540",
+      "457542",
+      "458541"
+    ],
+    "answer": "458541",
+    "answerIndex": 3,
+    "explanation": "Use 999 = 1000 − 1: 459 × 999 = 459,000 − 459 = 458,541."
+  },
+  {
+    "id": "speed-maths-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 87 × 113 = ?",
+    "options": [
+      "9831",
+      "9818",
+      "10169",
+      "9844"
+    ],
+    "answer": "9831",
+    "answerIndex": 0,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (100 − 13)(100 + 13) = 100² − 13² = 10,000 − 169 = 9,831."
+  },
+  {
+    "id": "speed-maths-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 991 × 990.",
+    "options": [
+      "980090",
+      "982090",
+      "981090",
+      "98190"
+    ],
+    "answer": "981090",
+    "answerIndex": 2,
+    "explanation": "Base 1000: deviations are −9 and −10. Left part: 991 − 10 = 981. Right part (3 digits): (−9)(−10) = 090. Answer = 981,090."
+  },
+  {
+    "id": "speed-maths-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 32³ = ?",
+    "options": [
+      "32668",
+      "32768",
+      "32868",
+      "33768"
+    ],
+    "answer": "32768",
+    "answerIndex": 1,
+    "explanation": "Split 32 = 30 + 2: 30³ + 3×30²×2 + 3×30×2² + 2³ = 27000 + 5400 + 360 + 8 = 32,768."
+  },
+  {
+    "id": "speed-maths-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 29.98% of 1140.18 − 15.02 × 15.98 ≈ ?",
+    "options": [
+      "102",
+      "122",
+      "142",
+      "82"
+    ],
+    "answer": "102",
+    "answerIndex": 0,
+    "explanation": "Round to nearest clean numbers: 30% of 1140 − 15 × 16 = 342 − 240 = 102."
+  },
+  {
+    "id": "speed-maths-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Evaluate using algebraic identity: 365² − 352² = ?",
+    "options": [
+      "8604",
+      "10038",
+      "9321",
+      "169"
+    ],
+    "answer": "9321",
+    "answerIndex": 2,
+    "explanation": "Use a² − b² = (a + b)(a − b): (365 + 352)(365 − 352) = 717 × 13 = 9,321."
+  },
+  {
+    "id": "speed-maths-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 4 × [(455 + 198)² + (455 − 198)²] ÷ (455² + 198²) = ?",
+    "options": [
+      "6",
+      "4",
+      "16",
+      "8"
+    ],
+    "answer": "8",
+    "answerIndex": 3,
+    "explanation": "Identity: (a + b)² + (a − b)² = 2(a² + b²). So the bracketed ratio equals 2, and 4 × 2 = 8."
+  },
+  {
+    "id": "speed-maths-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (41³ − 28³) ÷ (41² + 41×28 + 28²)",
+    "options": [
+      "23",
+      "13",
+      "69",
+      "11"
+    ],
+    "answer": "13",
+    "answerIndex": 1,
+    "explanation": "Using a³ − b³ = (a − b)(a² + ab + b²), the expression simplifies directly to a − b = 41 − 28 = 13."
+  },
+  {
+    "id": "speed-maths-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "Find the digital root (repeated digit sum) of 8201 × 4076 + 866.",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Digital root DS(8201) = 2, DS(4076) = 8, DS(866) = 2. DS(8201 × 4076 + 866) = DS(18) = 9."
+  },
+  {
+    "id": "speed-maths-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 6 × (5/6 + 1/4) + [12 + (6 ÷ 2)]",
+    "options": [
+      "45/2",
+      "43/2",
+      "22",
+      "41/2"
+    ],
+    "answer": "43/2",
+    "answerIndex": 1,
+    "explanation": "(5/6 + 1/4) = 13/12. Multiply by 6: 13/2. Add [12 + 3] = 15 → 43/2."
+  },
+  {
+    "id": "speed-maths-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.23434… as a fraction in lowest terms.",
+    "options": [
+      "116/495",
+      "13/55",
+      "26/111",
+      "232/999"
+    ],
+    "answer": "116/495",
+    "answerIndex": 0,
+    "explanation": "Let x = 0.23434…. Then 1000x − 10x = 990x = 234 − 2 = 232. Thus x = 232/990 = 116/495."
+  },
+  {
+    "id": "speed-maths-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 219 × 999 = ?",
+    "options": [
+      "219219",
+      "219780",
+      "218781",
+      "217782"
+    ],
+    "answer": "218781",
+    "answerIndex": 2,
+    "explanation": "Use 999 = 1000 − 1: 219 × 999 = 219,000 − 219 = 218,781."
+  },
+  {
+    "id": "speed-maths-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 63 × 77 = ?",
+    "options": [
+      "4844",
+      "4949",
+      "4851",
+      "4858"
+    ],
+    "answer": "4851",
+    "answerIndex": 2,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (70 − 7)(70 + 7) = 70² − 7² = 4,900 − 49 = 4,851."
+  },
+  {
+    "id": "speed-maths-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 1008 × 1007.",
+    "options": [
+      "1015056",
+      "1014056",
+      "1016056",
+      "101556"
+    ],
+    "answer": "1015056",
+    "answerIndex": 0,
+    "explanation": "Base 1000: deviations are +8 and +7. Left part: 1008 + 7 = 1015. Right part (3 digits): 056. Answer = 1,015,056."
+  },
+  {
+    "id": "speed-maths-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 41³ = ?",
+    "options": [
+      "69021",
+      "68821",
+      "68921",
+      "69921"
+    ],
+    "answer": "68921",
+    "answerIndex": 2,
+    "explanation": "Split 41 = 40 + 1: 40³ + 3×40²×1 + 3×40×1² + 1³ = 64000 + 4800 + 120 + 1 = 68,921."
+  },
+  {
+    "id": "speed-maths-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 34.96% of 719.85 − 16.02 × 10.96 ≈ ?",
+    "options": [
+      "56",
+      "96",
+      "76",
+      "116"
+    ],
+    "answer": "76",
+    "answerIndex": 2,
+    "explanation": "Round to nearest clean numbers: 35% of 720 − 16 × 11 = 252 − 176 = 76."
+  },
+  {
+    "id": "speed-maths-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Evaluate using algebraic identity: 340² − 313² = ?",
+    "options": [
+      "18284",
+      "729",
+      "16978",
+      "17631"
+    ],
+    "answer": "17631",
+    "answerIndex": 3,
+    "explanation": "Use a² − b² = (a + b)(a − b): (340 + 313)(340 − 313) = 653 × 27 = 17,631."
+  },
+  {
+    "id": "speed-maths-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 10 × [(782 + 298)² + (782 − 298)²] ÷ (782² + 298²) = ?",
+    "options": [
+      "20",
+      "12",
+      "40",
+      "10"
+    ],
+    "answer": "20",
+    "answerIndex": 0,
+    "explanation": "Identity: (a + b)² + (a − b)² = 2(a² + b²). So the bracketed ratio equals 2, and 10 × 2 = 20."
+  },
+  {
+    "id": "speed-maths-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (33³ − 19³) ÷ (33² + 33×19 + 19²)",
+    "options": [
+      "12",
+      "52",
+      "24",
+      "14"
+    ],
+    "answer": "14",
+    "answerIndex": 3,
+    "explanation": "Using a³ − b³ = (a − b)(a² + ab + b²), the expression simplifies directly to a − b = 33 − 19 = 14."
+  },
+  {
+    "id": "speed-maths-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "If 55 × 911 = 50★05, find the missing digit ★ (0 < ★ < 9) using the digital sum method.",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 2,
+    "explanation": "Use casting out 9s (digital sum): DS(55) = 1, DS(911) = 2, so DS(product) ≡ 1 × 2 ≡ 2 (mod 9). Sum of known digits in 50★05 is 10, so ★ = 1 (since 1 ≤ ★ ≤ 8 uniquely)."
+  },
+  {
+    "id": "speed-maths-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 15 × (1/2 + 2/4) + [15 + (10 ÷ 2)]",
+    "options": [
+      "30",
+      "40",
+      "35",
+      "28"
+    ],
+    "answer": "35",
+    "answerIndex": 2,
+    "explanation": "Inside brackets: 1/2 + 2/4 = 1, times 15 = 15. Square bracket: 15 + 5 = 20. Total = 35."
+  },
+  {
+    "id": "speed-maths-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.33838… as a fraction in lowest terms.",
+    "options": [
+      "169/495",
+      "338/999",
+      "67/198",
+      "335/999"
+    ],
+    "answer": "67/198",
+    "answerIndex": 2,
+    "explanation": "Let x = 0.33838…. Then 1000x − 10x = 990x = 338 − 3 = 335. Thus x = 335/990 = 67/198."
+  },
+  {
+    "id": "speed-maths-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 64 × 625 = ?",
+    "options": [
+      "50000",
+      "40000",
+      "40625",
+      "30000"
+    ],
+    "answer": "40000",
+    "answerIndex": 1,
+    "explanation": "Use 625 = 10000 ÷ 16: 64 × 625 = (64 ÷ 16) × 10,000 = 4 × 10,000 = 40,000."
+  },
+  {
+    "id": "speed-maths-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 17 × 43 = ?",
+    "options": [
+      "1069",
+      "718",
+      "731",
+      "744"
+    ],
+    "answer": "731",
+    "answerIndex": 2,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (30 − 13)(30 + 13) = 30² − 13² = 900 − 169 = 731."
+  },
+  {
+    "id": "speed-maths-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 95 × 104.",
+    "options": [
+      "9980",
+      "9920",
+      "9780",
+      "9880"
+    ],
+    "answer": "9880",
+    "answerIndex": 3,
+    "explanation": "Base 100 mixed: 95 (−5) × 104 (+4). Cross sum: 95 + 4 = 99 → 9900. Product of deviations: (−5)(+4) = −20. Result = 9900 − 20 = 9880."
+  },
+  {
+    "id": "speed-maths-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 14³ = ?",
+    "options": [
+      "2844",
+      "3744",
+      "2644",
+      "2744"
+    ],
+    "answer": "2744",
+    "answerIndex": 3,
+    "explanation": "Split 14 = 10 + 4: 10³ + 3×10²×4 + 3×10×4² + 4³ = 1000 + 1200 + 480 + 64 = 2,744."
+  },
+  {
+    "id": "speed-maths-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 25.03% of 780.12 + 16.98 × 7.03 ≈ ?",
+    "options": [
+      "314",
+      "339",
+      "364",
+      "289"
+    ],
+    "answer": "314",
+    "answerIndex": 0,
+    "explanation": "Round to nearest clean numbers: 25% of 780 + 17 × 7 = 195 + 119 = 314."
+  },
+  {
+    "id": "speed-maths-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Evaluate using algebraic identity: 555² − 528² = ?",
+    "options": [
+      "30324",
+      "29241",
+      "28158",
+      "729"
+    ],
+    "answer": "29241",
+    "answerIndex": 1,
+    "explanation": "Use a² − b² = (a + b)(a − b): (555 + 528)(555 − 528) = 1083 × 27 = 29,241."
+  },
+  {
+    "id": "speed-maths-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 6 × [(677 + 216)² + (677 − 216)²] ÷ (677² + 216²) = ?",
+    "options": [
+      "8",
+      "6",
+      "24",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Identity: (a + b)² + (a − b)² = 2(a² + b²). So the bracketed ratio equals 2, and 6 × 2 = 12."
+  },
+  {
+    "id": "speed-maths-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (85³ + 38³) ÷ (85² − 85×38 + 38²)",
+    "options": [
+      "47",
+      "113",
+      "123",
+      "133"
+    ],
+    "answer": "123",
+    "answerIndex": 2,
+    "explanation": "Using a³ + b³ = (a + b)(a² − ab + b²), the expression simplifies directly to a + b = 85 + 38 = 123."
+  },
+  {
+    "id": "speed-maths-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "Find the digital root (repeated digit sum) of 7307 × 6018 + 396.",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Digital root DS(7307) = 8, DS(6018) = 6, DS(396) = 9. DS(7307 × 6018 + 396) = DS(57) = 3."
+  },
+  {
+    "id": "speed-maths-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 30 × (2/3 + 4/5) + [11 + (12 ÷ 2)]",
+    "options": [
+      "41",
+      "55",
+      "61",
+      "67"
+    ],
+    "answer": "61",
+    "answerIndex": 2,
+    "explanation": "Inside brackets: 2/3 + 4/5 = 22/15, times 30 = 44. Square bracket: 11 + 6 = 17. Total = 61."
+  },
+  {
+    "id": "speed-maths-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.474747… as a fraction in lowest terms.",
+    "options": [
+      "16/33",
+      "47/90",
+      "47/99",
+      "47/100"
+    ],
+    "answer": "47/99",
+    "answerIndex": 2,
+    "explanation": "Let x = 0.474747…. Then 100x = 47.4747…. Subtracting: 99x = 47 ⇒ x = 47/99."
+  },
+  {
+    "id": "speed-maths-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 191 × 999 = ?",
+    "options": [
+      "190809",
+      "189810",
+      "191191",
+      "191808"
+    ],
+    "answer": "190809",
+    "answerIndex": 0,
+    "explanation": "Use 999 = 1000 − 1: 191 × 999 = 191,000 − 191 = 190,809."
+  },
+  {
+    "id": "speed-maths-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 296 × 304 = ?",
+    "options": [
+      "89980",
+      "89984",
+      "89988",
+      "90016"
+    ],
+    "answer": "89984",
+    "answerIndex": 1,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (300 − 4)(300 + 4) = 300² − 4² = 90,000 − 16 = 89,984."
+  },
+  {
+    "id": "speed-maths-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 988 × 994.",
+    "options": [
+      "983072",
+      "982072",
+      "98272",
+      "981072"
+    ],
+    "answer": "982072",
+    "answerIndex": 1,
+    "explanation": "Base 1000: deviations are −12 and −6. Left part: 988 − 6 = 982. Right part (3 digits): (−12)(−6) = 072. Answer = 982,072."
+  },
+  {
+    "id": "speed-maths-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 15³ = ?",
+    "options": [
+      "4375",
+      "3275",
+      "3375",
+      "3475"
+    ],
+    "answer": "3375",
+    "answerIndex": 2,
+    "explanation": "Split 15 = 10 + 5: 10³ + 3×10²×5 + 3×10×5² + 5³ = 1000 + 1500 + 750 + 125 = 3,375."
+  },
+  {
+    "id": "speed-maths-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 44.98% of 860.25 + 15.98 × 14.02 ≈ ?",
+    "options": [
+      "711",
+      "611",
+      "661",
+      "561"
+    ],
+    "answer": "611",
+    "answerIndex": 1,
+    "explanation": "Round to nearest clean numbers: 45% of 860 + 16 × 14 = 387 + 224 = 611."
+  },
+  {
+    "id": "speed-maths-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Simplify: (9.4² − 4.1²) ÷ (9.4 − 4.1)",
+    "options": [
+      "13.5",
+      "14.5",
+      "5.3",
+      "12.5"
+    ],
+    "answer": "13.5",
+    "answerIndex": 0,
+    "explanation": "(a² − b²) ÷ (a − b) = a + b = 9.4 + 4.1 = 13.5."
+  },
+  {
+    "id": "speed-maths-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: (27 + 16)² + (27 − 16)² = ?",
+    "options": [
+      "1970",
+      "2834",
+      "985",
+      "1728"
+    ],
+    "answer": "1970",
+    "answerIndex": 0,
+    "explanation": "Use (a + b)² + (a − b)² = 2(a² + b²) = 2(729 + 256) = 2 × 985 = 1,970."
+  },
+  {
+    "id": "speed-maths-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (36³ + 16³) ÷ (36² − 36×16 + 16²)",
+    "options": [
+      "42",
+      "62",
+      "20",
+      "52"
+    ],
+    "answer": "52",
+    "answerIndex": 3,
+    "explanation": "Using a³ + b³ = (a + b)(a² − ab + b²), the expression simplifies directly to a + b = 36 + 16 = 52."
+  },
+  {
+    "id": "speed-maths-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "Find the digital root (repeated digit sum) of 8044 × 4213 + 944.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "6",
+    "answerIndex": 0,
+    "explanation": "Digital root DS(8044) = 7, DS(4213) = 1, DS(944) = 8. DS(8044 × 4213 + 944) = DS(15) = 6."
+  },
+  {
+    "id": "speed-maths-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 20 × (4/6 + 3/6) + [14 + (8 ÷ 2)]",
+    "options": [
+      "124/3",
+      "125/3",
+      "127/3",
+      "121/3"
+    ],
+    "answer": "124/3",
+    "answerIndex": 0,
+    "explanation": "(4/6 + 3/6) = 7/6. Multiply by 20: 70/3. Add [14 + 4] = 18 → 124/3."
+  },
+  {
+    "id": "speed-maths-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.81616… as a fraction in lowest terms.",
+    "options": [
+      "272/333",
+      "136/165",
+      "404/495",
+      "808/999"
+    ],
+    "answer": "404/495",
+    "answerIndex": 2,
+    "explanation": "Let x = 0.81616…. Then 1000x − 10x = 990x = 816 − 8 = 808. Thus x = 808/990 = 404/495."
+  },
+  {
+    "id": "speed-maths-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 446 × 999 = ?",
+    "options": [
+      "446553",
+      "445554",
+      "446446",
+      "444555"
+    ],
+    "answer": "445554",
+    "answerIndex": 1,
+    "explanation": "Use 999 = 1000 − 1: 446 × 999 = 446,000 − 446 = 445,554."
+  },
+  {
+    "id": "speed-maths-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 68 × 92 = ?",
+    "options": [
+      "6256",
+      "6244",
+      "6544",
+      "6268"
+    ],
+    "answer": "6256",
+    "answerIndex": 0,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (80 − 12)(80 + 12) = 80² − 12² = 6,400 − 144 = 6,256."
+  },
+  {
+    "id": "speed-maths-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 98 × 107.",
+    "options": [
+      "10386",
+      "10586",
+      "10486",
+      "10514"
+    ],
+    "answer": "10486",
+    "answerIndex": 2,
+    "explanation": "Base 100 mixed: 98 (−2) × 107 (+7). Cross sum: 98 + 7 = 105 → 10500. Product of deviations: (−2)(+7) = −14. Result = 10500 − 14 = 10486."
+  },
+  {
+    "id": "speed-maths-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 44³ = ?",
+    "options": [
+      "86184",
+      "85084",
+      "85184",
+      "85284"
+    ],
+    "answer": "85184",
+    "answerIndex": 2,
+    "explanation": "Split 44 = 40 + 4: 40³ + 3×40²×4 + 3×40×4² + 4³ = 64000 + 19200 + 1920 + 64 = 85,184."
+  },
+  {
+    "id": "speed-maths-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 25.03% of 839.85 + 13.98 × 14.96 ≈ ?",
+    "options": [
+      "385",
+      "490",
+      "455",
+      "420"
+    ],
+    "answer": "420",
+    "answerIndex": 3,
+    "explanation": "Round to nearest clean numbers: 25% of 840 + 14 × 15 = 210 + 210 = 420."
+  },
+  {
+    "id": "speed-maths-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Simplify: (9.8² − 3.3²) ÷ (9.8 − 3.3)",
+    "options": [
+      "14.1",
+      "13.1",
+      "12.1",
+      "6.5"
+    ],
+    "answer": "13.1",
+    "answerIndex": 1,
+    "explanation": "(a² − b²) ÷ (a − b) = a + b = 9.8 + 3.3 = 13.1."
+  },
+  {
+    "id": "speed-maths-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 15 × [(640 + 148)² + (640 − 148)²] ÷ (640² + 148²) = ?",
+    "options": [
+      "15",
+      "60",
+      "30",
+      "17"
+    ],
+    "answer": "30",
+    "answerIndex": 2,
+    "explanation": "Identity: (a + b)² + (a − b)² = 2(a² + b²). So the bracketed ratio equals 2, and 15 × 2 = 30."
+  },
+  {
+    "id": "speed-maths-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (52³ + 43³) ÷ (52² − 52×43 + 43²)",
+    "options": [
+      "85",
+      "105",
+      "95",
+      "9"
+    ],
+    "answer": "95",
+    "answerIndex": 2,
+    "explanation": "Using a³ + b³ = (a + b)(a² − ab + b²), the expression simplifies directly to a + b = 52 + 43 = 95."
+  },
+  {
+    "id": "speed-maths-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "If 62 × 325 = 201★0, find the missing digit ★ (0 < ★ < 9) using the digital sum method.",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": "5",
+    "answerIndex": 0,
+    "explanation": "Use casting out 9s (digital sum): DS(62) = 8, DS(325) = 1, so DS(product) ≡ 8 × 1 ≡ 8 (mod 9). Sum of known digits in 201★0 is 3, so ★ = 5 (since 1 ≤ ★ ≤ 8 uniquely)."
+  },
+  {
+    "id": "speed-maths-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 12 × (1/6 + 1/2) + [9 + (4 ÷ 2)]",
+    "options": [
+      "19",
+      "21",
+      "14",
+      "17"
+    ],
+    "answer": "19",
+    "answerIndex": 0,
+    "explanation": "Inside brackets: 1/6 + 1/2 = 2/3, times 12 = 8. Square bracket: 9 + 2 = 11. Total = 19."
+  },
+  {
+    "id": "speed-maths-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.55959… as a fraction in lowest terms.",
+    "options": [
+      "554/999",
+      "559/990",
+      "277/495",
+      "559/999"
+    ],
+    "answer": "277/495",
+    "answerIndex": 2,
+    "explanation": "Let x = 0.55959…. Then 1000x − 10x = 990x = 559 − 5 = 554. Thus x = 554/990 = 277/495."
+  },
+  {
+    "id": "speed-maths-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 848 × 999 = ?",
+    "options": [
+      "848848",
+      "846153",
+      "847152",
+      "848151"
+    ],
+    "answer": "847152",
+    "answerIndex": 2,
+    "explanation": "Use 999 = 1000 − 1: 848 × 999 = 848,000 − 848 = 847,152."
+  },
+  {
+    "id": "speed-maths-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 110 × 130 = ?",
+    "options": [
+      "14300",
+      "14290",
+      "14500",
+      "14310"
+    ],
+    "answer": "14300",
+    "answerIndex": 0,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (120 − 10)(120 + 10) = 120² − 10² = 14,400 − 100 = 14,300."
+  },
+  {
+    "id": "speed-maths-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 1011 × 1010.",
+    "options": [
+      "102210",
+      "1020110",
+      "1021110",
+      "1022110"
+    ],
+    "answer": "1021110",
+    "answerIndex": 2,
+    "explanation": "Base 1000: deviations are +11 and +10. Left part: 1011 + 10 = 1021. Right part (3 digits): 110. Answer = 1,021,110."
+  },
+  {
+    "id": "speed-maths-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 59.96% of 619.8 − 13.02 × 17.03 ≈ ?",
+    "options": [
+      "131",
+      "171",
+      "191",
+      "151"
+    ],
+    "answer": "151",
+    "answerIndex": 3,
+    "explanation": "Round to nearest clean numbers: 60% of 620 − 13 × 17 = 372 − 221 = 151."
+  },
+  {
+    "id": "speed-maths-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Evaluate using algebraic identity: 776² − 772² = ?",
+    "options": [
+      "16",
+      "7740",
+      "4644",
+      "6192"
+    ],
+    "answer": "6192",
+    "answerIndex": 3,
+    "explanation": "Use a² − b² = (a + b)(a − b): (776 + 772)(776 − 772) = 1548 × 4 = 6,192."
+  },
+  {
+    "id": "speed-maths-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 7 × [(447 + 183)² − (447 − 183)²] ÷ (447 × 183) = ?",
+    "options": [
+      "28",
+      "30",
+      "7",
+      "14"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "Identity: (a + b)² − (a − b)² = 4ab. So the bracketed ratio equals 4, and 7 × 4 = 28."
+  },
+  {
+    "id": "speed-maths-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (57³ − 17³) ÷ (57² + 57×17 + 17²)",
+    "options": [
+      "40",
+      "50",
+      "38",
+      "74"
+    ],
+    "answer": "40",
+    "answerIndex": 0,
+    "explanation": "Using a³ − b³ = (a − b)(a² + ab + b²), the expression simplifies directly to a − b = 57 − 17 = 40."
+  },
+  {
+    "id": "speed-maths-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "If 80 × 386 = 308★0, find the missing digit ★ (0 < ★ < 9) using the digital sum method.",
+    "options": [
+      "1",
+      "8",
+      "2",
+      "7"
+    ],
+    "answer": "8",
+    "answerIndex": 1,
+    "explanation": "Use casting out 9s (digital sum): DS(80) = 8, DS(386) = 8, so DS(product) ≡ 8 × 8 ≡ 1 (mod 9). Sum of known digits in 308★0 is 11, so ★ = 8 (since 1 ≤ ★ ≤ 8 uniquely)."
+  },
+  {
+    "id": "speed-maths-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 20 × (1/6 + 1/3) + [15 + (6 ÷ 2)]",
+    "options": [
+      "31",
+      "22",
+      "28",
+      "25"
+    ],
+    "answer": "28",
+    "answerIndex": 2,
+    "explanation": "Inside brackets: 1/6 + 1/3 = 1/2, times 20 = 10. Square bracket: 15 + 3 = 18. Total = 28."
+  },
+  {
+    "id": "speed-maths-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.83636… as a fraction in lowest terms.",
+    "options": [
+      "38/45",
+      "92/111",
+      "836/999",
+      "46/55"
+    ],
+    "answer": "46/55",
+    "answerIndex": 3,
+    "explanation": "Let x = 0.83636…. Then 1000x − 10x = 990x = 836 − 8 = 828. Thus x = 828/990 = 46/55."
+  },
+  {
+    "id": "speed-maths-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 681 × 999 = ?",
+    "options": [
+      "680319",
+      "681681",
+      "681318",
+      "679320"
+    ],
+    "answer": "680319",
+    "answerIndex": 0,
+    "explanation": "Use 999 = 1000 − 1: 681 × 999 = 681,000 − 681 = 680,319."
+  },
+  {
+    "id": "speed-maths-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 27 × 33 = ?",
+    "options": [
+      "891",
+      "888",
+      "909",
+      "894"
+    ],
+    "answer": "891",
+    "answerIndex": 0,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (30 − 3)(30 + 3) = 30² − 3² = 900 − 9 = 891."
+  },
+  {
+    "id": "speed-maths-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 987 × 981.",
+    "options": [
+      "968247",
+      "97047",
+      "969247",
+      "967247"
+    ],
+    "answer": "968247",
+    "answerIndex": 0,
+    "explanation": "Base 1000: deviations are −13 and −19. Left part: 987 − 19 = 968. Right part (3 digits): (−13)(−19) = 247. Answer = 968,247."
+  },
+  {
+    "id": "speed-maths-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 16³ = ?",
+    "options": [
+      "5096",
+      "3996",
+      "4196",
+      "4096"
+    ],
+    "answer": "4096",
+    "answerIndex": 3,
+    "explanation": "Split 16 = 20 − 4: 20³ − 3×20²×4 + 3×20×4² − 4³ = 8000 − 4800 + 960 − 64 = 4,096."
+  },
+  {
+    "id": "speed-maths-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 40.03% of 999.85 + 16.98 × 14.03 ≈ ?",
+    "options": [
+      "688",
+      "588",
+      "638",
+      "738"
+    ],
+    "answer": "638",
+    "answerIndex": 2,
+    "explanation": "Round to nearest clean numbers: 40% of 1000 + 17 × 14 = 400 + 238 = 638."
+  },
+  {
+    "id": "speed-maths-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Simplify: (4.2² − 1.5²) ÷ (4.2 − 1.5)",
+    "options": [
+      "4.7",
+      "2.7",
+      "6.7",
+      "5.7"
+    ],
+    "answer": "5.7",
+    "answerIndex": 3,
+    "explanation": "(a² − b²) ÷ (a − b) = a + b = 4.2 + 1.5 = 5.7."
+  },
+  {
+    "id": "speed-maths-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 14 × [(329 + 288)² − (329 − 288)²] ÷ (329 × 288) = ?",
+    "options": [
+      "28",
+      "58",
+      "14",
+      "56"
+    ],
+    "answer": "56",
+    "answerIndex": 3,
+    "explanation": "Identity: (a + b)² − (a − b)² = 4ab. So the bracketed ratio equals 4, and 14 × 4 = 56."
+  },
+  {
+    "id": "speed-maths-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (78³ − 37³) ÷ (78² + 78×37 + 37²)",
+    "options": [
+      "115",
+      "39",
+      "41",
+      "51"
+    ],
+    "answer": "41",
+    "answerIndex": 2,
+    "explanation": "Using a³ − b³ = (a − b)(a² + ab + b²), the expression simplifies directly to a − b = 78 − 37 = 41."
+  },
+  {
+    "id": "speed-maths-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "Find the digital root (repeated digit sum) of 2250 × 2359 + 324.",
+    "options": [
+      "1",
+      "9",
+      "2",
+      "3"
+    ],
+    "answer": "9",
+    "answerIndex": 1,
+    "explanation": "Digital root DS(2250) = 9, DS(2359) = 1, DS(324) = 9. DS(2250 × 2359 + 324) = DS(18) = 9."
+  },
+  {
+    "id": "speed-maths-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 10 × (1/4 + 3/5) + [15 + (8 ÷ 2)]",
+    "options": [
+      "55/2",
+      "57/2",
+      "28",
+      "53/2"
+    ],
+    "answer": "55/2",
+    "answerIndex": 0,
+    "explanation": "(1/4 + 3/5) = 17/20. Multiply by 10: 17/2. Add [15 + 4] = 19 → 55/2."
+  },
+  {
+    "id": "speed-maths-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.828282… as a fraction in lowest terms.",
+    "options": [
+      "41/45",
+      "83/99",
+      "82/99",
+      "41/50"
+    ],
+    "answer": "82/99",
+    "answerIndex": 2,
+    "explanation": "Let x = 0.828282…. Then 100x = 82.8282…. Subtracting: 99x = 82 ⇒ x = 82/99."
+  },
+  {
+    "id": "speed-maths-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 240 × 625 = ?",
+    "options": [
+      "160000",
+      "150000",
+      "150625",
+      "140000"
+    ],
+    "answer": "150000",
+    "answerIndex": 1,
+    "explanation": "Use 625 = 10000 ÷ 16: 240 × 625 = (240 ÷ 16) × 10,000 = 15 × 10,000 = 150,000."
+  },
+  {
+    "id": "speed-maths-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 54 × 66 = ?",
+    "options": [
+      "3570",
+      "3558",
+      "3636",
+      "3564"
+    ],
+    "answer": "3564",
+    "answerIndex": 3,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (60 − 6)(60 + 6) = 60² − 6² = 3,600 − 36 = 3,564."
+  },
+  {
+    "id": "speed-maths-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 991 × 997.",
+    "options": [
+      "98827",
+      "987027",
+      "989027",
+      "988027"
+    ],
+    "answer": "988027",
+    "answerIndex": 3,
+    "explanation": "Base 1000: deviations are −9 and −3. Left part: 991 − 3 = 988. Right part (3 digits): (−9)(−3) = 027. Answer = 988,027."
+  },
+  {
+    "id": "speed-maths-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 45³ = ?",
+    "options": [
+      "91225",
+      "91125",
+      "92125",
+      "91025"
+    ],
+    "answer": "91125",
+    "answerIndex": 1,
+    "explanation": "Split 45 = 40 + 5: 40³ + 3×40²×5 + 3×40×5² + 5³ = 64000 + 24000 + 3000 + 125 = 91,125."
+  },
+  {
+    "id": "speed-maths-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Approximation",
+    "question": "What approximate value should replace '?' in: 30.05% of 959.8 − 10.98 × 11.02 ≈ ?",
+    "options": [
+      "207",
+      "167",
+      "187",
+      "147"
+    ],
+    "answer": "167",
+    "answerIndex": 1,
+    "explanation": "Round to nearest clean numbers: 30% of 960 − 11 × 11 = 288 − 121 = 167."
+  },
+  {
+    "id": "speed-maths-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a²−b²)",
+    "question": "Simplify: (6.6² − 5.3²) ÷ (6.6 − 5.3)",
+    "options": [
+      "11.9",
+      "12.9",
+      "1.3",
+      "10.9"
+    ],
+    "answer": "11.9",
+    "answerIndex": 0,
+    "explanation": "(a² − b²) ÷ (a − b) = a + b = 6.6 + 5.3 = 11.9."
+  },
+  {
+    "id": "speed-maths-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a±b)²",
+    "question": "Evaluate: 8 × [(193 + 132)² + (193 − 132)²] ÷ (193² + 132²) = ?",
+    "options": [
+      "32",
+      "8",
+      "16",
+      "10"
+    ],
+    "answer": "16",
+    "answerIndex": 2,
+    "explanation": "Identity: (a + b)² + (a − b)² = 2(a² + b²). So the bracketed ratio equals 2, and 8 × 2 = 16."
+  },
+  {
+    "id": "speed-maths-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Algebraic Identity (a³±b³)",
+    "question": "Simplify: (49³ − 42³) ÷ (49² + 49×42 + 42²)",
+    "options": [
+      "91",
+      "7",
+      "5",
+      "17"
+    ],
+    "answer": "7",
+    "answerIndex": 1,
+    "explanation": "Using a³ − b³ = (a − b)(a² + ab + b²), the expression simplifies directly to a − b = 49 − 42 = 7."
+  },
+  {
+    "id": "speed-maths-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Digital Sum / Casting Out 9s",
+    "question": "Find the digital root (repeated digit sum) of 8707 × 4819 + 216.",
+    "options": [
+      "7",
+      "1",
+      "8",
+      "9"
+    ],
+    "answer": "7",
+    "answerIndex": 0,
+    "explanation": "Digital root DS(8707) = 4, DS(4819) = 4, DS(216) = 9. DS(8707 × 4819 + 216) = DS(25) = 7."
+  },
+  {
+    "id": "speed-maths-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Nested BODMAS with Fractions",
+    "question": "Evaluate: 24 × (1/2 + 1/2) + [14 + (12 ÷ 2)]",
+    "options": [
+      "33",
+      "50",
+      "44",
+      "38"
+    ],
+    "answer": "44",
+    "answerIndex": 2,
+    "explanation": "Inside brackets: 1/2 + 1/2 = 1, times 24 = 24. Square bracket: 14 + 6 = 20. Total = 44."
+  },
+  {
+    "id": "speed-maths-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Recurring Decimals to Fractions",
+    "question": "Express the recurring decimal 0.21515… as a fraction in lowest terms.",
+    "options": [
+      "215/999",
+      "43/198",
+      "71/333",
+      "71/330"
+    ],
+    "answer": "71/330",
+    "answerIndex": 3,
+    "explanation": "Let x = 0.21515…. Then 1000x − 10x = 990x = 215 − 2 = 213. Thus x = 213/990 = 71/330."
+  },
+  {
+    "id": "speed-maths-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Fast Multiplication Shortcuts",
+    "question": "Compute mentally: 828 × 999 = ?",
+    "options": [
+      "828828",
+      "826173",
+      "828171",
+      "827172"
+    ],
+    "answer": "827172",
+    "answerIndex": 3,
+    "explanation": "Use 999 = 1000 − 1: 828 × 999 = 828,000 − 828 = 827,172."
+  },
+  {
+    "id": "speed-maths-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Symmetric Product Shortcut",
+    "question": "Evaluate mentally: 57 × 63 = ?",
+    "options": [
+      "3609",
+      "3588",
+      "3594",
+      "3591"
+    ],
+    "answer": "3591",
+    "answerIndex": 3,
+    "explanation": "Write as (m − d)(m + d) = m² − d²: (60 − 3)(60 + 3) = 60² − 3² = 3,600 − 9 = 3,591."
+  },
+  {
+    "id": "speed-maths-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Vedic Base Multiplication",
+    "question": "Find the exact product: 1010 × 1005.",
+    "options": [
+      "101550",
+      "1016050",
+      "1015050",
+      "1014050"
+    ],
+    "answer": "1015050",
+    "answerIndex": 2,
+    "explanation": "Base 1000: deviations are +10 and +5. Left part: 1010 + 5 = 1015. Right part (3 digits): 050. Answer = 1,015,050."
+  },
+  {
+    "id": "speed-maths-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Speed Maths",
+    "difficulty": "medium",
+    "subtopic": "Cubes of 2-Digit Numbers",
+    "question": "Evaluate: 28³ = ?",
+    "options": [
+      "21852",
+      "22952",
+      "22052",
+      "21952"
+    ],
+    "answer": "21952",
+    "answerIndex": 3,
+    "explanation": "Split 28 = 30 − 2: 30³ − 3×30²×2 + 3×30×2² − 2³ = 27000 − 5400 + 360 − 8 = 21,952."
+  }
+]

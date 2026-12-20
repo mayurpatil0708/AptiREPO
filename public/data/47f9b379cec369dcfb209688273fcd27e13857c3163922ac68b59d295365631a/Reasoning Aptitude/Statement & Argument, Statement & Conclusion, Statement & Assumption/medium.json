@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "statement-logic-medium-001",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Following the launch of digital agri-advisory SMS alerts, farmers in Block P switched to drought-tolerant seeds more quickly than farmers in Block Q, which received no alerts.\nConclusions:\nI. Farmers in Block Q will abandon agriculture within two crop cycles.\nII. Every farmer in Block P uses drought-tolerant seeds exclusively.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Conclusion I invents an extreme future prediction unsupported by the text. Conclusion II over-generalizes faster adoption across Block P to 'every farmer ... exclusively'."
+  },
+  {
+    "id": "statement-logic-medium-002",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Affordable Housing Scheme Brochure: 'Subsidy applicants must verify household income through linked Aadhaar-PAN records so benefits reach genuinely eligible first-time buyers.'\nAssumptions:\nI. Only eligible first-time buyers possess linked Aadhaar-PAN records in India.\nII. Without linked income verification, ineligible applicants might otherwise claim subsidies meant for first-time buyers.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is a classic 'only' distortion—ineligible buyers also have linked records (which is precisely how verification filters them out). Assumption II is implicit because the stated safeguard ('so benefits reach genuinely eligible...') presupposes a real risk of misdirected subsidies if income records are not cross-checked."
+  },
+  {
+    "id": "statement-logic-medium-003",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Urban Flyover Construction Sign: 'Heavy commercial vehicles are diverted via the Outer Bypass from 7 a.m. to 10 p.m. while metro-pillar girder placement is underway.'\nAssumptions:\nI. The Outer Bypass is physically able to accommodate diverted heavy commercial vehicles.\nII. Keeping heavy vehicles off the work zone during daytime hours reduces safety risks or congestion around girder placement.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Diverting trucks to the Outer Bypass presupposes that route can carry them (I), and enforcing the diversion specifically during work hours assumes it lowers risks or bottlenecks at the active construction site (II)."
+  },
+  {
+    "id": "statement-logic-medium-004",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: News Brief: 'In Q4, Indian IT exporter CrestSys increased its fresher hiring target from 8,000 to 12,000 graduates after signing two multi-year banking-cloud deals.'\nAssumptions:\nI. The two banking-cloud deals will generate higher profit margins than CrestSys's previous annual average.\nII. CrestSys will fill all 12,000 roles exclusively from engineering campuses.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Higher hiring volume does not presuppose higher profit margins (I), and increasing the graduate hiring target does not imply recruiting 'exclusively' from engineering campuses (II)."
+  },
+  {
+    "id": "statement-logic-medium-005",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Only candidates who clear both the live coding round and the system-design review are invited to the final managerial interview at Velora Tech. Arjun has been invited to the final managerial interview.\nConclusions:\nI. Arjun cleared the live coding round as well as the system-design review.\nII. Arjun will definitely receive a job offer from Velora Tech.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows strictly because clearing both rounds is a necessary condition for reaching the final managerial interview, and Arjun reached it. Conclusion II does not follow because being invited to the final interview does not guarantee receiving an offer."
+  },
+  {
+    "id": "statement-logic-medium-006",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should large IT campuses allow permanent fully remote roles for senior engineers residing outside metro headquarters?\nArguments:\nI. Yes, location-agnostic hiring widens the talent pool to experienced professionals anchored in smaller cities who may otherwise decline relocation, strengthening team quality and retention.\nII. No, fully distributed senior engineers may unintentionally miss informal mentoring moments and cross-team design discussions, slowing architectural alignment and onboarding of junior hires.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong because they weigh access to scarce senior talent and retention (I) against informal mentorship, knowledge transfer, and cross-team collaboration friction (II)."
+  },
+  {
+    "id": "statement-logic-medium-007",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: In a housing survey of 500 affordable-apartment buyers, 310 said proximity to public transit mattered more than covered parking, while the rest prioritized covered parking or floor area.\nConclusions:\nI. Fewer than 200 surveyed buyers prioritized covered parking or floor area over public-transit proximity.\nII. More than half of the surveyed buyers placed public-transit proximity ahead of covered parking.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow by exact arithmetic: 500 − 310 = 190 < 200 (I), and 310 / 500 = 62% > 50% (II)."
+  },
+  {
+    "id": "statement-logic-medium-008",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should IT consulting companies immediately lay off every fresher who remains on the bench for more than 30 days?\nArguments:\nI. Yes, other high-growth tech startups operate with zero bench employees, so consulting firms should blindly mirror the same rule.\nII. No, bench duration often reflects delayed client onboarding or project ramp-ups outside the fresher's control, and abrupt 30-day layoffs waste prior campus-hiring and training investments while damaging employer brand.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it copies a different business model ('product startups') without examining consulting dynamics. Argument II is strong because it points out structural causes of bench time, sunk training costs, and reputational harm."
+  },
+  {
+    "id": "statement-logic-medium-009",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Fintech App In-App Banner: 'Enable biometric login today to keep your digital wallet protected even if someone overhears your four-digit passcode.'\nAssumptions:\nI. Users currently rely on or can be exposed to the risk of someone observing a four-digit passcode.\nII. Biometric authentication offers protection against passcode shoulder-surfing.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. The warning explicitly addresses passcode exposure (I), and pitching biometric login as the fix presupposes biometrics resist that specific vulnerability (II)."
+  },
+  {
+    "id": "statement-logic-medium-010",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Municipal Tender Notice: 'Vendors bidding to install 200 public EV chargers must guarantee 98% uptime and maintain spare-part depots within 25 km of the city.'\nAssumptions:\nI. Vendors will offer identical charging tariffs to customers regardless of where spare-part depots are located.\nII. Proximity of spare-part depots helps vendors repair faults quickly enough to sustain high uptime.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is unstated and unrelated to uptime SLA requirements. Assumption II is implicit because stipulating a 25 km depot radius assumes local parts availability supports rapid repairs and 98% uptime."
+  },
+  {
+    "id": "statement-logic-medium-011",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should Indian IT services firms replace annual bell-curve appraisals with quarterly skill-and-project reviews?\nArguments:\nI. Yes, quarterly reviews link feedback and upskilling directly to active client deliverables, allowing teams to fix performance gaps before an entire year passes.\nII. No, global consulting giants in Europe still rely on annual appraisal cycles, so Indian IT firms should not experiment with a different format.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it gives a concrete operational mechanism: timely feedback tied to live deliverables prevents year-long blind spots and aids upskilling. Argument II is weak because it relies solely on imitation of foreign firms without explaining why quarterly reviews would fail in Indian IT services."
+  },
+  {
+    "id": "statement-logic-medium-012",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should urban housing authorities relax Floor Space Index (FSI) norms near metro rail stations to boost affordable housing supply?\nArguments:\nI. Yes, higher density around mass-transit nodes increases apartment supply where commuting is already low-carbon, helping moderate rents and curb sprawling outer-ring commutes.\nII. No, raising FSI faster than local water mains, sewage lines, and school capacity are upgraded overloads civic infrastructure and worsens localized flooding and congestion.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong. Argument I makes a solid transit-oriented development case for housing supply and shorter commutes; Argument II points out the critical prerequisite of matching civic infrastructure capacity."
+  },
+  {
+    "id": "statement-logic-medium-013",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should universities replace all written end-semester engineering exams with group hackathon evaluations?\nArguments:\nI. Yes, several coding bootcamps abroad use team hackathons during onboarding, so universities should scrap all written engineering exams completely.\nII. No, group hackathons make it difficult to verify individual conceptual mastery and can allow weaker contributors to ride on stronger teammates' work without mastering core fundamentals.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it copies a narrow bootcamp practice and extrapolates it into abolishing all written university exams. Argument II is strong because it flags a serious validity problem: attributing individual competence inside team-based output."
+  },
+  {
+    "id": "statement-logic-medium-014",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: In response to rising EV adoption, the city council approved a plan to build 400 public charging bays over the next 18 months, contingent on securing central-grant funding.\nConclusions:\nI. The city will definitely have 400 functioning public charging bays 18 months from now.\nII. Central-grant funding has already been disbursed to the city council.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. The approval is explicitly contingent on funding that has not been confirmed as disbursed, so neither guaranteed completion (I) nor confirmed funding (II) can be deduced."
+  },
+  {
+    "id": "statement-logic-medium-015",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Agri-Fintech Headline: 'Solar-powered cold rooms installed by GreenCrate helped 180 onion growers avoid distress sales right after harvest.'\nAssumptions:\nI. All 180 onion growers earned identical profit margins after using the cold rooms.\nII. Only solar-powered cold rooms—and never grid-connected facilities—can reduce post-harvest spoilage.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Avoiding distress sales does not assume identical profit margins across all 180 growers (I), and citing solar cold rooms does not imply grid-connected facilities cannot work (II)."
+  },
+  {
+    "id": "statement-logic-medium-016",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Corporate Wellness Notice: 'All meeting rooms will convert to screen-free zones between 1 p.m. and 2 p.m. daily to encourage uninterrupted lunch breaks.'\nAssumptions:\nI. Employees will earn higher annual appraisal ratings solely for taking screen-free lunch breaks.\nII. Without a designated break norm, screen-based meetings frequently spill into the lunch hour and disrupt rest.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I introduces an unstated reward consequence using the extreme word 'solely'. Assumption II is implicit because establishing a screen-free lunch window addresses the presumed issue of meetings encroaching on employees' lunch breaks."
+  },
+  {
+    "id": "statement-logic-medium-017",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: All rapid-delivery warehouses owned by SwiftCart maintain cold-chain storage for dairy products. FrostLine Dairy is stored inside a warehouse equipped with cold-chain storage.\nConclusions:\nI. FrostLine Dairy is definitely stored inside a SwiftCart warehouse.\nII. SwiftCart owns every warehouse in the city that contains cold-chain storage.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Both commit the converse fallacy (affirming the consequent): knowing all SwiftCart warehouses have cold-chain storage does not imply every cold-chain warehouse belongs to SwiftCart."
+  },
+  {
+    "id": "statement-logic-medium-018",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should fintech lenders share real-time default flags for micro-loans below ₹10,000 across a unified credit bureau API?\nArguments:\nI. Yes, real-time visibility curbs loan-stacking across multiple apps, helping lenders price risk accurately and preventing vulnerable borrowers from falling into multi-app debt traps.\nII. No, rigid automated blacklisting for tiny, temporary delays—such as a delayed gig payout or UPI settlement glitch—can lock creditworthy users out of emergency funds without human review.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong because each addresses a material risk in digital lending: Argument I highlights loan-stacking and borrower over-indebtedness, while Argument II highlights false-positive exclusion caused by rigid automated flags."
+  },
+  {
+    "id": "statement-logic-medium-019",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Some mid-size IT firms reduced bench attrition after adding structured mentoring; however, firms that eliminated bench stipends altogether saw higher attrition among freshers even when mentoring existed.\nConclusions:\nI. Structured mentoring alone did not prevent higher fresher attrition where bench stipends were completely removed.\nII. Retention outcomes among freshers were not identical across all firms that offered mentoring.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow directly from the contrast in the second clause: eliminating stipends produced higher attrition even with mentoring (I), proving mentoring firms did not all experience identical retention outcomes (II)."
+  },
+  {
+    "id": "statement-logic-medium-020",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should Indian IT companies mandate at least 90 days of paid bench-time cross-training in cloud and data engineering before releasing unassigned staff?\nArguments:\nI. Yes, structured reskilling converts idle payroll into billable talent aligned with emerging client pipelines, reducing the higher cost of lateral external hiring later.\nII. No, enforcing a mandatory 90-day paid buffer across thousands of employees severely compresses operating margins during prolonged global demand slowdowns when client absorption remains uncertain.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong because they capture a genuine business trade-off. Argument I justifies cross-training through internal mobility and avoided lateral-hiring costs; Argument II raises a valid margin and demand-uncertainty risk during downturns."
+  },
+  {
+    "id": "statement-logic-medium-021",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should IT companies ban internal instant-messaging apps and communicate exclusively through printed office memos?\nArguments:\nI. Yes, printed memos look more formal on conference tables than brief instant-messaging threads.\nII. No, major global software companies rely heavily on chat tools, so Indian IT firms should follow the same practice solely to look comparable.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I treats superficial formality as a substitute for communication speed and auditability; Argument II relies on imitating global peers instead of explaining why chat outperforms memos operationally."
+  },
+  {
+    "id": "statement-logic-medium-022",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should startup pitch competitions deduct points if founders refuse to share their personal social media handles?\nArguments:\nI. Yes, consumer-brand founders sometimes post viral videos, so every B2B and deep-tech startup should be scored on personal social media presence too.\nII. No, requiring social media links in pitch decks will immediately halt all venture capital investing across the entire country.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I over-generalizes a consumer-marketing tactic to all startup categories; Argument II makes an extreme, unsubstantiated catastrophe claim."
+  },
+  {
+    "id": "statement-logic-medium-023",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: A quick-commerce app adds a ₹15 'green-slot' cashback when shoppers choose a 45-minute consolidated delivery window instead of a 10-minute rush dispatch.\nAssumptions:\nI. A ₹15 cashback can motivate at least some shoppers to accept a longer delivery window.\nII. Shoppers selecting the 45-minute window will increase their monthly app spending by at least 20%.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because offering the financial incentive makes sense only if it can influence shopper behavior. Assumption II is an unstated future consequence, not a necessary premise for introducing the cashback."
+  },
+  {
+    "id": "statement-logic-medium-024",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Policy Memo at an IT Firm: 'Employees completing two approved generative-AI or security certifications in FY27 will receive a 100% exam-fee reimbursement plus a ₹20,000 learning bonus.'\nAssumptions:\nI. Every single employee in the company will complete at least two certifications in FY27.\nII. Financial reimbursement and a bonus can encourage employees to pursue approved technical certifications.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is an extreme prediction ('every single employee'), not a necessary premise. Assumption II is implicit because offering reimbursement and a bonus relies on the belief that financial incentives motivate upskilling."
+  },
+  {
+    "id": "statement-logic-medium-025",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Although a newly widened urban flyover shortened average morning travel from West End to the IT corridor from 52 minutes to 36 minutes, average congestion at the connecting ring-road junction increased by 18%.\nConclusions:\nI. Widening the flyover failed to improve travel times along the West End to IT corridor route.\nII. Faster throughput on one segment can coexist with increased congestion at a downstream junction.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I contradicts the statement, which explicitly records a 16-minute reduction. Conclusion II follows directly as a logical generalization supported by the concrete instance described."
+  },
+  {
+    "id": "statement-logic-medium-026",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Because rural broadband fiber reached only 45% of panchayats in District K by March, the district administration postponed paperless land-record registration until connectivity crosses 85%.\nConclusions:\nI. District K has definitely crossed 85% rural broadband connectivity as of today.\nII. At March, District K was at least 40 percentage points short of the connectivity threshold required for paperless registration.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I assumes a future milestone has already been reached when it was only a prerequisite. Conclusion II follows strictly: 85% − 45% = 40 percentage points."
+  },
+  {
+    "id": "statement-logic-medium-027",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: If a corporate appraisal system gives identical ratings to 80% of staff, top performers report feeling demotivated. At Credence Analytics, top performers recently reported feeling demotivated.\nConclusions:\nI. Credence Analytics definitely gave identical ratings to 80% of its staff.\nII. Low performers at Credence Analytics are completely satisfied with the appraisal system.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Conclusion I affirms the consequent—other causes besides identical ratings can demotivate top performers. Conclusion II imports an unstated claim about low performers."
+  },
+  {
+    "id": "statement-logic-medium-028",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should quick-commerce platforms be required to replace 10-minute delivery guarantees with realistic ETA windows during heavy monsoon rainfall?\nArguments:\nI. Yes, removing rigid 10-minute targets during waterlogging reduces unsafe speeding pressure on delivery riders and lowers avoidable traffic accidents while preserving service transparency.\nII. No, customers in competing metropolitan hubs abroad expect ultra-fast deliveries in all weather conditions, so Indian platforms cannot afford to look slower.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it directly links rigid time penalties during hazardous conditions to rider safety and transparent customer expectations. Argument II is weak because it uses an irrelevant appeal to foreign comparison instead of addressing local safety or operational feasibility."
+  },
+  {
+    "id": "statement-logic-medium-029",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Several Tier-1 engineering institutes introduced compulsory AI-ethics coursework this semester, and student attendance in elective policy seminars rose noticeably over the same period.\nConclusions:\nI. Compulsory AI-ethics coursework directly caused the rise in attendance at elective policy seminars.\nII. More than one Tier-1 engineering institute introduced compulsory AI-ethics coursework this semester.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I confuses correlation/co-occurrence with causation—no causal link is stated. Conclusion II follows directly because 'several' necessarily implies more than one institute introduced the coursework."
+  },
+  {
+    "id": "statement-logic-medium-030",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Venture Report: 'Funding for EV battery-swapping startups rose 35% year-on-year even as overall early-stage startup funding dipped slightly.'\nAssumptions:\nI. Battery-swapping startups will outperform every other clean-tech segment over the next five years.\nII. Investors backed battery swapping solely because all non-EV startups became unprofitable.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. A single year's funding jump neither predicts five-year outperformance over all clean-tech segments (I) nor assumes the extreme causal claim 'solely because all non-EV startups became unprofitable' (II)."
+  },
+  {
+    "id": "statement-logic-medium-031",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Digital Lending Guideline: 'Borrowers must receive a single-page Key Fact Statement displaying the exact annualized interest rate and late-fee formula before giving digital consent.'\nAssumptions:\nI. After reading the Key Fact Statement, every borrower will refuse to accept a digital loan.\nII. Transparent upfront disclosure helps borrowers understand total borrowing costs before agreeing to a loan.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is an extreme, unfounded consequence contradicting the purpose of informed lending. Assumption II is implicit because mandating a plain Key Fact Statement presupposes clear upfront terms improve borrower comprehension prior to consent."
+  },
+  {
+    "id": "statement-logic-medium-032",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Wind turbines in Coastal Grid C supply 28% of the region's daytime electricity, and solar farms supply another 32%; the remaining 40% comes from non-renewable sources.\nConclusions:\nI. Together, wind and solar generate more than half of Coastal Grid C's daytime electricity.\nII. Coastal Grid C does not run entirely on wind and solar power during the daytime.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow directly: 28% + 32% = 60% > 50% (I), and since 40% comes from non-renewable sources, daytime power is not 100% wind and solar (II)."
+  },
+  {
+    "id": "statement-logic-medium-033",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should e-commerce marketplaces completely abolish Cash on Delivery (COD) for all electronics orders across India?\nArguments:\nI. Yes, abolishing COD will completely eliminate every return request and quality complaint faced by online electronics platforms.\nII. No, a substantial segment of first-time and semi-urban buyers still prefers COD due to trust gaps and limited digital payment comfort, so a blanket ban would sharply reduce market reach.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it falsely exaggerates that removing COD ends all returns and product-quality complaints. Argument II is strong because it cites real consumer trust and adoption barriers affecting a major customer segment."
+  },
+  {
+    "id": "statement-logic-medium-034",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Between 2023 and 2025, rooftop solar capacity in Gujarat grew by 40% to reach 4,200 MW, whereas Rajasthan's rooftop capacity grew by 60% from a smaller base of 1,000 MW to 1,600 MW.\nConclusions:\nI. In absolute terms, Gujarat added more rooftop solar megawatts than Rajasthan between 2023 and 2025.\nII. By 2025, Rajasthan had higher total rooftop solar capacity than Gujarat.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows mathematically: Gujarat started at 4,200 / 1.4 = 3,000 MW and added 1,200 MW, while Rajasthan added 600 MW (1,600 − 1,000). Conclusion II is directly contradicted because 1,600 MW is less than 4,200 MW."
+  },
+  {
+    "id": "statement-logic-medium-035",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Company Notice: 'All campus hires joining on July 1 must finish the mandatory Python and Git pre-onboarding portal modules before reporting, failing which project allocation will be delayed by two weeks.'\nAssumptions:\nI. Newly hired graduates have access to the portal and sufficient time before July 1 to complete the modules.\nII. Delaying project allocation by two weeks automatically terminates the graduate's employment offer.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because requiring completion before July 1 presupposes hires can access the portal and finish in time; otherwise the directive is unworkable. Assumption II is not implicit because a two-week delay in allocation does not imply offer termination."
+  },
+  {
+    "id": "statement-logic-medium-036",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should municipal authorities stop building multi-lane urban flyovers altogether and divert the entire road budget to bicycle tracks?\nArguments:\nI. Yes, compact European cities like Amsterdam have strong cycling cultures, so Indian metro authorities should immediately halt all arterial road and flyover spending.\nII. No, Indian cities still depend heavily on road corridors for public buses, emergency vehicles, and commercial freight that bicycle tracks alone cannot replace, so a balanced multimodal allocation is needed.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it blindly copies a compact European city model without accounting for Indian urban scale, climate, or motorized freight demand. Argument II is strong because it identifies essential motorized mobility functions that bike lanes cannot substitute."
+  },
+  {
+    "id": "statement-logic-medium-037",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: At Apex Engineering University, no student may enroll in the capstone cloud lab without completing Database Systems, and every student who completes Database Systems has already cleared Discrete Mathematics.\nConclusions:\nI. Every student enrolled in the capstone cloud lab has cleared Discrete Mathematics.\nII. No student who has failed to clear Discrete Mathematics can legitimately enroll in the capstone cloud lab.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow by valid logical deduction: Lab → Database Systems → Discrete Mathematics gives I directly, and its contrapositive (~Discrete Mathematics → ~Lab) gives II directly."
+  },
+  {
+    "id": "statement-logic-medium-038",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: HR Recruitment Drive Notice: 'Developers with 2–4 years of backend experience who pass Sunday's 90-minute coding challenge will be fast-tracked directly to the final architecture interview.'\nAssumptions:\nI. The 90-minute coding challenge is capable of screening relevant backend problem-solving skills.\nII. Skipping preliminary rounds can make the hiring offer more attractive to experienced developers who value faster turnaround.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Fast-tracking based on the test presupposes the test validly screens backend ability (I), and advertising a fast-track route presupposes candidates appreciate skipping earlier rounds (II)."
+  },
+  {
+    "id": "statement-logic-medium-039",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should Tier-2 engineering colleges make a six-month industry internship mandatory before awarding a B.Tech degree?\nArguments:\nI. Yes, structured internships expose students to real codebases, version control, and deployment workflows that classroom theory alone rarely replicates, improving day-one employability.\nII. No, if internships become mandatory, every single engineering student will lose interest in theoretical fundamentals and stop attending lectures completely.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it cites specific, realistic skill gaps between classrooms and industry practice that directly affect employability. Argument II is weak because it uses an extreme, unsupported generalization ('every single student' stopping lectures completely)."
+  },
+  {
+    "id": "statement-logic-medium-040",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: All quick-commerce dark stores operating in Zone B dispatch orders using electric scooters, and every electric-scooter rider in Zone B carries a GPS-linked helmet.\nConclusions:\nI. Every order dispatched from a Zone B dark store is carried by a rider wearing a GPS-linked helmet.\nII. All riders wearing GPS-linked helmets in the city work for Zone B dark stores.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows by valid transitivity: dark store dispatch → electric scooter rider → GPS-linked helmet. Conclusion II commits illicit conversion by reversing the implication and generalizing beyond Zone B."
+  },
+  {
+    "id": "statement-logic-medium-041",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Startup Pitch Deck Note: 'We are freezing enterprise feature launches for 60 days so engineering can resolve the top five payment-timeout bugs driving customer churn.'\nAssumptions:\nI. Resolving the top five payment-timeout bugs will permanently eliminate all future customer churn.\nII. The payment-timeout bugs are contributing meaningfully enough to churn that prioritizing fixes outweighs delaying new features.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is an extreme, overstated consequence ('permanently eliminate all churn'). Assumption II is implicit because consciously pausing new launches makes strategic sense only if fixing those bugs is expected to matter more for retention right now."
+  },
+  {
+    "id": "statement-logic-medium-042",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should airport authorities reserve dedicated fast-track check-in lanes for passengers carrying only cabin baggage during peak morning departures?\nArguments:\nI. Yes, separating zero-drop-bag passengers from heavy luggage queues removes avoidable bottlenecks at weighing counters and speeds up overall terminal throughput during peak hours.\nII. No, several international airports abroad charge extra fees for priority check-in lanes instead, so creating free cabin-baggage lanes here is unnecessary.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it identifies an operational queuing bottleneck and explains how lane segmentation improves total throughput. Argument II is weak because it merely imitates foreign airport fee policies without addressing peak-hour queue dynamics locally."
+  },
+  {
+    "id": "statement-logic-medium-043",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should corporate wellness programs replace annual preventive health check-ups with voluntary daily step-count leaderboards?\nArguments:\nI. Yes, step-count leaderboards are popular features on startup blogs and can make weekly newsletters feel livelier.\nII. No, adding any public wellness leaderboard will immediately force every senior engineer in the firm to resign.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I relies on trendiness rather than clinical screening efficacy (steps cannot replace diagnostic blood tests); Argument II uses an extreme, unsupported claim about universal resignations."
+  },
+  {
+    "id": "statement-logic-medium-044",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: The state agriculture portal states that soil-moisture sensors cut irrigation water use by up to 22% in pilot farms, but farmers receive the subsidy only if they own less than five acres and register with a local cooperative.\nConclusions:\nI. A farmer owning eight acres does not qualify for the soil-moisture sensor subsidy under the stated rules.\nII. Every pilot farm using soil-moisture sensors reduced its irrigation water use by exactly 22%.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows strictly because owning less than five acres is a required eligibility condition. Conclusion II misreads 'up to 22%' (a ceiling) as 'exactly 22%' for every farm."
+  },
+  {
+    "id": "statement-logic-medium-045",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: E-Commerce Seller Advisory: 'Listings missing standardized dimensions and three clear product photos will be deprioritized in search results starting Monday.'\nAssumptions:\nI. Deprioritizing incomplete listings will immediately double overall marketplace sales next quarter.\nII. Standardized dimensions and clearer photos improve shopper trust or decision-making enough to warrant search prioritization.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is an unstated, exaggerated consequence. Assumption II is implicit because penalizing incomplete listings only makes sense if better visual and sizing info adds value for shoppers."
+  },
+  {
+    "id": "statement-logic-medium-046",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: At Meridian Softwares, employees who complete the internal cloud-architect certification become eligible for Tier-2 project leads; this year, 140 employees became eligible for Tier-2 project leads.\nConclusions:\nI. Every employee who completed the certification was actually promoted to Tier-2 project lead this year.\nII. Becoming eligible for Tier-2 project leads is possible for employees who hold the internal cloud-architect certification.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I confuses 'eligible for' with 'actually promoted to'. Conclusion II follows strictly from the stated rule that certification confers eligibility."
+  },
+  {
+    "id": "statement-logic-medium-047",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: During the festive quarter, e-commerce returns in the apparel category reached 34%, whereas returns in the small-appliance category stayed at 6%. Over 70% of apparel returns cited sizing mismatches.\nConclusions:\nI. Apparel generated higher total revenue than small appliances during the festive quarter.\nII. Sizing mismatches accounted for a substantial share of the festive-quarter apparel returns.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I fails because return percentages tell us nothing about absolute sales volume or revenue. Conclusion II follows directly because 'over 70%' of apparel returns is unambiguously a substantial share."
+  },
+  {
+    "id": "statement-logic-medium-048",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should state governments subsidize shared cold-storage micro-units near rural mandi clusters rather than funding only large district warehouses?\nArguments:\nI. Yes, smallholders growing perishables often cannot afford long-haul transport to distant district depots, so village-cluster cooling cuts post-harvest spoilage immediately after harvest.\nII. No, centralized district warehouses have been the conventional agricultural storage model for decades, so states should never diversify away from them.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it highlights a real last-mile bottleneck for small farmers and explains how decentralized cooling reduces spoilage. Argument II is weak because it is a blanket appeal to tradition/status quo without evaluating cost or spoilage outcomes."
+  },
+  {
+    "id": "statement-logic-medium-049",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should regional rural banks waive minimum-balance penalties indefinitely for all accounts, including high-volume business current accounts?\nArguments:\nI. Yes, bank fees inconvenience account holders, so removing every charge on all accounts will automatically ensure universal rural prosperity.\nII. No, extending zero-balance waivers indiscriminately to active commercial accounts erodes fee income needed to maintain rural branches and ATMs, whereas targeted waivers for low-income households preserve access sustainably.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it relies on an unsubstantiated, extreme claim that waiving bank fees alone guarantees universal prosperity. Argument II is strong because it distinguishes low-income financial inclusion from commercial accounts and addresses branch-viability economics."
+  },
+  {
+    "id": "statement-logic-medium-050",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Renewable Energy Appeal: 'Industrial parks shifting at least 30% of daytime consumption to captive wind-solar hybrids will receive a five-year waiver on cross-subsidy surcharges.'\nAssumptions:\nI. Industrial parks are capable of shifting a meaningful share of daytime load to captive wind-solar hybrids.\nII. Waiving cross-subsidy surcharges for five years provides a material financial incentive for parks to adopt renewables.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Offering a conditional incentive presupposes the target parks can meet the 30% threshold (I) and that the five-year surcharge waiver is attractive enough to influence their energy decisions (II)."
+  },
+  {
+    "id": "statement-logic-medium-051",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Tourism Board Campaign: 'Book monsoon homestays in the Western Ghats before May 31 to unlock guided biodiversity walks free of charge.'\nAssumptions:\nI. Early bookings help the tourism board or hosts plan seasonal capacity ahead of the monsoon rush.\nII. Free guided biodiversity walks appeal to travelers considering monsoon homestays.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Setting a May 31 deadline rewards early booking, implying early demand visibility has operational value (I); offering biodiversity walks as the hook assumes prospective travelers find them appealing (II)."
+  },
+  {
+    "id": "statement-logic-medium-052",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: State Rural Broadband Press Release: 'GrameenFiber will offer free first-year maintenance at every village panchayat hub to keep telemedicine kiosks online without burdening local budgets.'\nAssumptions:\nI. Local village budgets might otherwise struggle to pay ongoing maintenance costs during the initial year.\nII. Telemedicine kiosks depend on reliable broadband connectivity to stay operational.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Covering year-one maintenance 'without burdening local budgets' assumes village budgets face cost constraints (I), and funding maintenance to 'keep telemedicine kiosks online' assumes kiosks require working connectivity (II)."
+  },
+  {
+    "id": "statement-logic-medium-053",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: A report notes that IT services companies investing heavily in internal upskilling labs also reported higher client-satisfaction scores during the same financial year.\nConclusions:\nI. High client-satisfaction scores forced IT services companies to build internal upskilling labs.\nII. Any company that skips internal upskilling labs is guaranteed to lose all its clients.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Conclusion I reverses correlation into unproven causation (and could equally run either way or stem from a third factor like strong leadership). Conclusion II makes an extreme, unsupported guarantee."
+  },
+  {
+    "id": "statement-logic-medium-054",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should engineering colleges replace campus placement interviews with random lottery draws among students above a 7.0 CGPA?\nArguments:\nI. Yes, a random lottery gives identical selection odds to everyone above 7.0 CGPA regardless of technical specialization or role fit.\nII. No, corporate recruiters have conducted in-person campus interviews for decades and simply dislike changing traditional hiring rituals.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I confuses random selection with merit or role-specific hiring validity; Argument II offers only resistance to changing tradition instead of noting the loss of technical and behavioral evaluation."
+  },
+  {
+    "id": "statement-logic-medium-055",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: In a fintech firm's fraud audit, 82% of blocked phishing attempts originated from shortened SMS links disguised as KYC expiry warnings, while the remaining 18% came via spoofed voice calls.\nConclusions:\nI. Blocking shortened SMS links would completely eradicate all fintech phishing attempts.\nII. Spoofed voice calls accounted for a smaller fraction of the audited phishing attempts than disguised SMS links.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I is false because 18% of attempts used spoofed voice calls, so blocking SMS links alone wouldn't eradicate all phishing. Conclusion II follows directly since 18% < 82%."
+  },
+  {
+    "id": "statement-logic-medium-056",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Solar microgrids have brought reliable evening lighting to many off-grid villages, enabling some local shops to stay open past sunset.\nConclusions:\nI. Average monthly income in every off-grid village with a solar microgrid has doubled.\nII. No off-grid village still faces daytime power shortages.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Staying open later suggests potential business opportunity for some shops, not doubled income in every village (I), and evening lighting says nothing about daytime shortages (II)."
+  },
+  {
+    "id": "statement-logic-medium-057",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should rural broadband schemes route fiber cables exclusively to private tourist resorts before connecting village panchayats?\nArguments:\nI. Yes, resorts generate strong photo engagement on travel-review portals, which boosts national publicity ratings.\nII. No, prioritizing village panchayats first could trigger vague uncertainty across hospitality forecasts in distant hill stations.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I places superficial online publicity ahead of core rural-connectivity goals with no economic justification; Argument II presents a vague, unsubstantiated fear lacking any causal mechanism."
+  },
+  {
+    "id": "statement-logic-medium-058",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: IT Manager's Email: 'Since hybrid sprint retrospectives are running 20 minutes over schedule, please post written blocker updates in the shared doc two hours before the meeting.'\nAssumptions:\nI. Having written blockers circulated ahead of time can help shorten discussion time during the live retrospective.\nII. Written blocker updates alone will permanently eliminate every scheduling delay across all future projects.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because proposing advance written updates makes sense only if the manager believes doing so can trim meeting overruns. Assumption II is an extreme, overstated consequence ('permanently eliminate every delay')."
+  },
+  {
+    "id": "statement-logic-medium-059",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Bank SMS Alert: 'Never share your UPI PIN or approve unknown collect requests—bank officials will never ask for them over a phone call or SMS link.'\nAssumptions:\nI. Some bank customers may otherwise be deceived into sharing UPI PINs or approving requests when contacted by callers pretending to be bank staff.\nII. Issuing a single SMS alert will completely stop all UPI fraud attempts across the country.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because the warning only serves a purpose if customers face the risk of falling for impersonation scams. Assumption II is extreme and unrealistic ('completely stop all fraud')."
+  },
+  {
+    "id": "statement-logic-medium-060",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Notice at an E-Commerce Hub: 'Packers handling fragile glassware must affix two bright red caution stickers on opposite sides of every parcel.'\nAssumptions:\nI. Affixing two red caution stickers guarantees zero glassware breakage during long-distance transit.\nII. All non-glassware parcels handled at the hub are completely immune to transit damage.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Caution stickers reduce risk rather than guaranteeing zero breakage (I), and flagging glassware does not assume other parcels are immune to damage (II)."
+  },
+  {
+    "id": "statement-logic-medium-061",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Agri-Tech Cooperative Circular: 'Farmers registering their harvest lots on the digital auction portal before 8 a.m. will receive same-day SMS bids from verified interstate buyers.'\nAssumptions:\nI. Farmers receiving the circular have enough connectivity or access to register their lots digitally before 8 a.m.\nII. Interstate buyers never purchase agricultural produce through physical mandis anymore.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because setting an 8 a.m. digital-portal deadline presupposes farmers can access and submit entries online. Assumption II is an extreme claim unnecessary for the portal offer to work."
+  },
+  {
+    "id": "statement-logic-medium-062",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should UPI apps block all peer-to-peer transfers between midnight and 5 a.m. permanently?\nArguments:\nI. Yes, most salaried professionals sleep after midnight, so blocking all P2P transfers during those hours will not inconvenience any legitimate user.\nII. No, digital wallets in several East Asian markets run round-the-clock, so India must keep overnight transfers open solely to match foreign apps.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I falsely generalizes 'most salaried professionals' to rule out all legitimate overnight emergencies or shift-worker needs; Argument II relies only on foreign imitation rather than domestic user utility."
+  },
+  {
+    "id": "statement-logic-medium-063",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should regional aviation regulators cap domestic airfares on monopoly routes linking Tier-2 tourist towns during peak holiday seasons?\nArguments:\nI. Yes, fare caps prevent price gouging when travelers lack rail or road alternatives on time-sensitive routes, keeping regional tourism affordable and predictable.\nII. No, strict caps discourage airlines from deploying extra seasonal flights or operating marginally profitable regional routes if peak pricing can no longer offset off-season losses.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong because they expose the classic pricing dilemma on thin routes: consumer protection against monopoly gouging (I) versus supply viability and route sustainability across off-peak months (II)."
+  },
+  {
+    "id": "statement-logic-medium-064",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: No campus hire joining NovaCore is assigned directly to client billing without passing the internal security assessment. Meera is currently assigned to client billing at NovaCore as a campus hire.\nConclusions:\nI. Every campus hire at NovaCore has already passed the internal security assessment.\nII. Meera passed the internal security assessment.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I wrongly generalizes a condition on billing-assigned hires to every campus hire (some may still be on the bench or in training). Conclusion II follows strictly because Meera is assigned to client billing."
+  },
+  {
+    "id": "statement-logic-medium-065",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Most engineering graduates who completed a cloud-computing minor landed software-engineering roles within four months of graduation; however, salary packages varied widely across regions.\nConclusions:\nI. An engineering graduate who does not take a cloud-computing minor cannot land a software-engineering role within four months.\nII. All cloud-computing minor graduates earned identical starting salaries.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Conclusion I commits the fallacy of denying the antecedent (the statement says nothing about non-minor graduates). Conclusion II directly contradicts 'salary packages varied widely'."
+  },
+  {
+    "id": "statement-logic-medium-066",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: An airline notice states: 'Only passengers holding Flexi-Fare tickets may reschedule domestic bookings without a change fee up to three hours before departure.'\nConclusions:\nI. A passenger on a non-Flexi-Fare ticket cannot reschedule a domestic booking free of change fee two hours before departure.\nII. Every Flexi-Fare passenger who reschedules four hours before departure is guaranteed an identical window seat on the new flight.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows strictly: holding a Flexi-Fare ticket is necessary (and it must be at least 3 hours prior), so a non-Flexi passenger fails eligibility on both counts. Conclusion II invents an unstated seat-selection guarantee."
+  },
+  {
+    "id": "statement-logic-medium-067",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: A freight-logistics study reports that rail containers move goods at 35% lower fuel cost per tonne-km than diesel trucks on corridors exceeding 600 km, provided last-mile rail siding access exists near both endpoints.\nConclusions:\nI. On corridors longer than 600 km lacking rail siding access near either endpoint, the stated 35% advantage is not guaranteed by the study.\nII. Distance above 600 km alone is not the only condition cited for achieving the lower per-tonne-km rail fuel cost.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow strictly. Because endpoint rail siding access is explicitly stated as a proviso, lacking it means the stated 35% advantage isn't guaranteed (I), and distance alone isn't the sole condition (II)."
+  },
+  {
+    "id": "statement-logic-medium-068",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: The regional tourism board offers a 20% off-season rail-and-hotel bundle only for bookings made through its official portal between May and August; bookings completed via third-party aggregators are excluded.\nConclusions:\nI. A May booking made through a third-party aggregator does not qualify for the board's 20% bundle.\nII. A portal booking made in November does not qualify for the board's 20% bundle.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow strictly because the offer requires BOTH the official portal AND the May–August window. Failing the channel condition disqualifies I; failing the month condition disqualifies II."
+  },
+  {
+    "id": "statement-logic-medium-069",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should mid-size Indian software companies shift non-client-facing engineering roles to a permanent hybrid model of two office days per week?\nArguments:\nI. Yes, retaining two collaborative office days for sprint planning and mentoring while eliminating three daily commutes reduces attrition and office real-estate overhead.\nII. No, without constant physical supervision at an office desk, remote engineers inevitably lose all work discipline and miss every deliverable.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it balances in-person collaboration needs with measurable retention and overhead benefits. Argument II is weak because it relies on a sweeping, unsupported generalization ('lose all work discipline and miss every deliverable') ignoring output-based management."
+  },
+  {
+    "id": "statement-logic-medium-070",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: If an urban EV charging station lacks dual-connector fast chargers, commercial taxi fleets avoid using it during peak midday turnovers. Station NorthGate relies solely on single-connector slow chargers.\nConclusions:\nI. Private EV car owners never visit Station NorthGate at any hour of the day.\nII. Commercial taxi fleets avoid using Station NorthGate during peak midday turnovers.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I over-generalizes from 'commercial taxi fleets during peak midday turnovers' to 'private EV car owners at any hour'. Conclusion II follows by strict modus ponens from the stated condition."
+  },
+  {
+    "id": "statement-logic-medium-071",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: All 60 employees enrolled in the corporate wellness sleep workshop received a wearable tracker; out of 90 total employees who received a wearable tracker company-wide, 27 reduced their average overtime hours by 15%.\nConclusions:\nI. At least 30 employees who did not enroll in the sleep workshop received a wearable tracker.\nII. Fewer than half of the employees who received a wearable tracker reduced their average overtime hours by 15%.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Conclusion I follows strictly by set arithmetic: 90 total tracker recipients minus 60 enrolled recipients leaves 30 recipients outside the workshop. Conclusion II also follows: 27 out of 90 is 30%, which is strictly less than half (45)."
+  },
+  {
+    "id": "statement-logic-medium-072",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should corporate employers make mandatory participation in 6 a.m. outdoor fitness bootcamps a condition for annual wellness bonuses?\nArguments:\nI. Yes, athletes report feeling energized after early-morning workouts, so forcing every office employee into 6 a.m. bootcamps will automatically raise coding output across all teams.\nII. No, tying bonuses to a fixed early-morning format excludes shift workers, caregivers, and employees with physical limitations, undermining inclusivity and defeating the purpose of voluntary wellness.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it over-generalizes athletes' voluntary routines to all employees and assumes automatic software productivity gains. Argument II is strong because it shows how a rigid schedule creates unfair exclusion for valid employee groups and weakens a wellness program's core goal."
+  },
+  {
+    "id": "statement-logic-medium-073",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: UPI Ecosystem Advisory: 'Merchant QR codes displaying a verified business badge can help shoppers distinguish registered stores from personal accounts.'\nAssumptions:\nI. Shoppers will stop paying personal QR codes altogether once verified merchant badges are rolled out.\nII. Displaying a verified business badge guarantees that a merchant's prices are lower than competing stores.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Helping shoppers distinguish account types does not assume personal-QR payments will cease entirely (I), and merchant verification says nothing about product pricing (II)."
+  },
+  {
+    "id": "statement-logic-medium-074",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should software firms disclose salary bands openly in every campus and lateral job posting?\nArguments:\nI. Yes, transparent bands save both candidates and recruiters wasted interview rounds caused by mismatched expectations and reduce arbitrary pay disparities for identical roles.\nII. No, public salary ranges can trigger internal morale friction among existing employees paid near the lower band and reveal sensitive compensation benchmarks to rival recruiters.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong. Argument I cites hiring efficiency and internal pay-equity benefits, while Argument II identifies real retention and competitive-intelligence trade-offs employers must manage carefully."
+  },
+  {
+    "id": "statement-logic-medium-075",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: In a quarterly survey of 1,200 hybrid engineers at a Pune IT park, 68% reported completing sprint tasks faster on work-from-home days, though 42% also said cross-team mentoring felt slower remotely.\nConclusions:\nI. Not all surveyed engineers found work-from-home days faster for sprint task completion.\nII. Most of the surveyed engineers believe remote work completely eliminates cross-team mentoring.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows strictly: since only 68% reported faster completion, the remaining 32% did not report that outcome. Conclusion II fails on two counts: 42% is not 'most' (over 50%), and 'felt slower' does not mean 'completely eliminates'."
+  },
+  {
+    "id": "statement-logic-medium-076",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Airline App Prompt: 'Upgrade to an extra-legroom window seat for ₹799 on your two-hour Bengaluru-to-Pune flight.'\nAssumptions:\nI. Most economy passengers on this flight will choose to pay ₹799 for extra legroom.\nII. Window seats are the only seats on the aircraft capable of offering extra legroom.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Offering an optional upgrade assumes 'some' flyers may buy it, not 'most' (I), and advertising an extra-legroom window seat does not assume only window seats can have extra legroom (II)."
+  },
+  {
+    "id": "statement-logic-medium-077",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Most startups raising bridge funding in 2025 prioritized reducing monthly cash burn over expanding headcount, yet a handful of deep-tech hardware firms increased R&D hiring simultaneously.\nConclusions:\nI. All startups raising bridge funding in 2025 froze or reduced their headcount.\nII. Prioritizing cash-burn reduction was not universal among all startups raising bridge funding in 2025.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion II follows",
+    "answerIndex": 1,
+    "explanation": "Conclusion I contradicts the statement since deep-tech hardware firms increased R&D hiring. Conclusion II follows directly because 'most' plus the counterexample of hardware firms means it was not universal."
+  },
+  {
+    "id": "statement-logic-medium-078",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: Last month, 100% of instant UPI fraud complaints above ₹50,000 received at Sahyadri Bank involved screen-sharing apps installed by callers posing as tech support, and the bank resolved 75% of those complaints within seven days.\nConclusions:\nI. At least one-quarter of those complaints above ₹50,000 were not resolved within seven days.\nII. Caller-installed screen-sharing apps were a common factor across all of last month's above-₹50,000 UPI fraud complaints at Sahyadri Bank.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Both conclusions I and II follow",
+    "answerIndex": 2,
+    "explanation": "Both follow strictly: 100% − 75% = 25% (one-quarter) were not resolved within seven days (I), and '100% ... involved screen-sharing apps' directly supports II."
+  },
+  {
+    "id": "statement-logic-medium-079",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should Indian IT firms introduce coding-assessment waivers for experienced developers who maintain active, peer-reviewed open-source projects?\nArguments:\nI. Yes, sustained open-source contributions provide verifiable evidence of architecture choices, code reviews, and bug resolution over time—often far richer than a timed 60-minute puzzle.\nII. No, if even a few firms waive coding tests, every hiring process across the software industry will immediately collapse into total chaos.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it compares the evidentiary quality of sustained, real-world engineering artifacts against narrow timed tests. Argument II is weak because it makes an exaggerated slippery-slope claim without specifying any causal mechanism."
+  },
+  {
+    "id": "statement-logic-medium-080",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Highway Freight Advisory: 'Long-haul truckers using FASTag lanes should ensure balances exceed ₹1,000 before entering the expressway to avoid double-toll penalties and lane stalls.'\nAssumptions:\nI. Truckers can check and top up their FASTag balances before entering the expressway.\nII. Insufficient FASTag balances contribute to lane stalls at toll plazas.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Asking drivers to pre-load ₹1,000 makes sense only if checking and recharging in advance is possible (I), and warning that low balances cause stalls presupposes low balances indeed trigger toll-lane delays (II)."
+  },
+  {
+    "id": "statement-logic-medium-081",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: University Press Note: 'The institute's new semiconductor cleanroom was inaugurated in collaboration with two chip-design partners.'\nAssumptions:\nI. The institute will double its undergraduate intake next academic year to staff the cleanroom.\nII. Both chip-design partners have committed to hiring every graduate from the electronics department.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Opening a collaborative facility does not imply doubling undergraduate intake (I), nor does partnering on a cleanroom imply a blanket hiring commitment for every graduate (II)."
+  },
+  {
+    "id": "statement-logic-medium-082",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should commercial freight trains adopt fully automated AI routing software within the next fiscal year?\nArguments:\nI. Yes, automation is the dominant corporate buzzword this decade, so the ministry must procure the newest package immediately regardless of budget.\nII. No, freight scheduling has relied on conventional dispatch methods for decades, so software upgrades should be avoided to preserve familiar habits.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I is buzzword-driven and explicitly ignores cost-benefit evaluation; Argument II is a blanket appeal to habit resisting any modernization without analyzing safety or technical risks."
+  },
+  {
+    "id": "statement-logic-medium-083",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should RBI-regulated banks enforce mandatory video-KYC re-verification for digital loans above ₹2 lakh sanctioned entirely through mobile apps?\nArguments:\nI. Yes, real-time video verification adds a live biometric and identity check that significantly curtails synthetic-identity and stolen-credential lending fraud without forcing borrowers to visit a branch.\nII. No, digital lenders in several fast-growing markets approve small personal loans instantly, so adding any verification step slows market expansion regardless of fraud losses.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it offers a practical risk-mitigation mechanism targeting identity fraud while preserving remote convenience. Argument II is weak because it appeals to speed in foreign markets while dismissing fraud risk without any cost-benefit justification."
+  },
+  {
+    "id": "statement-logic-medium-084",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: None of the newly funded Series B climate-tech startups in the accelerator cohort has missed a quarterly investor audit; however, two of them have delayed commercial factory launches by six months.\nConclusions:\nI. At least two startups in the cohort completed their quarterly investor audits on time despite delaying factory launches.\nII. Missing a quarterly investor audit always causes factory launch delays.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows directly: the two startups that delayed factory launches belong to the cohort in which no startup missed an audit. Conclusion II invents an unstated universal causal rule."
+  },
+  {
+    "id": "statement-logic-medium-085",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Hybrid Work Survey Summary: 'Three-quarters of respondents preferred Tuesday–Thursday office days over Monday–Friday attendance.'\nAssumptions:\nI. Team productivity across every department will rise by 25% if Tuesday–Thursday attendance is adopted.\nII. The remaining one-quarter of respondents were all recently joined campus hires.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Neither assumption I nor II is implicit",
+    "answerIndex": 3,
+    "explanation": "Neither assumption is implicit. Employee preference does not imply a specific 25% productivity jump across all departments (I), and the survey report implies nothing about the tenure of the remaining quarter (II)."
+  },
+  {
+    "id": "statement-logic-medium-086",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should affordable housing projects eliminate elevators entirely in 12-story residential towers to trim sticker prices?\nArguments:\nI. Yes, climbing stairs reduces power bills, proving no resident in a 12-story tower truly needs mechanical vertical transport.\nII. No, luxury high-rises in global financial capitals always install marble-finished elevators, so Indian affordable housing towers must copy them.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I wrongly generalizes lower power bills to dismiss genuine accessibility needs for elderly or mobility-impaired residents; Argument II appeals to luxury foreign developments irrelevant to affordable-housing trade-offs."
+  },
+  {
+    "id": "statement-logic-medium-087",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: An engineering college announces: 'To bridge industry readiness, final-year students may substitute one theory elective with an audited cloud-deployment lab evaluated by practicing architects.'\nAssumptions:\nI. Practicing architects are willing and available to evaluate students in the cloud-deployment lab.\nII. Theory electives hold zero educational value for engineering graduates.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because the elective-substitution policy cannot operate unless architect evaluators are available. Assumption II is extreme; substituting one elective does not presuppose all theory electives are worthless."
+  },
+  {
+    "id": "statement-logic-medium-088",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: University Academic Council Resolution: 'Starting next cohort, every software-engineering course must include a live GitHub pull-request evaluation alongside the written exam.'\nAssumptions:\nI. Written exams alone do not capture all practical collaborative skills expected in software engineering.\nII. Faculty members can evaluate pull requests within the course's academic schedule.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Adding a mandatory pull-request evaluation alongside written exams assumes written exams miss practical dimensions (I), and making it a standing rule assumes faculty have the capacity to grade it (II)."
+  },
+  {
+    "id": "statement-logic-medium-089",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Corporate Upskilling Memo: 'Mid-level project managers are expected to shadow one client-discovery workshop each quarter to stay aligned with evolving generative-AI requirements.'\nAssumptions:\nI. Client-discovery workshops surface evolving project requirements linked to generative AI.\nII. Project managers can benefit from first-hand exposure rather than relying solely on written summaries.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Both assumptions I and II are implicit",
+    "answerIndex": 2,
+    "explanation": "Both assumptions are implicit. Asking managers to shadow workshops presupposes those sessions actually reveal relevant evolving requirements (I), and choosing shadowing implies direct participation adds value beyond second-hand notes (II)."
+  },
+  {
+    "id": "statement-logic-medium-090",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Solar Utility Poster: 'Install net-metered rooftop panels this quarter and sell surplus afternoon power back to the grid to trim your monthly bill.'\nAssumptions:\nI. The grid infrastructure supports net metering and allows consumers to export surplus electricity for billing credit.\nII. Installing rooftop solar eliminates electricity bills completely down to zero for every household year-round.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because the promised benefit—selling surplus power back—requires net-metering export capability to exist. Assumption II overstates 'trim your monthly bill' into 'eliminates down to zero for every household'."
+  },
+  {
+    "id": "statement-logic-medium-091",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should venture capital funds compel early-stage SaaS startups to achieve full net profitability within 12 months of Series A funding?\nArguments:\nI. Yes, established public-sector banks in India report positive annual net profits, so early-stage SaaS startups should immediately meet the same profitability benchmark.\nII. No, enforcing strict 12-month profitability forces startups to slash R&D, customer acquisition, and engineering hiring prematurely, potentially forfeiting long-term market leadership while unit economics are still maturing.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it draws a false apples-to-oranges comparison between mature regulated banks and early-stage software startups. Argument II is strong because it explains the concrete business trade-off between premature cost-cutting and building sustainable unit economics in early-stage SaaS."
+  },
+  {
+    "id": "statement-logic-medium-092",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should urban municipal bodies mandate solar rooftop panels on all newly constructed commercial buildings above 10,000 sq ft?\nArguments:\nI. Yes, large commercial roofs remain mostly unused during peak daytime demand, so generating solar power on-site reduces grid strain and cuts recurring electricity costs over the building's lifespan.\nII. No, some northern European cities generate low rooftop solar output during cloudy winters, so Indian commercial buildings should avoid installing solar panels.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument I is strong",
+    "answerIndex": 0,
+    "explanation": "Argument I is strong because it connects peak daytime commercial load with underutilized rooftop space and lifecycle cost reduction. Argument II is weak because it makes a flawed geographic comparison with cloudy European winters instead of evaluating Indian sunlight conditions."
+  },
+  {
+    "id": "statement-logic-medium-093",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: A few fintech startups reduced customer-support wait times by deploying bilingual voice bots, while others saw complaint escalations rise after removing live agents too early.\nConclusions:\nI. Bilingual voice bots always reduce complaint escalations across all fintech firms.\nII. Live customer-support agents will soon become completely extinct in the fintech sector.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Neither conclusion I nor II follows",
+    "answerIndex": 3,
+    "explanation": "Neither follows. Conclusion I ignores the startups whose escalations rose (and over-generalizes 'a few' to 'always ... all'). Conclusion II makes an unsupported extreme prediction about the future."
+  },
+  {
+    "id": "statement-logic-medium-094",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: City Transit Advisory: 'To cut morning queues around the Tech Park flyover, commuters are advised to use the newly opened Ring Road EV shuttle running every 10 minutes.'\nAssumptions:\nI. At least a portion of Tech Park commuters are willing and able to switch from private vehicles to the Ring Road EV shuttle.\nII. Most Tech Park commuters will sell their private cars within a year of the shuttle launching.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "answerIndex": 0,
+    "explanation": "Assumption I is implicit because advising commuters to shift presupposes some commuters can realistically adopt the shuttle. Assumption II is an extreme, unstated prediction about car ownership, not a premise required by the advisory."
+  },
+  {
+    "id": "statement-logic-medium-095",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should major Indian e-commerce firms build dedicated micro-fulfillment hubs inside residential neighborhoods to speed up deliveries?\nArguments:\nI. Yes, positioning fast-moving inventory closer to end customers slashes last-mile fuel burn, delivery lead times, and failed first-attempt drop rates.\nII. No, operating high-turnover dark stores inside residential lanes increases two-wheeler congestion, late-night loading noise, and parking conflicts for local residents.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong. Argument I presents concrete logistics and emissions benefits of shorter last-mile legs; Argument II presents tangible urban livability externalities affecting neighborhood residents."
+  },
+  {
+    "id": "statement-logic-medium-096",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should state electricity boards replace flat agricultural power subsidies with direct benefit transfers (DBT) tied to metered usage?\nArguments:\nI. Yes, metered DBT preserves farmers' income support while rewarding efficient irrigation and curbing groundwater depletion caused by unmetered over-pumping.\nII. No, installing and maintaining tamper-proof smart meters across millions of fragmented rural connections entails heavy upfront capital costs and risks payment delays for cash-strapped farmers during sowing seasons.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Both arguments I and II are strong",
+    "answerIndex": 2,
+    "explanation": "Both arguments are strong. Argument I gives a sound incentive-design case for efficiency and groundwater conservation, while Argument II flags legitimate rollout, metering-cost, and cash-flow timing risks for small farmers."
+  },
+  {
+    "id": "statement-logic-medium-097",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Assumption",
+    "question": "Statement: Airport Announcement: 'Passengers bound for domestic flights departing within 90 minutes should proceed directly to Security Gate 4 for expedited screening.'\nAssumptions:\nI. No passenger on an international flight ever arrives at the airport within 90 minutes of departure.\nII. Gate 4 currently has capacity to screen those urgent domestic passengers faster than standard lanes.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both assumptions I and II are implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "answerIndex": 1,
+    "explanation": "Assumption I is irrelevant and over-generalizes a domestic-flight directive to international flyers. Assumption II is implicit because routing urgent flyers to Gate 4 for 'expedited screening' presupposes Gate 4 can actually process them faster."
+  },
+  {
+    "id": "statement-logic-medium-098",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Conclusion",
+    "question": "Statement: After a digital bank introduced a 30-second cooling-off screen before first-time UPI transfers above ₹25,000, reported misdirected payments dropped by 28% in three months; total transaction volume remained unchanged during that period.\nConclusions:\nI. The drop in reported misdirected payments was not caused by fewer overall transactions being made.\nII. The 30-second cooling-off screen was the sole reason reported misdirected payments fell by 28%.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": "Only conclusion I follows",
+    "answerIndex": 0,
+    "explanation": "Conclusion I follows strictly because total transaction volume remained unchanged, ruling out reduced transaction count as the reason for the drop. Conclusion II overclaims causation: the statement establishes timing, not that the screen was the sole cause."
+  },
+  {
+    "id": "statement-logic-medium-099",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should Indian metro cities ban all private petrol-and-diesel cabs from operating near airport terminals starting next month?\nArguments:\nI. Yes, announcing an immediate ban sounds bold and signals to international climate observers that the city is serious about green branding.\nII. No, EV charging hubs and electric fleet supply near most airports cannot yet absorb peak flight arrivals within a single month, risking severe passenger stranding and fare spikes.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Only argument II is strong",
+    "answerIndex": 1,
+    "explanation": "Argument I is weak because it prioritizes optics and green branding over transition feasibility. Argument II is strong because it identifies concrete infrastructure and fleet-capacity constraints tied specifically to the one-month deadline."
+  },
+  {
+    "id": "statement-logic-medium-100",
+    "section": "Reasoning Aptitude",
+    "topic": "Statement & Argument, Statement & Conclusion, Statement & Assumption",
+    "difficulty": "medium",
+    "subtopic": "Statement & Argument",
+    "question": "Statement: Should state energy regulators mandate a 40-year buyback guarantee from manufacturers for every residential rooftop solar panel sold?\nArguments:\nI. Yes, longer guarantees sound reassuring in marketing brochures, so manufacturers should absorb whatever replacement cost arises over four decades.\nII. No, residential solar buyers in some countries have never requested 40-year buybacks, so Indian regulators should ignore lifecycle recycling entirely.",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments I and II are strong",
+      "Neither argument I nor II is strong"
+    ],
+    "answer": "Neither argument I nor II is strong",
+    "answerIndex": 3,
+    "explanation": "Neither argument is strong. Argument I relies on marketing appeal while ignoring warranty solvency and cost pass-through; Argument II dismisses recycling policy solely because buyers abroad have not requested that exact guarantee."
+  }
+]

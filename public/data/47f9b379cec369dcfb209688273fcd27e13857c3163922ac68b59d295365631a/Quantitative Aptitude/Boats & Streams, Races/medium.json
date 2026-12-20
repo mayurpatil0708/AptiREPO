@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "boats-races-medium-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "A boat takes 6/5 times as long to row a certain distance upstream as to row the same distance downstream. Find the ratio of the boat's speed in still water to the speed of the stream.",
+    "options": [
+      "6 : 5",
+      "11 : 1",
+      "1 : 11",
+      "7 : 5"
+    ],
+    "answer": "11 : 1",
+    "answerIndex": 1,
+    "explanation": "Time upstream : Time downstream = 6:5 ⇒ D : U = 6:5.\nb : s = (D + U) : (D − U) = (6+5) : (6−5) = 11 : 1."
+  },
+  {
+    "id": "boats-races-medium-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 9 km/h in still water in a river flowing at 4 km/h. It takes 8 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "130 km",
+      "65 km",
+      "72 km",
+      "73 km"
+    ],
+    "answer": "65 km",
+    "answerIndex": 1,
+    "explanation": "d/(9 − 4) − d/(9 + 4) = 8.\nd × 2s ÷ (b² − s²) = 8 ⇒ d = 8 × (65) ÷ 8 = 65 km."
+  },
+  {
+    "id": "boats-races-medium-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Varun runs at 12 m/s and Vikram runs at 6 m/s. In a 100 m race, how much head start (in metres) must Varun give Vikram so that the race ends in a dead heat?",
+    "options": [
+      "70 m",
+      "50 m",
+      "60 m",
+      "25 m"
+    ],
+    "answer": "50 m",
+    "answerIndex": 1,
+    "explanation": "Varun finishes in 100 ÷ 12 = 25/3 sec.\nIn 25/3 sec, Vikram runs 6 × 25/3 = 50 m.\nHead start = 100 − 50 = 50 m."
+  },
+  {
+    "id": "boats-races-medium-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 400 m race, Pranav beats Manish by 100 m, and in the same race Manish beats Sneha by 100 m. By how many metres does Pranav beat Sneha?",
+    "options": [
+      "105 m",
+      "175 m",
+      "200 m",
+      "185 m"
+    ],
+    "answer": "175 m",
+    "answerIndex": 1,
+    "explanation": "When Pranav runs 400 m, Manish runs 300 m.\nWhen Manish runs 400 m, Sneha runs 300 m ⇒ when Manish runs 300 m, Sneha runs (300 × 300) ÷ 400 = 225 m.\nSo Pranav beats Sneha by 400 − 225 = 175 m.\n(Common trap: simply adding 100 + 100 = 200 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1000 m race, Riya runs at 8 m/s and gives Chetan a head start of 350 m, yet still beats Chetan by 5 seconds. Find the speed of Chetan.",
+    "options": [
+      "5.2 m/s",
+      "5 m/s",
+      "7.69 m/s",
+      "6 m/s"
+    ],
+    "answer": "5 m/s",
+    "answerIndex": 1,
+    "explanation": "Riya's time = 1000 ÷ 8 = 125 sec.\nChetan's time = 125 + 5 = 130 sec to run 1000 − 350 = 650 m.\nSpeed of Chetan = 650 ÷ 130 = 5 m/s."
+  },
+  {
+    "id": "boats-races-medium-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 14 km/h goes 16 km downstream and 12 km upstream in a total of 2 hours. Find the speed of the stream.",
+    "options": [
+      "4 km/h",
+      "2 km/h",
+      "3 km/h",
+      "1 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 1,
+    "explanation": "16/(14 + s) + 12/(14 − s) = 2.\nSubstituting s = 2: 16/16 + 12/12 = 1 + 1 = 2 hr. Hence stream speed = 2 km/h."
+  },
+  {
+    "id": "boats-races-medium-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "A boat takes 7/6 times as long to row a certain distance upstream as to row the same distance downstream. Find the ratio of the boat's speed in still water to the speed of the stream.",
+    "options": [
+      "7 : 6",
+      "4 : 3",
+      "1 : 13",
+      "13 : 1"
+    ],
+    "answer": "13 : 1",
+    "answerIndex": 3,
+    "explanation": "Time upstream : Time downstream = 7:6 ⇒ D : U = 7:6.\nb : s = (D + U) : (D − U) = (7+6) : (7−6) = 13 : 1."
+  },
+  {
+    "id": "boats-races-medium-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 19 km/h in still water in a river flowing at 5 km/h. It takes 2 hr 30 min longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "168 km",
+      "47.5 km",
+      "84 km",
+      "92 km"
+    ],
+    "answer": "84 km",
+    "answerIndex": 2,
+    "explanation": "d/(19 − 5) − d/(19 + 5) = 5/2.\nd × 2s ÷ (b² − s²) = 5/2 ⇒ d = 5/2 × (336) ÷ 10 = 84 km."
+  },
+  {
+    "id": "boats-races-medium-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 200 m race, Amit beats Shreya by 10 m, and in the same race Shreya beats Prachi by 20 m. By how many metres does Amit beat Prachi?",
+    "options": [
+      "10 m",
+      "39 m",
+      "29 m",
+      "30 m"
+    ],
+    "answer": "29 m",
+    "answerIndex": 2,
+    "explanation": "When Amit runs 200 m, Shreya runs 190 m.\nWhen Shreya runs 200 m, Prachi runs 180 m ⇒ when Shreya runs 190 m, Prachi runs (190 × 180) ÷ 200 = 171 m.\nSo Amit beats Prachi by 200 − 171 = 29 m.\n(Common trap: simply adding 10 + 20 = 30 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 500 m race, Nikhil runs at 5 m/s and gives Isha a head start of 60 m, yet still beats Isha by 10 seconds. Find the speed of Isha.",
+    "options": [
+      "4 m/s",
+      "4.4 m/s",
+      "4.55 m/s",
+      "5 m/s"
+    ],
+    "answer": "4 m/s",
+    "answerIndex": 0,
+    "explanation": "Nikhil's time = 500 ÷ 5 = 100 sec.\nIsha's time = 100 + 10 = 110 sec to run 500 − 60 = 440 m.\nSpeed of Isha = 440 ÷ 110 = 4 m/s."
+  },
+  {
+    "id": "boats-races-medium-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Aditya and Shruti run around a 600 m circular track starting together from the same point at 9 m/s and 4 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "2 min 30 sec",
+      "1 min 30 sec",
+      "2 min",
+      "46 sec"
+    ],
+    "answer": "2 min",
+    "answerIndex": 2,
+    "explanation": "Relative speed = 9 − 4 = 5 m/s.\nTime to first meeting = 600 ÷ 5 = 120 sec = 2 min."
+  },
+  {
+    "id": "boats-races-medium-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 18 km/h goes 60 km downstream and 16 km upstream in a total of 4 hours. Find the speed of the stream.",
+    "options": [
+      "3 km/h",
+      "1 km/h",
+      "4 km/h",
+      "2 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 3,
+    "explanation": "60/(18 + s) + 16/(18 − s) = 4.\nSubstituting s = 2: 60/20 + 16/16 = 3 + 1 = 4 hr. Hence stream speed = 2 km/h."
+  },
+  {
+    "id": "boats-races-medium-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 8 km/h and the current is 2 km/h, what is its average speed for the round trip?",
+    "options": [
+      "6.5 km/h",
+      "5 km/h",
+      "7.5 km/h",
+      "8 km/h"
+    ],
+    "answer": "7.5 km/h",
+    "answerIndex": 2,
+    "explanation": "D = 10 km/h, U = 6 km/h.\nAverage speed = (b² − s²) ÷ b = (64 − 4) ÷ 8 = 7.5 km/h.\n(Common trap: assuming current cancels out to give 8 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 13 km/h in still water in a river flowing at 5 km/h. It takes 2 hr 30 min longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "36 km",
+      "72 km",
+      "32.5 km",
+      "44 km"
+    ],
+    "answer": "36 km",
+    "answerIndex": 0,
+    "explanation": "d/(13 − 5) − d/(13 + 5) = 5/2.\nd × 2s ÷ (b² − s²) = 5/2 ⇒ d = 5/2 × (144) ÷ 10 = 36 km."
+  },
+  {
+    "id": "boats-races-medium-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Varun runs at 5 m/s and Kunal runs at 4 m/s. In a 200 m race, how much head start (in metres) must Varun give Kunal so that the race ends in a dead heat?",
+    "options": [
+      "40 m",
+      "160 m",
+      "20 m",
+      "60 m"
+    ],
+    "answer": "40 m",
+    "answerIndex": 0,
+    "explanation": "Varun finishes in 200 ÷ 5 = 40 sec.\nIn 40 sec, Kunal runs 4 × 40 = 160 m.\nHead start = 200 − 160 = 40 m."
+  },
+  {
+    "id": "boats-races-medium-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 100 m race, Kriti beats Vikram by 25 m, and in the same race Vikram beats Gaurav by 25 m. By how many metres does Kriti beat Gaurav?",
+    "options": [
+      "43.75 m",
+      "30 m",
+      "50 m",
+      "53.75 m"
+    ],
+    "answer": "43.75 m",
+    "answerIndex": 0,
+    "explanation": "When Kriti runs 100 m, Vikram runs 75 m.\nWhen Vikram runs 100 m, Gaurav runs 75 m ⇒ when Vikram runs 75 m, Gaurav runs (75 × 75) ÷ 100 = 56.25 m.\nSo Kriti beats Gaurav by 100 − 56.25 = 43.75 m.\n(Common trap: simply adding 25 + 25 = 50 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1000 m race, Amit runs at 8 m/s and gives Tanvi a head start of 178 m, yet still beats Tanvi by 12 seconds. Find the speed of Tanvi.",
+    "options": [
+      "7.3 m/s",
+      "7 m/s",
+      "6.58 m/s",
+      "6 m/s"
+    ],
+    "answer": "6 m/s",
+    "answerIndex": 3,
+    "explanation": "Amit's time = 1000 ÷ 8 = 125 sec.\nTanvi's time = 125 + 12 = 137 sec to run 1000 − 178 = 822 m.\nSpeed of Tanvi = 822 ÷ 137 = 6 m/s."
+  },
+  {
+    "id": "boats-races-medium-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 10 km/h goes 15 km downstream and 15 km upstream in a total of 4 hours. Find the speed of the stream.",
+    "options": [
+      "4 km/h",
+      "5 km/h",
+      "7 km/h",
+      "6 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 1,
+    "explanation": "15/(10 + s) + 15/(10 − s) = 4.\nSubstituting s = 5: 15/15 + 15/5 = 1 + 3 = 4 hr. Hence stream speed = 5 km/h."
+  },
+  {
+    "id": "boats-races-medium-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "A boat takes 3 times as long to row a certain distance upstream as to row the same distance downstream. Find the ratio of the boat's speed in still water to the speed of the stream.",
+    "options": [
+      "4 : 1",
+      "1 : 2",
+      "2 : 1",
+      "3 : 1"
+    ],
+    "answer": "2 : 1",
+    "answerIndex": 2,
+    "explanation": "Time upstream : Time downstream = 3:1 ⇒ D : U = 3:1.\nb : s = (D + U) : (D − U) = (3+1) : (3−1) = 2 : 1."
+  },
+  {
+    "id": "boats-races-medium-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 11 km/h in still water in a river flowing at 3 km/h. It takes 3 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "56 km",
+      "112 km",
+      "64 km",
+      "33 km"
+    ],
+    "answer": "56 km",
+    "answerIndex": 0,
+    "explanation": "d/(11 − 3) − d/(11 + 3) = 3.\nd × 2s ÷ (b² − s²) = 3 ⇒ d = 3 × (112) ÷ 6 = 56 km."
+  },
+  {
+    "id": "boats-races-medium-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 500 m race, Manish beats Aishwarya by 20 m, and in the same race Aishwarya beats Suresh by 150 m. By how many metres does Manish beat Suresh?",
+    "options": [
+      "174 m",
+      "164 m",
+      "130 m",
+      "170 m"
+    ],
+    "answer": "164 m",
+    "answerIndex": 1,
+    "explanation": "When Manish runs 500 m, Aishwarya runs 480 m.\nWhen Aishwarya runs 500 m, Suresh runs 350 m ⇒ when Aishwarya runs 480 m, Suresh runs (480 × 350) ÷ 500 = 336 m.\nSo Manish beats Suresh by 500 − 336 = 164 m.\n(Common trap: simply adding 20 + 150 = 170 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 400 m race, Varun runs at 5 m/s and gives Dev a head start of 115 m, yet still beats Dev by 15 seconds. Find the speed of Dev.",
+    "options": [
+      "4 m/s",
+      "3 m/s",
+      "3.56 m/s",
+      "4.21 m/s"
+    ],
+    "answer": "3 m/s",
+    "answerIndex": 1,
+    "explanation": "Varun's time = 400 ÷ 5 = 80 sec.\nDev's time = 80 + 15 = 95 sec to run 400 − 115 = 285 m.\nSpeed of Dev = 285 ÷ 95 = 3 m/s."
+  },
+  {
+    "id": "boats-races-medium-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 13 km/h goes 45 km downstream and 44 km upstream in a total of 7 hours. Find the speed of the stream.",
+    "options": [
+      "2 km/h",
+      "4 km/h",
+      "1 km/h",
+      "3 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 0,
+    "explanation": "45/(13 + s) + 44/(13 − s) = 7.\nSubstituting s = 2: 45/15 + 44/11 = 3 + 4 = 7 hr. Hence stream speed = 2 km/h."
+  },
+  {
+    "id": "boats-races-medium-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "In a stream flowing at 1 km/h, a boat takes 7/6 times as long to go upstream as downstream over the same distance. What is the boat's speed in still water?",
+    "options": [
+      "13 km/h",
+      "14 km/h",
+      "12 km/h",
+      "7 km/h"
+    ],
+    "answer": "13 km/h",
+    "answerIndex": 0,
+    "explanation": "(b + 1) ÷ (b − 1) = 7/6 ⇒ b : s = 13 : 1.\nSince s = 1 km/h, b = 1 × 13/1 = 13 km/h."
+  },
+  {
+    "id": "boats-races-medium-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 18 km/h in still water in a river flowing at 2 km/h. It takes 1 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "18 km",
+      "88 km",
+      "160 km",
+      "80 km"
+    ],
+    "answer": "80 km",
+    "answerIndex": 3,
+    "explanation": "d/(18 − 2) − d/(18 + 2) = 1.\nd × 2s ÷ (b² − s²) = 1 ⇒ d = 1 × (320) ÷ 4 = 80 km."
+  },
+  {
+    "id": "boats-races-medium-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 400 m race, Priya beats Meera by 40 m, and in the same race Meera beats Manish by 25 m. By how many metres does Priya beat Manish?",
+    "options": [
+      "72.5 m",
+      "15 m",
+      "62.5 m",
+      "65 m"
+    ],
+    "answer": "62.5 m",
+    "answerIndex": 2,
+    "explanation": "When Priya runs 400 m, Meera runs 360 m.\nWhen Meera runs 400 m, Manish runs 375 m ⇒ when Meera runs 360 m, Manish runs (360 × 375) ÷ 400 = 337.5 m.\nSo Priya beats Manish by 400 − 337.5 = 62.5 m.\n(Common trap: simply adding 40 + 25 = 65 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 800 m race, Karthik runs at 5 m/s and gives Yash a head start of 120 m, yet still beats Yash by 10 seconds. Find the speed of Yash.",
+    "options": [
+      "4 m/s",
+      "5 m/s",
+      "4.25 m/s",
+      "4.71 m/s"
+    ],
+    "answer": "4 m/s",
+    "answerIndex": 0,
+    "explanation": "Karthik's time = 800 ÷ 5 = 160 sec.\nYash's time = 160 + 10 = 170 sec to run 800 − 120 = 680 m.\nSpeed of Yash = 680 ÷ 170 = 4 m/s."
+  },
+  {
+    "id": "boats-races-medium-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 19 km/h goes 21 km downstream and 34 km upstream in a total of 3 hours. Find the speed of the stream.",
+    "options": [
+      "1 km/h",
+      "2 km/h",
+      "3 km/h",
+      "4 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 1,
+    "explanation": "21/(19 + s) + 34/(19 − s) = 3.\nSubstituting s = 2: 21/21 + 34/17 = 1 + 2 = 3 hr. Hence stream speed = 2 km/h."
+  },
+  {
+    "id": "boats-races-medium-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 16 km/h and the current is 6 km/h, what is its average speed for the round trip?",
+    "options": [
+      "13.75 km/h",
+      "12.75 km/h",
+      "16 km/h",
+      "11 km/h"
+    ],
+    "answer": "13.75 km/h",
+    "answerIndex": 0,
+    "explanation": "D = 22 km/h, U = 10 km/h.\nAverage speed = (b² − s²) ÷ b = (256 − 36) ÷ 16 = 13.75 km/h.\n(Common trap: assuming current cancels out to give 16 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "A boat takes 2 times as long to row a certain distance upstream as to row the same distance downstream. Find the ratio of the boat's speed in still water to the speed of the stream.",
+    "options": [
+      "1 : 3",
+      "3 : 1",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "answer": "3 : 1",
+    "answerIndex": 1,
+    "explanation": "Time upstream : Time downstream = 2:1 ⇒ D : U = 2:1.\nb : s = (D + U) : (D − U) = (2+1) : (2−1) = 3 : 1."
+  },
+  {
+    "id": "boats-races-medium-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 10 km/h in still water in a river flowing at 5 km/h. It takes 2 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "23 km",
+      "30 km",
+      "20 km",
+      "15 km"
+    ],
+    "answer": "15 km",
+    "answerIndex": 3,
+    "explanation": "d/(10 − 5) − d/(10 + 5) = 2.\nd × 2s ÷ (b² − s²) = 2 ⇒ d = 2 × (75) ÷ 10 = 15 km."
+  },
+  {
+    "id": "boats-races-medium-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 500 m race, Tanya beats Rohan by 20 m, and in the same race Rohan beats Deepak by 40 m. By how many metres does Tanya beat Deepak?",
+    "options": [
+      "20 m",
+      "60 m",
+      "68.4 m",
+      "58.4 m"
+    ],
+    "answer": "58.4 m",
+    "answerIndex": 3,
+    "explanation": "When Tanya runs 500 m, Rohan runs 480 m.\nWhen Rohan runs 500 m, Deepak runs 460 m ⇒ when Rohan runs 480 m, Deepak runs (480 × 460) ÷ 500 = 441.6 m.\nSo Tanya beats Deepak by 500 − 441.6 = 58.4 m.\n(Common trap: simply adding 20 + 40 = 60 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 800 m race, Sandeep runs at 10 m/s and gives Pankaj a head start of 360 m, yet still beats Pankaj by 30 seconds. Find the speed of Pankaj.",
+    "options": [
+      "4 m/s",
+      "5.5 m/s",
+      "7.27 m/s",
+      "5 m/s"
+    ],
+    "answer": "4 m/s",
+    "answerIndex": 0,
+    "explanation": "Sandeep's time = 800 ÷ 10 = 80 sec.\nPankaj's time = 80 + 30 = 110 sec to run 800 − 360 = 440 m.\nSpeed of Pankaj = 440 ÷ 110 = 4 m/s."
+  },
+  {
+    "id": "boats-races-medium-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 14 km/h goes 18 km downstream and 20 km upstream in a total of 3 hours. Find the speed of the stream.",
+    "options": [
+      "4 km/h",
+      "6 km/h",
+      "5 km/h",
+      "3 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 0,
+    "explanation": "18/(14 + s) + 20/(14 − s) = 3.\nSubstituting s = 4: 18/18 + 20/10 = 1 + 2 = 3 hr. Hence stream speed = 4 km/h."
+  },
+  {
+    "id": "boats-races-medium-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 20 km/h and the current is 5 km/h, what is its average speed for the round trip?",
+    "options": [
+      "12.5 km/h",
+      "17.75 km/h",
+      "20 km/h",
+      "18.75 km/h"
+    ],
+    "answer": "18.75 km/h",
+    "answerIndex": 3,
+    "explanation": "D = 25 km/h, U = 15 km/h.\nAverage speed = (b² − s²) ÷ b = (400 − 25) ÷ 20 = 18.75 km/h.\n(Common trap: assuming current cancels out to give 20 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Equal Distance Round Trip",
+    "question": "A boat rows 32 km downstream and returns to the starting point in 3 hr 36 min. If the stream flows at 2 km/h, what is the speed of the boat in still water?",
+    "options": [
+      "18 km/h",
+      "20 km/h",
+      "13 km/h",
+      "16 km/h"
+    ],
+    "answer": "18 km/h",
+    "answerIndex": 0,
+    "explanation": "32/(b + 2) + 32/(b − 2) = 18/5.\nChecking b = 18: 32/20 + 32/16 = 18/5 hr. Thus still-water speed = 18 km/h."
+  },
+  {
+    "id": "boats-races-medium-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "In a stream flowing at 1 km/h, a boat takes 5/4 times as long to go upstream as downstream over the same distance. What is the boat's speed in still water?",
+    "options": [
+      "10 km/h",
+      "9 km/h",
+      "5 km/h",
+      "8 km/h"
+    ],
+    "answer": "9 km/h",
+    "answerIndex": 1,
+    "explanation": "(b + 1) ÷ (b − 1) = 5/4 ⇒ b : s = 9 : 1.\nSince s = 1 km/h, b = 1 × 9/1 = 9 km/h."
+  },
+  {
+    "id": "boats-races-medium-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 11 km/h in still water in a river flowing at 2 km/h. It takes 4 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "234 km",
+      "44 km",
+      "125 km",
+      "117 km"
+    ],
+    "answer": "117 km",
+    "answerIndex": 3,
+    "explanation": "d/(11 − 2) − d/(11 + 2) = 4.\nd × 2s ÷ (b² − s²) = 4 ⇒ d = 4 × (117) ÷ 4 = 117 km."
+  },
+  {
+    "id": "boats-races-medium-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 100 m race, Sandeep beats Simran by 25 m, and in the same race Simran beats Chetan by 25 m. By how many metres does Sandeep beat Chetan?",
+    "options": [
+      "30 m",
+      "43.75 m",
+      "50 m",
+      "53.75 m"
+    ],
+    "answer": "43.75 m",
+    "answerIndex": 1,
+    "explanation": "When Sandeep runs 100 m, Simran runs 75 m.\nWhen Simran runs 100 m, Chetan runs 75 m ⇒ when Simran runs 75 m, Chetan runs (75 × 75) ÷ 100 = 56.25 m.\nSo Sandeep beats Chetan by 100 − 56.25 = 43.75 m.\n(Common trap: simply adding 25 + 25 = 50 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1000 m race, Nisha runs at 5 m/s and gives Vikram a head start of 310 m, yet still beats Vikram by 30 seconds. Find the speed of Vikram.",
+    "options": [
+      "4.35 m/s",
+      "4 m/s",
+      "3 m/s",
+      "3.45 m/s"
+    ],
+    "answer": "3 m/s",
+    "answerIndex": 2,
+    "explanation": "Nisha's time = 1000 ÷ 5 = 200 sec.\nVikram's time = 200 + 30 = 230 sec to run 1000 − 310 = 690 m.\nSpeed of Vikram = 690 ÷ 230 = 3 m/s."
+  },
+  {
+    "id": "boats-races-medium-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Pooja and Siddharth run around a 900 m circular track starting together from the same point at 15 m/s and 6 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "43 sec",
+      "1 min 10 sec",
+      "1 min 40 sec",
+      "2 min 10 sec"
+    ],
+    "answer": "1 min 40 sec",
+    "answerIndex": 2,
+    "explanation": "Relative speed = 15 − 6 = 9 m/s.\nTime to first meeting = 900 ÷ 9 = 100 sec = 1 min 40 sec."
+  },
+  {
+    "id": "boats-races-medium-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 16 km/h goes 60 km downstream and 24 km upstream in a total of 5 hours. Find the speed of the stream.",
+    "options": [
+      "6 km/h",
+      "5 km/h",
+      "4 km/h",
+      "3 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 2,
+    "explanation": "60/(16 + s) + 24/(16 − s) = 5.\nSubstituting s = 4: 60/20 + 24/12 = 3 + 2 = 5 hr. Hence stream speed = 4 km/h."
+  },
+  {
+    "id": "boats-races-medium-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "In a stream flowing at 3 km/h, a boat takes 3/2 times as long to go upstream as downstream over the same distance. What is the boat's speed in still water?",
+    "options": [
+      "18 km/h",
+      "9 km/h",
+      "12 km/h",
+      "15 km/h"
+    ],
+    "answer": "15 km/h",
+    "answerIndex": 3,
+    "explanation": "(b + 3) ÷ (b − 3) = 3/2 ⇒ b : s = 5 : 1.\nSince s = 3 km/h, b = 3 × 5/1 = 15 km/h."
+  },
+  {
+    "id": "boats-races-medium-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 1000 m race, Riya beats Kriti by 200 m, and in the same race Kriti beats Meera by 20 m. By how many metres does Riya beat Meera?",
+    "options": [
+      "226 m",
+      "180 m",
+      "216 m",
+      "220 m"
+    ],
+    "answer": "216 m",
+    "answerIndex": 2,
+    "explanation": "When Riya runs 1000 m, Kriti runs 800 m.\nWhen Kriti runs 1000 m, Meera runs 980 m ⇒ when Kriti runs 800 m, Meera runs (800 × 980) ÷ 1000 = 784 m.\nSo Riya beats Meera by 1000 − 784 = 216 m.\n(Common trap: simply adding 200 + 20 = 220 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 500 m race, Swati runs at 5 m/s and gives Tushar a head start of 40 m, yet still beats Tushar by 15 seconds. Find the speed of Tushar.",
+    "options": [
+      "4.35 m/s",
+      "4 m/s",
+      "4.6 m/s",
+      "5 m/s"
+    ],
+    "answer": "4 m/s",
+    "answerIndex": 1,
+    "explanation": "Swati's time = 500 ÷ 5 = 100 sec.\nTushar's time = 100 + 15 = 115 sec to run 500 − 40 = 460 m.\nSpeed of Tushar = 460 ÷ 115 = 4 m/s."
+  },
+  {
+    "id": "boats-races-medium-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Aarav and Abhishek run around a 900 m circular track starting together from the same point at 10 m/s and 9 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "47 sec",
+      "14 min 30 sec",
+      "15 min",
+      "15 min 30 sec"
+    ],
+    "answer": "15 min",
+    "answerIndex": 2,
+    "explanation": "Relative speed = 10 − 9 = 1 m/s.\nTime to first meeting = 900 ÷ 1 = 900 sec = 15 min."
+  },
+  {
+    "id": "boats-races-medium-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 10 km/h goes 30 km downstream and 10 km upstream in a total of 4 hours. Find the speed of the stream.",
+    "options": [
+      "6 km/h",
+      "7 km/h",
+      "4 km/h",
+      "5 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 3,
+    "explanation": "30/(10 + s) + 10/(10 − s) = 4.\nSubstituting s = 5: 30/15 + 10/5 = 2 + 2 = 4 hr. Hence stream speed = 5 km/h."
+  },
+  {
+    "id": "boats-races-medium-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 24 km/h and the current is 6 km/h, what is its average speed for the round trip?",
+    "options": [
+      "15 km/h",
+      "22.5 km/h",
+      "24 km/h",
+      "21.5 km/h"
+    ],
+    "answer": "22.5 km/h",
+    "answerIndex": 1,
+    "explanation": "D = 30 km/h, U = 18 km/h.\nAverage speed = (b² − s²) ÷ b = (576 − 36) ÷ 24 = 22.5 km/h.\n(Common trap: assuming current cancels out to give 24 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 8 km/h in still water in a river flowing at 2 km/h. It takes 2 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "60 km",
+      "16 km",
+      "38 km",
+      "30 km"
+    ],
+    "answer": "30 km",
+    "answerIndex": 3,
+    "explanation": "d/(8 − 2) − d/(8 + 2) = 2.\nd × 2s ÷ (b² − s²) = 2 ⇒ d = 2 × (60) ÷ 4 = 30 km."
+  },
+  {
+    "id": "boats-races-medium-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Tanvi runs at 12 m/s and Aarav runs at 6 m/s. In a 1200 m race, how much head start (in metres) must Tanvi give Aarav so that the race ends in a dead heat?",
+    "options": [
+      "625 m",
+      "600 m",
+      "620 m",
+      "300 m"
+    ],
+    "answer": "600 m",
+    "answerIndex": 1,
+    "explanation": "Tanvi finishes in 1200 ÷ 12 = 100 sec.\nIn 100 sec, Aarav runs 6 × 100 = 600 m.\nHead start = 1200 − 600 = 600 m."
+  },
+  {
+    "id": "boats-races-medium-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 500 m race, Ananya beats Varun by 50 m, and in the same race Varun beats Sakshi by 40 m. By how many metres does Ananya beat Sakshi?",
+    "options": [
+      "90 m",
+      "96 m",
+      "10 m",
+      "86 m"
+    ],
+    "answer": "86 m",
+    "answerIndex": 3,
+    "explanation": "When Ananya runs 500 m, Varun runs 450 m.\nWhen Varun runs 500 m, Sakshi runs 460 m ⇒ when Varun runs 450 m, Sakshi runs (450 × 460) ÷ 500 = 414 m.\nSo Ananya beats Sakshi by 500 − 414 = 86 m.\n(Common trap: simply adding 50 + 40 = 90 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1000 m race, Mansi runs at 8 m/s and gives Radhika a head start of 340 m, yet still beats Radhika by 40 seconds. Find the speed of Radhika.",
+    "options": [
+      "6.06 m/s",
+      "5 m/s",
+      "5.28 m/s",
+      "4 m/s"
+    ],
+    "answer": "4 m/s",
+    "answerIndex": 3,
+    "explanation": "Mansi's time = 1000 ÷ 8 = 125 sec.\nRadhika's time = 125 + 40 = 165 sec to run 1000 − 340 = 660 m.\nSpeed of Radhika = 660 ÷ 165 = 4 m/s."
+  },
+  {
+    "id": "boats-races-medium-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Vaishali and Pankaj run around a 900 m circular track starting together from the same point at 12 m/s and 3 m/s in opposite directions. After how long will they meet for the first time?",
+    "options": [
+      "1 min",
+      "1 min 40 sec",
+      "30 sec",
+      "1 min 30 sec"
+    ],
+    "answer": "1 min",
+    "answerIndex": 0,
+    "explanation": "Relative speed = 12 + 3 = 15 m/s.\nTime to first meeting = 900 ÷ 15 = 60 sec = 1 min."
+  },
+  {
+    "id": "boats-races-medium-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 10 km/h goes 30 km downstream and 5 km upstream in a total of 3 hours. Find the speed of the stream.",
+    "options": [
+      "6 km/h",
+      "4 km/h",
+      "7 km/h",
+      "5 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 3,
+    "explanation": "30/(10 + s) + 5/(10 − s) = 3.\nSubstituting s = 5: 30/15 + 5/5 = 2 + 1 = 3 hr. Hence stream speed = 5 km/h."
+  },
+  {
+    "id": "boats-races-medium-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 20 km/h and the current is 8 km/h, what is its average speed for the round trip?",
+    "options": [
+      "14 km/h",
+      "15.8 km/h",
+      "20 km/h",
+      "16.8 km/h"
+    ],
+    "answer": "16.8 km/h",
+    "answerIndex": 3,
+    "explanation": "D = 28 km/h, U = 12 km/h.\nAverage speed = (b² − s²) ÷ b = (400 − 64) ÷ 20 = 16.8 km/h.\n(Common trap: assuming current cancels out to give 20 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "In a stream flowing at 3 km/h, a boat takes 5/2 times as long to go upstream as downstream over the same distance. What is the boat's speed in still water?",
+    "options": [
+      "15 km/h",
+      "7 km/h",
+      "4 km/h",
+      "10 km/h"
+    ],
+    "answer": "7 km/h",
+    "answerIndex": 1,
+    "explanation": "(b + 3) ÷ (b − 3) = 5/2 ⇒ b : s = 7 : 3.\nSince s = 3 km/h, b = 3 × 7/3 = 7 km/h."
+  },
+  {
+    "id": "boats-races-medium-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Kunal runs at 8 m/s and Komal runs at 4 m/s. In a 400 m race, how much head start (in metres) must Kunal give Komal so that the race ends in a dead heat?",
+    "options": [
+      "100 m",
+      "220 m",
+      "225 m",
+      "200 m"
+    ],
+    "answer": "200 m",
+    "answerIndex": 3,
+    "explanation": "Kunal finishes in 400 ÷ 8 = 50 sec.\nIn 50 sec, Komal runs 4 × 50 = 200 m.\nHead start = 400 − 200 = 200 m."
+  },
+  {
+    "id": "boats-races-medium-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 400 m race, Sneha beats Kavya by 100 m, and in the same race Kavya beats Prachi by 25 m. By how many metres does Sneha beat Prachi?",
+    "options": [
+      "118.75 m",
+      "125 m",
+      "75 m",
+      "128.75 m"
+    ],
+    "answer": "118.75 m",
+    "answerIndex": 0,
+    "explanation": "When Sneha runs 400 m, Kavya runs 300 m.\nWhen Kavya runs 400 m, Prachi runs 375 m ⇒ when Kavya runs 300 m, Prachi runs (300 × 375) ÷ 400 = 281.25 m.\nSo Sneha beats Prachi by 400 − 281.25 = 118.75 m.\n(Common trap: simply adding 100 + 25 = 125 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1000 m race, Divya runs at 5 m/s and gives Ritu a head start of 100 m, yet still beats Ritu by 25 seconds. Find the speed of Ritu.",
+    "options": [
+      "5 m/s",
+      "4 m/s",
+      "4.44 m/s",
+      "4.5 m/s"
+    ],
+    "answer": "4 m/s",
+    "answerIndex": 1,
+    "explanation": "Divya's time = 1000 ÷ 5 = 200 sec.\nRitu's time = 200 + 25 = 225 sec to run 1000 − 100 = 900 m.\nSpeed of Ritu = 900 ÷ 225 = 4 m/s."
+  },
+  {
+    "id": "boats-races-medium-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Ananya and Aditi run around a 1200 m circular track starting together from the same point at 9 m/s and 3 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "3 min 50 sec",
+      "2 min 50 sec",
+      "1 min 40 sec",
+      "3 min 20 sec"
+    ],
+    "answer": "3 min 20 sec",
+    "answerIndex": 3,
+    "explanation": "Relative speed = 9 − 3 = 6 m/s.\nTime to first meeting = 1200 ÷ 6 = 200 sec = 3 min 20 sec."
+  },
+  {
+    "id": "boats-races-medium-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 15 km/h goes 57 km downstream and 11 km upstream in a total of 4 hours. Find the speed of the stream.",
+    "options": [
+      "4 km/h",
+      "6 km/h",
+      "5 km/h",
+      "3 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 0,
+    "explanation": "57/(15 + s) + 11/(15 − s) = 4.\nSubstituting s = 4: 57/19 + 11/11 = 3 + 1 = 4 hr. Hence stream speed = 4 km/h."
+  },
+  {
+    "id": "boats-races-medium-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Equal Distance Round Trip",
+    "question": "A boat rows 40 km downstream and returns to the starting point in 6 hr. If the stream flows at 5 km/h, what is the speed of the boat in still water?",
+    "options": [
+      "15 km/h",
+      "20 km/h",
+      "13 km/h",
+      "17 km/h"
+    ],
+    "answer": "15 km/h",
+    "answerIndex": 0,
+    "explanation": "40/(b + 5) + 40/(b − 5) = 6.\nChecking b = 15: 40/20 + 40/10 = 6 hr. Thus still-water speed = 15 km/h."
+  },
+  {
+    "id": "boats-races-medium-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "In a stream flowing at 9 km/h, a boat takes 4 times as long to go upstream as downstream over the same distance. What is the boat's speed in still water?",
+    "options": [
+      "15 km/h",
+      "24 km/h",
+      "6 km/h",
+      "36 km/h"
+    ],
+    "answer": "15 km/h",
+    "answerIndex": 0,
+    "explanation": "(b + 9) ÷ (b − 9) = 4/1 ⇒ b : s = 5 : 3.\nSince s = 9 km/h, b = 9 × 5/3 = 15 km/h."
+  },
+  {
+    "id": "boats-races-medium-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 18 km/h in still water in a river flowing at 3 km/h. It takes 2 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "36 km",
+      "113 km",
+      "210 km",
+      "105 km"
+    ],
+    "answer": "105 km",
+    "answerIndex": 3,
+    "explanation": "d/(18 − 3) − d/(18 + 3) = 2.\nd × 2s ÷ (b² − s²) = 2 ⇒ d = 2 × (315) ÷ 6 = 105 km."
+  },
+  {
+    "id": "boats-races-medium-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 200 m race, Yash beats Anjali by 20 m, and in the same race Anjali beats Nisha by 20 m. By how many metres does Yash beat Nisha?",
+    "options": [
+      "40 m",
+      "25 m",
+      "38 m",
+      "48 m"
+    ],
+    "answer": "38 m",
+    "answerIndex": 2,
+    "explanation": "When Yash runs 200 m, Anjali runs 180 m.\nWhen Anjali runs 200 m, Nisha runs 180 m ⇒ when Anjali runs 180 m, Nisha runs (180 × 180) ÷ 200 = 162 m.\nSo Yash beats Nisha by 200 − 162 = 38 m.\n(Common trap: simply adding 20 + 20 = 40 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1200 m race, Ananya runs at 8 m/s and gives Harsh a head start of 390 m, yet still beats Harsh by 12 seconds. Find the speed of Harsh.",
+    "options": [
+      "5.4 m/s",
+      "7.41 m/s",
+      "6 m/s",
+      "5 m/s"
+    ],
+    "answer": "5 m/s",
+    "answerIndex": 3,
+    "explanation": "Ananya's time = 1200 ÷ 8 = 150 sec.\nHarsh's time = 150 + 12 = 162 sec to run 1200 − 390 = 810 m.\nSpeed of Harsh = 810 ÷ 162 = 5 m/s."
+  },
+  {
+    "id": "boats-races-medium-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Nisha and Meera run around a 900 m circular track starting together from the same point at 9 m/s and 8 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "14 min 30 sec",
+      "15 min",
+      "53 sec",
+      "15 min 30 sec"
+    ],
+    "answer": "15 min",
+    "answerIndex": 1,
+    "explanation": "Relative speed = 9 − 8 = 1 m/s.\nTime to first meeting = 900 ÷ 1 = 900 sec = 15 min."
+  },
+  {
+    "id": "boats-races-medium-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 14 km/h goes 34 km downstream and 44 km upstream in a total of 6 hours. Find the speed of the stream.",
+    "options": [
+      "5 km/h",
+      "4 km/h",
+      "3 km/h",
+      "2 km/h"
+    ],
+    "answer": "3 km/h",
+    "answerIndex": 2,
+    "explanation": "34/(14 + s) + 44/(14 − s) = 6.\nSubstituting s = 3: 34/17 + 44/11 = 2 + 4 = 6 hr. Hence stream speed = 3 km/h."
+  },
+  {
+    "id": "boats-races-medium-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "A boat takes 4 times as long to row a certain distance upstream as to row the same distance downstream. Find the ratio of the boat's speed in still water to the speed of the stream.",
+    "options": [
+      "3 : 5",
+      "5 : 1",
+      "5 : 3",
+      "4 : 1"
+    ],
+    "answer": "5 : 3",
+    "answerIndex": 2,
+    "explanation": "Time upstream : Time downstream = 4:1 ⇒ D : U = 4:1.\nb : s = (D + U) : (D − U) = (4+1) : (4−1) = 5 : 3."
+  },
+  {
+    "id": "boats-races-medium-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 16 km/h in still water in a river flowing at 2 km/h. It takes 1 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "16 km",
+      "63 km",
+      "71 km",
+      "126 km"
+    ],
+    "answer": "63 km",
+    "answerIndex": 1,
+    "explanation": "d/(16 − 2) − d/(16 + 2) = 1.\nd × 2s ÷ (b² − s²) = 1 ⇒ d = 1 × (252) ÷ 4 = 63 km."
+  },
+  {
+    "id": "boats-races-medium-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Siddharth runs at 10 m/s and Amit runs at 5 m/s. In a 500 m race, how much head start (in metres) must Siddharth give Amit so that the race ends in a dead heat?",
+    "options": [
+      "125 m",
+      "270 m",
+      "200 m",
+      "250 m"
+    ],
+    "answer": "250 m",
+    "answerIndex": 3,
+    "explanation": "Siddharth finishes in 500 ÷ 10 = 50 sec.\nIn 50 sec, Amit runs 5 × 50 = 250 m.\nHead start = 500 − 250 = 250 m."
+  },
+  {
+    "id": "boats-races-medium-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 500 m race, Shreya beats Nisha by 40 m, and in the same race Nisha beats Tushar by 25 m. By how many metres does Shreya beat Tushar?",
+    "options": [
+      "63 m",
+      "65 m",
+      "15 m",
+      "73 m"
+    ],
+    "answer": "63 m",
+    "answerIndex": 0,
+    "explanation": "When Shreya runs 500 m, Nisha runs 460 m.\nWhen Nisha runs 500 m, Tushar runs 475 m ⇒ when Nisha runs 460 m, Tushar runs (460 × 475) ÷ 500 = 437 m.\nSo Shreya beats Tushar by 500 − 437 = 63 m.\n(Common trap: simply adding 40 + 25 = 65 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1200 m race, Nisha runs at 12 m/s and gives Aishwarya a head start of 540 m, yet still beats Aishwarya by 10 seconds. Find the speed of Aishwarya.",
+    "options": [
+      "7 m/s",
+      "6.6 m/s",
+      "10.91 m/s",
+      "6 m/s"
+    ],
+    "answer": "6 m/s",
+    "answerIndex": 3,
+    "explanation": "Nisha's time = 1200 ÷ 12 = 100 sec.\nAishwarya's time = 100 + 10 = 110 sec to run 1200 − 540 = 660 m.\nSpeed of Aishwarya = 660 ÷ 110 = 6 m/s."
+  },
+  {
+    "id": "boats-races-medium-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Shruti and Vikram run around a 900 m circular track starting together from the same point at 8 m/s and 6 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "8 min",
+      "7 min 30 sec",
+      "7 min",
+      "1 min 4 sec"
+    ],
+    "answer": "7 min 30 sec",
+    "answerIndex": 1,
+    "explanation": "Relative speed = 8 − 6 = 2 m/s.\nTime to first meeting = 900 ÷ 2 = 450 sec = 7 min 30 sec."
+  },
+  {
+    "id": "boats-races-medium-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 13 km/h goes 54 km downstream and 16 km upstream in a total of 5 hours. Find the speed of the stream.",
+    "options": [
+      "5 km/h",
+      "4 km/h",
+      "6 km/h",
+      "7 km/h"
+    ],
+    "answer": "5 km/h",
+    "answerIndex": 0,
+    "explanation": "54/(13 + s) + 16/(13 − s) = 5.\nSubstituting s = 5: 54/18 + 16/8 = 3 + 2 = 5 hr. Hence stream speed = 5 km/h."
+  },
+  {
+    "id": "boats-races-medium-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 6 km/h and the current is 3 km/h, what is its average speed for the round trip?",
+    "options": [
+      "3.5 km/h",
+      "4 km/h",
+      "4.5 km/h",
+      "6 km/h"
+    ],
+    "answer": "4.5 km/h",
+    "answerIndex": 2,
+    "explanation": "D = 9 km/h, U = 3 km/h.\nAverage speed = (b² − s²) ÷ b = (36 − 9) ÷ 6 = 4.5 km/h.\n(Common trap: assuming current cancels out to give 6 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Divya runs at 12 m/s and Sonal runs at 9 m/s. In a 200 m race, how much head start (in metres) must Divya give Sonal so that the race ends in a dead heat?",
+    "options": [
+      "25 m",
+      "150 m",
+      "50 m",
+      "70 m"
+    ],
+    "answer": "50 m",
+    "answerIndex": 2,
+    "explanation": "Divya finishes in 200 ÷ 12 = 50/3 sec.\nIn 50/3 sec, Sonal runs 9 × 50/3 = 150 m.\nHead start = 200 − 150 = 50 m."
+  },
+  {
+    "id": "boats-races-medium-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 200 m race, Omkar beats Kunal by 25 m, and in the same race Kunal beats Komal by 40 m. By how many metres does Omkar beat Komal?",
+    "options": [
+      "70 m",
+      "65 m",
+      "15 m",
+      "60 m"
+    ],
+    "answer": "60 m",
+    "answerIndex": 3,
+    "explanation": "When Omkar runs 200 m, Kunal runs 175 m.\nWhen Kunal runs 200 m, Komal runs 160 m ⇒ when Kunal runs 175 m, Komal runs (175 × 160) ÷ 200 = 140 m.\nSo Omkar beats Komal by 200 − 140 = 60 m.\n(Common trap: simply adding 25 + 40 = 65 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 1200 m race, Isha runs at 5 m/s and gives Amit a head start of 390 m, yet still beats Amit by 30 seconds. Find the speed of Amit.",
+    "options": [
+      "4.44 m/s",
+      "3.38 m/s",
+      "4 m/s",
+      "3 m/s"
+    ],
+    "answer": "3 m/s",
+    "answerIndex": 3,
+    "explanation": "Isha's time = 1200 ÷ 5 = 240 sec.\nAmit's time = 240 + 30 = 270 sec to run 1200 − 390 = 810 m.\nSpeed of Amit = 810 ÷ 270 = 3 m/s."
+  },
+  {
+    "id": "boats-races-medium-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Priya and Chetan run around a 900 m circular track starting together from the same point at 12 m/s and 9 m/s in the same direction. After how long will they meet for the first time?",
+    "options": [
+      "5 min 30 sec",
+      "5 min",
+      "43 sec",
+      "4 min 30 sec"
+    ],
+    "answer": "5 min",
+    "answerIndex": 1,
+    "explanation": "Relative speed = 12 − 9 = 3 m/s.\nTime to first meeting = 900 ÷ 3 = 300 sec = 5 min."
+  },
+  {
+    "id": "boats-races-medium-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 9 km/h goes 11 km downstream and 28 km upstream in a total of 5 hours. Find the speed of the stream.",
+    "options": [
+      "2 km/h",
+      "3 km/h",
+      "1 km/h",
+      "4 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 0,
+    "explanation": "11/(9 + s) + 28/(9 − s) = 5.\nSubstituting s = 2: 11/11 + 28/7 = 1 + 4 = 5 hr. Hence stream speed = 2 km/h."
+  },
+  {
+    "id": "boats-races-medium-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 16 km/h and the current is 2 km/h, what is its average speed for the round trip?",
+    "options": [
+      "15.75 km/h",
+      "9 km/h",
+      "16 km/h",
+      "14.75 km/h"
+    ],
+    "answer": "15.75 km/h",
+    "answerIndex": 0,
+    "explanation": "D = 18 km/h, U = 14 km/h.\nAverage speed = (b² − s²) ÷ b = (256 − 4) ÷ 16 = 15.75 km/h.\n(Common trap: assuming current cancels out to give 16 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Equal Distance Round Trip",
+    "question": "A man can row at 9 km/h in still water. In a river flowing at 3 km/h, it takes him 15 hr to row to a place and come back. How far is the place?",
+    "options": [
+      "60 km",
+      "66 km",
+      "120 km",
+      "67.5 km"
+    ],
+    "answer": "60 km",
+    "answerIndex": 0,
+    "explanation": "D = 12 km/h, U = 6 km/h. Total time = 15 hr.\nd = T × (b² − s²) ÷ (2b) = 15 × (81 − 9) ÷ 18 = 60 km."
+  },
+  {
+    "id": "boats-races-medium-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "A boat takes 3/2 times as long to row a certain distance upstream as to row the same distance downstream. Find the ratio of the boat's speed in still water to the speed of the stream.",
+    "options": [
+      "2 : 1",
+      "3 : 2",
+      "5 : 1",
+      "1 : 5"
+    ],
+    "answer": "5 : 1",
+    "answerIndex": 2,
+    "explanation": "Time upstream : Time downstream = 3:2 ⇒ D : U = 3:2.\nb : s = (D + U) : (D − U) = (3+2) : (3−2) = 5 : 1."
+  },
+  {
+    "id": "boats-races-medium-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 15 km/h in still water in a river flowing at 3 km/h. It takes 1 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "15 km",
+      "44 km",
+      "72 km",
+      "36 km"
+    ],
+    "answer": "36 km",
+    "answerIndex": 3,
+    "explanation": "d/(15 − 3) − d/(15 + 3) = 1.\nd × 2s ÷ (b² − s²) = 1 ⇒ d = 1 × (216) ÷ 6 = 36 km."
+  },
+  {
+    "id": "boats-races-medium-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 1000 m race, Harsh beats Isha by 200 m, and in the same race Isha beats Kunal by 50 m. By how many metres does Harsh beat Kunal?",
+    "options": [
+      "235 m",
+      "240 m",
+      "150 m",
+      "250 m"
+    ],
+    "answer": "240 m",
+    "answerIndex": 1,
+    "explanation": "When Harsh runs 1000 m, Isha runs 800 m.\nWhen Isha runs 1000 m, Kunal runs 950 m ⇒ when Isha runs 800 m, Kunal runs (800 × 950) ÷ 1000 = 760 m.\nSo Harsh beats Kunal by 1000 − 760 = 240 m.\n(Common trap: simply adding 200 + 50 = 250 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 400 m race, Radhika runs at 10 m/s and gives Komal a head start of 190 m, yet still beats Komal by 30 seconds. Find the speed of Komal.",
+    "options": [
+      "5.71 m/s",
+      "4 m/s",
+      "3 m/s",
+      "5.25 m/s"
+    ],
+    "answer": "3 m/s",
+    "answerIndex": 2,
+    "explanation": "Radhika's time = 400 ÷ 10 = 40 sec.\nKomal's time = 40 + 30 = 70 sec to run 400 − 190 = 210 m.\nSpeed of Komal = 210 ÷ 70 = 3 m/s."
+  },
+  {
+    "id": "boats-races-medium-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 10 km/h goes 42 km downstream and 24 km upstream in a total of 7 hours. Find the speed of the stream.",
+    "options": [
+      "6 km/h",
+      "3 km/h",
+      "5 km/h",
+      "4 km/h"
+    ],
+    "answer": "4 km/h",
+    "answerIndex": 3,
+    "explanation": "42/(10 + s) + 24/(10 − s) = 7.\nSubstituting s = 4: 42/14 + 24/6 = 3 + 4 = 7 hr. Hence stream speed = 4 km/h."
+  },
+  {
+    "id": "boats-races-medium-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "River Round-Trip Average Speed",
+    "question": "A boat rows upstream and downstream over the same distance. If its speed in still water is 25 km/h and the current is 2 km/h, what is its average speed for the round trip?",
+    "options": [
+      "24.84 km/h",
+      "23.84 km/h",
+      "13.5 km/h",
+      "25 km/h"
+    ],
+    "answer": "24.84 km/h",
+    "answerIndex": 0,
+    "explanation": "D = 27 km/h, U = 23 km/h.\nAverage speed = (b² − s²) ÷ b = (625 − 4) ÷ 25 = 24.84 km/h.\n(Common trap: assuming current cancels out to give 25 km/h is wrong!)"
+  },
+  {
+    "id": "boats-races-medium-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Equal Distance Round Trip",
+    "question": "A boat rows 48 km downstream and returns to the starting point in 16 hr 48 min. If the stream flows at 3 km/h, what is the speed of the boat in still water?",
+    "options": [
+      "10 km/h",
+      "5 km/h",
+      "9 km/h",
+      "7 km/h"
+    ],
+    "answer": "7 km/h",
+    "answerIndex": 3,
+    "explanation": "48/(b + 3) + 48/(b − 3) = 84/5.\nChecking b = 7: 48/10 + 48/4 = 84/5 hr. Thus still-water speed = 7 km/h."
+  },
+  {
+    "id": "boats-races-medium-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 7 km/h in still water in a river flowing at 3 km/h. It takes 3 hr longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "21 km",
+      "20 km",
+      "40 km",
+      "28 km"
+    ],
+    "answer": "20 km",
+    "answerIndex": 1,
+    "explanation": "d/(7 − 3) − d/(7 + 3) = 3.\nd × 2s ÷ (b² − s²) = 3 ⇒ d = 3 × (40) ÷ 6 = 20 km."
+  },
+  {
+    "id": "boats-races-medium-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 500 m race, Varun beats Aditya by 20 m, and in the same race Aditya beats Rohan by 150 m. By how many metres does Varun beat Rohan?",
+    "options": [
+      "130 m",
+      "174 m",
+      "170 m",
+      "164 m"
+    ],
+    "answer": "164 m",
+    "answerIndex": 3,
+    "explanation": "When Varun runs 500 m, Aditya runs 480 m.\nWhen Aditya runs 500 m, Rohan runs 350 m ⇒ when Aditya runs 480 m, Rohan runs (480 × 350) ÷ 500 = 336 m.\nSo Varun beats Rohan by 500 − 336 = 164 m.\n(Common trap: simply adding 20 + 150 = 170 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 600 m race, Manish runs at 8 m/s and gives Tarun a head start of 125 m, yet still beats Tarun by 20 seconds. Find the speed of Tarun.",
+    "options": [
+      "5 m/s",
+      "6.32 m/s",
+      "6 m/s",
+      "6.33 m/s"
+    ],
+    "answer": "5 m/s",
+    "answerIndex": 0,
+    "explanation": "Manish's time = 600 ÷ 8 = 75 sec.\nTarun's time = 75 + 20 = 95 sec to run 600 − 125 = 475 m.\nSpeed of Tarun = 475 ÷ 95 = 5 m/s."
+  },
+  {
+    "id": "boats-races-medium-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Stream Speed from Mixed Trip",
+    "question": "A boat whose speed in still water is 14 km/h goes 16 km downstream and 24 km upstream in a total of 3 hours. Find the speed of the stream.",
+    "options": [
+      "2 km/h",
+      "3 km/h",
+      "4 km/h",
+      "1 km/h"
+    ],
+    "answer": "2 km/h",
+    "answerIndex": 0,
+    "explanation": "16/(14 + s) + 24/(14 − s) = 3.\nSubstituting s = 2: 16/16 + 24/12 = 1 + 2 = 3 hr. Hence stream speed = 2 km/h."
+  },
+  {
+    "id": "boats-races-medium-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream − Downstream Time Diff",
+    "question": "A boat travels at 17 km/h in still water in a river flowing at 3 km/h. It takes 1 hr 30 min longer to row a certain distance upstream than downstream. Find that distance.",
+    "options": [
+      "70 km",
+      "78 km",
+      "25.5 km",
+      "140 km"
+    ],
+    "answer": "70 km",
+    "answerIndex": 0,
+    "explanation": "d/(17 − 3) − d/(17 + 3) = 3/2.\nd × 2s ÷ (b² − s²) = 3/2 ⇒ d = 3/2 × (280) ÷ 6 = 70 km."
+  },
+  {
+    "id": "boats-races-medium-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Dead Heat Head-Start",
+    "question": "Pooja runs at 15 m/s and Abhishek runs at 6 m/s. In a 400 m race, how much head start (in metres) must Pooja give Abhishek so that the race ends in a dead heat?",
+    "options": [
+      "120 m",
+      "260 m",
+      "240 m",
+      "160 m"
+    ],
+    "answer": "240 m",
+    "answerIndex": 2,
+    "explanation": "Pooja finishes in 400 ÷ 15 = 80/3 sec.\nIn 80/3 sec, Abhishek runs 6 × 80/3 = 160 m.\nHead start = 400 − 160 = 240 m."
+  },
+  {
+    "id": "boats-races-medium-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Chain Race (A → B → C)",
+    "question": "In a 1000 m race, Omkar beats Swati by 150 m, and in the same race Swati beats Ritu by 80 m. By how many metres does Omkar beat Ritu?",
+    "options": [
+      "70 m",
+      "230 m",
+      "218 m",
+      "228 m"
+    ],
+    "answer": "218 m",
+    "answerIndex": 2,
+    "explanation": "When Omkar runs 1000 m, Swati runs 850 m.\nWhen Swati runs 1000 m, Ritu runs 920 m ⇒ when Swati runs 850 m, Ritu runs (850 × 920) ÷ 1000 = 782 m.\nSo Omkar beats Ritu by 1000 − 782 = 218 m.\n(Common trap: simply adding 150 + 80 = 230 m is incorrect!)"
+  },
+  {
+    "id": "boats-races-medium-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Race Start in Distance & Time",
+    "question": "In a 600 m race, Simran runs at 8 m/s and gives Harsh a head start of 255 m, yet still beats Harsh by 40 seconds. Find the speed of Harsh.",
+    "options": [
+      "3 m/s",
+      "5.22 m/s",
+      "4.6 m/s",
+      "4 m/s"
+    ],
+    "answer": "3 m/s",
+    "answerIndex": 0,
+    "explanation": "Simran's time = 600 ÷ 8 = 75 sec.\nHarsh's time = 75 + 40 = 115 sec to run 600 − 255 = 345 m.\nSpeed of Harsh = 345 ÷ 115 = 3 m/s."
+  },
+  {
+    "id": "boats-races-medium-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Circular Race (2 Runners)",
+    "question": "Nikhil and Siddharth run around a 900 m circular track starting together from the same point at 15 m/s and 10 m/s in opposite directions. After how long will they meet for the first time?",
+    "options": [
+      "36 sec",
+      "3 min",
+      "1 min 6 sec",
+      "15 sec"
+    ],
+    "answer": "36 sec",
+    "answerIndex": 0,
+    "explanation": "Relative speed = 15 + 10 = 25 m/s.\nTime to first meeting = 900 ÷ 25 = 36 sec = 36 sec."
+  },
+  {
+    "id": "boats-races-medium-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Boats & Streams, Races",
+    "difficulty": "medium",
+    "subtopic": "Upstream : Downstream Time Ratio",
+    "question": "In a stream flowing at 1 km/h, a boat takes 4/3 times as long to go upstream as downstream over the same distance. What is the boat's speed in still water?",
+    "options": [
+      "8 km/h",
+      "6 km/h",
+      "4 km/h",
+      "7 km/h"
+    ],
+    "answer": "7 km/h",
+    "answerIndex": 3,
+    "explanation": "(b + 1) ÷ (b − 1) = 4/3 ⇒ b : s = 7 : 1.\nSince s = 1 km/h, b = 1 × 7/1 = 7 km/h."
+  }
+]

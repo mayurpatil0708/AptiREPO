@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "number-system-hard-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 22¹⁸⁸² is divided by 25.",
+    "options": [
+      "12",
+      "10",
+      "11",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Since GCD(22, 25) = 1 and φ(25) = 20, Euler's theorem gives 22²⁰ ≡ 1 (mod 25). Here 1882 ≡ 2 (mod 20), so 22¹⁸⁸² ≡ 22² ≡ 9 (mod 25)."
+  },
+  {
+    "id": "number-system-hard-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 13²⁰⁵.",
+    "options": [
+      "13",
+      "93",
+      "03",
+      "83"
+    ],
+    "answer": "93",
+    "answerIndex": 1,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 13²⁰⁵ ≡ 1 (mod 4) and 13²⁰⁵ ≡ 18 (mod 25, using φ(25)=20 → exponent 5). Combining by CRT gives 93 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "What is the highest power of 6 that divides 154! exactly?",
+    "options": [
+      "75",
+      "74",
+      "73",
+      "76"
+    ],
+    "answer": "74",
+    "answerIndex": 1,
+    "explanation": "6 = 2 × 3. Applying Legendre's formula: v_2(154!)=150 ⇒ ⌊150/1⌋=150, v_3(154!)=74 ⇒ ⌊74/1⌋=74. Taking the minimum gives 74."
+  },
+  {
+    "id": "number-system-hard-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 1, 5, and 1 when divided by 4, 7, and 9 respectively.",
+    "options": [
+      "145",
+      "82",
+      "146",
+      "173"
+    ],
+    "answer": "145",
+    "answerIndex": 0,
+    "explanation": "By the Chinese Remainder Theorem (mod 252): 145 ≡ 1 (mod 4), 145 ≡ 5 (mod 7), and 145 ≡ 1 (mod 9). Thus the least positive integer is 145."
+  },
+  {
+    "id": "number-system-hard-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 4,500 are multiples of 20?",
+    "options": [
+      "36",
+      "10",
+      "8",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Factors of 4,500 divisible by 20 correspond to factors of 4,500 ÷ 20 = 225 = 3² × 5², giving 9 factors."
+  },
+  {
+    "id": "number-system-hard-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Product of Factors",
+    "question": "If the product of all positive factors of 328 equals 328ᵏ, find the value of k.",
+    "options": [
+      "4",
+      "3.5",
+      "4.5",
+      "8"
+    ],
+    "answer": "4",
+    "answerIndex": 0,
+    "explanation": "328 = 2³ × 41 has d(328) = 8 factors. Product of all factors = N^(d/2) = 328^(8/2), so k = 4."
+  },
+  {
+    "id": "number-system-hard-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "Find the base b (b > 4) if (40)b = 52 in decimal.",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "15"
+    ],
+    "answer": "13",
+    "answerIndex": 0,
+    "explanation": "Expanding (40)₁₃ = 52 in powers of b and solving gives b = 13."
+  },
+  {
+    "id": "number-system-hard-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Evaluate: 1×2 + 2×3 + 3×4 + … + 24×25.",
+    "options": [
+      "5800",
+      "5200",
+      "5176",
+      "4900"
+    ],
+    "answer": "5200",
+    "answerIndex": 1,
+    "explanation": "Σk(k+1) = n(n+1)(n+2)/3 = 24×25×26/3 = 5,200."
+  },
+  {
+    "id": "number-system-hard-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Factorial Sum Remainder",
+    "question": "Find the remainder when (1! + 2! + 3! + … + 59!) is divided by 24.",
+    "options": [
+      "11",
+      "10",
+      "9",
+      "12"
+    ],
+    "answer": "9",
+    "answerIndex": 2,
+    "explanation": "For all k ≥ 4, 24 divides k!, so k! ≡ 0 (mod 24). Summing 1! + 2! + … + 3! mod 24 gives 9."
+  },
+  {
+    "id": "number-system-hard-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Totient Function",
+    "question": "How many positive integers less than or equal to 215 are co-prime to 215?",
+    "options": [
+      "172",
+      "168",
+      "166",
+      "170"
+    ],
+    "answer": "168",
+    "answerIndex": 1,
+    "explanation": "215 = 5 × 43. Euler's totient φ(215) = 215 × (1−1/5) × (1−1/43) = 168."
+  },
+  {
+    "id": "number-system-hard-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 4¹⁹²⁵ is divided by 37.",
+    "options": [
+      "28",
+      "30",
+      "29",
+      "31"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "Since GCD(4, 37) = 1 and φ(37) = 36, Euler's theorem gives 4³⁶ ≡ 1 (mod 37). Here 1925 ≡ 17 (mod 36), so 4¹⁹²⁵ ≡ 4¹⁷ ≡ 28 (mod 37)."
+  },
+  {
+    "id": "number-system-hard-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 23²³⁷.",
+    "options": [
+      "13",
+      "03",
+      "93",
+      "23"
+    ],
+    "answer": "03",
+    "answerIndex": 1,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 23²³⁷ ≡ 3 (mod 4) and 23²³⁷ ≡ 3 (mod 25, using φ(25)=20 → exponent 17). Combining by CRT gives 03 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "What is the highest power of 6 that divides 229! exactly?",
+    "options": [
+      "113",
+      "110",
+      "112",
+      "111"
+    ],
+    "answer": "111",
+    "answerIndex": 3,
+    "explanation": "6 = 2 × 3. Applying Legendre's formula: v_2(229!)=224 ⇒ ⌊224/1⌋=224, v_3(229!)=111 ⇒ ⌊111/1⌋=111. Taking the minimum gives 111."
+  },
+  {
+    "id": "number-system-hard-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 3, 1, and 4 when divided by 4, 7, and 9 respectively.",
+    "options": [
+      "239",
+      "211",
+      "148",
+      "212"
+    ],
+    "answer": "211",
+    "answerIndex": 1,
+    "explanation": "By the Chinese Remainder Theorem (mod 252): 211 ≡ 3 (mod 4), 211 ≡ 1 (mod 7), and 211 ≡ 4 (mod 9). Thus the least positive integer is 211."
+  },
+  {
+    "id": "number-system-hard-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 1,360,800 are perfect squares?",
+    "options": [
+      "36",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "1,360,800 = 2⁵ × 3⁵ × 5² × 7. Choose even exponents from each prime: (2+1) × (2+1) × (1+1) × (0+1) = 18."
+  },
+  {
+    "id": "number-system-hard-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Sum of Reciprocals of Factors",
+    "question": "Find the sum of the reciprocals of all positive factors of 171 (in lowest terms).",
+    "options": [
+      "349/342",
+      "171/260",
+      "691/342",
+      "260/171"
+    ],
+    "answer": "260/171",
+    "answerIndex": 3,
+    "explanation": "Sum of reciprocals of factors = σ(171) / 171. Here σ(171) = 260, so ratio = 260/171."
+  },
+  {
+    "id": "number-system-hard-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (2A)b + (55)b = (83)b hold?",
+    "options": [
+      "11",
+      "12",
+      "14",
+      "13"
+    ],
+    "answer": "12",
+    "answerIndex": 1,
+    "explanation": "Expanding in base b: (2A)b + (55)b = (83)b. Checking carries/solving the linear equation yields b = 12 (verify: 34 + 65 = 99)."
+  },
+  {
+    "id": "number-system-hard-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Evaluate: 1×2 + 2×3 + 3×4 + … + 18×19.",
+    "options": [
+      "2280",
+      "2109",
+      "2262",
+      "2622"
+    ],
+    "answer": "2280",
+    "answerIndex": 0,
+    "explanation": "Σk(k+1) = n(n+1)(n+2)/3 = 18×19×20/3 = 2,280."
+  },
+  {
+    "id": "number-system-hard-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Factorial Sum Remainder",
+    "question": "Find the remainder when (1! + 2! + 3! + … + 31!) is divided by 100.",
+    "options": [
+      "14",
+      "16",
+      "13",
+      "15"
+    ],
+    "answer": "13",
+    "answerIndex": 2,
+    "explanation": "For all k ≥ 10, 100 divides k!, so k! ≡ 0 (mod 100). Summing 1! + 2! + … + 9! mod 100 gives 13."
+  },
+  {
+    "id": "number-system-hard-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Totient Function",
+    "question": "How many positive integers less than or equal to 416 are co-prime to 416?",
+    "options": [
+      "194",
+      "196",
+      "190",
+      "192"
+    ],
+    "answer": "192",
+    "answerIndex": 3,
+    "explanation": "416 = 2⁵ × 13. Euler's totient φ(416) = 416 × (1−1/2) × (1−1/13) = 192."
+  },
+  {
+    "id": "number-system-hard-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 17¹⁴⁸⁹ is divided by 72.",
+    "options": [
+      "19",
+      "17",
+      "20",
+      "18"
+    ],
+    "answer": "17",
+    "answerIndex": 1,
+    "explanation": "Since GCD(17, 72) = 1 and φ(72) = 24, Euler's theorem gives 17²⁴ ≡ 1 (mod 72). Here 1489 ≡ 1 (mod 24), so 17¹⁴⁸⁹ ≡ 17¹ ≡ 17 (mod 72)."
+  },
+  {
+    "id": "number-system-hard-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 29¹⁵¹.",
+    "options": [
+      "19",
+      "29",
+      "39",
+      "49"
+    ],
+    "answer": "29",
+    "answerIndex": 1,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 29¹⁵¹ ≡ 1 (mod 4) and 29¹⁵¹ ≡ 4 (mod 25, using φ(25)=20 → exponent 11). Combining by CRT gives 29 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "How many trailing zeros does 82! have when expressed in base 12?",
+    "options": [
+      "42",
+      "40",
+      "38",
+      "39"
+    ],
+    "answer": "39",
+    "answerIndex": 3,
+    "explanation": "Trailing zeros of 82! in base 12 equals the highest power of 12 = 2² × 3 dividing 82!, which is 39."
+  },
+  {
+    "id": "number-system-hard-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 2, 3, and 7 when divided by 3, 5, and 8 respectively.",
+    "options": [
+      "24",
+      "17",
+      "38",
+      "23"
+    ],
+    "answer": "23",
+    "answerIndex": 3,
+    "explanation": "By the Chinese Remainder Theorem (mod 120): 23 ≡ 2 (mod 3), 23 ≡ 3 (mod 5), and 23 ≡ 7 (mod 8). Thus the least positive integer is 23."
+  },
+  {
+    "id": "number-system-hard-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 15,120 are perfect cubes?",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "5"
+    ],
+    "answer": "4",
+    "answerIndex": 1,
+    "explanation": "15,120 = 2⁴ × 3³ × 5 × 7. Choose multiples of 3 as exponents: (1+1) × (1+1) × (0+1) × (0+1) = 4."
+  },
+  {
+    "id": "number-system-hard-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Product of Factors",
+    "question": "If the product of all positive factors of 384 equals 384ᵏ, find the value of k.",
+    "options": [
+      "8",
+      "16",
+      "7.5",
+      "8.5"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "384 = 2⁷ × 3 has d(384) = 16 factors. Product of all factors = N^(d/2) = 384^(16/2), so k = 8."
+  },
+  {
+    "id": "number-system-hard-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (47)b + (59)b = (A4)b hold?",
+    "options": [
+      "14",
+      "13",
+      "11",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Expanding in base b: (47)b + (59)b = (A4)b. Checking carries/solving the linear equation yields b = 12 (verify: 55 + 69 = 124)."
+  },
+  {
+    "id": "number-system-hard-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Infinite GP (Bouncing Ball)",
+    "question": "A ball is dropped from a height of 240 m and rebounds to 3/4 of its previous height on every bounce. Find the total distance it travels before coming to rest (in m).",
+    "options": [
+      "960",
+      "1920",
+      "1440",
+      "1680"
+    ],
+    "answer": "1680",
+    "answerIndex": 3,
+    "explanation": "Total distance = 240 + 2 × 240 × (3/4) / (1 − 3/4) = 240 + 2 × 240 × 3/1 = 1680 m."
+  },
+  {
+    "id": "number-system-hard-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Factorial Sum Remainder",
+    "question": "Find the remainder when (1! + 2! + 3! + … + 112!) is divided by 30.",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "For all k ≥ 5, 30 divides k!, so k! ≡ 0 (mod 30). Summing 1! + 2! + … + 4! mod 30 gives 3."
+  },
+  {
+    "id": "number-system-hard-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Wilson's Theorem",
+    "question": "Find the remainder when 14! is divided by 17.",
+    "options": [
+      "9",
+      "11",
+      "8",
+      "10"
+    ],
+    "answer": "8",
+    "answerIndex": 2,
+    "explanation": "By Wilson's Theorem, (p−1)! ≡ −1 (mod p). For p = 17, 14! mod 17 = 8."
+  },
+  {
+    "id": "number-system-hard-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 26¹⁸⁶ is divided by 37.",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "Since GCD(26, 37) = 1 and φ(37) = 36, Euler's theorem gives 26³⁶ ≡ 1 (mod 37). Here 186 ≡ 6 (mod 36), so 26¹⁸⁶ ≡ 26⁶ ≡ 1 (mod 37)."
+  },
+  {
+    "id": "number-system-hard-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 42¹¹¹.",
+    "options": [
+      "18",
+      "98",
+      "08",
+      "28"
+    ],
+    "answer": "08",
+    "answerIndex": 2,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 42¹¹¹ ≡ 0 (mod 4) and 42¹¹¹ ≡ 8 (mod 25, using φ(25)=20 → exponent 11). Combining by CRT gives 08 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "How many trailing zeros does 115! have when expressed in base 12?",
+    "options": [
+      "55",
+      "58",
+      "54",
+      "56"
+    ],
+    "answer": "55",
+    "answerIndex": 0,
+    "explanation": "Trailing zeros of 115! in base 12 equals the highest power of 12 = 2² × 3 dividing 115!, which is 55."
+  },
+  {
+    "id": "number-system-hard-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 2, 4, and 8 when divided by 5, 7, and 9 respectively.",
+    "options": [
+      "242",
+      "277",
+      "243",
+      "179"
+    ],
+    "answer": "242",
+    "answerIndex": 0,
+    "explanation": "By the Chinese Remainder Theorem (mod 315): 242 ≡ 2 (mod 5), 242 ≡ 4 (mod 7), and 242 ≡ 8 (mod 9). Thus the least positive integer is 242."
+  },
+  {
+    "id": "number-system-hard-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 79,380 are perfect squares?",
+    "options": [
+      "12",
+      "13",
+      "11",
+      "24"
+    ],
+    "answer": "12",
+    "answerIndex": 0,
+    "explanation": "79,380 = 2² × 3⁴ × 5 × 7². Choose even exponents from each prime: (1+1) × (2+1) × (0+1) × (1+1) = 12."
+  },
+  {
+    "id": "number-system-hard-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Sum of Reciprocals of Factors",
+    "question": "Find the sum of the reciprocals of all positive factors of 253 (in lowest terms).",
+    "options": [
+      "829/506",
+      "323/506",
+      "288/253",
+      "253/288"
+    ],
+    "answer": "288/253",
+    "answerIndex": 2,
+    "explanation": "Sum of reciprocals of factors = σ(253) / 253. Here σ(253) = 288, so ratio = 288/253."
+  },
+  {
+    "id": "number-system-hard-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "Find the base b (b > 8) if (28)b = 38 in decimal.",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "17"
+    ],
+    "answer": "15",
+    "answerIndex": 0,
+    "explanation": "Expanding (28)₁₅ = 38 in powers of b and solving gives b = 15."
+  },
+  {
+    "id": "number-system-hard-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Find the sum: 4³ + 5³ + … + 10³.",
+    "options": [
+      "3016",
+      "3025",
+      "2989",
+      "3053"
+    ],
+    "answer": "2989",
+    "answerIndex": 2,
+    "explanation": "Use Σm³ = [m(m+1)/2]²: (55)² − (6)² = 2,989."
+  },
+  {
+    "id": "number-system-hard-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Factorial Sum Remainder",
+    "question": "Find the remainder when (1! + 2! + 3! + … + 31!) is divided by 24.",
+    "options": [
+      "11",
+      "12",
+      "10",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "For all k ≥ 4, 24 divides k!, so k! ≡ 0 (mod 24). Summing 1! + 2! + … + 3! mod 24 gives 9."
+  },
+  {
+    "id": "number-system-hard-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Totient Function",
+    "question": "How many positive integers less than or equal to 485 are co-prime to 485?",
+    "options": [
+      "388",
+      "384",
+      "382",
+      "386"
+    ],
+    "answer": "384",
+    "answerIndex": 1,
+    "explanation": "485 = 5 × 97. Euler's totient φ(485) = 485 × (1−1/5) × (1−1/97) = 384."
+  },
+  {
+    "id": "number-system-hard-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 14¹¹³¹ is divided by 23.",
+    "options": [
+      "21",
+      "22",
+      "1",
+      "0"
+    ],
+    "answer": "21",
+    "answerIndex": 0,
+    "explanation": "Since GCD(14, 23) = 1 and φ(23) = 22, Euler's theorem gives 14²² ≡ 1 (mod 23). Here 1131 ≡ 9 (mod 22), so 14¹¹³¹ ≡ 14⁹ ≡ 21 (mod 23)."
+  },
+  {
+    "id": "number-system-hard-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 34¹⁹⁴.",
+    "options": [
+      "26",
+      "46",
+      "56",
+      "36"
+    ],
+    "answer": "36",
+    "answerIndex": 3,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 34¹⁹⁴ ≡ 0 (mod 4) and 34¹⁹⁴ ≡ 11 (mod 25, using φ(25)=20 → exponent 14). Combining by CRT gives 36 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "What is the highest power of 15 that divides 113! exactly?",
+    "options": [
+      "27",
+      "26",
+      "25",
+      "28"
+    ],
+    "answer": "26",
+    "answerIndex": 1,
+    "explanation": "15 = 3 × 5. Applying Legendre's formula: v_3(113!)=54 ⇒ ⌊54/1⌋=54, v_5(113!)=26 ⇒ ⌊26/1⌋=26. Taking the minimum gives 26."
+  },
+  {
+    "id": "number-system-hard-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 1, 1, and 3 when divided by 3, 5, and 7 respectively.",
+    "options": [
+      "32",
+      "31",
+      "46",
+      "4"
+    ],
+    "answer": "31",
+    "answerIndex": 1,
+    "explanation": "By the Chinese Remainder Theorem (mod 105): 31 ≡ 1 (mod 3), 31 ≡ 1 (mod 5), and 31 ≡ 3 (mod 7). Thus the least positive integer is 31."
+  },
+  {
+    "id": "number-system-hard-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 129,600 are perfect squares?",
+    "options": [
+      "24",
+      "25",
+      "23",
+      "48"
+    ],
+    "answer": "24",
+    "answerIndex": 0,
+    "explanation": "129,600 = 2⁶ × 3⁴ × 5². Choose even exponents from each prime: (3+1) × (2+1) × (1+1) = 24."
+  },
+  {
+    "id": "number-system-hard-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Sum of Reciprocals of Factors",
+    "question": "Find the sum of the reciprocals of all positive factors of 65 (in lowest terms).",
+    "options": [
+      "233/130",
+      "65/84",
+      "84/65",
+      "103/130"
+    ],
+    "answer": "84/65",
+    "answerIndex": 2,
+    "explanation": "Sum of reciprocals of factors = σ(65) / 65. Here σ(65) = 84, so ratio = 84/65."
+  },
+  {
+    "id": "number-system-hard-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (24)b + (55)b = (123)b hold?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "Expanding in base b: (24)b + (55)b = (123)b. Checking carries/solving the linear equation yields b = 6 (verify: 16 + 35 = 51)."
+  },
+  {
+    "id": "number-system-hard-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Find the sum: 7³ + 8³ + … + 15³.",
+    "options": [
+      "13959",
+      "14175",
+      "14400",
+      "14302"
+    ],
+    "answer": "13959",
+    "answerIndex": 0,
+    "explanation": "Use Σm³ = [m(m+1)/2]²: (120)² − (21)² = 13,959."
+  },
+  {
+    "id": "number-system-hard-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Polynomial/Power Divisibility",
+    "question": "Find the remainder when (24⁸⁵ + 39⁸⁵ + 23) is divided by 63.",
+    "options": [
+      "26",
+      "24",
+      "23",
+      "25"
+    ],
+    "answer": "23",
+    "answerIndex": 2,
+    "explanation": "For odd n = 85, aⁿ + bⁿ is always divisible by (a + b) = 63. Therefore (24⁸⁵ + 39⁸⁵ + 23) mod 63 = 23."
+  },
+  {
+    "id": "number-system-hard-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Divisibility of Factorials",
+    "question": "Find the smallest positive integer n such that n! is divisible by 7⁸.",
+    "options": [
+      "56",
+      "42",
+      "49",
+      "48"
+    ],
+    "answer": "49",
+    "answerIndex": 2,
+    "explanation": "Find smallest n with v_7(n!) ≥ 8. Testing multiples of 7: v_7(48!) = 6 < 8, while v_7(49!) = 8 ≥ 8. So n = 49."
+  },
+  {
+    "id": "number-system-hard-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 9⁶⁵⁶ is divided by 19.",
+    "options": [
+      "18",
+      "1",
+      "0",
+      "17"
+    ],
+    "answer": "17",
+    "answerIndex": 3,
+    "explanation": "Since GCD(9, 19) = 1 and φ(19) = 18, Euler's theorem gives 9¹⁸ ≡ 1 (mod 19). Here 656 ≡ 8 (mod 18), so 9⁶⁵⁶ ≡ 9⁸ ≡ 17 (mod 19)."
+  },
+  {
+    "id": "number-system-hard-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 39¹⁰³.",
+    "options": [
+      "19",
+      "39",
+      "09",
+      "29"
+    ],
+    "answer": "19",
+    "answerIndex": 0,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 39¹⁰³ ≡ 3 (mod 4) and 39¹⁰³ ≡ 19 (mod 25, using φ(25)=20 → exponent 3). Combining by CRT gives 19 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "How many trailing zeros does 100! have when expressed in base 12?",
+    "options": [
+      "48",
+      "51",
+      "47",
+      "49"
+    ],
+    "answer": "48",
+    "answerIndex": 0,
+    "explanation": "Trailing zeros of 100! in base 12 equals the highest power of 12 = 2² × 3 dividing 100!, which is 48."
+  },
+  {
+    "id": "number-system-hard-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 1, 1, and 5 when divided by 3, 5, and 7 respectively.",
+    "options": [
+      "76",
+      "61",
+      "26",
+      "62"
+    ],
+    "answer": "61",
+    "answerIndex": 1,
+    "explanation": "By the Chinese Remainder Theorem (mod 105): 61 ≡ 1 (mod 3), 61 ≡ 1 (mod 5), and 61 ≡ 5 (mod 7). Thus the least positive integer is 61."
+  },
+  {
+    "id": "number-system-hard-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 1,512,000 are perfect squares?",
+    "options": [
+      "16",
+      "32",
+      "15",
+      "17"
+    ],
+    "answer": "16",
+    "answerIndex": 0,
+    "explanation": "1,512,000 = 2⁶ × 3³ × 5³ × 7. Choose even exponents from each prime: (3+1) × (1+1) × (1+1) × (0+1) = 16."
+  },
+  {
+    "id": "number-system-hard-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Sum of Reciprocals of Factors",
+    "question": "Find the sum of the reciprocals of all positive factors of 259 (in lowest terms).",
+    "options": [
+      "304/259",
+      "349/518",
+      "259/304",
+      "867/518"
+    ],
+    "answer": "304/259",
+    "answerIndex": 0,
+    "explanation": "Sum of reciprocals of factors = σ(259) / 259. Here σ(259) = 304, so ratio = 304/259."
+  },
+  {
+    "id": "number-system-hard-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "Find the base b (b > 13) if (3D)b = 58 in decimal.",
+    "options": [
+      "17",
+      "15",
+      "16",
+      "14"
+    ],
+    "answer": "15",
+    "answerIndex": 1,
+    "explanation": "Expanding (3D)₁₅ = 58 in powers of b and solving gives b = 15."
+  },
+  {
+    "id": "number-system-hard-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Infinite GP (Bouncing Ball)",
+    "question": "A ball is dropped from a height of 240 m and rebounds to 2/3 of its previous height on every bounce. Find the total distance it travels before coming to rest (in m).",
+    "options": [
+      "1440",
+      "960",
+      "720",
+      "1200"
+    ],
+    "answer": "1200",
+    "answerIndex": 3,
+    "explanation": "Total distance = 240 + 2 × 240 × (2/3) / (1 − 2/3) = 240 + 2 × 240 × 2/1 = 1200 m."
+  },
+  {
+    "id": "number-system-hard-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Polynomial/Power Divisibility",
+    "question": "Find the remainder when (44⁸⁷ + 37⁸⁷ + 28) is divided by 81.",
+    "options": [
+      "28",
+      "30",
+      "31",
+      "29"
+    ],
+    "answer": "28",
+    "answerIndex": 0,
+    "explanation": "For odd n = 87, aⁿ + bⁿ is always divisible by (a + b) = 81. Therefore (44⁸⁷ + 37⁸⁷ + 28) mod 81 = 28."
+  },
+  {
+    "id": "number-system-hard-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Wilson's Theorem",
+    "question": "Find the remainder when 27! is divided by 29.",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": "1",
+    "answerIndex": 1,
+    "explanation": "By Wilson's Theorem, (p−1)! ≡ −1 (mod p). For p = 29, 27! mod 29 = 1."
+  },
+  {
+    "id": "number-system-hard-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 28¹⁴¹⁰ is divided by 19.",
+    "options": [
+      "14",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": "11",
+    "answerIndex": 2,
+    "explanation": "Since GCD(28, 19) = 1 and φ(19) = 18, Euler's theorem gives 28¹⁸ ≡ 1 (mod 19). Here 1410 ≡ 6 (mod 18), so 28¹⁴¹⁰ ≡ 28⁶ ≡ 11 (mod 19)."
+  },
+  {
+    "id": "number-system-hard-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 24²⁶⁹.",
+    "options": [
+      "34",
+      "14",
+      "24",
+      "44"
+    ],
+    "answer": "24",
+    "answerIndex": 2,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 24²⁶⁹ ≡ 0 (mod 4) and 24²⁶⁹ ≡ 24 (mod 25, using φ(25)=20 → exponent 9). Combining by CRT gives 24 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "What is the highest power of 30 that divides 106! exactly?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "answer": "25",
+    "answerIndex": 1,
+    "explanation": "30 = 2 × 3 × 5. Applying Legendre's formula: v_2(106!)=102 ⇒ ⌊102/1⌋=102, v_3(106!)=50 ⇒ ⌊50/1⌋=50, v_5(106!)=25 ⇒ ⌊25/1⌋=25. Taking the minimum gives 25."
+  },
+  {
+    "id": "number-system-hard-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 1, 2, and 6 when divided by 3, 4, and 7 respectively.",
+    "options": [
+      "6",
+      "35",
+      "46",
+      "34"
+    ],
+    "answer": "34",
+    "answerIndex": 3,
+    "explanation": "By the Chinese Remainder Theorem (mod 84): 34 ≡ 1 (mod 3), 34 ≡ 2 (mod 4), and 34 ≡ 6 (mod 7). Thus the least positive integer is 34."
+  },
+  {
+    "id": "number-system-hard-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 2,700 are multiples of 36?",
+    "options": [
+      "7",
+      "6",
+      "36",
+      "5"
+    ],
+    "answer": "6",
+    "answerIndex": 1,
+    "explanation": "Factors of 2,700 divisible by 36 correspond to factors of 2,700 ÷ 36 = 75 = 3 × 5², giving 6 factors."
+  },
+  {
+    "id": "number-system-hard-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Product of Factors",
+    "question": "If the product of all positive factors of 508 equals 508ᵏ, find the value of k.",
+    "options": [
+      "3",
+      "3.5",
+      "6",
+      "2.5"
+    ],
+    "answer": "3",
+    "answerIndex": 0,
+    "explanation": "508 = 2² × 127 has d(508) = 6 factors. Product of all factors = N^(d/2) = 508^(6/2), so k = 3."
+  },
+  {
+    "id": "number-system-hard-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (16)b + (37)b = (54)b hold?",
+    "options": [
+      "10",
+      "8",
+      "11",
+      "9"
+    ],
+    "answer": "9",
+    "answerIndex": 3,
+    "explanation": "Expanding in base b: (16)b + (37)b = (54)b. Checking carries/solving the linear equation yields b = 9 (verify: 15 + 34 = 49)."
+  },
+  {
+    "id": "number-system-hard-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Find the sum: 13² + 14² + … + 20².",
+    "options": [
+      "1820",
+      "2870",
+      "2364",
+      "2220"
+    ],
+    "answer": "2220",
+    "answerIndex": 3,
+    "explanation": "Use Σm² = m(m+1)(2m+1)/6: S(20) − S(12) = 2,870 − 650 = 2,220."
+  },
+  {
+    "id": "number-system-hard-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Polynomial/Power Divisibility",
+    "question": "Find the remainder when (20⁴¹ + 28⁴¹ + 42) is divided by 48.",
+    "options": [
+      "43",
+      "45",
+      "42",
+      "44"
+    ],
+    "answer": "42",
+    "answerIndex": 2,
+    "explanation": "For odd n = 41, aⁿ + bⁿ is always divisible by (a + b) = 48. Therefore (20⁴¹ + 28⁴¹ + 42) mod 48 = 42."
+  },
+  {
+    "id": "number-system-hard-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Totient Function",
+    "question": "How many positive integers less than or equal to 257 are co-prime to 257?",
+    "options": [
+      "260",
+      "254",
+      "256",
+      "258"
+    ],
+    "answer": "256",
+    "answerIndex": 2,
+    "explanation": "257 = 257. Euler's totient φ(257) = 257 × (1−1/257) = 256."
+  },
+  {
+    "id": "number-system-hard-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 27¹⁴⁹¹ is divided by 41.",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": "3",
+    "answerIndex": 1,
+    "explanation": "Since GCD(27, 41) = 1 and φ(41) = 40, Euler's theorem gives 27⁴⁰ ≡ 1 (mod 41). Here 1491 ≡ 11 (mod 40), so 27¹⁴⁹¹ ≡ 27¹¹ ≡ 3 (mod 41)."
+  },
+  {
+    "id": "number-system-hard-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 29⁶⁷.",
+    "options": [
+      "19",
+      "29",
+      "99",
+      "09"
+    ],
+    "answer": "09",
+    "answerIndex": 3,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 29⁶⁷ ≡ 1 (mod 4) and 29⁶⁷ ≡ 9 (mod 25, using φ(25)=20 → exponent 7). Combining by CRT gives 09 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "What is the highest power of 72 that divides 119! exactly?",
+    "options": [
+      "29",
+      "30",
+      "28",
+      "27"
+    ],
+    "answer": "28",
+    "answerIndex": 2,
+    "explanation": "72 = 2³ × 3². Applying Legendre's formula: v_2(119!)=113 ⇒ ⌊113/3⌋=37, v_3(119!)=57 ⇒ ⌊57/2⌋=28. Taking the minimum gives 28."
+  },
+  {
+    "id": "number-system-hard-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 1, 1, and 7 when divided by 4, 7, and 9 respectively.",
+    "options": [
+      "170",
+      "169",
+      "197",
+      "106"
+    ],
+    "answer": "169",
+    "answerIndex": 1,
+    "explanation": "By the Chinese Remainder Theorem (mod 252): 169 ≡ 1 (mod 4), 169 ≡ 1 (mod 7), and 169 ≡ 7 (mod 9). Thus the least positive integer is 169."
+  },
+  {
+    "id": "number-system-hard-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 34,020 are perfect squares?",
+    "options": [
+      "5",
+      "12",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "answerIndex": 2,
+    "explanation": "34,020 = 2² × 3⁵ × 5 × 7. Choose even exponents from each prime: (1+1) × (2+1) × (0+1) × (0+1) = 6."
+  },
+  {
+    "id": "number-system-hard-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Sum of Reciprocals of Factors",
+    "question": "Find the sum of the reciprocals of all positive factors of 73 (in lowest terms).",
+    "options": [
+      "74/73",
+      "73/74",
+      "221/146",
+      "75/146"
+    ],
+    "answer": "74/73",
+    "answerIndex": 0,
+    "explanation": "Sum of reciprocals of factors = σ(73) / 73. Here σ(73) = 74, so ratio = 74/73."
+  },
+  {
+    "id": "number-system-hard-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (2E)b + (3C)b = (6B)b hold?",
+    "options": [
+      "17",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "answerIndex": 2,
+    "explanation": "Expanding in base b: (2E)b + (3C)b = (6B)b. Checking carries/solving the linear equation yields b = 15 (verify: 44 + 57 = 101)."
+  },
+  {
+    "id": "number-system-hard-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Find the sum: 4² + 5² + … + 21².",
+    "options": [
+      "2856",
+      "3297",
+      "3306",
+      "3311"
+    ],
+    "answer": "3297",
+    "answerIndex": 1,
+    "explanation": "Use Σm² = m(m+1)(2m+1)/6: S(21) − S(3) = 3,311 − 14 = 3,297."
+  },
+  {
+    "id": "number-system-hard-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Polynomial/Power Divisibility",
+    "question": "Find the remainder when (38³⁵ + 19³⁵ + 18) is divided by 57.",
+    "options": [
+      "19",
+      "20",
+      "18",
+      "21"
+    ],
+    "answer": "18",
+    "answerIndex": 2,
+    "explanation": "For odd n = 35, aⁿ + bⁿ is always divisible by (a + b) = 57. Therefore (38³⁵ + 19³⁵ + 18) mod 57 = 18."
+  },
+  {
+    "id": "number-system-hard-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Divisibility of Factorials",
+    "question": "Find the smallest positive integer n such that n! is divisible by 5⁹.",
+    "options": [
+      "45",
+      "39",
+      "35",
+      "40"
+    ],
+    "answer": "40",
+    "answerIndex": 3,
+    "explanation": "Find smallest n with v_5(n!) ≥ 9. Testing multiples of 5: v_5(39!) = 8 < 9, while v_5(40!) = 9 ≥ 9. So n = 40."
+  },
+  {
+    "id": "number-system-hard-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 27¹⁸⁸⁹ is divided by 19.",
+    "options": [
+      "14",
+      "13",
+      "15",
+      "12"
+    ],
+    "answer": "12",
+    "answerIndex": 3,
+    "explanation": "Since GCD(27, 19) = 1 and φ(19) = 18, Euler's theorem gives 27¹⁸ ≡ 1 (mod 19). Here 1889 ≡ 17 (mod 18), so 27¹⁸⁸⁹ ≡ 27¹⁷ ≡ 12 (mod 19)."
+  },
+  {
+    "id": "number-system-hard-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 19²⁶⁰.",
+    "options": [
+      "91",
+      "21",
+      "01",
+      "11"
+    ],
+    "answer": "01",
+    "answerIndex": 2,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 19²⁶⁰ ≡ 1 (mod 4) and 19²⁶⁰ ≡ 1 (mod 25, using φ(25)=20 → exponent 0). Combining by CRT gives 01 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "How many trailing zeros does 150! have when expressed in base 6?",
+    "options": [
+      "72",
+      "73",
+      "75",
+      "71"
+    ],
+    "answer": "72",
+    "answerIndex": 0,
+    "explanation": "Trailing zeros of 150! in base 6 equals the highest power of 6 = 2 × 3 dividing 150!, which is 72."
+  },
+  {
+    "id": "number-system-hard-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 2, 3, and 4 when divided by 4, 7, and 9 respectively.",
+    "options": [
+      "31",
+      "122",
+      "95",
+      "94"
+    ],
+    "answer": "94",
+    "answerIndex": 3,
+    "explanation": "By the Chinese Remainder Theorem (mod 252): 94 ≡ 2 (mod 4), 94 ≡ 3 (mod 7), and 94 ≡ 4 (mod 9). Thus the least positive integer is 94."
+  },
+  {
+    "id": "number-system-hard-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 37,800 are perfect squares?",
+    "options": [
+      "8",
+      "16",
+      "7",
+      "9"
+    ],
+    "answer": "8",
+    "answerIndex": 0,
+    "explanation": "37,800 = 2³ × 3³ × 5² × 7. Choose even exponents from each prime: (1+1) × (1+1) × (1+1) × (0+1) = 8."
+  },
+  {
+    "id": "number-system-hard-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Sum of Reciprocals of Factors",
+    "question": "Find the sum of the reciprocals of all positive factors of 311 (in lowest terms).",
+    "options": [
+      "935/622",
+      "312/311",
+      "311/312",
+      "313/622"
+    ],
+    "answer": "312/311",
+    "answerIndex": 1,
+    "explanation": "Sum of reciprocals of factors = σ(311) / 311. Here σ(311) = 312, so ratio = 312/311."
+  },
+  {
+    "id": "number-system-hard-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (35)b + (4A)b = (80)b hold?",
+    "options": [
+      "14",
+      "17",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "answerIndex": 2,
+    "explanation": "Expanding in base b: (35)b + (4A)b = (80)b. Checking carries/solving the linear equation yields b = 15 (verify: 50 + 70 = 120)."
+  },
+  {
+    "id": "number-system-hard-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Find the sum: 10² + 11² + … + 14².",
+    "options": [
+      "534",
+      "730",
+      "1015",
+      "811"
+    ],
+    "answer": "730",
+    "answerIndex": 1,
+    "explanation": "Use Σm² = m(m+1)(2m+1)/6: S(14) − S(9) = 1,015 − 285 = 730."
+  },
+  {
+    "id": "number-system-hard-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Polynomial/Power Divisibility",
+    "question": "Find the remainder when (34⁷⁹ + 38⁷⁹ + 46) is divided by 72.",
+    "options": [
+      "49",
+      "48",
+      "46",
+      "47"
+    ],
+    "answer": "46",
+    "answerIndex": 2,
+    "explanation": "For odd n = 79, aⁿ + bⁿ is always divisible by (a + b) = 72. Therefore (34⁷⁹ + 38⁷⁹ + 46) mod 72 = 46."
+  },
+  {
+    "id": "number-system-hard-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Totient Function",
+    "question": "How many positive integers less than or equal to 333 are co-prime to 333?",
+    "options": [
+      "214",
+      "216",
+      "218",
+      "220"
+    ],
+    "answer": "216",
+    "answerIndex": 1,
+    "explanation": "333 = 3² × 37. Euler's totient φ(333) = 333 × (1−1/3) × (1−1/37) = 216."
+  },
+  {
+    "id": "number-system-hard-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Euler's Theorem / Fermat's Little Theorem",
+    "question": "Find the remainder when 17⁸⁴² is divided by 23.",
+    "options": [
+      "13",
+      "12",
+      "15",
+      "14"
+    ],
+    "answer": "12",
+    "answerIndex": 1,
+    "explanation": "Since GCD(17, 23) = 1 and φ(23) = 22, Euler's theorem gives 17²² ≡ 1 (mod 23). Here 842 ≡ 6 (mod 22), so 17⁸⁴² ≡ 17⁶ ≡ 12 (mod 23)."
+  },
+  {
+    "id": "number-system-hard-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Last Two Digits of Powers",
+    "question": "Find the last two digits of 29²²².",
+    "options": [
+      "51",
+      "41",
+      "31",
+      "61"
+    ],
+    "answer": "41",
+    "answerIndex": 1,
+    "explanation": "Evaluate mod 4 and mod 25 separately (since 100 = 4 × 25): 29²²² ≡ 1 (mod 4) and 29²²² ≡ 16 (mod 25, using φ(25)=20 → exponent 2). Combining by CRT gives 41 (mod 100)."
+  },
+  {
+    "id": "number-system-hard-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Highest Power in Factorial",
+    "question": "What is the highest power of 15 that divides 307! exactly?",
+    "options": [
+      "76",
+      "77",
+      "74",
+      "75"
+    ],
+    "answer": "75",
+    "answerIndex": 3,
+    "explanation": "15 = 3 × 5. Applying Legendre's formula: v_3(307!)=151 ⇒ ⌊151/1⌋=151, v_5(307!)=75 ⇒ ⌊75/1⌋=75. Taking the minimum gives 75."
+  },
+  {
+    "id": "number-system-hard-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Chinese Remainder Theorem",
+    "question": "Find the smallest positive integer that leaves remainders 1, 3, and 6 when divided by 3, 4, and 7 respectively.",
+    "options": [
+      "56",
+      "55",
+      "27",
+      "67"
+    ],
+    "answer": "55",
+    "answerIndex": 1,
+    "explanation": "By the Chinese Remainder Theorem (mod 84): 55 ≡ 1 (mod 3), 55 ≡ 3 (mod 4), and 55 ≡ 6 (mod 7). Thus the least positive integer is 55."
+  },
+  {
+    "id": "number-system-hard-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Factors Count",
+    "question": "How many positive factors of 952,560 are multiples of 6?",
+    "options": [
+      "180",
+      "119",
+      "121",
+      "120"
+    ],
+    "answer": "120",
+    "answerIndex": 3,
+    "explanation": "Factors of 952,560 divisible by 6 correspond to factors of 952,560 ÷ 6 = 158,760 = 2³ × 3⁴ × 5 × 7², giving 120 factors."
+  },
+  {
+    "id": "number-system-hard-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Product of Factors",
+    "question": "If the product of all positive factors of 263 equals 263ᵏ, find the value of k.",
+    "options": [
+      "1",
+      "1.5",
+      "2",
+      "0.5"
+    ],
+    "answer": "1",
+    "answerIndex": 0,
+    "explanation": "263 = 263 has d(263) = 2 factors. Product of all factors = N^(d/2) = 263^(2/2), so k = 1."
+  },
+  {
+    "id": "number-system-hard-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Solving for Unknown Base",
+    "question": "In what number base b does (42)b + (3B)b = (80)b hold?",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "15"
+    ],
+    "answer": "13",
+    "answerIndex": 0,
+    "explanation": "Expanding in base b: (42)b + (3B)b = (80)b. Checking carries/solving the linear equation yields b = 13 (verify: 54 + 50 = 104)."
+  },
+  {
+    "id": "number-system-hard-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Special Series Sum",
+    "question": "Find the sum: 5³ + 6³ + … + 13³.",
+    "options": [
+      "8245",
+      "8181",
+      "8306",
+      "8281"
+    ],
+    "answer": "8181",
+    "answerIndex": 1,
+    "explanation": "Use Σm³ = [m(m+1)/2]²: (91)² − (10)² = 8,181."
+  },
+  {
+    "id": "number-system-hard-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Factorial Sum Remainder",
+    "question": "Find the remainder when (1! + 2! + 3! + … + 112!) is divided by 15.",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": "3",
+    "answerIndex": 3,
+    "explanation": "For all k ≥ 5, 15 divides k!, so k! ≡ 0 (mod 15). Summing 1! + 2! + … + 4! mod 15 gives 3."
+  },
+  {
+    "id": "number-system-hard-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "hard",
+    "subtopic": "Divisibility of Factorials",
+    "question": "Find the smallest positive integer n such that n! is divisible by 2⁸.",
+    "options": [
+      "10",
+      "9",
+      "8",
+      "12"
+    ],
+    "answer": "10",
+    "answerIndex": 0,
+    "explanation": "Find smallest n with v_2(n!) ≥ 8. Testing multiples of 2: v_2(9!) = 7 < 8, while v_2(10!) = 8 ≥ 8. So n = 10."
+  }
+]

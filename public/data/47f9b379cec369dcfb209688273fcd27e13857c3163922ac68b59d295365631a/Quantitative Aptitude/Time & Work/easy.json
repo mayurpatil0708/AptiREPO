@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "time-work-easy-001",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Aishwarya can complete a task in 24 days and Amit can complete it in 15 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "9 days",
+      "19 1/2 days",
+      "39 days",
+      "9 3/13 days"
+    ],
+    "answer": "9 3/13 days",
+    "answerIndex": 3,
+    "explanation": "Assume total work = LCM(24, 15) = 120 units.\nAishwarya's rate = 5 units/day; Amit's rate = 8 units/day.\nCombined rate = 13 units/day → Time = 120 ÷ 13 = 9 3/13 days."
+  },
+  {
+    "id": "time-work-easy-002",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Sameer, Manish, and Chetan can finish a project alone in 12, 24, and 36 days respectively. How many days will they take working together?",
+    "options": [
+      "8 6/11 days",
+      "7 6/11 days",
+      "6 6/11 days",
+      "24 days"
+    ],
+    "answer": "6 6/11 days",
+    "answerIndex": 2,
+    "explanation": "Total work = LCM(12, 24, 36) = 72 units.\nDaily rates: 6, 3, 2 → Combined = 11 units/day.\nTime = 72 ÷ 11 = 6 6/11 days."
+  },
+  {
+    "id": "time-work-easy-003",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Tushar and Varun together can finish a job in 17 days. If Tushar alone takes 18 days, how many days will Varun alone take?",
+    "options": [
+      "1 day",
+      "310 days",
+      "35 days",
+      "306 days"
+    ],
+    "answer": "306 days",
+    "answerIndex": 3,
+    "explanation": "Varun's 1-day work = 1/17 − 1/18 = 1/306.\nSo Varun alone takes 306 days."
+  },
+  {
+    "id": "time-work-easy-004",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 20 workers can assemble servers in 25 days, how many days will 5 workers take at the same rate?",
+    "options": [
+      "6.2 days",
+      "102 days",
+      "98 days",
+      "100 days"
+    ],
+    "answer": "100 days",
+    "answerIndex": 3,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 20 × 25 = 5 × D2 ⇒ D2 = 500 ÷ 5 = 100 days."
+  },
+  {
+    "id": "time-work-easy-005",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Meera can do a piece of work in 27 days and Siddharth in 19 days. They work together for 6 days. What fraction of the work is left?",
+    "options": [
+      "1/46",
+      "79/171",
+      "961/1710",
+      "92/171"
+    ],
+    "answer": "79/171",
+    "answerIndex": 1,
+    "explanation": "Work done in 6 days = 6 × (1/27 + 1/19) = 92/171.\nRemaining work = 1 − 92/171 = 79/171."
+  },
+  {
+    "id": "time-work-easy-006",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Rohan is 4 times as efficient as Amit. If Amit alone takes 36 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "9 days",
+      "22 1/2 days",
+      "6 days",
+      "7 1/5 days"
+    ],
+    "answer": "7 1/5 days",
+    "answerIndex": 3,
+    "explanation": "Rohan alone takes 36/4 = 9 days.\nTogether = (9 × 36) ÷ (9 + 36) = 7 1/5 days."
+  },
+  {
+    "id": "time-work-easy-007",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Swati can finish a job in 7 days and Bhavna in 14 days. They work together to complete it for ₹1,335. What is Swati's share?",
+    "options": [
+      "₹445",
+      "₹890",
+      "₹667",
+      "₹1,335"
+    ],
+    "answer": "₹890",
+    "answerIndex": 1,
+    "explanation": "Wages split by efficiency ratio = 1/7 : 1/14 = 14 : 7 = 2 : 1.\nSwati's share = ₹1,335 × 2 ÷ 3 = ₹890."
+  },
+  {
+    "id": "time-work-easy-008",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Aditi finishes 2/9 of a project in 8 days. At the same pace, how many days are needed for the entire project?",
+    "options": [
+      "28 days",
+      "40 days",
+      "2 days",
+      "36 days"
+    ],
+    "answer": "36 days",
+    "answerIndex": 3,
+    "explanation": "Total days = 8 × 9/2 = 36 days."
+  },
+  {
+    "id": "time-work-easy-009",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Shruti can complete a task in 16 days and Yash can complete it in 26 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "9 19/21 days",
+      "10 days",
+      "42 days",
+      "21 days"
+    ],
+    "answer": "9 19/21 days",
+    "answerIndex": 0,
+    "explanation": "Assume total work = LCM(16, 26) = 208 units.\nShruti's rate = 13 units/day; Yash's rate = 8 units/day.\nCombined rate = 21 units/day → Time = 208 ÷ 21 = 9 19/21 days."
+  },
+  {
+    "id": "time-work-easy-010",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Mansi, Anjali, and Pankaj can finish a project alone in 18, 24, and 36 days respectively. How many days will they take working together?",
+    "options": [
+      "26 days",
+      "9 days",
+      "8 days",
+      "10 days"
+    ],
+    "answer": "8 days",
+    "answerIndex": 2,
+    "explanation": "Total work = LCM(18, 24, 36) = 72 units.\nDaily rates: 4, 3, 2 → Combined = 9 units/day.\nTime = 72 ÷ 9 = 8 days."
+  },
+  {
+    "id": "time-work-easy-011",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Divya and Kunal together can finish a job in 6 days. If Divya alone takes 9 days, how many days will Kunal alone take?",
+    "options": [
+      "15 days",
+      "22 days",
+      "3 days",
+      "18 days"
+    ],
+    "answer": "18 days",
+    "answerIndex": 3,
+    "explanation": "Kunal's 1-day work = 1/6 − 1/9 = 1/18.\nSo Kunal alone takes 18 days."
+  },
+  {
+    "id": "time-work-easy-012",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 23 workers can assemble servers in 10 days, how many days will 5 workers take at the same rate?",
+    "options": [
+      "2.2 days",
+      "44 days",
+      "48 days",
+      "46 days"
+    ],
+    "answer": "46 days",
+    "answerIndex": 3,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 23 × 10 = 5 × D2 ⇒ D2 = 230 ÷ 5 = 46 days."
+  },
+  {
+    "id": "time-work-easy-013",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Abhishek can do a piece of work in 28 days and Kiran in 20 days. They work together for 5 days. What fraction of the work is left?",
+    "options": [
+      "4/7",
+      "47/70",
+      "3/7",
+      "1/48"
+    ],
+    "answer": "4/7",
+    "answerIndex": 0,
+    "explanation": "Work done in 5 days = 5 × (1/28 + 1/20) = 3/7.\nRemaining work = 1 − 3/7 = 4/7."
+  },
+  {
+    "id": "time-work-easy-014",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Pankaj is 3 times as efficient as Vivek. If Vivek alone takes 30 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "20 days",
+      "10 days",
+      "7 1/2 days",
+      "6 days"
+    ],
+    "answer": "7 1/2 days",
+    "answerIndex": 2,
+    "explanation": "Pankaj alone takes 30/3 = 10 days.\nTogether = (10 × 30) ÷ (10 + 30) = 7 1/2 days."
+  },
+  {
+    "id": "time-work-easy-015",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Kriti can finish a job in 16 days and Pranav in 23 days. They work together to complete it for ₹9,555. What is Kriti's share?",
+    "options": [
+      "₹4,777",
+      "₹3,920",
+      "₹5,635",
+      "₹5,880"
+    ],
+    "answer": "₹5,635",
+    "answerIndex": 2,
+    "explanation": "Wages split by efficiency ratio = 1/16 : 1/23 = 23 : 16 = 23 : 16.\nKriti's share = ₹9,555 × 23 ÷ 39 = ₹5,635."
+  },
+  {
+    "id": "time-work-easy-016",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Suresh can complete a task in 30 days and Deepak can complete it in 25 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "27 1/2 days",
+      "5 days",
+      "13 7/11 days",
+      "55 days"
+    ],
+    "answer": "13 7/11 days",
+    "answerIndex": 2,
+    "explanation": "Assume total work = LCM(30, 25) = 150 units.\nSuresh's rate = 5 units/day; Deepak's rate = 6 units/day.\nCombined rate = 11 units/day → Time = 150 ÷ 11 = 13 7/11 days."
+  },
+  {
+    "id": "time-work-easy-017",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Omkar, Saurabh, and Deepak can finish a project alone in 12, 20, and 30 days respectively. How many days will they take working together?",
+    "options": [
+      "8 days",
+      "20 2/3 days",
+      "6 days",
+      "7 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 2,
+    "explanation": "Total work = LCM(12, 20, 30) = 60 units.\nDaily rates: 5, 3, 2 → Combined = 10 units/day.\nTime = 60 ÷ 10 = 6 days."
+  },
+  {
+    "id": "time-work-easy-018",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Gaurav and Amit together can finish a job in 6 days. If Gaurav alone takes 10 days, how many days will Amit alone take?",
+    "options": [
+      "19 days",
+      "16 days",
+      "15 days",
+      "4 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 2,
+    "explanation": "Amit's 1-day work = 1/6 − 1/10 = 1/15.\nSo Amit alone takes 15 days."
+  },
+  {
+    "id": "time-work-easy-019",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 8 workers can lay cables in 25 days, how many days will 4 workers take at the same rate?",
+    "options": [
+      "50 days",
+      "12.5 days",
+      "52 days",
+      "48 days"
+    ],
+    "answer": "50 days",
+    "answerIndex": 0,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 8 × 25 = 4 × D2 ⇒ D2 = 200 ÷ 4 = 50 days."
+  },
+  {
+    "id": "time-work-easy-020",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Aarav can do a piece of work in 26 days and Simran in 19 days. They work together for 7 days. What fraction of the work is left?",
+    "options": [
+      "1/45",
+      "571/1235",
+      "315/494",
+      "179/494"
+    ],
+    "answer": "179/494",
+    "answerIndex": 3,
+    "explanation": "Work done in 7 days = 7 × (1/26 + 1/19) = 315/494.\nRemaining work = 1 − 315/494 = 179/494."
+  },
+  {
+    "id": "time-work-easy-021",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Siddharth is 3 times as efficient as Aishwarya. If Aishwarya alone takes 36 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "24 days",
+      "12 days",
+      "7 1/5 days",
+      "9 days"
+    ],
+    "answer": "9 days",
+    "answerIndex": 3,
+    "explanation": "Siddharth alone takes 36/3 = 12 days.\nTogether = (12 × 36) ÷ (12 + 36) = 9 days."
+  },
+  {
+    "id": "time-work-easy-022",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Shreya can finish a job in 6 days and Aishwarya in 16 days. They work together to complete it for ₹6,545. What is Shreya's share?",
+    "options": [
+      "₹3,272",
+      "₹1,785",
+      "₹5,355",
+      "₹4,760"
+    ],
+    "answer": "₹4,760",
+    "answerIndex": 3,
+    "explanation": "Wages split by efficiency ratio = 1/6 : 1/16 = 16 : 6 = 8 : 3.\nShreya's share = ₹6,545 × 8 ÷ 11 = ₹4,760."
+  },
+  {
+    "id": "time-work-easy-023",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Kunal finishes 3/10 of a project in 9 days. At the same pace, how many days are needed for the entire project?",
+    "options": [
+      "3 days",
+      "30 days",
+      "33 days",
+      "21 days"
+    ],
+    "answer": "30 days",
+    "answerIndex": 1,
+    "explanation": "Total days = 9 × 10/3 = 30 days."
+  },
+  {
+    "id": "time-work-easy-024",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Ritesh can complete a task in 13 days and Neha can complete it in 15 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "2 days",
+      "28 days",
+      "6 27/28 days",
+      "14 days"
+    ],
+    "answer": "6 27/28 days",
+    "answerIndex": 2,
+    "explanation": "Assume total work = LCM(13, 15) = 195 units.\nRitesh's rate = 15 units/day; Neha's rate = 13 units/day.\nCombined rate = 28 units/day → Time = 195 ÷ 28 = 6 27/28 days."
+  },
+  {
+    "id": "time-work-easy-025",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Tanvi, Sakshi, and Abhishek can finish a project alone in 12, 24, and 36 days respectively. How many days will they take working together?",
+    "options": [
+      "6 6/11 days",
+      "24 days",
+      "7 6/11 days",
+      "8 6/11 days"
+    ],
+    "answer": "6 6/11 days",
+    "answerIndex": 0,
+    "explanation": "Total work = LCM(12, 24, 36) = 72 units.\nDaily rates: 6, 3, 2 → Combined = 11 units/day.\nTime = 72 ÷ 11 = 6 6/11 days."
+  },
+  {
+    "id": "time-work-easy-026",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Tanya and Suresh together can finish a job in 6 days. If Tanya alone takes 15 days, how many days will Suresh alone take?",
+    "options": [
+      "9 days",
+      "14 days",
+      "21 days",
+      "10 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 3,
+    "explanation": "Suresh's 1-day work = 1/6 − 1/15 = 1/10.\nSo Suresh alone takes 10 days."
+  },
+  {
+    "id": "time-work-easy-027",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 35 workers can lay cables in 30 days, how many days will 7 workers take at the same rate?",
+    "options": [
+      "152 days",
+      "150 days",
+      "6 days",
+      "148 days"
+    ],
+    "answer": "150 days",
+    "answerIndex": 1,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 35 × 30 = 7 × D2 ⇒ D2 = 1050 ÷ 7 = 150 days."
+  },
+  {
+    "id": "time-work-easy-028",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Kunal can do a piece of work in 28 days and Tanvi in 29 days. They work together for 14 days. What fraction of the work is left?",
+    "options": [
+      "1/57",
+      "1/58",
+      "57/58",
+      "17/145"
+    ],
+    "answer": "1/58",
+    "answerIndex": 1,
+    "explanation": "Work done in 14 days = 14 × (1/28 + 1/29) = 57/58.\nRemaining work = 1 − 57/58 = 1/58."
+  },
+  {
+    "id": "time-work-easy-029",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Nandini is 4 times as efficient as Siddharth and therefore takes 12 days less than Siddharth to complete a task. Working together, how long will they take?",
+    "options": [
+      "3 2/5 days",
+      "3 1/5 days",
+      "6 days",
+      "4 days"
+    ],
+    "answer": "3 1/5 days",
+    "answerIndex": 1,
+    "explanation": "Time ratio = 1:4. Difference = 3 parts = 12 days → Nandini = 4 days, Siddharth = 16 days.\nTogether = 3 1/5 days."
+  },
+  {
+    "id": "time-work-easy-030",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Akshay can finish a job in 12 days and Kunal in 16 days. They work together to complete it for ₹2,625. What is Akshay's share?",
+    "options": [
+      "₹1,312",
+      "₹1,875",
+      "₹1,125",
+      "₹1,500"
+    ],
+    "answer": "₹1,500",
+    "answerIndex": 3,
+    "explanation": "Wages split by efficiency ratio = 1/12 : 1/16 = 16 : 12 = 4 : 3.\nAkshay's share = ₹2,625 × 4 ÷ 7 = ₹1,500."
+  },
+  {
+    "id": "time-work-easy-031",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Rahul finishes 5/7 of a project in 20 days. At the same pace, how many days are needed for the entire project?",
+    "options": [
+      "8 days",
+      "28 days",
+      "32 days",
+      "14 days"
+    ],
+    "answer": "28 days",
+    "answerIndex": 1,
+    "explanation": "Total days = 20 × 7/5 = 28 days."
+  },
+  {
+    "id": "time-work-easy-032",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Ritu can complete a task in 20 days and Pranav can complete it in 12 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "7 1/2 days",
+      "16 days",
+      "8 days",
+      "32 days"
+    ],
+    "answer": "7 1/2 days",
+    "answerIndex": 0,
+    "explanation": "Assume total work = LCM(20, 12) = 60 units.\nRitu's rate = 3 units/day; Pranav's rate = 5 units/day.\nCombined rate = 8 units/day → Time = 60 ÷ 8 = 7 1/2 days."
+  },
+  {
+    "id": "time-work-easy-033",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Nandini, Sonal, and Ananya can finish a project alone in 12, 16, and 24 days respectively. How many days will they take working together?",
+    "options": [
+      "5 1/3 days",
+      "7 1/3 days",
+      "6 1/3 days",
+      "17 1/3 days"
+    ],
+    "answer": "5 1/3 days",
+    "answerIndex": 0,
+    "explanation": "Total work = LCM(12, 16, 24) = 48 units.\nDaily rates: 4, 3, 2 → Combined = 9 units/day.\nTime = 48 ÷ 9 = 5 1/3 days."
+  },
+  {
+    "id": "time-work-easy-034",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Omkar and Mansi together can finish a job in 6 days. If Omkar alone takes 42 days, how many days will Mansi alone take?",
+    "options": [
+      "11 days",
+      "48 days",
+      "36 days",
+      "7 days"
+    ],
+    "answer": "7 days",
+    "answerIndex": 3,
+    "explanation": "Mansi's 1-day work = 1/6 − 1/42 = 1/7.\nSo Mansi alone takes 7 days."
+  },
+  {
+    "id": "time-work-easy-035",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 25 workers can lay cables in 11 days, how many days will 11 workers take at the same rate?",
+    "options": [
+      "27 days",
+      "23 days",
+      "4.8 days",
+      "25 days"
+    ],
+    "answer": "25 days",
+    "answerIndex": 3,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 25 × 11 = 11 × D2 ⇒ D2 = 275 ÷ 11 = 25 days."
+  },
+  {
+    "id": "time-work-easy-036",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Siddharth can do a piece of work in 13 days and Mansi in 20 days. They work together for 2 days. What fraction of the work is left?",
+    "options": [
+      "33/130",
+      "1/33",
+      "97/130",
+      "11/13"
+    ],
+    "answer": "97/130",
+    "answerIndex": 2,
+    "explanation": "Work done in 2 days = 2 × (1/13 + 1/20) = 33/130.\nRemaining work = 1 − 33/130 = 97/130."
+  },
+  {
+    "id": "time-work-easy-037",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Mohit is 3 times as efficient as Divya. If Divya alone takes 21 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "4 1/5 days",
+      "14 days",
+      "5 1/4 days",
+      "7 days"
+    ],
+    "answer": "5 1/4 days",
+    "answerIndex": 2,
+    "explanation": "Mohit alone takes 21/3 = 7 days.\nTogether = (7 × 21) ÷ (7 + 21) = 5 1/4 days."
+  },
+  {
+    "id": "time-work-easy-038",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Dhruv can finish a job in 12 days and Dev in 16 days. They work together to complete it for ₹4,270. What is Dhruv's share?",
+    "options": [
+      "₹1,830",
+      "₹3,050",
+      "₹2,135",
+      "₹2,440"
+    ],
+    "answer": "₹2,440",
+    "answerIndex": 3,
+    "explanation": "Wages split by efficiency ratio = 1/12 : 1/16 = 16 : 12 = 4 : 3.\nDhruv's share = ₹4,270 × 4 ÷ 7 = ₹2,440."
+  },
+  {
+    "id": "time-work-easy-039",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Mansi can complete a task in 9 days and Swati can complete it in 31 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "22 days",
+      "6 39/40 days",
+      "20 days",
+      "40 days"
+    ],
+    "answer": "6 39/40 days",
+    "answerIndex": 1,
+    "explanation": "Assume total work = LCM(9, 31) = 279 units.\nMansi's rate = 31 units/day; Swati's rate = 9 units/day.\nCombined rate = 40 units/day → Time = 279 ÷ 40 = 6 39/40 days."
+  },
+  {
+    "id": "time-work-easy-040",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Karthik, Rohan, and Ritu can finish a project alone in 20, 30, and 60 days respectively. How many days will they take working together?",
+    "options": [
+      "11 days",
+      "36 2/3 days",
+      "10 days",
+      "12 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 2,
+    "explanation": "Total work = LCM(20, 30, 60) = 60 units.\nDaily rates: 3, 2, 1 → Combined = 6 units/day.\nTime = 60 ÷ 6 = 10 days."
+  },
+  {
+    "id": "time-work-easy-041",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Suresh and Swati together can finish a job in 15 days. If Suresh alone takes 60 days, how many days will Swati alone take?",
+    "options": [
+      "24 days",
+      "20 days",
+      "45 days",
+      "75 days"
+    ],
+    "answer": "20 days",
+    "answerIndex": 1,
+    "explanation": "Swati's 1-day work = 1/15 − 1/60 = 1/20.\nSo Swati alone takes 20 days."
+  },
+  {
+    "id": "time-work-easy-042",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 35 workers can dig a trench in 22 days, how many days will 10 workers take at the same rate?",
+    "options": [
+      "6.3 days",
+      "77 days",
+      "75 days",
+      "79 days"
+    ],
+    "answer": "77 days",
+    "answerIndex": 1,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 35 × 22 = 10 × D2 ⇒ D2 = 770 ÷ 10 = 77 days."
+  },
+  {
+    "id": "time-work-easy-043",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Yash can do a piece of work in 19 days and Nisha in 16 days. They work together for 2 days. What fraction of the work is left?",
+    "options": [
+      "661/760",
+      "117/152",
+      "1/35",
+      "35/152"
+    ],
+    "answer": "117/152",
+    "answerIndex": 1,
+    "explanation": "Work done in 2 days = 2 × (1/19 + 1/16) = 35/152.\nRemaining work = 1 − 35/152 = 117/152."
+  },
+  {
+    "id": "time-work-easy-044",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Nikhil is 3 times as efficient as Vivek and therefore takes 18 days less than Vivek to complete a task. Working together, how long will they take?",
+    "options": [
+      "6 1/2 days",
+      "6 3/4 days",
+      "7 days",
+      "9 days"
+    ],
+    "answer": "6 3/4 days",
+    "answerIndex": 1,
+    "explanation": "Time ratio = 1:3. Difference = 2 parts = 18 days → Nikhil = 9 days, Vivek = 27 days.\nTogether = 6 3/4 days."
+  },
+  {
+    "id": "time-work-easy-045",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Amit can finish a job in 10 days and Omkar in 15 days. They work together to complete it for ₹4,200. What is Amit's share?",
+    "options": [
+      "₹1,680",
+      "₹3,360",
+      "₹2,100",
+      "₹2,520"
+    ],
+    "answer": "₹2,520",
+    "answerIndex": 3,
+    "explanation": "Wages split by efficiency ratio = 1/10 : 1/15 = 15 : 10 = 3 : 2.\nAmit's share = ₹4,200 × 3 ÷ 5 = ₹2,520."
+  },
+  {
+    "id": "time-work-easy-046",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Mansi finishes 5/7 of a project in 25 days. At the same pace, how many days are needed for the entire project?",
+    "options": [
+      "35 days",
+      "40 days",
+      "10 days",
+      "18 days"
+    ],
+    "answer": "35 days",
+    "answerIndex": 0,
+    "explanation": "Total days = 25 × 7/5 = 35 days."
+  },
+  {
+    "id": "time-work-easy-047",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Divya can complete a task in 26 days and Harsh can complete it in 14 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "9 1/10 days",
+      "20 days",
+      "12 days",
+      "40 days"
+    ],
+    "answer": "9 1/10 days",
+    "answerIndex": 0,
+    "explanation": "Assume total work = LCM(26, 14) = 182 units.\nDivya's rate = 7 units/day; Harsh's rate = 13 units/day.\nCombined rate = 20 units/day → Time = 182 ÷ 20 = 9 1/10 days."
+  },
+  {
+    "id": "time-work-easy-048",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Chetan, Ritu, and Suresh can finish a project alone in 30, 40, and 120 days respectively. How many days will they take working together?",
+    "options": [
+      "17 days",
+      "16 days",
+      "15 days",
+      "63 1/3 days"
+    ],
+    "answer": "15 days",
+    "answerIndex": 2,
+    "explanation": "Total work = LCM(30, 40, 120) = 120 units.\nDaily rates: 4, 3, 1 → Combined = 8 units/day.\nTime = 120 ÷ 8 = 15 days."
+  },
+  {
+    "id": "time-work-easy-049",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Riya and Tushar together can finish a job in 18 days. If Riya alone takes 45 days, how many days will Tushar alone take?",
+    "options": [
+      "34 days",
+      "63 days",
+      "27 days",
+      "30 days"
+    ],
+    "answer": "30 days",
+    "answerIndex": 3,
+    "explanation": "Tushar's 1-day work = 1/18 − 1/45 = 1/30.\nSo Tushar alone takes 30 days."
+  },
+  {
+    "id": "time-work-easy-050",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 23 workers can paint a hall in 18 days, how many days will 9 workers take at the same rate?",
+    "options": [
+      "44 days",
+      "48 days",
+      "46 days",
+      "7 days"
+    ],
+    "answer": "46 days",
+    "answerIndex": 2,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 23 × 18 = 9 × D2 ⇒ D2 = 414 ÷ 9 = 46 days."
+  },
+  {
+    "id": "time-work-easy-051",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Kunal can do a piece of work in 16 days and Ankit in 26 days. They work together for 6 days. What fraction of the work is left?",
+    "options": [
+      "41/104",
+      "63/104",
+      "1/42",
+      "257/520"
+    ],
+    "answer": "41/104",
+    "answerIndex": 0,
+    "explanation": "Work done in 6 days = 6 × (1/16 + 1/26) = 63/104.\nRemaining work = 1 − 63/104 = 41/104."
+  },
+  {
+    "id": "time-work-easy-052",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Kavya is 3 times as efficient as Pooja. If Pooja alone takes 21 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "5 1/4 days",
+      "14 days",
+      "7 days",
+      "4 1/5 days"
+    ],
+    "answer": "5 1/4 days",
+    "answerIndex": 0,
+    "explanation": "Kavya alone takes 21/3 = 7 days.\nTogether = (7 × 21) ÷ (7 + 21) = 5 1/4 days."
+  },
+  {
+    "id": "time-work-easy-053",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Rajesh can finish a job in 9 days and Anjali in 13 days. They work together to complete it for ₹17,160. What is Rajesh's share?",
+    "options": [
+      "₹8,580",
+      "₹10,140",
+      "₹10,920",
+      "₹7,020"
+    ],
+    "answer": "₹10,140",
+    "answerIndex": 1,
+    "explanation": "Wages split by efficiency ratio = 1/9 : 1/13 = 13 : 9 = 13 : 9.\nRajesh's share = ₹17,160 × 13 ÷ 22 = ₹10,140."
+  },
+  {
+    "id": "time-work-easy-054",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Arjun completes 2/9 of a task in 8 days. How many more days will Arjun need to finish the remaining work?",
+    "options": [
+      "24 days",
+      "32 days",
+      "28 days",
+      "36 days"
+    ],
+    "answer": "28 days",
+    "answerIndex": 2,
+    "explanation": "Full work time = 8 × 9/2 = 36 days.\nRemaining days = 36 − 8 = 28 days."
+  },
+  {
+    "id": "time-work-easy-055",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Kavya can complete a task in 20 days and Manish can complete it in 14 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "8 4/17 days",
+      "6 days",
+      "34 days",
+      "17 days"
+    ],
+    "answer": "8 4/17 days",
+    "answerIndex": 0,
+    "explanation": "Assume total work = LCM(20, 14) = 140 units.\nKavya's rate = 7 units/day; Manish's rate = 10 units/day.\nCombined rate = 17 units/day → Time = 140 ÷ 17 = 8 4/17 days."
+  },
+  {
+    "id": "time-work-easy-056",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Ankit, Priya, and Manish can finish a project alone in 24, 36, and 72 days respectively. How many days will they take working together?",
+    "options": [
+      "12 days",
+      "14 days",
+      "44 days",
+      "13 days"
+    ],
+    "answer": "12 days",
+    "answerIndex": 0,
+    "explanation": "Total work = LCM(24, 36, 72) = 72 units.\nDaily rates: 3, 2, 1 → Combined = 6 units/day.\nTime = 72 ÷ 6 = 12 days."
+  },
+  {
+    "id": "time-work-easy-057",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Kavya and Anjali together can finish a job in 14 days. If Kavya alone takes 21 days, how many days will Anjali alone take?",
+    "options": [
+      "35 days",
+      "42 days",
+      "7 days",
+      "46 days"
+    ],
+    "answer": "42 days",
+    "answerIndex": 1,
+    "explanation": "Anjali's 1-day work = 1/14 − 1/21 = 1/42.\nSo Anjali alone takes 42 days."
+  },
+  {
+    "id": "time-work-easy-058",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 16 workers can build a wall in 12 days, how many days will 48 workers take at the same rate?",
+    "options": [
+      "2 days",
+      "6 days",
+      "4 days",
+      "36 days"
+    ],
+    "answer": "4 days",
+    "answerIndex": 2,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 16 × 12 = 48 × D2 ⇒ D2 = 192 ÷ 48 = 4 days."
+  },
+  {
+    "id": "time-work-easy-059",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Dhruv can do a piece of work in 18 days and Kunal in 30 days. They work together for 5 days. What fraction of the work is left?",
+    "options": [
+      "5/9",
+      "1/48",
+      "59/90",
+      "4/9"
+    ],
+    "answer": "5/9",
+    "answerIndex": 0,
+    "explanation": "Work done in 5 days = 5 × (1/18 + 1/30) = 4/9.\nRemaining work = 1 − 4/9 = 5/9."
+  },
+  {
+    "id": "time-work-easy-060",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Mohit is 3 times as efficient as Suresh. If Suresh alone takes 18 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "6 days",
+      "4 1/2 days",
+      "12 days",
+      "3 3/5 days"
+    ],
+    "answer": "4 1/2 days",
+    "answerIndex": 1,
+    "explanation": "Mohit alone takes 18/3 = 6 days.\nTogether = (6 × 18) ÷ (6 + 18) = 4 1/2 days."
+  },
+  {
+    "id": "time-work-easy-061",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Gaurav can finish a job in 14 days and Kunal in 15 days. They work together to complete it for ₹6,815. What is Gaurav's share?",
+    "options": [
+      "₹3,290",
+      "₹3,760",
+      "₹3,525",
+      "₹3,407"
+    ],
+    "answer": "₹3,525",
+    "answerIndex": 2,
+    "explanation": "Wages split by efficiency ratio = 1/14 : 1/15 = 15 : 14 = 15 : 14.\nGaurav's share = ₹6,815 × 15 ÷ 29 = ₹3,525."
+  },
+  {
+    "id": "time-work-easy-062",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Aditya completes 3/5 of a task in 18 days. How many more days will Aditya need to finish the remaining work?",
+    "options": [
+      "6 days",
+      "30 days",
+      "18 days",
+      "12 days"
+    ],
+    "answer": "12 days",
+    "answerIndex": 3,
+    "explanation": "Full work time = 18 × 5/3 = 30 days.\nRemaining days = 30 − 18 = 12 days."
+  },
+  {
+    "id": "time-work-easy-063",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Kiran can complete a task in 8 days and Simran can complete it in 24 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "32 days",
+      "7 days",
+      "16 days",
+      "6 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 3,
+    "explanation": "Assume total work = LCM(8, 24) = 24 units.\nKiran's rate = 3 units/day; Simran's rate = 1 units/day.\nCombined rate = 4 units/day → Time = 24 ÷ 4 = 6 days."
+  },
+  {
+    "id": "time-work-easy-064",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Tejas, Bhavna, and Nandini can finish a project alone in 12, 18, and 36 days respectively. How many days will they take working together?",
+    "options": [
+      "6 days",
+      "22 days",
+      "8 days",
+      "7 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 0,
+    "explanation": "Total work = LCM(12, 18, 36) = 36 units.\nDaily rates: 3, 2, 1 → Combined = 6 units/day.\nTime = 36 ÷ 6 = 6 days."
+  },
+  {
+    "id": "time-work-easy-065",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Rahul and Tanvi together can finish a job in 15 days. If Rahul alone takes 16 days, how many days will Tanvi alone take?",
+    "options": [
+      "1 day",
+      "244 days",
+      "31 days",
+      "240 days"
+    ],
+    "answer": "240 days",
+    "answerIndex": 3,
+    "explanation": "Tanvi's 1-day work = 1/15 − 1/16 = 1/240.\nSo Tanvi alone takes 240 days."
+  },
+  {
+    "id": "time-work-easy-066",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 27 workers can assemble servers in 11 days, how many days will 33 workers take at the same rate?",
+    "options": [
+      "11 days",
+      "9 days",
+      "7 days",
+      "13.4 days"
+    ],
+    "answer": "9 days",
+    "answerIndex": 1,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 27 × 11 = 33 × D2 ⇒ D2 = 297 ÷ 33 = 9 days."
+  },
+  {
+    "id": "time-work-easy-067",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Nikhil can do a piece of work in 25 days and Ananya in 15 days. They work together for 3 days. What fraction of the work is left?",
+    "options": [
+      "17/25",
+      "39/50",
+      "1/40",
+      "8/25"
+    ],
+    "answer": "17/25",
+    "answerIndex": 0,
+    "explanation": "Work done in 3 days = 3 × (1/25 + 1/15) = 8/25.\nRemaining work = 1 − 8/25 = 17/25."
+  },
+  {
+    "id": "time-work-easy-068",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Harsh is 2 times as efficient as Riya. If Riya alone takes 14 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "10 1/2 days",
+      "4 2/3 days",
+      "3 1/2 days",
+      "7 days"
+    ],
+    "answer": "4 2/3 days",
+    "answerIndex": 1,
+    "explanation": "Harsh alone takes 14/2 = 7 days.\nTogether = (7 × 14) ÷ (7 + 14) = 4 2/3 days."
+  },
+  {
+    "id": "time-work-easy-069",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Vikram can finish a job in 10 days and Bhavna in 20 days. They work together to complete it for ₹1,005. What is Vikram's share?",
+    "options": [
+      "₹335",
+      "₹670",
+      "₹1,005",
+      "₹502"
+    ],
+    "answer": "₹670",
+    "answerIndex": 1,
+    "explanation": "Wages split by efficiency ratio = 1/10 : 1/20 = 20 : 10 = 2 : 1.\nVikram's share = ₹1,005 × 2 ÷ 3 = ₹670."
+  },
+  {
+    "id": "time-work-easy-070",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Aishwarya finishes 8/9 of a project in 24 days. At the same pace, how many days are needed for the entire project?",
+    "options": [
+      "21 days",
+      "27 days",
+      "30 days",
+      "3 days"
+    ],
+    "answer": "27 days",
+    "answerIndex": 1,
+    "explanation": "Total days = 24 × 9/8 = 27 days."
+  },
+  {
+    "id": "time-work-easy-071",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Nandini can complete a task in 17 days and Tejas can complete it in 26 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "21 1/2 days",
+      "9 days",
+      "10 12/43 days",
+      "43 days"
+    ],
+    "answer": "10 12/43 days",
+    "answerIndex": 2,
+    "explanation": "Assume total work = LCM(17, 26) = 442 units.\nNandini's rate = 26 units/day; Tejas's rate = 17 units/day.\nCombined rate = 43 units/day → Time = 442 ÷ 43 = 10 12/43 days."
+  },
+  {
+    "id": "time-work-easy-072",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Nikhil, Shruti, and Sneha can finish a project alone in 20, 30, and 60 days respectively. How many days will they take working together?",
+    "options": [
+      "12 days",
+      "11 days",
+      "36 2/3 days",
+      "10 days"
+    ],
+    "answer": "10 days",
+    "answerIndex": 3,
+    "explanation": "Total work = LCM(20, 30, 60) = 60 units.\nDaily rates: 3, 2, 1 → Combined = 6 units/day.\nTime = 60 ÷ 6 = 10 days."
+  },
+  {
+    "id": "time-work-easy-073",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Yash and Amit together can finish a job in 17 days. If Yash alone takes 306 days, how many days will Amit alone take?",
+    "options": [
+      "18 days",
+      "289 days",
+      "22 days",
+      "323 days"
+    ],
+    "answer": "18 days",
+    "answerIndex": 0,
+    "explanation": "Amit's 1-day work = 1/17 − 1/306 = 1/18.\nSo Amit alone takes 18 days."
+  },
+  {
+    "id": "time-work-easy-074",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 21 workers can assemble servers in 8 days, how many days will 28 workers take at the same rate?",
+    "options": [
+      "10.7 days",
+      "6 days",
+      "8 days",
+      "4 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 1,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 21 × 8 = 28 × D2 ⇒ D2 = 168 ÷ 28 = 6 days."
+  },
+  {
+    "id": "time-work-easy-075",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Divya can do a piece of work in 22 days and Pranav in 27 days. They work together for 3 days. What fraction of the work is left?",
+    "options": [
+      "149/198",
+      "1/49",
+      "422/495",
+      "49/198"
+    ],
+    "answer": "149/198",
+    "answerIndex": 0,
+    "explanation": "Work done in 3 days = 3 × (1/22 + 1/27) = 49/198.\nRemaining work = 1 − 49/198 = 149/198."
+  },
+  {
+    "id": "time-work-easy-076",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Ankit is 3 times as efficient as Shruti and therefore takes 22 days less than Shruti to complete a task. Working together, how long will they take?",
+    "options": [
+      "8 1/4 days",
+      "8 1/2 days",
+      "8 days",
+      "11 days"
+    ],
+    "answer": "8 1/4 days",
+    "answerIndex": 0,
+    "explanation": "Time ratio = 1:3. Difference = 2 parts = 22 days → Ankit = 11 days, Shruti = 33 days.\nTogether = 8 1/4 days."
+  },
+  {
+    "id": "time-work-easy-077",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Deepak can finish a job in 20 days and Chetan in 11 days. They work together to complete it for ₹13,175. What is Deepak's share?",
+    "options": [
+      "₹6,587",
+      "₹8,500",
+      "₹4,675",
+      "₹5,100"
+    ],
+    "answer": "₹4,675",
+    "answerIndex": 2,
+    "explanation": "Wages split by efficiency ratio = 1/20 : 1/11 = 11 : 20 = 11 : 20.\nDeepak's share = ₹13,175 × 11 ÷ 31 = ₹4,675."
+  },
+  {
+    "id": "time-work-easy-078",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Ankit completes 3/4 of a task in 15 days. How many more days will Ankit need to finish the remaining work?",
+    "options": [
+      "20 days",
+      "10 days",
+      "5 days",
+      "1 day"
+    ],
+    "answer": "5 days",
+    "answerIndex": 2,
+    "explanation": "Full work time = 15 × 4/3 = 20 days.\nRemaining days = 20 − 15 = 5 days."
+  },
+  {
+    "id": "time-work-easy-079",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Pallavi can complete a task in 23 days and Mansi can complete it in 11 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "17 days",
+      "12 days",
+      "34 days",
+      "7 15/34 days"
+    ],
+    "answer": "7 15/34 days",
+    "answerIndex": 3,
+    "explanation": "Assume total work = LCM(23, 11) = 253 units.\nPallavi's rate = 11 units/day; Mansi's rate = 23 units/day.\nCombined rate = 34 units/day → Time = 253 ÷ 34 = 7 15/34 days."
+  },
+  {
+    "id": "time-work-easy-080",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Amit, Manish, and Priya can finish a project alone in 14, 21, and 42 days respectively. How many days will they take working together?",
+    "options": [
+      "25 2/3 days",
+      "7 days",
+      "9 days",
+      "8 days"
+    ],
+    "answer": "7 days",
+    "answerIndex": 1,
+    "explanation": "Total work = LCM(14, 21, 42) = 42 units.\nDaily rates: 3, 2, 1 → Combined = 6 units/day.\nTime = 42 ÷ 6 = 7 days."
+  },
+  {
+    "id": "time-work-easy-081",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Pooja and Dev together can finish a job in 8 days. If Pooja alone takes 24 days, how many days will Dev alone take?",
+    "options": [
+      "9 days",
+      "16 days",
+      "12 days",
+      "32 days"
+    ],
+    "answer": "12 days",
+    "answerIndex": 2,
+    "explanation": "Dev's 1-day work = 1/8 − 1/24 = 1/12.\nSo Dev alone takes 12 days."
+  },
+  {
+    "id": "time-work-easy-082",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 22 workers can dig a trench in 17 days, how many days will 11 workers take at the same rate?",
+    "options": [
+      "32 days",
+      "34 days",
+      "36 days",
+      "8.5 days"
+    ],
+    "answer": "34 days",
+    "answerIndex": 1,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 22 × 17 = 11 × D2 ⇒ D2 = 374 ÷ 11 = 34 days."
+  },
+  {
+    "id": "time-work-easy-083",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Mansi can do a piece of work in 20 days and Riya in 18 days. They work together for 9 days. What fraction of the work is left?",
+    "options": [
+      "1/20",
+      "19/20",
+      "3/20",
+      "1/38"
+    ],
+    "answer": "1/20",
+    "answerIndex": 0,
+    "explanation": "Work done in 9 days = 9 × (1/20 + 1/18) = 19/20.\nRemaining work = 1 − 19/20 = 1/20."
+  },
+  {
+    "id": "time-work-easy-084",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Isha is 4 times as efficient as Simran. If Simran alone takes 48 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "30 days",
+      "9 3/5 days",
+      "8 days",
+      "12 days"
+    ],
+    "answer": "9 3/5 days",
+    "answerIndex": 1,
+    "explanation": "Isha alone takes 48/4 = 12 days.\nTogether = (12 × 48) ÷ (12 + 48) = 9 3/5 days."
+  },
+  {
+    "id": "time-work-easy-085",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Nikhil can finish a job in 11 days and Yash in 21 days. They work together to complete it for ₹13,600. What is Nikhil's share?",
+    "options": [
+      "₹6,800",
+      "₹9,350",
+      "₹4,675",
+      "₹8,925"
+    ],
+    "answer": "₹8,925",
+    "answerIndex": 3,
+    "explanation": "Wages split by efficiency ratio = 1/11 : 1/21 = 21 : 11 = 21 : 11.\nNikhil's share = ₹13,600 × 21 ÷ 32 = ₹8,925."
+  },
+  {
+    "id": "time-work-easy-086",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Shreya completes 7/9 of a task in 42 days. How many more days will Shreya need to finish the remaining work?",
+    "options": [
+      "18 days",
+      "6 days",
+      "54 days",
+      "12 days"
+    ],
+    "answer": "12 days",
+    "answerIndex": 3,
+    "explanation": "Full work time = 42 × 9/7 = 54 days.\nRemaining days = 54 − 42 = 12 days."
+  },
+  {
+    "id": "time-work-easy-087",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Tanvi can complete a task in 6 days and Priya can complete it in 36 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "21 days",
+      "42 days",
+      "5 1/7 days",
+      "30 days"
+    ],
+    "answer": "5 1/7 days",
+    "answerIndex": 2,
+    "explanation": "Assume total work = LCM(6, 36) = 36 units.\nTanvi's rate = 6 units/day; Priya's rate = 1 units/day.\nCombined rate = 7 units/day → Time = 36 ÷ 7 = 5 1/7 days."
+  },
+  {
+    "id": "time-work-easy-088",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Aditi, Arjun, and Sandeep can finish a project alone in 24, 32, and 48 days respectively. How many days will they take working together?",
+    "options": [
+      "10 2/3 days",
+      "11 2/3 days",
+      "34 2/3 days",
+      "12 2/3 days"
+    ],
+    "answer": "10 2/3 days",
+    "answerIndex": 0,
+    "explanation": "Total work = LCM(24, 32, 48) = 96 units.\nDaily rates: 4, 3, 2 → Combined = 9 units/day.\nTime = 96 ÷ 9 = 10 2/3 days."
+  },
+  {
+    "id": "time-work-easy-089",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Tarun and Kavya together can finish a job in 17 days. If Tarun alone takes 306 days, how many days will Kavya alone take?",
+    "options": [
+      "323 days",
+      "18 days",
+      "289 days",
+      "22 days"
+    ],
+    "answer": "18 days",
+    "answerIndex": 1,
+    "explanation": "Kavya's 1-day work = 1/17 − 1/306 = 1/18.\nSo Kavya alone takes 18 days."
+  },
+  {
+    "id": "time-work-easy-090",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 26 workers can build a wall in 18 days, how many days will 18 workers take at the same rate?",
+    "options": [
+      "26 days",
+      "24 days",
+      "12.5 days",
+      "28 days"
+    ],
+    "answer": "26 days",
+    "answerIndex": 0,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 26 × 18 = 18 × D2 ⇒ D2 = 468 ÷ 18 = 26 days."
+  },
+  {
+    "id": "time-work-easy-091",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Kiran can do a piece of work in 19 days and Dhruv in 28 days. They work together for 5 days. What fraction of the work is left?",
+    "options": [
+      "235/532",
+      "297/532",
+      "1751/2660",
+      "1/47"
+    ],
+    "answer": "297/532",
+    "answerIndex": 1,
+    "explanation": "Work done in 5 days = 5 × (1/19 + 1/28) = 235/532.\nRemaining work = 1 − 235/532 = 297/532."
+  },
+  {
+    "id": "time-work-easy-092",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Pooja is 3 times as efficient as Arjun. If Arjun alone takes 24 days to finish a job, in how many days will both finish it together?",
+    "options": [
+      "16 days",
+      "8 days",
+      "6 days",
+      "4 4/5 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 2,
+    "explanation": "Pooja alone takes 24/3 = 8 days.\nTogether = (8 × 24) ÷ (8 + 24) = 6 days."
+  },
+  {
+    "id": "time-work-easy-093",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Wage Split by Efficiency",
+    "question": "Radhika can finish a job in 13 days and Nikhil in 22 days. They work together to complete it for ₹16,975. What is Radhika's share?",
+    "options": [
+      "₹10,670",
+      "₹11,155",
+      "₹6,305",
+      "₹8,487"
+    ],
+    "answer": "₹10,670",
+    "answerIndex": 0,
+    "explanation": "Wages split by efficiency ratio = 1/13 : 1/22 = 22 : 13 = 22 : 13.\nRadhika's share = ₹16,975 × 22 ÷ 35 = ₹10,670."
+  },
+  {
+    "id": "time-work-easy-094",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Partial Work Time",
+    "question": "Rohan finishes 5/8 of a project in 10 days. At the same pace, how many days are needed for the entire project?",
+    "options": [
+      "18 days",
+      "21 days",
+      "16 days",
+      "6 days"
+    ],
+    "answer": "16 days",
+    "answerIndex": 2,
+    "explanation": "Total days = 10 × 8/5 = 16 days."
+  },
+  {
+    "id": "time-work-easy-095",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Two Workers Together",
+    "question": "Tejas can complete a task in 22 days and Harsh can complete it in 23 days. Working together, in how many days will they finish the task?",
+    "options": [
+      "22 1/2 days",
+      "45 days",
+      "11 11/45 days",
+      "1 day"
+    ],
+    "answer": "11 11/45 days",
+    "answerIndex": 2,
+    "explanation": "Assume total work = LCM(22, 23) = 506 units.\nTejas's rate = 23 units/day; Harsh's rate = 22 units/day.\nCombined rate = 45 units/day → Time = 506 ÷ 45 = 11 11/45 days."
+  },
+  {
+    "id": "time-work-easy-096",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Three Workers Together",
+    "question": "Priya, Varun, and Rahul can finish a project alone in 10, 20, and 25 days respectively. How many days will they take working together?",
+    "options": [
+      "7 5/19 days",
+      "5 5/19 days",
+      "6 5/19 days",
+      "18 1/3 days"
+    ],
+    "answer": "5 5/19 days",
+    "answerIndex": 1,
+    "explanation": "Total work = LCM(10, 20, 25) = 100 units.\nDaily rates: 10, 5, 4 → Combined = 19 units/day.\nTime = 100 ÷ 19 = 5 5/19 days."
+  },
+  {
+    "id": "time-work-easy-097",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Finding Individual Rate",
+    "question": "Ananya and Sneha together can finish a job in 12 days. If Ananya alone takes 30 days, how many days will Sneha alone take?",
+    "options": [
+      "18 days",
+      "42 days",
+      "20 days",
+      "24 days"
+    ],
+    "answer": "20 days",
+    "answerIndex": 2,
+    "explanation": "Sneha's 1-day work = 1/12 − 1/30 = 1/20.\nSo Sneha alone takes 20 days."
+  },
+  {
+    "id": "time-work-easy-098",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Basic MDH Rule",
+    "question": "If 12 workers can build a wall in 19 days, how many days will 38 workers take at the same rate?",
+    "options": [
+      "6 days",
+      "8 days",
+      "4 days",
+      "60.2 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 0,
+    "explanation": "M1 × D1 = M2 × D2 ⇒ 12 × 19 = 38 × D2 ⇒ D2 = 228 ÷ 38 = 6 days."
+  },
+  {
+    "id": "time-work-easy-099",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Work Fraction Remaining",
+    "question": "Shruti can do a piece of work in 21 days and Suresh in 32 days. They work together for 3 days. What fraction of the work is left?",
+    "options": [
+      "967/1120",
+      "53/224",
+      "1/53",
+      "171/224"
+    ],
+    "answer": "171/224",
+    "answerIndex": 3,
+    "explanation": "Work done in 3 days = 3 × (1/21 + 1/32) = 53/224.\nRemaining work = 1 − 53/224 = 171/224."
+  },
+  {
+    "id": "time-work-easy-100",
+    "section": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "difficulty": "easy",
+    "subtopic": "Simple Efficiency Ratio",
+    "question": "Vaishali is 2 times as efficient as Prachi and therefore takes 9 days less than Prachi to complete a task. Working together, how long will they take?",
+    "options": [
+      "6 days",
+      "7 days",
+      "4 1/2 days",
+      "9 days"
+    ],
+    "answer": "6 days",
+    "answerIndex": 0,
+    "explanation": "Time ratio = 1:2. Difference = 1 parts = 9 days → Vaishali = 9 days, Prachi = 18 days.\nTogether = 6 days."
+  }
+]

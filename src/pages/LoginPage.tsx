@@ -155,10 +155,6 @@ export default function LoginPage({
             </Button>
           </form>
         </section>
-
-        <p className="text-center text-[12px] text-[var(--muted)] m-0">
-          Verified server-side · Progress saved separately per account on this device
-        </p>
       </div>
     </main>
   )

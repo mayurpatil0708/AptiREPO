@@ -1,4 +1,4 @@
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { Component, lazy, Suspense, useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
@@ -16,7 +16,7 @@ import {
   Target,
   Trophy,
 } from 'lucide-react'
-import type { Mode, Section } from '../domain/models.ts'
+import type { AttemptRecord, Mode, Section } from '../domain/models.ts'
 import { MISTAKE_CATEGORIES, MISTAKE_META } from '../domain/extended.ts'
 import { db } from '../store/db.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
@@ -31,7 +31,55 @@ import { evaluateAchievements, type Achievement } from '../features/achievements
 import { ActivityHeatmap } from '../features/dashboard/DailyPlan.tsx'
 import { addDaysLocal, computeStreak, formatDateTime, formatElapsed, localDay } from '../utils/dates.ts'
 import { formatMarks, formatPct, formatScore, modeLabel } from '../utils/format.ts'
-import { EmptyState, SkeletonCard } from '../components/Status.tsx'
+import { Banner, EmptyState } from '../components/Status.tsx'
+import { Button } from '../components/Button.tsx'
+
+class ChartsErrorBoundary extends Component<
+  { children: ReactNode },
+  { hasError: boolean }
+> {
+  state = { hasError: false }
+
+  static getDerivedStateFromError() {
+    return { hasError: true }
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="surface-card p-6 text-center space-y-3">
+          <p className="text-sm font-semibold text-[var(--ink)] m-0">
+            Charts could not be loaded right now.
+          </p>
+          <p className="text-xs text-[var(--muted)] m-0">
+            Your recorded scores and tables below remain accurate.
+          </p>
+          <Button size="sm" variant="secondary" onClick={() => this.setState({ hasError: false })}>
+            Retry charts
+          </Button>
+        </div>
+      )
+    }
+    return this.props.children
+  }
+}
+
+function ChartsFallback() {
+  return (
+    <div className="space-y-5" aria-busy="true" aria-label="Loading charts">
+      <div className="min-h-[280px] surface-card p-5 sm:p-6 animate-pulse space-y-4">
+        <div className="h-4 w-40 rounded bg-[var(--surface-alt)]" />
+        <div className="h-[200px] w-full rounded-xl bg-[var(--surface-alt)]" />
+      </div>
+      <div className="grid grid-cols-1 xl:grid-cols-2 gap-5">
+        <div className="min-h-[260px] surface-card p-5 sm:p-6 animate-pulse space-y-4">
+          <div className="h-4 w-44 rounded bg-[var(--surface-alt)]" />
+          <div className="h-[180px] w-full rounded-xl bg-[var(--surface-alt)]" />
+        </div>
+      </div>
+    </div>
+  )
+}
 
 function shortRadarLabel(topicName: string): string {
   const map: Record<string, string> = {
@@ -84,7 +132,7 @@ const ChartsBundle = lazy(() =>
       return (
         <div className="space-y-5">
           {trendPoints.length >= 2 && (
-            <div className="surface-card p-5 sm:p-6 space-y-2">
+            <div className="surface-card p-5 sm:p-6 space-y-2 min-h-[280px]">
               <h2 className="text-base font-bold text-[var(--ink)] m-0">Accuracy trend</h2>
               <p className="text-[13px] text-[var(--muted)] m-0">Selected window · daily percentage correct</p>
               <m.DailyTrendChart points={trendPoints} />
@@ -92,13 +140,13 @@ const ChartsBundle = lazy(() =>
           )}
 
           <div className={`grid grid-cols-1 ${showSubjects ? 'xl:grid-cols-2' : ''} gap-5`}>
-            <div className="surface-card p-5 sm:p-6 space-y-2">
+            <div className="surface-card p-5 sm:p-6 space-y-2 min-h-[260px]">
               <h2 className="text-base font-bold text-[var(--ink)] m-0">Accuracy by difficulty</h2>
               <p className="text-[13px] text-[var(--muted)] m-0">Selected window</p>
               <m.DifficultyBarChart byDiff={byDiff} />
             </div>
             {showSubjects && (
-              <div className="surface-card p-5 sm:p-6 space-y-2">
+              <div className="surface-card p-5 sm:p-6 space-y-2 min-h-[260px]">
                 <h2 className="text-base font-bold text-[var(--ink)] m-0">Section comparison</h2>
                 <p className="text-[13px] text-[var(--muted)] m-0 tabular-nums">
                   Quantitative ({quantN}) vs Reasoning ({reasonN}) · selected window
@@ -114,7 +162,7 @@ const ChartsBundle = lazy(() =>
           </div>
 
           {hasRadarData && (
-            <div className="surface-card p-5 sm:p-6 space-y-2">
+            <div className="surface-card p-5 sm:p-6 space-y-2 min-h-[300px]">
               <h2 className="text-base font-bold text-[var(--ink)] m-0">Topic mastery</h2>
               <p className="text-[13px] text-[var(--muted)] m-0">All time · independent of date filter</p>
               <m.MasteryRadarChart items={radarItems} />
@@ -140,7 +188,7 @@ function AchievementIcon({ name }: { name: Achievement['icon'] }) {
 }
 
 export default function Analytics() {
-  const { manifest } = useCatalog()
+  const { manifest, loading: catLoading, error: catError, retry } = useCatalog()
   const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
   const sessions = useLiveQuery(
     () => db.sessions.where('status').equals('submitted').reverse().sortBy('submittedAt'),
@@ -157,6 +205,20 @@ export default function Analytics() {
   const [historyQuery, setHistoryQuery] = useState('')
   const [historyMode, setHistoryMode] = useState<Mode | 'all'>('all')
   const [historyWindow, setHistoryWindow] = useState<number | 'all'>('all')
+
+  const hasActiveFilters = windowDays !== 30 || section !== 'all' || mode !== 'all'
+  const hasHistoryFilters = historyQuery.trim() !== '' || historyMode !== 'all' || historyWindow !== 'all'
+
+  // Pre-group attempts by sessionId in O(A) instead of O(S * A)
+  const attemptsBySession = useMemo(() => {
+    const map = new Map<string, AttemptRecord[]>()
+    for (const a of attempts) {
+      const list = map.get(a.sessionId)
+      if (list) list.push(a)
+      else map.set(a.sessionId, [a])
+    }
+    return map
+  }, [attempts])
 
   const filtered = useMemo(
     () => (manifest ? filterAttempts(attempts, manifest, { windowDays, section, topicKey: 'all', mode }) : []),
@@ -253,7 +315,6 @@ export default function Analytics() {
     return list
   }, [subjectSplit, stats, mistakeTags, allTime])
 
-  // Sort practiced topics first so radar/bar never drops a student's active topics past index 8
   const radarItems = useMemo(() => {
     if (!manifest || !allTime) return []
     return manifest.topics
@@ -273,7 +334,6 @@ export default function Analytics() {
   }, [manifest, allTime, radarSection])
   const hasRadarData = radarItems.some(item => item.score > 0)
 
-  // Phase 5B: Intelligent Weakness Analysis (distinguishes low accuracy, slow solving, repeated mistakes, difficulty gap)
   const weaknessItems = useMemo(() => {
     if (!manifest) return []
     const items: { title: string; kind: 'accuracy' | 'speed' | 'repeat' | 'difficulty'; detail: string; to: string; cta: string }[] = []
@@ -329,7 +389,7 @@ export default function Analytics() {
       items.push({
         title: `Repeated mistakes · ${repeatCount} ${repeatCount === 1 ? 'question' : 'questions'}`,
         kind: 'repeat',
-        detail: `Answered incorrectly more than once in this window — focus on the step-by-step concept.`,
+        detail: 'Answered incorrectly more than once in this window — focus on the step-by-step concept.',
         to: '/revision?tab=notebook',
         cta: 'Open Mistake Notebook',
       })
@@ -355,20 +415,19 @@ export default function Analytics() {
     return items
   }, [manifest, filtered, stats.byDiff])
 
-  // Phase 5E: Genuine Personal Bests (only calculated when real data exists)
+  // Genuine Personal Bests (require >= 10 graded answers so tiny custom tests don't dominate bestMock)
   const personalBests = useMemo(() => {
     const mocks = sessions.filter(s => s.mode === 'mock' || s.mode === 'custom')
     let bestMock: { label: string; acc: number; total: number } | null = null
     for (const s of mocks) {
-      const sAtt = attempts.filter(a => a.sessionId === s.id && a.correct !== null)
-      if (sAtt.length === 0) continue
+      const sAtt = (attemptsBySession.get(s.id) ?? []).filter(a => a.correct !== null)
+      if (sAtt.length < 10) continue
       const acc = Math.round((100 * sAtt.filter(a => a.correct).length) / sAtt.length)
       if (!bestMock || acc > bestMock.acc || (acc === bestMock.acc && sAtt.length > bestMock.total)) {
         bestMock = { label: s.label, acc, total: sAtt.length }
       }
     }
 
-    // Longest streak across all historical active days
     const activeDaysSorted = Array.from(daily.countsByDay.entries())
       .filter(([, c]) => c > 0)
       .map(([d]) => d)
@@ -383,26 +442,24 @@ export default function Analytics() {
       prevDay = d
     }
 
-    // Most productive day
     let bestDay: { day: string; count: number } | null = null
     for (const [day, count] of daily.countsByDay.entries()) {
       if (count > 0 && (!bestDay || count > bestDay.count)) bestDay = { day, count }
     }
 
-    // Check current streak too (using computeStreak import)
     const activeSet = new Set(activeDaysSorted)
     const currentStreak = computeStreak(activeSet, localDay())
 
     return { bestMock, longestStreak, currentStreak, bestDay }
-  }, [sessions, attempts, daily.countsByDay])
+  }, [sessions, attemptsBySession, daily.countsByDay])
 
-  // Phase 5D: Filterable session history
+  // Filterable session history (explicitly exclude null submittedAt when date window is active)
   const filteredSessions = useMemo(() => {
     const q = historyQuery.trim().toLowerCase()
     const minDay = historyWindow === 'all' ? null : addDaysLocal(localDay(), -(historyWindow - 1))
     return sessions.filter(s => {
       if (historyMode !== 'all' && s.mode !== historyMode) return false
-      if (minDay !== null && s.submittedAt && localDay(s.submittedAt) < minDay) return false
+      if (minDay !== null && (!s.submittedAt || localDay(s.submittedAt) < minDay)) return false
       if (q && !s.label.toLowerCase().includes(q) && !modeLabel(s.mode).toLowerCase().includes(q)) return false
       return true
     })
@@ -430,13 +487,19 @@ export default function Analytics() {
         </Link>
       </div>
 
+      {catError && !manifest && (
+        <Banner tone="danger" title="Catalog unavailable" action={<Button size="sm" onClick={retry}>Retry</Button>}>
+          {catError}
+        </Banner>
+      )}
+
       {/* Filters */}
-      <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 text-[13px]">
+      <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2 text-[13px]">
         <select
           aria-label="Time window"
           value={String(windowDays)}
           onChange={e => setWindowDays(e.target.value === 'all' ? 'all' : Number(e.target.value))}
-          className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+          className="w-full sm:w-auto min-w-0 min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
         >
           <option value="7">Last 7 days</option>
           <option value="30">Last 30 days</option>
@@ -448,7 +511,7 @@ export default function Analytics() {
           aria-label="Section filter"
           value={section}
           onChange={e => setSection(e.target.value as Section | 'all')}
-          className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+          className="w-full sm:w-auto min-w-0 min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
         >
           <option value="all">All sections</option>
           <option value="Quantitative Aptitude">Quantitative</option>
@@ -459,7 +522,7 @@ export default function Analytics() {
           aria-label="Mode filter"
           value={mode}
           onChange={e => setMode(e.target.value as Mode | 'all')}
-          className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+          className="w-full sm:w-auto min-w-0 min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
         >
           <option value="all">All modes</option>
           <option value="practice">Practice</option>
@@ -472,50 +535,77 @@ export default function Analytics() {
           aria-label="Radar section"
           value={radarSection}
           onChange={e => setRadarSection(e.target.value as Section)}
-          className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+          className="w-full sm:w-auto min-w-0 min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
         >
           <option value="Quantitative Aptitude">Mastery chart: Quant</option>
           <option value="Reasoning Aptitude">Mastery chart: Reasoning</option>
         </select>
+
+        {hasActiveFilters && (
+          <Button
+            size="sm"
+            variant="ghost"
+            className="min-h-[44px] justify-center sm:justify-start"
+            onClick={() => {
+              setWindowDays(30)
+              setSection('all')
+              setMode('all')
+            }}
+          >
+            Clear filters
+          </Button>
+        )}
       </div>
 
-      {/* Distinct KPIs: Accuracy (window), Avg Time (window), Coverage (all time), Readiness (all time) */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 tabular-nums">
+      {/* Distinct KPIs */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 tabular-nums">
         <div className="surface-card p-5 space-y-1">
           <div className="text-[13px] font-semibold text-[var(--muted)]">Accuracy</div>
           <div className="text-2xl font-bold text-[var(--ink)]">
-            {stats.accuracy !== null ? `${stats.accuracy.toFixed(1)}%` : '—'}
+            {manifest ? (stats.accuracy !== null ? `${stats.accuracy.toFixed(1)}%` : '—') : '—'}
           </div>
           <div className="text-[13px] text-[var(--muted)]">
-            {stats.correct}/{stats.answered} answered · window
+            {manifest ? `${stats.correct}/${stats.answered} answered · window` : 'Loading…'}
           </div>
         </div>
 
         <div className="surface-card p-5 space-y-1">
           <div className="text-[13px] font-semibold text-[var(--muted)]">Avg time</div>
           <div className="text-2xl font-bold text-[var(--ink)]">
-            {stats.avgActiveSec !== null ? `${stats.avgActiveSec.toFixed(0)} s` : '—'}
+            {manifest ? (stats.avgActiveSec !== null ? `${stats.avgActiveSec.toFixed(0)} s` : '—') : '—'}
           </div>
           <div className="text-[13px] text-[var(--muted)]">
-            target {stats.avgTargetSec !== null ? `${stats.avgTargetSec.toFixed(0)} s` : '—'} · window
+            {manifest ? `target ${stats.avgTargetSec !== null ? `${stats.avgTargetSec.toFixed(0)} s` : '—'} · window` : 'Loading…'}
           </div>
         </div>
 
         <div className="surface-card p-5 space-y-1">
           <div className="text-[13px] font-semibold text-[var(--muted)]">Coverage · All time</div>
           <div className="text-2xl font-bold text-[var(--ink)]">
-            {(allTime?.totalDistinct ?? 0).toLocaleString()}
-            {totalCatalog > 0 && <span className="text-sm font-normal text-[var(--muted)]"> / {totalCatalog.toLocaleString()}</span>}
+            {manifest && allTime ? (
+              <>
+                {allTime.totalDistinct.toLocaleString()}
+                {totalCatalog > 0 && <span className="text-sm font-normal text-[var(--muted)]"> / {totalCatalog.toLocaleString()}</span>}
+              </>
+            ) : (
+              '—'
+            )}
           </div>
           <div className="text-[13px] text-[var(--muted)]">
-            {coveragePct}% unique questions answered
+            {manifest && allTime ? `${coveragePct}% unique questions answered` : 'Loading catalog…'}
           </div>
         </div>
 
         <div className="surface-card p-5 space-y-1">
           <div className="text-[13px] font-semibold text-[var(--muted)]">Readiness · All time</div>
           <div className="text-2xl font-bold text-[var(--ink)]">
-            {formatScore(allTime?.readinessScore ?? 0, 1)}<span className="text-sm font-normal text-[var(--muted)]">/100</span>
+            {manifest && allTime ? (
+              <>
+                {formatScore(allTime.readinessScore, 1)}<span className="text-sm font-normal text-[var(--muted)]">/100</span>
+              </>
+            ) : (
+              '—'
+            )}
           </div>
           <div className="text-[13px] text-[var(--muted)]">Independent of date filter</div>
         </div>
@@ -529,7 +619,7 @@ export default function Analytics() {
               <p className="text-[14px] text-[var(--ink)] m-0">{ins.text}</p>
               <Link
                 to={ins.to}
-                className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--action)] hover:underline no-underline shrink-0"
+                className="inline-flex items-center gap-1 min-h-[44px] text-[13px] font-semibold text-[var(--action)] hover:underline no-underline shrink-0"
               >
                 <span>{ins.cta}</span>
                 <ArrowRight size={14} aria-hidden="true" />
@@ -539,8 +629,10 @@ export default function Analytics() {
         </section>
       )}
 
-      {/* Charts (only rendered when data exists) */}
-      {stats.answered === 0 ? (
+      {/* Charts with ErrorBoundary + Height-matched skeleton */}
+      {catLoading && !manifest ? (
+        <ChartsFallback />
+      ) : stats.answered === 0 ? (
         <EmptyState
           title="No graded answers in this window"
           description="Try widening the date filter or complete a practice session to see trends."
@@ -551,18 +643,20 @@ export default function Analytics() {
           }
         />
       ) : (
-        <Suspense fallback={<SkeletonCard lines={5} />}>
-          <ChartsBundle
-            byDiff={stats.byDiff}
-            radarItems={radarItems}
-            hasRadarData={hasRadarData}
-            trendPoints={trendPoints}
-            quantAcc={subjectSplit.quantAcc}
-            reasonAcc={subjectSplit.reasonAcc}
-            quantN={subjectSplit.quantN}
-            reasonN={subjectSplit.reasonN}
-          />
-        </Suspense>
+        <ChartsErrorBoundary>
+          <Suspense fallback={<ChartsFallback />}>
+            <ChartsBundle
+              byDiff={stats.byDiff}
+              radarItems={radarItems}
+              hasRadarData={hasRadarData}
+              trendPoints={trendPoints}
+              quantAcc={subjectSplit.quantAcc}
+              reasonAcc={subjectSplit.reasonAcc}
+              quantN={subjectSplit.quantN}
+              reasonN={subjectSplit.reasonN}
+            />
+          </Suspense>
+        </ChartsErrorBoundary>
       )}
 
       {/* Pace (Window) & Mistake Breakdown (All Time) */}
@@ -572,7 +666,7 @@ export default function Analytics() {
             <h2 className="text-base font-bold text-[var(--ink)] m-0">Speed vs accuracy</h2>
             <p className="text-[13px] text-[var(--muted)] m-0">Selected window</p>
           </div>
-          <div className="grid grid-cols-2 gap-3 text-[14px] tabular-nums">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[14px] tabular-nums">
             <div className="p-3.5 rounded-xl bg-[var(--success-bg)] border border-[var(--success)]/30">
               <div className="text-[13px] text-[var(--success)] font-semibold">Fast &amp; Right</div>
               <div className="text-xl font-bold mt-1">{stats.flags['Fast & Right']}</div>
@@ -610,7 +704,7 @@ export default function Analytics() {
                   <Link
                     key={c}
                     to={`/revision?tab=notebook&cat=${c}`}
-                    className="block space-y-1 no-underline hover:opacity-85"
+                    className="block py-1 min-h-[44px] space-y-1 no-underline hover:opacity-85"
                   >
                     <div className="flex justify-between text-[13px]">
                       <span className="font-semibold text-[var(--ink)]">{MISTAKE_META[c].label}</span>
@@ -627,11 +721,11 @@ export default function Analytics() {
         </div>
       </div>
 
-      {/* Phase 5B: Intelligent Weakness Analysis */}
+      {/* Intelligent Weakness Analysis */}
       {weaknessItems.length > 0 && (
         <section className="surface-card p-5 sm:p-6 space-y-3">
           <div className="flex items-center gap-2">
-            <AlertCircle size={18} className="text-[var(--warning)]" aria-hidden="true" />
+            <AlertCircle size={18} className="text-[var(--warning)] shrink-0" aria-hidden="true" />
             <div>
               <h2 className="text-base font-bold text-[var(--ink)] m-0">Where am I losing time &amp; accuracy?</h2>
               <p className="text-[13px] text-[var(--muted)] m-0">Selected window · requires 3+ answers per category</p>
@@ -644,7 +738,7 @@ export default function Analytics() {
                   <div className="text-[14px] font-bold text-[var(--ink)]">{item.title}</div>
                   <p className="text-[13px] text-[var(--muted)] m-0">{item.detail}</p>
                 </div>
-                <Link to={item.to} className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--action)] hover:underline no-underline w-fit">
+                <Link to={item.to} className="inline-flex items-center gap-1 min-h-[44px] text-[13px] font-semibold text-[var(--action)] hover:underline no-underline w-fit">
                   <span>{item.cta}</span>
                   <ArrowRight size={13} aria-hidden="true" />
                 </Link>
@@ -654,7 +748,7 @@ export default function Analytics() {
         </section>
       )}
 
-      {/* Phase 5E: Personal Bests */}
+      {/* Personal Bests */}
       {(personalBests.bestMock || personalBests.longestStreak > 0 || personalBests.bestDay) && (
         <section className="space-y-3">
           <div>
@@ -663,14 +757,16 @@ export default function Analytics() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 tabular-nums">
             <div className="surface-card p-4 space-y-1">
-              <div className="text-[12px] font-semibold text-[var(--muted)]">Best test accuracy</div>
+              <div className="text-[12px] font-semibold text-[var(--muted)]">Best test accuracy (10+ Q)</div>
               {personalBests.bestMock ? (
                 <>
                   <div className="text-xl font-bold text-[var(--ink)]">{personalBests.bestMock.acc}%</div>
-                  <div className="text-[12px] text-[var(--muted)] truncate">{personalBests.bestMock.label} ({personalBests.bestMock.total} Q)</div>
+                  <div className="text-[12px] text-[var(--muted)] truncate" title={personalBests.bestMock.label}>
+                    {personalBests.bestMock.label} ({personalBests.bestMock.total} Q)
+                  </div>
                 </>
               ) : (
-                <div className="text-sm text-[var(--muted)]">Complete a mock or custom test</div>
+                <div className="text-sm text-[var(--muted)]">Complete a 10+ Q mock or custom test</div>
               )}
             </div>
             <div className="surface-card p-4 space-y-1">
@@ -740,9 +836,9 @@ export default function Analytics() {
 
       {/* Formula Explainer */}
       <details className="surface-card p-5 text-[14px]">
-        <summary className="cursor-pointer font-semibold text-[var(--ink)] flex items-center gap-2">
-          <Info size={16} className="text-[var(--action)]" aria-hidden="true" />
-          How mastery &amp; readiness are calculated
+        <summary className="cursor-pointer font-semibold text-[var(--ink)] flex items-center gap-2 min-h-[44px]">
+          <Info size={16} className="text-[var(--action)] shrink-0" aria-hidden="true" />
+          <span>How mastery &amp; readiness are calculated</span>
         </summary>
         <div className="pt-3 space-y-2 text-[13px] text-[var(--muted)] leading-relaxed">
           <p className="m-0">
@@ -760,10 +856,15 @@ export default function Analytics() {
       {/* Subtopic Performance Table */}
       {heat.length > 0 && (
         <section className="space-y-3">
-          <h2 className="text-base font-bold text-[var(--ink)] m-0">Subtopic performance</h2>
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="text-base font-bold text-[var(--ink)] m-0">Subtopic performance</h2>
+            <span className="text-[13px] text-[var(--muted)] tabular-nums">
+              {heat.length > 50 ? `Showing 50 of ${heat.length} subtopics` : `${heat.length} ${heat.length === 1 ? 'subtopic' : 'subtopics'}`}
+            </span>
+          </div>
           <div className="overflow-x-auto border-t border-b border-[var(--line)] max-h-96 overflow-y-auto">
             <table className="w-full text-[14px] border-collapse tabular-nums">
-              <thead>
+              <thead className="sticky top-0 bg-[var(--surface)] z-10">
                 <tr className="border-b border-[var(--line)] text-[13px] text-[var(--muted)]">
                   <th scope="col" className="text-left py-2.5 pr-3 font-semibold">Topic</th>
                   <th scope="col" className="text-left py-2.5 px-2 font-semibold">Subtopic</th>
@@ -779,14 +880,15 @@ export default function Analytics() {
                     <td className="py-2.5 px-2">
                       <Link
                         to={`/topics/${cell.topicKey}?level=${cell.difficulty}&subtopic=${encodeURIComponent(cell.subtopic)}`}
-                        className="text-[var(--action)] hover:underline no-underline"
+                        aria-label={`Practice ${cell.subtopic} (${cell.difficulty}) in ${cell.topicName}`}
+                        className="inline-flex items-center min-h-[36px] text-[var(--action)] hover:underline no-underline"
                       >
                         {cell.subtopic}
                       </Link>
                     </td>
                     <td className="py-2.5 px-2 capitalize">{cell.difficulty}</td>
                     <td className="py-2.5 px-2 text-right">{cell.c}/{cell.n}</td>
-                    <td className="py-2.5 pl-2 text-right font-semibold">
+                    <td className="py-2.5 pl-2 text-right font-semibold whitespace-nowrap">
                       {formatPct(cell.c, cell.n)}
                       {cell.n < 5 && <span className="ml-1 text-[12px] font-normal text-[var(--muted)]">(low sample)</span>}
                     </td>
@@ -798,7 +900,7 @@ export default function Analytics() {
         </section>
       )}
 
-      {/* Phase 5D: Filterable Personal Study History */}
+      {/* Filterable Personal Study History */}
       <section className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base font-bold text-[var(--ink)] m-0">Completed sessions</h2>
@@ -808,8 +910,8 @@ export default function Analytics() {
         </div>
 
         {sessions.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2 text-[13px]">
-            <div className="relative flex-1 min-w-[200px]">
+          <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2 text-[13px]">
+            <div className="relative flex-1 min-w-0 sm:min-w-[200px]">
               <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted)] pointer-events-none" aria-hidden="true" />
               <input
                 type="search"
@@ -817,14 +919,14 @@ export default function Analytics() {
                 placeholder="Search session history…"
                 value={historyQuery}
                 onChange={e => setHistoryQuery(e.target.value)}
-                className="w-full min-h-[40px] pl-9 pr-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)]"
+                className="w-full min-h-[44px] pl-9 pr-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)]"
               />
             </div>
             <select
               aria-label="History mode filter"
               value={historyMode}
               onChange={e => setHistoryMode(e.target.value as Mode | 'all')}
-              className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+              className="w-full sm:w-auto min-w-0 min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
             >
               <option value="all">All types</option>
               <option value="practice">Practice</option>
@@ -836,13 +938,27 @@ export default function Analytics() {
               aria-label="History date filter"
               value={String(historyWindow)}
               onChange={e => setHistoryWindow(e.target.value === 'all' ? 'all' : Number(e.target.value))}
-              className="min-h-[40px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
+              className="w-full sm:w-auto min-w-0 min-h-[44px] rounded-xl border border-[var(--line)] bg-[var(--surface)]"
             >
               <option value="all">All dates</option>
               <option value="7">Last 7 days</option>
               <option value="30">Last 30 days</option>
               <option value="90">Last 90 days</option>
             </select>
+            {hasHistoryFilters && (
+              <Button
+                size="sm"
+                variant="ghost"
+                className="min-h-[44px] justify-center sm:justify-start"
+                onClick={() => {
+                  setHistoryQuery('')
+                  setHistoryMode('all')
+                  setHistoryWindow('all')
+                }}
+              >
+                Clear filters
+              </Button>
+            )}
           </div>
         )}
 
@@ -866,7 +982,7 @@ export default function Analytics() {
               </thead>
               <tbody className="divide-y divide-[var(--line)]">
                 {filteredSessions.map(s => {
-                  const sAttempts = attempts.filter(a => a.sessionId === s.id)
+                  const sAttempts = attemptsBySession.get(s.id) ?? []
                   const marksH = sAttempts.reduce((sum, a) => sum + a.marksHundredths, 0)
                   const graded = sAttempts.filter(a => a.correct !== null)
                   const right = graded.filter(a => a.correct).length
@@ -884,11 +1000,19 @@ export default function Analytics() {
                         {formatMarks(marksH)} / {s.items.length}
                       </td>
                       <td className="py-2.5 pl-2 text-right whitespace-nowrap space-x-3">
-                        <Link to={`/results/${s.id}`} className="text-[var(--action)] font-semibold hover:underline no-underline">
+                        <Link
+                          to={`/results/${s.id}`}
+                          aria-label={`View results for ${s.label}`}
+                          className="inline-flex items-center min-h-[44px] text-[var(--action)] font-semibold hover:underline no-underline"
+                        >
                           Results
                         </Link>
                         {(s.mode === 'mock' || s.mode === 'custom' || s.pools.length > 0) && (
-                          <Link to={`/builder?from=${s.id}`} className="text-[var(--muted)] font-medium hover:text-[var(--ink)] hover:underline no-underline">
+                          <Link
+                            to={`/builder?from=${s.id}`}
+                            aria-label={`Repeat ${s.label}`}
+                            className="inline-flex items-center min-h-[44px] text-[var(--muted)] font-medium hover:text-[var(--ink)] hover:underline no-underline"
+                          >
                             Repeat
                           </Link>
                         )}

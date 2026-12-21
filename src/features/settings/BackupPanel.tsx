@@ -1,13 +1,16 @@
-import React, { useRef, useState } from 'react'
+import React, { useCallback, useRef, useState } from 'react'
 import { Download, RotateCcw, Upload } from 'lucide-react'
 import type { Manifest } from '../../domain/models.ts'
 import {
   exportBackup,
+  markBackupExported,
+  MAX_BACKUP_BYTES,
   resetAllProgress,
   restoreBackup,
   validateBackupPayload,
   type BackupValidationReport,
 } from '../../store/backup.ts'
+import { formatBytes } from '../../utils/format.ts'
 import { Button } from '../../components/Button.tsx'
 import { Banner } from '../../components/Status.tsx'
 import { Dialog } from '../../components/Dialog.tsx'
@@ -26,6 +29,11 @@ export function BackupPanel({
   const [resetOpen, setResetOpen] = useState(false)
   const [resetConfirmText, setResetConfirmText] = useState('')
 
+  const closeReset = useCallback(() => {
+    setResetOpen(false)
+    setResetConfirmText('')
+  }, [])
+
   const handleExport = async () => {
     setBusy(true)
     setMessage(null)
@@ -39,6 +47,7 @@ export function BackupPanel({
       a.click()
       a.remove()
       window.setTimeout(() => URL.revokeObjectURL(url), 1000)
+      await markBackupExported().catch(() => {})
       setMessage({
         tone: 'success',
         text: `Exported ${filename}. Keep it private — it includes your notes and saved question snapshots.`,
@@ -55,6 +64,14 @@ export function BackupPanel({
     e.target.value = ''
     if (!file) return
     setMessage(null)
+    setReport(null)
+    if (file.size > MAX_BACKUP_BYTES) {
+      setMessage({
+        tone: 'danger',
+        text: `Backup file is too large (${formatBytes(file.size)}). Maximum allowed size is ${formatBytes(MAX_BACKUP_BYTES)}.`,
+      })
+      return
+    }
     try {
       const raw = await file.text()
       const res = validateBackupPayload(raw, manifest)
@@ -80,12 +97,11 @@ export function BackupPanel({
   }
 
   const handleReset = async () => {
-    if (resetConfirmText !== 'RESET') return
+    if (resetConfirmText.trim() !== 'RESET') return
     setBusy(true)
     try {
       await resetAllProgress()
-      setResetOpen(false)
-      setResetConfirmText('')
+      closeReset()
       setMessage({ tone: 'info', text: 'All local progress and preferences have been reset.' })
       onChanged?.()
     } catch (err) {
@@ -97,6 +113,9 @@ export function BackupPanel({
 
   return (
     <div className="space-y-4">
+      <p className="text-sm text-[var(--muted)] m-0">
+        Your progress, notes, and backups are stored locally on this device and are never uploaded to any server.
+      </p>
       <div className="flex flex-wrap gap-3">
         <Button variant="primary" loading={busy} onClick={handleExport}>
           <Download size={16} aria-hidden="true" /> Export backup JSON
@@ -171,16 +190,13 @@ export function BackupPanel({
         open={resetOpen}
         title="Reset all local progress?"
         description="This permanently removes sessions, attempts, bookmarks, notes, and queue items from this browser."
-        onClose={() => {
-          setResetOpen(false)
-          setResetConfirmText('')
-        }}
+        onClose={closeReset}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setResetOpen(false)}>Cancel</Button>
+            <Button variant="secondary" onClick={closeReset}>Cancel</Button>
             <Button
               variant="danger"
-              disabled={resetConfirmText !== 'RESET'}
+              disabled={resetConfirmText.trim() !== 'RESET'}
               loading={busy}
               onClick={handleReset}
             >
@@ -190,15 +206,16 @@ export function BackupPanel({
         }
       >
         <div className="space-y-3 text-sm">
-          <p className="text-[var(--muted)] m-0">
+          <label htmlFor="reset-confirm-input" className="block text-[var(--muted)] m-0">
             Consider exporting a backup first. Type <strong className="text-[var(--ink)]">RESET</strong> below to confirm.
-          </p>
+          </label>
           <input
+            id="reset-confirm-input"
             type="text"
+            autoComplete="off"
             value={resetConfirmText}
             onChange={e => setResetConfirmText(e.target.value)}
             placeholder="Type RESET"
-            aria-label="Type RESET to confirm"
             className="w-full min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold"
           />
         </div>

@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Play } from 'lucide-react'
-import type { Difficulty, Manifest, Snapshot, TopicEntry } from '../../domain/models.ts'
+import type { Difficulty, Manifest, Mode, Snapshot, TopicEntry } from '../../domain/models.ts'
 import { db } from '../../store/db.ts'
 import { getMergedSubtopics, loadFilesBounded } from '../../data/catalog.ts'
 import {
@@ -45,15 +45,22 @@ export function Launcher({
   const [minutes, setMinutes] = useState<number>(15)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
-  const [conflictId, setConflictId] = useState<string | null>(null)
+  const [conflictSession, setConflictSession] = useState<{ id: string; mode: Mode } | null>(null)
   const [exactUnattempted, setExactUnattempted] = useState<number | null>(null)
+  const unattemptedSeqRef = useRef(0)
+
+  const closeConflict = useCallback(() => setConflictSession(null), [])
 
   const attempts = useLiveQuery(
     () => db.attempts.where('ref.topicKey').equals(topic.key).toArray(),
     [topic.key],
     [],
   )
-  const bookmarks = useLiveQuery(() => db.bookmarks.toArray(), [], [])
+  const bookmarks = useLiveQuery(
+    () => db.bookmarks.filter(b => b.ref.topicKey === topic.key).toArray(),
+    [topic.key],
+    [],
+  )
 
   const attemptedIds = useMemo(
     () => new Set(attempts.filter(a => a.correct !== null).map(a => a.ref.id)),
@@ -68,8 +75,8 @@ export function Launcher({
     return out
   }, [attempts])
   const topicBookmarkIds = useMemo(
-    () => new Set(bookmarks.filter(b => b.ref.topicKey === topic.key).map(b => b.ref.id)),
-    [bookmarks, topic.key],
+    () => new Set(bookmarks.map(b => b.ref.id)),
+    [bookmarks],
   )
 
   const subtopics = useMemo(() => getMergedSubtopics(topic, levels), [topic, levels])
@@ -90,6 +97,7 @@ export function Launcher({
 
   // Compute EXACT unattempted count when unattempted mode is active & subtopics are selected
   useEffect(() => {
+    const seq = ++unattemptedSeqRef.current
     if (poolMode !== 'unattempted' || levels.length === 0 || baseAvailable === 0) {
       setExactUnattempted(null)
       return
@@ -109,7 +117,7 @@ export function Launcher({
       3,
     )
       .then(loaded => {
-        if (cancelled) return
+        if (cancelled || unattemptedSeqRef.current !== seq) return
         const seen = new Set<string>()
         for (const lv of levels) {
           const rows = loaded.get(`${topic.key}:${lv}`) ?? []
@@ -120,7 +128,7 @@ export function Launcher({
         setExactUnattempted(seen.size)
       })
       .catch(() => {
-        if (!cancelled) setExactUnattempted(null)
+        if (!cancelled && unattemptedSeqRef.current === seq) setExactUnattempted(null)
       })
     return () => {
       cancelled = true
@@ -169,7 +177,7 @@ export function Launcher({
     try {
       const open = await getOpenSession()
       if (open && !replaceExistingOpen) {
-        setConflictId(open.id)
+        setConflictSession({ id: open.id, mode: open.mode })
         return
       }
 
@@ -242,7 +250,7 @@ export function Launcher({
         penaltyHundredths: 0,
         replaceExistingOpen,
       })
-      setConflictId(null)
+      setConflictSession(null)
       navigate(`/practice/${sess.id}`)
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to start session.')
@@ -393,10 +401,10 @@ export function Launcher({
               value={count}
               onChange={e => setCount(Math.floor(Number(e.target.value)))}
               aria-label="Custom question count"
-              className="w-24 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums text-[var(--ink)]"
+              className="w-24 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums text-[var(--ink)]"
             />
           </div>
-          <label className="inline-flex items-center gap-2 text-sm text-[var(--ink)] pt-1 cursor-pointer">
+          <label className="inline-flex items-center gap-2 min-h-[44px] text-sm text-[var(--ink)] cursor-pointer">
             <input
               type="checkbox"
               checked={shuffle}
@@ -447,7 +455,7 @@ export function Launcher({
                 max={240}
                 value={minutes}
                 onChange={e => setMinutes(Math.floor(Number(e.target.value)))}
-                className="w-24 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums text-[var(--ink)]"
+                className="w-24 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums text-[var(--ink)]"
               />
             </div>
           )}
@@ -474,14 +482,26 @@ export function Launcher({
       </div>
 
       <Dialog
-        open={conflictId !== null}
+        open={conflictSession !== null}
         title="You already have an open session"
         description="Finish or resume your existing session before starting another."
-        onClose={() => setConflictId(null)}
+        onClose={closeConflict}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setConflictId(null)}>Cancel</Button>
-            <Button variant="secondary" onClick={() => conflictId && navigate(`/practice/${conflictId}`)}>
+            <Button variant="secondary" onClick={closeConflict}>Cancel</Button>
+            <Button
+              variant="secondary"
+              onClick={async () => {
+                if (!conflictSession) return
+                const existing = await db.sessions.get(conflictSession.id).catch(() => undefined)
+                const mode = existing?.mode ?? conflictSession.mode
+                const target = mode === 'mock' || mode === 'custom'
+                  ? `/exam/${conflictSession.id}`
+                  : `/practice/${conflictSession.id}`
+                closeConflict()
+                navigate(target)
+              }}
+            >
               Resume existing
             </Button>
             <Button variant="danger" loading={busy} onClick={() => launch(true)}>

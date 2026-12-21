@@ -3,39 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="CDAC CCPP Campus Placement Aptitude Preparation Platform — 8,400 verified MCQs across Quantitative and Reasoning Aptitude." />
+    <meta name="description" content="CDAC CCPP Campus Placement Aptitude Preparation Platform — verified MCQs across Quantitative and Reasoning Aptitude." />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>CCPP Aptitude Studio</title>
-    <script>
-      (function () {
-        try {
-          var base = new URL('./', document.baseURI).pathname;
-          var key = 'ccpp:' + encodeURIComponent(base) + ':prefs';
-          var raw = localStorage.getItem(key);
-          var theme = 'system';
-          var font = 100;
-          var reduce = false;
-          if (raw) {
-            var p = JSON.parse(raw);
-            if (p && p.v === 1) {
-              if (['system','light','dark','contrast'].indexOf(p.theme) !== -1) theme = p.theme;
-              if ([100,112,125,150].indexOf(p.fontPercent) !== -1) font = p.fontPercent;
-              if (typeof p.reduceMotion === 'boolean') reduce = p.reduceMotion;
-            }
-          }
-          var resolved = theme;
-          if (theme === 'system') {
-            resolved = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          }
-          var root = document.documentElement;
-          root.setAttribute('data-theme', resolved);
-          root.setAttribute('data-theme-pref', theme);
-          root.style.fontSize = font + '%';
-          if (reduce) root.setAttribute('data-reduce-motion', 'true');
-        } catch (e) {}
-      })();
-    </script>
+    <script>(function(){try{var b=new URL('./',document.baseURI).pathname,p='ccpp:'+encodeURIComponent(b),raw=localStorage.getItem(p+':lastPrefs')||localStorage.getItem(p+':prefs'),theme='system',font=100,reduce=false;if(raw){var d=JSON.parse(raw);if(d&&d.v===1){if(['system','light','dark','contrast'].indexOf(d.theme)!==-1)theme=d.theme;if([100,112,125,150].indexOf(d.fontPercent)!==-1)font=d.fontPercent;if(typeof d.reduceMotion==='boolean')reduce=d.reduceMotion;}}var res=theme==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):theme,r=document.documentElement;r.setAttribute('data-theme',res);r.setAttribute('data-theme-pref',theme);r.style.fontSize=font+'%';if(reduce)r.setAttribute('data-reduce-motion','true');}catch(e){}})();</script>
   </head>
   <body>
     <div id="root"></div>

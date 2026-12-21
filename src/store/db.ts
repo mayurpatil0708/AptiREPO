@@ -13,12 +13,40 @@ import type {
 } from '../domain/models.ts'
 import type { MistakeTag, SavedTestPreset, StoredDailyPlan, StudentProfile } from '../domain/extended.ts'
 
+export type AuthUserId = 'mayur' | 'sakshi'
+
+export function isValidAuthUserId(id: unknown): id is AuthUserId {
+  return id === 'mayur' || id === 'sakshi'
+}
+
+export type DbBlockedReason = 'versionchange' | 'blocked'
+
+const dbBlockedListeners = new Set<(reason: DbBlockedReason) => void>()
+
+function emitDbBlocked(reason: DbBlockedReason): void {
+  for (const listener of dbBlockedListeners) {
+    try {
+      listener(reason)
+    } catch {
+      // Ignore listener errors
+    }
+  }
+}
+
+export function subscribeDbBlocked(listener: (reason: DbBlockedReason) => void): () => void {
+  dbBlockedListeners.add(listener)
+  return () => {
+    dbBlockedListeners.delete(listener)
+  }
+}
+
 export interface MetaControlRow {
   key: 'control'
   openId: string | null
   catalogVersion: string | null
   generation: number
   queueBackfilled?: boolean
+  catalogStoredAt?: Record<string, number>
 }
 
 export interface MetaLeaseRow {
@@ -36,16 +64,19 @@ export interface OpenedFileRow {
   lastOpenedAt: number
 }
 
-let activeUserId: 'mayur' | 'sakshi' | null = null
+let activeUserId: AuthUserId | null = null
 
-export function getActiveUserId(): 'mayur' | 'sakshi' | null {
+export function getActiveUserId(): AuthUserId | null {
   return activeUserId
 }
 
-export function getAppScope(): string {
+export function getBasePath(): string {
   const base = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/'
-  const basePath = new URL(base, document.baseURI).pathname
-  const root = 'ccpp:' + encodeURIComponent(basePath)
+  return new URL(base, document.baseURI).pathname
+}
+
+export function getAppScope(): string {
+  const root = 'ccpp:' + encodeURIComponent(getBasePath())
   return activeUserId ? `${root}:${activeUserId}` : root
 }
 
@@ -135,10 +166,20 @@ export class CcppDatabase extends Dexie {
   }
 }
 
-export let db = new CcppDatabase()
+function attachDbLifecycleHandlers(instance: CcppDatabase): CcppDatabase {
+  instance.on('versionchange', () => {
+    emitDbBlocked('versionchange')
+  })
+  instance.on('blocked', () => {
+    emitDbBlocked('blocked')
+  })
+  return instance
+}
+
+export let db = attachDbLifecycleHandlers(new CcppDatabase())
 
 /** Switch the live IndexedDB binding to an isolated database for the authenticated user. */
-export function setActiveUserScope(userId: 'mayur' | 'sakshi' | null): void {
+export function setActiveUserScope(userId: AuthUserId | null): void {
   if (activeUserId === userId) return
   try {
     db.close()
@@ -146,7 +187,7 @@ export function setActiveUserScope(userId: 'mayur' | 'sakshi' | null): void {
     // ignore close errors when switching scopes
   }
   activeUserId = userId
-  db = new CcppDatabase(getAppScope())
+  db = attachDbLifecycleHandlers(new CcppDatabase(getAppScope()))
 }
 
 export function getChannelName(): string {

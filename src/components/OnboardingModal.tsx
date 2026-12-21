@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
 import { Sparkles } from 'lucide-react'
 import type { Difficulty } from '../domain/models.ts'
 import { PREP_GOAL_LABELS, type PrepGoal } from '../domain/extended.ts'
@@ -6,6 +6,12 @@ import { saveProfile } from '../store/profile.ts'
 import { saveSettings } from '../store/preferences.ts'
 import { Dialog } from './Dialog.tsx'
 import { Button } from './Button.tsx'
+
+function clampDailyGoal(raw: string): number {
+  const n = Math.floor(Number(raw))
+  if (!Number.isFinite(n) || n < 1) return 20
+  return Math.max(1, Math.min(200, n))
+}
 
 export function OnboardingModal({
   open,
@@ -17,27 +23,28 @@ export function OnboardingModal({
   onComplete: () => void
 }) {
   const [name, setName] = useState('')
-  const [dailyGoal, setDailyGoal] = useState(20)
+  const [dailyGoalText, setDailyGoalText] = useState('20')
   const [goal, setGoal] = useState<PrepGoal>('cdac-campus')
   const [examDate, setExamDate] = useState('')
   const [difficulty, setDifficulty] = useState<Difficulty>('easy')
   const [saving, setSaving] = useState(false)
 
-  const skip = async () => {
+  const skip = useCallback(async () => {
     await saveProfile({ onboardingCompleted: true })
     onClose()
-  }
+  }, [onClose])
 
   const submit = async () => {
     setSaving(true)
+    const goalNum = clampDailyGoal(dailyGoalText)
     try {
-      await saveSettings({ dailyGoal: Math.max(1, Math.min(200, dailyGoal)) })
+      await saveSettings({ dailyGoal: goalNum })
       await saveProfile({
         name: name.trim(),
         goal,
         examDate: examDate || null,
         preferredDifficulty: difficulty,
-        weeklyGoal: Math.max(10, Math.min(1000, dailyGoal * 5)),
+        weeklyGoal: Math.max(10, Math.min(1000, goalNum * 5)),
         onboardingCompleted: true,
       })
       onComplete()
@@ -102,10 +109,11 @@ export function OnboardingModal({
               <input
                 id="onb-target"
                 type="number"
-                min={5}
+                min={1}
                 max={200}
-                value={dailyGoal}
-                onChange={e => setDailyGoal(Math.max(5, Math.min(200, Math.floor(Number(e.target.value)) || 20)))}
+                value={dailyGoalText}
+                onChange={e => setDailyGoalText(e.target.value)}
+                onBlur={() => setDailyGoalText(String(clampDailyGoal(dailyGoalText)))}
                 className="w-24 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] font-semibold tabular-nums text-[var(--ink)]"
               />
               <span className="text-xs text-[var(--muted)]">questions / day</span>
@@ -128,8 +136,8 @@ export function OnboardingModal({
           </div>
 
           <div className="space-y-1.5">
-            <span className="block font-semibold text-[var(--ink)]">Preferred difficulty</span>
-            <div className="grid grid-cols-3 gap-1.5">
+            <span id="onb-diff-label" className="block font-semibold text-[var(--ink)]">Preferred difficulty</span>
+            <div className="grid grid-cols-3 gap-1.5" role="group" aria-labelledby="onb-diff-label">
               {(['easy', 'medium', 'hard'] as const).map(lv => (
                 <button
                   key={lv}

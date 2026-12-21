@@ -11,10 +11,10 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(function 
   ref,
 ) {
   const base =
-    'inline-flex items-center justify-center gap-2 font-semibold rounded-xl border transition-all duration-150 cursor-pointer select-none active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100 whitespace-nowrap'
+    'inline-flex items-center justify-center gap-2 font-semibold rounded-xl border transition-all duration-150 cursor-pointer select-none active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100 text-center sm:whitespace-nowrap'
 
   const sizes: Record<string, string> = {
-    sm: 'text-sm px-3 py-1.5 min-h-[38px]',
+    sm: 'text-sm px-3 py-1.5 min-h-[44px]',
     md: 'text-sm px-4 py-2 min-h-[44px]',
     lg: 'text-sm sm:text-base px-5 py-2.5 min-h-[48px]',
   }
@@ -24,7 +24,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(function 
     secondary:
       'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)] hover:bg-[var(--surface-alt)] hover:border-[var(--line-strong)] shadow-[var(--shadow-xs)]',
     ghost: 'bg-transparent text-[var(--ink)] border-transparent hover:bg-[var(--surface-alt)]',
-    danger: 'bg-[var(--danger)] text-white border-transparent hover:opacity-92',
+    danger: 'bg-[var(--danger)] text-[var(--on-danger)] border-transparent hover:opacity-92',
   }
 
   return (

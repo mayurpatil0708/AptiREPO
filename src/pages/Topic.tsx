@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowLeft, BarChart3, Clock, Target } from 'lucide-react'
-import type { Difficulty } from '../domain/models.ts'
+import type { AttemptRecord, Difficulty } from '../domain/models.ts'
 import { db } from '../store/db.ts'
 import { DEFAULT_PROFILE } from '../store/profile.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
@@ -11,6 +11,7 @@ import { computeAllTimeProgress } from '../features/analytics/aggregate.ts'
 import { Launcher } from '../features/topics/Launcher.tsx'
 import { ProgressRing } from '../components/ProgressRing.tsx'
 import { Banner, EmptyState, SkeletonCard } from '../components/Status.tsx'
+import { Button } from '../components/Button.tsx'
 import { formatDateTime, formatElapsed } from '../utils/dates.ts'
 import { formatMarks, formatPct, formatScore } from '../utils/format.ts'
 import { getTopicVisual } from '../utils/topicIcons.ts'
@@ -18,7 +19,7 @@ import { getTopicVisual } from '../utils/topicIcons.ts'
 export default function Topic() {
   const { topicKey } = useParams()
   const [params] = useSearchParams()
-  const { manifest, loading, error } = useCatalog()
+  const { manifest, loading, error, retry } = useCatalog()
   const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
   const profile = useLiveQuery(() => db.profile.get('profile'), [], DEFAULT_PROFILE)
   const sessions = useLiveQuery(() => db.sessions.where('status').equals('submitted').reverse().sortBy('submittedAt'), [], [])
@@ -47,17 +48,30 @@ export default function Topic() {
       .slice(0, 4)
   }, [sessions, topic])
 
+  const attemptsBySession = useMemo(() => {
+    const map = new Map<string, AttemptRecord[]>()
+    for (const a of attempts) {
+      const list = map.get(a.sessionId)
+      if (list) list.push(a)
+      else map.set(a.sessionId, [a])
+    }
+    return map
+  }, [attempts])
+
+  const urlLevelParam = params.get('level') ?? ''
+  const urlSubtopicParam = params.get('subtopic') ?? ''
+
   const initialSubtopics = useMemo(() => {
-    const sub = params.get('subtopic')
-    return sub ? [sub] : undefined
-  }, [params])
+    return urlSubtopicParam ? [urlSubtopicParam] : undefined
+  }, [urlSubtopicParam])
 
   // Smart difficulty resolution: honor ?level= when it has matching questions,
   // otherwise auto-select a difficulty that actually contains the requested subtopic (e.g. Hard-only subtopics!)
   const initialLevels = useMemo(() => {
-    const lvParam = params.get('level')
     const reqLevel =
-      lvParam === 'easy' || lvParam === 'medium' || lvParam === 'hard' ? (lvParam as Difficulty) : null
+      urlLevelParam === 'easy' || urlLevelParam === 'medium' || urlLevelParam === 'hard'
+        ? (urlLevelParam as Difficulty)
+        : null
     if (!topic) return reqLevel ? [reqLevel] : undefined
     if (initialSubtopics && initialSubtopics.length > 0) {
       const subSet = new Set(initialSubtopics)
@@ -70,7 +84,7 @@ export default function Topic() {
     }
     if (reqLevel) return [reqLevel]
     return [profile?.preferredDifficulty ?? 'easy']
-  }, [params, topic, initialSubtopics, profile?.preferredDifficulty])
+  }, [urlLevelParam, topic, initialSubtopics, profile?.preferredDifficulty])
 
   if (loading && !manifest) {
     return (
@@ -82,12 +96,17 @@ export default function Topic() {
   }
 
   if (error && !manifest) {
-    return <Banner tone="danger" title="Catalog unavailable">{error}</Banner>
+    return (
+      <Banner tone="danger" title="Catalog unavailable" action={<Button size="sm" onClick={retry}>Retry</Button>}>
+        {error}
+      </Banner>
+    )
   }
 
   if (!manifest || !topic) {
     return (
       <EmptyState
+        headingAs="h1"
         title="Topic not found"
         description="This topic does not exist in the current catalog."
         action={
@@ -114,7 +133,7 @@ export default function Topic() {
           <div className="space-y-1.5 min-w-0">
             <Link
               to={topic.section === 'Reasoning Aptitude' ? '/topics?section=reasoning' : '/topics'}
-              className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[32px]"
+              className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[44px]"
             >
               <ArrowLeft size={14} aria-hidden="true" /> {topic.section}
             </Link>
@@ -159,9 +178,9 @@ export default function Topic() {
         </div>
       </section>
 
-      {/* Practice Launcher */}
+      {/* Practice Launcher — keyed strictly by topic + URL params so loading profile never remounts user choices */}
       <Launcher
-        key={`${topic.key}:${(initialLevels ?? []).join(',')}:${(initialSubtopics ?? []).join(',')}`}
+        key={`${topic.key}:${urlLevelParam}:${urlSubtopicParam}`}
         manifest={manifest}
         topic={topic}
         initialLevels={initialLevels}
@@ -171,7 +190,10 @@ export default function Topic() {
       {/* Previous Topic Performance */}
       {recentSessions.length > 0 && (
         <section className="surface-card p-5 sm:p-6 space-y-3">
-          <h2 className="text-base font-bold text-[var(--ink)] m-0">Recent sessions in this topic</h2>
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="text-base font-bold text-[var(--ink)] m-0">Recent sessions including this topic</h2>
+            <span className="text-[12px] text-[var(--muted)]">Mixed tests show this topic&apos;s count alongside total marks</span>
+          </div>
           <div className="data-table-scroll">
             <table className="w-full text-sm border-collapse tabular-nums">
               <thead>
@@ -184,16 +206,38 @@ export default function Topic() {
               </thead>
               <tbody>
                 {recentSessions.map(s => {
-                  const sa = attempts.filter(a => a.sessionId === s.id)
+                  const sa = attemptsBySession.get(s.id) ?? []
+                  const isMixed = s.items.some(it => it.ref.topicKey !== topic.key)
+                  const topicAtt = sa.filter(a => a.ref.topicKey === topic.key && a.correct !== null)
+                  const topicRight = topicAtt.filter(a => a.correct).length
                   const marksH = sa.reduce((sum, a) => sum + a.marksHundredths, 0)
                   return (
                     <tr key={s.id} className="border-b last:border-b-0 border-[var(--line)]">
                       <td className="px-4 py-2.5 font-medium">{s.label}</td>
-                      <td className="px-4 py-2.5 text-[var(--muted)]">{s.submittedAt ? formatDateTime(s.submittedAt) : '—'}</td>
-                      <td className="px-4 py-2.5 text-right font-semibold">{formatMarks(marksH)} / {s.items.length}</td>
-                      <td className="px-4 py-2.5 text-right">
-                        <Link to={`/results/${s.id}`} className="text-[var(--action)] font-semibold hover:underline no-underline">
-                          View
+                      <td className="px-4 py-2.5 text-[var(--muted)] whitespace-nowrap">
+                        {s.submittedAt ? formatDateTime(s.submittedAt) : '—'}
+                      </td>
+                      <td className="px-4 py-2.5 text-right whitespace-nowrap">
+                        {isMixed ? (
+                          <div className="space-y-0.5">
+                            <div className="font-semibold text-[var(--ink)]">
+                              Topic: {topicRight}/{topicAtt.length}
+                            </div>
+                            <div className="text-[12px] text-[var(--muted)]">
+                              Total: {formatMarks(marksH)} / {s.items.length}
+                            </div>
+                          </div>
+                        ) : (
+                          <span className="font-semibold">{formatMarks(marksH)} / {s.items.length}</span>
+                        )}
+                      </td>
+                      <td className="px-4 py-2.5 text-right whitespace-nowrap">
+                        <Link
+                          to={`/results/${s.id}`}
+                          aria-label={`View results for ${s.label}`}
+                          className="inline-flex items-center min-h-[44px] px-1 text-[var(--action)] font-semibold hover:underline no-underline"
+                        >
+                          View results
                         </Link>
                       </td>
                     </tr>

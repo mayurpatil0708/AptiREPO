@@ -26,7 +26,7 @@ export function useSession(sessionId: string | undefined): LoadedSessionState {
       return
     }
     let active = true
-    setState(prev => ({ ...prev, loading: true, error: null }))
+    setState({ session: null, snapshots: new Map(), loading: true, missingSnapshots: 0, error: null })
     ;(async () => {
       try {
         const sess = await reconcileSessionDeadline(sessionId)

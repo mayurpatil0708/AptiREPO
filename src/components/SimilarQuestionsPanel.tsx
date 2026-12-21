@@ -1,7 +1,7 @@
-import { useRef, useState } from 'react'
+import { useCallback, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ArrowRight, Sparkles } from 'lucide-react'
-import type { Manifest, Snapshot } from '../domain/models.ts'
+import type { Manifest, Mode, Snapshot } from '../domain/models.ts'
 import {
   findBroaderTopicQuestions,
   findSimilarQuestions,
@@ -35,19 +35,23 @@ export function SimilarQuestionsButton({
   const [searching, setSearching] = useState(false)
   const [launching, setLaunching] = useState(false)
   const [modalResult, setModalResult] = useState<(SimilarSearchResult & { includesSeen?: boolean }) | null>(null)
-  const [conflictId, setConflictId] = useState<string | null>(null)
+  const [conflictSession, setConflictSession] = useState<{ id: string; mode: Mode } | null>(null)
   const [pendingSnaps, setPendingSnaps] = useState<{ snaps: Snapshot[]; label: string } | null>(null)
+
+  const closeModal = useCallback(() => setModalResult(null), [])
+  const closeConflict = useCallback(() => {
+    setConflictSession(null)
+    setPendingSnaps(null)
+  }, [])
 
   const handleOpen = async () => {
     if (!manifest || busyRef.current) return
     busyRef.current = true
     setSearching(true)
     try {
-      // Exclude source + already attempted IDs if desired (still allow fallback)
       const attemptedRows = await db.attempts.where('ref.topicKey').equals(source.ref.topicKey).toArray()
       const attempted = new Set(attemptedRows.filter(a => a.correct !== null).map(a => a.ref.id))
       const mergedExclude = new Set<string>([...(excludeIds ?? []), ...attempted, source.ref.id])
-      // Try strictly fresh first; if 0 fresh in exact subtopic, exclude only source+caller and label honestly
       let res: SimilarSearchResult & { includesSeen?: boolean } = await findSimilarQuestions(manifest, source, mergedExclude, 3)
       if (res.scope === 'none' && attempted.size > 0) {
         const onlySelf = new Set<string>([...(excludeIds ?? []), source.ref.id])
@@ -67,31 +71,37 @@ export function SimilarQuestionsButton({
     }
   }
 
+  const startSessionCore = async (snaps: Snapshot[], sessLabel: string, replaceOpen: boolean) => {
+    if (!manifest || snaps.length === 0) return
+    const open = await getOpenSession()
+    if (open && !replaceOpen) {
+      setPendingSnaps({ snaps, label: sessLabel })
+      setConflictSession({ id: open.id, mode: open.mode })
+      return
+    }
+    const sess = await createSession({
+      mode: 'practice',
+      label: sessLabel,
+      version: manifest.version,
+      pools: [],
+      shuffled: false,
+      snapshots: snaps,
+      durationMinutes: null,
+      penaltyHundredths: 0,
+      replaceExistingOpen: replaceOpen,
+    })
+    setModalResult(null)
+    setConflictSession(null)
+    setPendingSnaps(null)
+    navigate(`/practice/${sess.id}`)
+  }
+
   const startSessionWith = async (snaps: Snapshot[], sessLabel: string, replaceOpen: boolean) => {
     if (!manifest || snaps.length === 0 || busyRef.current) return
     busyRef.current = true
     setLaunching(true)
     try {
-      const open = await getOpenSession()
-      if (open && !replaceOpen) {
-        setPendingSnaps({ snaps, label: sessLabel })
-        setConflictId(open.id)
-        return
-      }
-      const sess = await createSession({
-        mode: 'practice',
-        label: sessLabel,
-        version: manifest.version,
-        pools: [],
-        shuffled: false,
-        snapshots: snaps,
-        durationMinutes: null,
-        penaltyHundredths: 0,
-        replaceExistingOpen: replaceOpen,
-      })
-      setModalResult(null)
-      setConflictId(null)
-      navigate(`/practice/${sess.id}`)
+      await startSessionCore(snaps, sessLabel, replaceOpen)
     } catch (err) {
       push({
         tone: 'danger',
@@ -105,7 +115,8 @@ export function SimilarQuestionsButton({
   }
 
   const handleBroader = async () => {
-    if (!manifest || !modalResult) return
+    if (!manifest || !modalResult || busyRef.current) return
+    busyRef.current = true
     setLaunching(true)
     try {
       const snaps = await findBroaderTopicQuestions(manifest, source, excludeIds ?? new Set(), 3)
@@ -113,14 +124,33 @@ export function SimilarQuestionsButton({
         push({ tone: 'info', title: 'No other questions available at this difficulty.' })
         return
       }
-      await startSessionWith(
+      await startSessionCore(
         snaps,
         `${modalResult.topicName} · ${diffLabel(modalResult.difficulty)} (Broader topic)`,
         false,
       )
+    } catch (err) {
+      push({
+        tone: 'danger',
+        title: 'Could not load broader topic questions',
+        description: err instanceof Error ? err.message : 'Please try again.',
+      })
     } finally {
       setLaunching(false)
+      busyRef.current = false
     }
+  }
+
+  const handleResumeConflict = async () => {
+    if (!conflictSession) return
+    const existing = await db.sessions.get(conflictSession.id).catch(() => undefined)
+    const mode = existing?.mode ?? conflictSession.mode
+    const route = mode === 'mock' || mode === 'custom'
+      ? `/exam/${conflictSession.id}`
+      : `/practice/${conflictSession.id}`
+    closeConflict()
+    setModalResult(null)
+    navigate(route)
   }
 
   return (
@@ -137,18 +167,18 @@ export function SimilarQuestionsButton({
       </Button>
 
       <Dialog
-        open={modalResult !== null && conflictId === null}
+        open={modalResult !== null && conflictSession === null}
         title={modalResult?.scope === 'exact-subtopic' ? 'Practise similar questions' : 'No exact subtopic match'}
         description={
           modalResult
             ? `${modalResult.topicName} · ${modalResult.subtopic} · ${diffLabel(modalResult.difficulty)}`
             : undefined
         }
-        onClose={() => setModalResult(null)}
+        onClose={closeModal}
         footer={
           modalResult?.scope === 'exact-subtopic' ? (
             <>
-              <Button variant="secondary" onClick={() => setModalResult(null)}>Cancel</Button>
+              <Button variant="secondary" onClick={closeModal}>Cancel</Button>
               <Button
                 variant="primary"
                 loading={launching}
@@ -165,7 +195,7 @@ export function SimilarQuestionsButton({
             </>
           ) : modalResult ? (
             <>
-              <Button variant="secondary" onClick={() => setModalResult(null)}>Cancel</Button>
+              <Button variant="secondary" onClick={closeModal}>Cancel</Button>
               <Button
                 variant="secondary"
                 loading={launching}
@@ -207,19 +237,16 @@ export function SimilarQuestionsButton({
       </Dialog>
 
       <Dialog
-        open={conflictId !== null}
+        open={conflictSession !== null}
         title="You already have an open session"
         description="Finish or resume your existing session before starting follow-up practice."
-        onClose={() => {
-          setConflictId(null)
-          setPendingSnaps(null)
-        }}
+        onClose={closeConflict}
         footer={
           <>
-            <Button variant="secondary" onClick={() => { setConflictId(null); setPendingSnaps(null) }}>
+            <Button variant="secondary" onClick={closeConflict}>
               Cancel
             </Button>
-            <Button variant="secondary" onClick={() => conflictId && navigate(`/practice/${conflictId}`)}>
+            <Button variant="secondary" onClick={() => void handleResumeConflict()}>
               Resume existing
             </Button>
             <Button

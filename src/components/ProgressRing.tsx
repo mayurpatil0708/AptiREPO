@@ -54,7 +54,7 @@ export function ProgressRing({
             strokeLinecap="round"
             strokeDasharray={circ}
             strokeDashoffset={offset}
-            style={{ transition: 'stroke-dashoffset 480ms cubic-bezier(0.22, 1, 0.36, 1)' }}
+            className="motion-safe:transition-[stroke-dashoffset] motion-safe:duration-[480ms] motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
           />
         )}
       </svg>

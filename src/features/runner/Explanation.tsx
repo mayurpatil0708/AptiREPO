@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useId, useMemo, useState } from 'react'
 import { ChevronDown, ChevronUp, Lightbulb } from 'lucide-react'
 import { splitExplanationSteps } from '../../utils/blocks.ts'
 import { QuestionBody } from '../../components/QuestionBody.tsx'
@@ -31,7 +31,8 @@ export function Explanation({
   open: boolean
   onToggle: () => void
 }) {
-  const { steps, hasSteps } = splitExplanationSteps(explanation)
+  const panelId = useId()
+  const { steps, hasSteps } = useMemo(() => splitExplanationSteps(explanation), [explanation])
   const [stepMode, setStepMode] = useState(false)
   const [visibleCount, setVisibleCount] = useState(steps.length)
 
@@ -56,6 +57,7 @@ export function Explanation({
         type="button"
         onClick={onToggle}
         aria-expanded={open}
+        aria-controls={panelId}
         className="w-full px-4 py-3 flex items-center justify-between gap-2 text-left font-semibold text-[14px] text-[var(--ink)] hover:bg-[var(--surface-alt)]/60 cursor-pointer min-h-[48px]"
       >
         <span className="inline-flex items-center gap-2">
@@ -67,7 +69,7 @@ export function Explanation({
       </button>
 
       {open && (
-        <div className="px-4 sm:px-5 pb-5 pt-3 border-t border-[var(--line)] space-y-4">
+        <div id={panelId} className="px-4 sm:px-5 pb-5 pt-3 border-t border-[var(--line)] space-y-4">
           <div className="divide-y divide-[var(--line)]">
             {steps.slice(0, visibleCount).map((step, i) => {
               const { heading, body } = parseStepHeading(step)

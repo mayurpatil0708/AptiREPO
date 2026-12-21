@@ -21,18 +21,76 @@ import { broadcastSync, getSettings } from './preferences.ts'
 
 const LEASE_TTL_MS = 12_000
 
-export async function ensureControl(): Promise<MetaControlRow> {
-  const existing = await db.meta.get('control')
-  if (existing && 'openId' in existing) return existing
-  const fresh: MetaControlRow = {
-    key: 'control',
-    openId: null,
-    catalogVersion: null,
-    generation: 1,
-    queueBackfilled: true,
+export function describeStorageError(err: unknown): string {
+  const name =
+    typeof err === 'object' && err !== null && 'name' in err && typeof (err as { name: unknown }).name === 'string'
+      ? (err as { name: string }).name
+      : ''
+  const innerName =
+    typeof err === 'object' &&
+    err !== null &&
+    'inner' in err &&
+    typeof (err as { inner: unknown }).inner === 'object' &&
+    (err as { inner: unknown }).inner !== null &&
+    'name' in (err as { inner: { name?: unknown } }).inner &&
+    typeof (err as { inner: { name?: unknown } }).inner.name === 'string'
+      ? (err as { inner: { name: string } }).inner.name
+      : ''
+  const kind =
+    name === 'QuotaExceededError' || innerName === 'QuotaExceededError'
+      ? 'QuotaExceededError'
+      : name === 'DatabaseClosedError' || innerName === 'DatabaseClosedError'
+        ? 'DatabaseClosedError'
+        : name === 'VersionError' || innerName === 'VersionError'
+          ? 'VersionError'
+          : name === 'AbortError' || innerName === 'AbortError'
+            ? 'AbortError'
+            : name
+
+  if (kind === 'QuotaExceededError') {
+    return 'Browser storage is full. Export a backup and clear old data to continue saving.'
   }
-  await db.meta.put(fresh)
-  return fresh
+  if (kind === 'DatabaseClosedError') {
+    return 'Your workspace storage was closed. Reload the page or sign in again to continue.'
+  }
+  if (kind === 'VersionError') {
+    return 'A newer version of this app is open in another tab. Reload to update.'
+  }
+  if (kind === 'AbortError') {
+    return 'Saving was interrupted before completion. Please try again.'
+  }
+  return err instanceof Error && err.message ? err.message : 'Unable to save to browser storage.'
+}
+
+function safeNextActiveMs(existingMs: number, candidateMs: number | undefined): number {
+  if (candidateMs === undefined || !Number.isFinite(candidateMs)) return existingMs
+  return Math.max(existingMs, Math.round(candidateMs))
+}
+
+function truncateUtf16Safe(text: string, maxUnits: number): string {
+  if (text.length <= maxUnits) return text
+  let end = maxUnits
+  const prev = text.charCodeAt(end - 1)
+  if (prev >= 0xd800 && prev <= 0xdbff) {
+    end -= 1
+  }
+  return text.slice(0, end)
+}
+
+export async function ensureControl(): Promise<MetaControlRow> {
+  return db.transaction('rw', db.meta, async () => {
+    const existing = await db.meta.get('control')
+    if (existing && 'openId' in existing) return existing
+    const fresh: MetaControlRow = {
+      key: 'control',
+      openId: null,
+      catalogVersion: null,
+      generation: 1,
+      queueBackfilled: true,
+    }
+    await db.meta.put(fresh)
+    return fresh
+  })
 }
 
 export async function getOpenSession(): Promise<TestSession | undefined> {
@@ -51,10 +109,23 @@ export async function getOpenSession(): Promise<TestSession | undefined> {
   return sess
 }
 
+export async function hasWriterLease(sessionId: string, owner: string): Promise<boolean> {
+  const key = `writer:${sessionId}`
+  const existing = await db.meta.get(key)
+  if (!existing || existing.key !== key || !('owner' in existing)) return false
+  return existing.owner === owner && existing.expiresAt >= Date.now()
+}
+
 export async function acquireWriterLease(sessionId: string, owner: string): Promise<boolean> {
   const now = Date.now()
   const key = `writer:${sessionId}`
   return db.transaction('rw', db.meta, async () => {
+    const allMeta = await db.meta.toArray()
+    for (const row of allMeta) {
+      if (row.key.startsWith('writer:') && row.key !== key && 'expiresAt' in row && row.expiresAt < now) {
+        await db.meta.delete(row.key)
+      }
+    }
     const existing = await db.meta.get(key)
     if (!existing || existing.key !== key) {
       await db.meta.put({ key, owner, expiresAt: now + LEASE_TTL_MS })
@@ -92,6 +163,14 @@ export interface CreateSessionInput {
 
 export async function createSession(input: CreateSessionInput): Promise<TestSession> {
   if (input.snapshots.length === 0) throw new Error('Cannot start an empty session.')
+  if (input.snapshots.length > 200) throw new Error('Cannot start a session with more than 200 questions.')
+  if (input.durationMinutes !== null && (!Number.isFinite(input.durationMinutes) || input.durationMinutes <= 0)) {
+    throw new Error('Session duration must be greater than zero.')
+  }
+  const effectivePenalty = input.mode === 'mock' || input.mode === 'custom' ? input.penaltyHundredths : 0
+  if (!Number.isSafeInteger(effectivePenalty) || effectivePenalty < 0 || effectivePenalty > 100) {
+    throw new Error('Penalty must be an integer between 0 and 100 hundredths.')
+  }
   const settings = await getSettings()
   const now = Date.now()
   const id = crypto.randomUUID()
@@ -129,7 +208,7 @@ export async function createSession(input: CreateSessionInput): Promise<TestSess
     submittedAt: null,
     finish: null,
     hiddenCount: 0,
-    penaltyHundredths: input.mode === 'mock' || input.mode === 'custom' ? input.penaltyHundredths : 0,
+    penaltyHundredths: effectivePenalty,
     alertsFired: [],
   }
 
@@ -145,7 +224,9 @@ export async function createSession(input: CreateSessionInput): Promise<TestSess
           if (!input.replaceExistingOpen) {
             throw new Error('ACTIVE_SESSION_EXISTS')
           }
-          await finalizeSessionInTx(existing, 'manual', now)
+          const prevFinish: 'manual' | 'timeout' =
+            existing.deadlineAt !== null && now >= existing.deadlineAt ? 'timeout' : 'manual'
+          await finalizeSessionInTx(existing, prevFinish, now)
         }
       }
       // Deduplicate snapshots by [ref.id+ref.sha256]
@@ -162,6 +243,7 @@ export async function createSession(input: CreateSessionInput): Promise<TestSess
         catalogVersion: control?.catalogVersion ?? input.version,
         generation: gen,
         queueBackfilled: true,
+        ...(control?.catalogStoredAt ? { catalogStoredAt: control.catalogStoredAt } : {}),
       })
     },
   )
@@ -192,12 +274,16 @@ async function finalizeSessionInTx(
   if (session.status === 'submitted') return session
   const submittedAt =
     finish === 'timeout' && session.deadlineAt !== null ? session.deadlineAt : now
+  const missingSnapshots: string[] = []
 
   for (let i = 0; i < session.items.length; i++) {
     const item = session.items[i]!
     if (item.checkedAt !== null) continue
     const snap = await db.snapshots.get([item.ref.id, item.ref.sha256])
-    if (!snap) continue
+    if (!snap) {
+      missingSnapshots.push(`${item.ref.id}#${item.ref.sha256}`)
+      continue
+    }
     const attempt = gradeItem(
       session.id,
       i,
@@ -208,6 +294,12 @@ async function finalizeSessionInTx(
       submittedAt,
     )
     await applyAttemptAndQueueInTx(attempt)
+  }
+  if (missingSnapshots.length > 0) {
+    console.warn(
+      `[repository] Session ${session.id} finalized with ${missingSnapshots.length} missing snapshot(s):`,
+      missingSnapshots,
+    )
   }
 
   const next: TestSession = {
@@ -228,7 +320,8 @@ async function finalizeSessionInTx(
 
 export async function reconcileSessionDeadline(sessionId: string): Promise<TestSession | undefined> {
   const now = Date.now()
-  return db.transaction(
+  let timedOut = false
+  const result = await db.transaction(
     'rw',
     [db.meta, db.sessions, db.snapshots, db.attempts, db.queue, db.progress],
     async () => {
@@ -236,20 +329,25 @@ export async function reconcileSessionDeadline(sessionId: string): Promise<TestS
       if (!sess) return undefined
       if (sess.status === 'submitted') return sess
       if (sess.deadlineAt !== null && now >= sess.deadlineAt) {
-        const finalized = await finalizeSessionInTx(sess, 'timeout', now)
-        broadcastSync('session-timeout')
-        return finalized
+        timedOut = true
+        return finalizeSessionInTx(sess, 'timeout', now)
       }
       return sess
     },
   )
+  if (timedOut) broadcastSync('session-timeout')
+  return result
 }
 
 export async function reconcileAllOpenDeadlines(): Promise<void> {
-  const open = await getOpenSession()
-  if (open && open.deadlineAt !== null && Date.now() >= open.deadlineAt) {
-    await reconcileSessionDeadline(open.id)
+  const openSessions = await db.sessions.where('status').anyOf('active', 'paused').toArray()
+  const now = Date.now()
+  for (const sess of openSessions) {
+    if (sess.deadlineAt !== null && now >= sess.deadlineAt) {
+      await reconcileSessionDeadline(sess.id)
+    }
   }
+  await getOpenSession()
 }
 
 export async function updateSessionItem(
@@ -263,7 +361,8 @@ export async function updateSessionItem(
   },
 ): Promise<TestSession> {
   const now = Date.now()
-  return db.transaction(
+  let timedOut = false
+  const result = await db.transaction(
     'rw',
     [db.meta, db.sessions, db.snapshots, db.attempts, db.queue, db.progress],
     async () => {
@@ -271,36 +370,48 @@ export async function updateSessionItem(
       if (!sess) throw new Error('Session not found')
       if (sess.status === 'submitted') return sess
       if (sess.deadlineAt !== null && now >= sess.deadlineAt) {
+        // Finalize with existing persisted item state so pre-existing valid choices are preserved.
+        timedOut = true
         return finalizeSessionInTx(sess, 'timeout', now)
       }
       const items = sess.items.slice()
       const cur = items[ordinal]
       if (!cur) throw new Error('Item ordinal out of range')
+      const cleanPatch: Partial<Pick<ItemState, 'choice' | 'marked' | 'confidence' | 'visited'>> = {}
+      if (patch.choice !== undefined) cleanPatch.choice = patch.choice
+      if (patch.marked !== undefined) cleanPatch.marked = patch.marked
+      if (patch.confidence !== undefined) cleanPatch.confidence = patch.confidence
+      if (patch.visited !== undefined) cleanPatch.visited = patch.visited
       // Do not allow changing choice/confidence on an already checked item
       if (cur.checkedAt !== null) {
         items[ordinal] = {
           ...cur,
           visited: true,
-          marked: patch.marked ?? cur.marked,
+          marked: cleanPatch.marked ?? cur.marked,
         }
       } else {
         items[ordinal] = {
           ...cur,
-          ...patch,
-          activeMs:
-            patch.activeMs !== undefined
-              ? Math.max(cur.activeMs, Math.round(patch.activeMs))
-              : cur.activeMs,
+          ...cleanPatch,
+          activeMs: safeNextActiveMs(cur.activeMs, patch.activeMs),
         }
       }
-      const nextCursor = extra?.cursor !== undefined
-        ? Math.max(0, Math.min(items.length - 1, extra.cursor))
-        : sess.cursor
+      const nextCursor =
+        extra?.cursor !== undefined && Number.isFinite(extra.cursor)
+          ? Math.max(0, Math.min(items.length - 1, Math.trunc(extra.cursor)))
+          : sess.cursor
       if (items[nextCursor]) {
         items[nextCursor] = { ...items[nextCursor]!, visited: true }
       }
+      const hiddenCountDelta =
+        extra?.hiddenCountDelta !== undefined && Number.isFinite(extra.hiddenCountDelta) && extra.hiddenCountDelta > 0
+          ? Math.floor(extra.hiddenCountDelta)
+          : 0
       const alertsFired =
-        extra?.alertFired !== undefined && !sess.alertsFired.includes(extra.alertFired)
+        extra?.alertFired !== undefined &&
+        Number.isFinite(extra.alertFired) &&
+        extra.alertFired >= 0 &&
+        !sess.alertsFired.includes(extra.alertFired)
           ? [...sess.alertsFired, extra.alertFired]
           : sess.alertsFired
 
@@ -308,7 +419,7 @@ export async function updateSessionItem(
         ...sess,
         items,
         cursor: nextCursor,
-        hiddenCount: sess.hiddenCount + (extra?.hiddenCountDelta ?? 0),
+        hiddenCount: sess.hiddenCount + hiddenCountDelta,
         alertsFired,
         lastSavedAt: Math.max(sess.lastSavedAt, now),
         revision: sess.revision + 1,
@@ -317,6 +428,8 @@ export async function updateSessionItem(
       return next
     },
   )
+  if (timedOut) broadcastSync('session-timeout')
+  return result
 }
 
 export async function checkPracticeItem(
@@ -327,6 +440,7 @@ export async function checkPracticeItem(
   confidence: Confidence | null,
 ): Promise<{ session: TestSession; attempt: AttemptRecord }> {
   const now = Date.now()
+  let timedOut = false
   const result = await db.transaction(
     'rw',
     [db.meta, db.sessions, db.snapshots, db.attempts, db.queue, db.progress],
@@ -342,6 +456,8 @@ export async function checkPracticeItem(
         return { session: sess, attempt: prev }
       }
       if (sess.deadlineAt !== null && now >= sess.deadlineAt) {
+        // Finalize preserving any pre-existing saved choice on this item.
+        timedOut = true
         const fin = await finalizeSessionInTx(sess, 'timeout', now)
         const prev = await db.attempts.get([sessionId, ordinal])
         if (!prev) throw new Error('Deadline expired before check.')
@@ -361,7 +477,7 @@ export async function checkPracticeItem(
         visited: true,
         choice,
         confidence,
-        activeMs: Math.max(item.activeMs, Math.round(activeMs)),
+        activeMs: safeNextActiveMs(item.activeMs, activeMs),
         checkedAt: now,
       }
       const attempt = gradeItem(sessionId, ordinal, sess.mode, updatedItem, snap, 0, now)
@@ -379,41 +495,53 @@ export async function checkPracticeItem(
       return { session: next, attempt }
     },
   )
-  broadcastSync('attempt-checked')
+  broadcastSync(timedOut ? 'session-timeout' : 'attempt-checked')
   return result
 }
 
 export async function pauseUntimedSession(sessionId: string, cursor: number, activeMs: number): Promise<TestSession> {
   const now = Date.now()
-  return db.transaction('rw', db.sessions, async () => {
+  let paused = false
+  const result = await db.transaction('rw', db.sessions, async () => {
     const sess = await db.sessions.get(sessionId)
     if (!sess) throw new Error('Session not found')
     if (sess.deadlineAt !== null || sess.status === 'submitted') return sess
     const items = sess.items.slice()
-    const cur = items[cursor]
+    const safeCursor = Number.isFinite(cursor)
+      ? Math.max(0, Math.min(items.length - 1, Math.trunc(cursor)))
+      : sess.cursor
+    const cur = items[safeCursor]
     if (cur && cur.checkedAt === null) {
-      items[cursor] = { ...cur, visited: true, activeMs: Math.max(cur.activeMs, Math.round(activeMs)) }
+      items[safeCursor] = {
+        ...cur,
+        visited: true,
+        activeMs: safeNextActiveMs(cur.activeMs, activeMs),
+      }
     }
     const next: TestSession = {
       ...sess,
       items,
-      cursor,
+      cursor: safeCursor,
       status: 'paused',
       lastSavedAt: Math.max(sess.lastSavedAt, now),
       revision: sess.revision + 1,
     }
     await db.sessions.put(next)
-    broadcastSync('session-paused')
+    paused = true
     return next
   })
+  if (paused) broadcastSync('session-paused')
+  return result
 }
 
 export async function resumeSession(sessionId: string): Promise<TestSession | undefined> {
   const now = Date.now()
-  return db.transaction('rw', [db.meta, db.sessions, db.snapshots, db.attempts, db.queue, db.progress], async () => {
+  let timedOut = false
+  const result = await db.transaction('rw', [db.meta, db.sessions, db.snapshots, db.attempts, db.queue, db.progress], async () => {
     const sess = await db.sessions.get(sessionId)
     if (!sess) return undefined
     if (sess.deadlineAt !== null && now >= sess.deadlineAt) {
+      timedOut = true
       return finalizeSessionInTx(sess, 'timeout', now)
     }
     if (sess.status === 'paused') {
@@ -428,6 +556,8 @@ export async function resumeSession(sessionId: string): Promise<TestSession | un
     }
     return sess
   })
+  if (timedOut) broadcastSync('session-timeout')
+  return result
 }
 
 export async function submitSession(sessionId: string, finish: 'manual' | 'timeout' = 'manual'): Promise<TestSession> {
@@ -448,11 +578,10 @@ export async function submitSession(sessionId: string, finish: 'manual' | 'timeo
 }
 
 export async function toggleBookmark(ref: QuestionRef, snapshot?: Snapshot): Promise<boolean> {
-  return db.transaction('rw', [db.bookmarks, db.snapshots], async () => {
+  const saved = await db.transaction('rw', [db.bookmarks, db.snapshots], async () => {
     const existing = await db.bookmarks.get(ref.id)
     if (existing) {
       await db.bookmarks.delete(ref.id)
-      broadcastSync('bookmark')
       return false
     }
     if (snapshot) {
@@ -461,13 +590,14 @@ export async function toggleBookmark(ref: QuestionRef, snapshot?: Snapshot): Pro
     }
     const row: Bookmark = { ref, createdAt: Date.now() }
     await db.bookmarks.put(row)
-    broadcastSync('bookmark')
     return true
   })
+  broadcastSync('bookmark')
+  return saved
 }
 
 export async function saveNote(ref: QuestionRef, text: string, flagged: boolean, snapshot?: Snapshot): Promise<void> {
-  const clean = text.slice(0, 4000)
+  const clean = truncateUtf16Safe(text, 4000)
   await db.transaction('rw', [db.notes, db.snapshots], async () => {
     if (clean.trim().length === 0 && !flagged) {
       await db.notes.delete(ref.id)
@@ -492,7 +622,22 @@ export async function removeWrongQueueItem(id: string): Promise<WrongQueueItem |
 }
 
 export async function restoreWrongQueueItem(item: WrongQueueItem): Promise<void> {
-  await db.queue.put(item)
+  await db.transaction('rw', db.queue, async () => {
+    const existing = await db.queue.get(item.ref.id)
+    if (!existing) {
+      await db.queue.put(item)
+      return
+    }
+    if (
+      existing.lastChangeAt > item.lastChangeAt ||
+      existing.lastMissAt > item.lastMissAt ||
+      (existing.lastChangeAt === item.lastChangeAt &&
+        (existing.streak > item.streak || existing.dueAt > item.dueAt))
+    ) {
+      return
+    }
+    await db.queue.put(item)
+  })
 }
 
 /** Recompute TopicProgress strictly from latest nonblank committed attempts matching current file digests. */

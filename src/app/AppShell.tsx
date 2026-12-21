@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
@@ -20,15 +20,22 @@ import {
   Sun,
   X,
 } from 'lucide-react'
-import { db } from '../store/db.ts'
+import { db, subscribeDbBlocked } from '../store/db.ts'
+import { describeStorageError } from '../store/repository.ts'
 import { useSettings } from '../hooks/useSettings.ts'
-import { saveSettings } from '../store/preferences.ts'
+import { applyPreferencesToDOM, getSettings, saveSettings, subscribeSync } from '../store/preferences.ts'
 import { DEFAULT_PROFILE, getInitials, saveProfile } from '../store/profile.ts'
 import type { UserSettings } from '../domain/models.ts'
 import { BrandMark } from '../components/BrandMark.tsx'
-import { CommandPalette } from '../components/CommandPalette.tsx'
+import { Banner } from '../components/Status.tsx'
+import { Button } from '../components/Button.tsx'
+import { useToast } from '../components/Toast.tsx'
 import { useAuth } from './auth.tsx'
 import { formatRelativeDay } from '../utils/dates.ts'
+
+const CommandPalette = lazy(() =>
+  import('../components/CommandPalette.tsx').then(m => ({ default: m.CommandPalette })),
+)
 
 interface NavItem {
   to: string
@@ -90,41 +97,166 @@ function themeLabel(theme: UserSettings['theme']): string {
 export function AppShell() {
   const [mobileMenu, setMobileMenu] = useState(false)
   const [paletteOpen, setPaletteOpen] = useState(false)
+  const [paletteMounted, setPaletteMounted] = useState(false)
+  const [syncTick, setSyncTick] = useState(0)
+  const [dueNowTick, setDueNowTick] = useState(() => Date.now())
+  const [dbBlocked, setDbBlocked] = useState<'versionchange' | 'blocked' | null>(null)
+  const [retryingAuth, setRetryingAuth] = useState(false)
+  const mobileHeaderRef = useRef<HTMLElement>(null)
   const location = useLocation()
   const auth = useAuth()
+  const { push } = useToast()
   const settings = useSettings()
-  const profile = useLiveQuery(() => db.profile.get('profile'), [], DEFAULT_PROFILE)
-  const dueCount = useLiveQuery(async () => {
-    const now = Date.now()
-    const rows = await db.queue.toArray()
-    return rows.filter(r => now >= r.dueAt).length
-  }, [], 0)
 
-  // Global Ctrl+K / Cmd+K quick search (AppShell is never mounted on /exam/* or /practice/*)
+  const profile = useLiveQuery(() => db.profile.get('profile'), [syncTick], DEFAULT_PROFILE)
+  const dueCount = useLiveQuery(
+    () => db.queue.where('dueAt').belowOrEqual(dueNowTick).count(),
+    [dueNowTick, syncTick],
+    0,
+  )
+  const nextDueAt = useLiveQuery(
+    async () => {
+      const next = await db.queue.where('dueAt').above(dueNowTick).first()
+      return next?.dueAt ?? null
+    },
+    [dueNowTick, syncTick],
+    null,
+  )
+
+  const openPalette = useCallback(() => {
+    setPaletteMounted(true)
+    setPaletteOpen(true)
+  }, [])
+
+  const closePalette = useCallback(() => {
+    setPaletteOpen(false)
+  }, [])
+
+  // Lightweight boundary timer for exact dueAt rollover (no full queue scan or polling interval)
+  useEffect(() => {
+    const syncNow = () => setDueNowTick(Date.now())
+    const onVis = () => {
+      if (!document.hidden) syncNow()
+    }
+    window.addEventListener('focus', syncNow)
+    document.addEventListener('visibilitychange', onVis)
+    let timer: number | undefined
+    if (nextDueAt !== null) {
+      const delay = Math.max(500, Math.min(nextDueAt - Date.now() + 250, 2_147_483_000))
+      timer = window.setTimeout(syncNow, delay)
+    }
+    return () => {
+      window.removeEventListener('focus', syncNow)
+      document.removeEventListener('visibilitychange', onVis)
+      if (timer !== undefined) window.clearTimeout(timer)
+    }
+  }, [nextDueAt])
+
+  // Cross-tab sync & newer-DB-version notifications
+  useEffect(() => {
+    const unsubSync = subscribeSync(ev => {
+      if (ev.reason === 'settings') {
+        getSettings()
+          .then(s => applyPreferencesToDOM(s))
+          .catch(() => {})
+      }
+      setDueNowTick(Date.now())
+      setSyncTick(t => t + 1)
+    })
+    const unsubBlocked = subscribeDbBlocked(reason => {
+      setDbBlocked(reason)
+    })
+    return () => {
+      unsubSync()
+      unsubBlocked()
+    }
+  }, [])
+
+  // Close mobileMenu on route change
+  useEffect(() => {
+    setMobileMenu(false)
+  }, [location.pathname, location.search])
+
+  // Close mobileMenu on Escape and outside click
+  useEffect(() => {
+    if (!mobileMenu) return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setMobileMenu(false)
+      }
+    }
+    const onPointerDown = (e: MouseEvent | TouchEvent) => {
+      const el = mobileHeaderRef.current
+      if (el && e.target instanceof Node && !el.contains(e.target)) {
+        setMobileMenu(false)
+      }
+    }
+    document.addEventListener('keydown', onKeyDown)
+    document.addEventListener('mousedown', onPointerDown)
+    document.addEventListener('touchstart', onPointerDown)
+    return () => {
+      document.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('mousedown', onPointerDown)
+      document.removeEventListener('touchstart', onPointerDown)
+    }
+  }, [mobileMenu])
+
+  // Global Ctrl+K / Cmd+K quick search (respects shortcuts setting and IME/modifiers)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (!settings.shortcuts || e.shiftKey || e.altKey || e.isComposing) return
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault()
+        setPaletteMounted(true)
         setPaletteOpen(o => !o)
       }
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [])
+  }, [settings.shortcuts])
 
   const currentTheme = settings.theme
   const collapsed = profile?.sidebarCollapsed ?? false
   const studentName = profile?.name?.trim() || auth?.user.name || 'Student'
   const initials = getInitials(studentName)
+  const routeSegmentKey = location.pathname.split('/')[1] || 'home'
 
   const cycleTheme = () => {
     const idx = THEME_CYCLE.indexOf(currentTheme)
     const next = THEME_CYCLE[(idx + 1) % THEME_CYCLE.length]!
-    saveSettings({ theme: next }).catch(() => {})
+    saveSettings({ theme: next }).catch(err => {
+      push({
+        tone: 'danger',
+        title: 'Could not save theme',
+        description: describeStorageError(err),
+      })
+    })
   }
 
   const toggleSidebar = () => {
-    saveProfile({ sidebarCollapsed: !collapsed }).catch(() => {})
+    saveProfile({ sidebarCollapsed: !collapsed }).catch(err => {
+      push({
+        tone: 'danger',
+        title: 'Could not update layout preference',
+        description: describeStorageError(err),
+      })
+    })
+  }
+
+  const handleRecheckSession = async () => {
+    if (!auth || retryingAuth) return
+    setRetryingAuth(true)
+    try {
+      await auth.recheckSession()
+    } catch (err) {
+      push({
+        tone: 'danger',
+        title: 'Could not verify session',
+        description: describeStorageError(err),
+      })
+    } finally {
+      setRetryingAuth(false)
+    }
   }
 
   return (
@@ -136,7 +268,7 @@ export function AppShell() {
       {/* Desktop Collapsible Navigation Rail */}
       <aside
         className={`hidden lg:flex lg:flex-col lg:shrink-0 border-r border-[var(--line)] bg-[var(--surface)] sticky top-0 h-dvh no-print transition-[width] duration-200 ease-out ${
-          collapsed ? 'lg:w-[74px]' : 'lg:w-[236px]'
+          collapsed ? 'lg:w-[74px]' : 'lg:w-[238px]'
         }`}
       >
         <div className={`px-3.5 py-4 border-b border-[var(--line)] flex items-center ${collapsed ? 'justify-center' : 'justify-between gap-2'}`}>
@@ -173,16 +305,16 @@ export function AppShell() {
         <nav aria-label="Main navigation" className="px-2.5 py-4 space-y-5 flex-1 overflow-y-auto">
           <button
             type="button"
-            onClick={() => setPaletteOpen(true)}
+            onClick={openPalette}
             aria-label={collapsed ? 'Quick search' : undefined}
-            title="Quick search (Ctrl+K)"
+            title={settings.shortcuts ? 'Quick search (Ctrl+K)' : 'Quick search'}
             className={`w-full min-h-[40px] ${collapsed ? 'px-0 justify-center' : 'px-3 justify-between'} rounded-xl border border-[var(--line)] bg-[var(--surface-alt)]/70 hover:border-[var(--line-strong)] text-[13px] font-medium text-[var(--muted)] hover:text-[var(--ink)] flex items-center cursor-pointer transition-colors`}
           >
             <span className="flex items-center gap-2">
               <Search size={15} aria-hidden="true" />
               {!collapsed && <span>Quick search…</span>}
             </span>
-            {!collapsed && <kbd className="kbd-pill text-[11px]">Ctrl+K</kbd>}
+            {!collapsed && settings.shortcuts && <kbd className="kbd-pill text-[11px]">Ctrl+K</kbd>}
           </button>
 
           {NAV_GROUPS.map(group => (
@@ -195,13 +327,14 @@ export function AppShell() {
               {group.items.map(item => {
                 const Icon = item.icon
                 const showDue = item.badgeDue && dueCount > 0
+                const dueLabel = showDue ? `${dueCount} ${dueCount === 1 ? 'item' : 'items'} due` : undefined
                 return (
                   <NavLink
                     key={item.to}
                     to={item.to}
                     end={item.end}
-                    title={collapsed ? item.label : undefined}
-                    aria-label={collapsed ? item.label : undefined}
+                    title={collapsed ? (dueLabel ? `${item.label} (${dueLabel})` : item.label) : undefined}
+                    aria-label={collapsed ? (dueLabel ? `${item.label}, ${dueLabel}` : item.label) : undefined}
                     className={({ isActive }) =>
                       `group relative flex items-center ${
                         collapsed ? 'justify-center px-0' : 'justify-between px-3'
@@ -217,9 +350,15 @@ export function AppShell() {
                       {!collapsed && <span>{item.label}</span>}
                     </span>
                     {showDue && !collapsed && (
-                      <span className="px-2 py-0.5 rounded-full text-[12px] font-bold tabular-nums bg-[var(--danger)] text-white">
-                        {dueCount > 99 ? '99+' : dueCount}
-                      </span>
+                      <>
+                        <span
+                          className="px-2 py-0.5 rounded-full text-[12px] font-bold tabular-nums bg-[var(--danger)] text-[var(--on-danger)]"
+                          aria-hidden="true"
+                        >
+                          {dueCount > 99 ? '99+' : dueCount}
+                        </span>
+                        <span className="sr-only">, {dueLabel}</span>
+                      </>
                     )}
                     {showDue && collapsed && (
                       <span
@@ -252,13 +391,17 @@ export function AppShell() {
             onClick={cycleTheme}
             aria-label={collapsed ? `Switch theme (current: ${themeLabel(currentTheme)})` : undefined}
             title={`Theme: ${themeLabel(currentTheme)} (click to switch)`}
-            className={`w-full min-h-[44px] ${collapsed ? 'px-0 justify-center' : 'px-3 justify-between'} rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] hover:border-[var(--line-strong)] text-[13px] font-semibold text-[var(--ink)] flex items-center cursor-pointer`}
+            className={`w-full min-h-[44px] ${collapsed ? 'px-0 justify-center' : 'px-3 justify-between'} rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] hover:border-[var(--line-strong)] text-[13px] font-semibold text-[var(--ink)] flex items-center cursor-pointer transition-colors`}
           >
             <span className="flex items-center gap-2">
               <ThemeIcon theme={currentTheme} />
               {!collapsed && <span>{themeLabel(currentTheme)}</span>}
             </span>
-            {!collapsed && <span className="text-[12px] font-medium text-[var(--muted)]">Switch<span className="sr-only"> theme</span></span>}
+            {!collapsed && (
+              <span className="text-[12px] font-medium text-[var(--muted)]">
+                Switch<span className="sr-only"> theme</span>
+              </span>
+            )}
           </button>
 
           <NavLink
@@ -267,7 +410,7 @@ export function AppShell() {
             className={`flex items-center ${collapsed ? 'justify-center px-0' : 'gap-2.5 px-2.5'} py-2 min-h-[44px] rounded-xl hover:bg-[var(--surface-alt)] transition-colors no-underline`}
           >
             <span
-              className="w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-bold shrink-0 text-white bg-[var(--action)]"
+              className="w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-bold shrink-0 text-[var(--on-action)] bg-[var(--action)]"
               aria-hidden="true"
             >
               {initials}
@@ -300,16 +443,16 @@ export function AppShell() {
       </aside>
 
       {/* Mobile / Tablet Sticky Header */}
-      <header className="lg:hidden sticky top-0 z-30 border-b border-[var(--line)] glass-bar no-print">
-        <div className="px-4 h-14 flex items-center justify-between gap-2">
-          <NavLink to="/" className="flex items-center gap-2.5 text-[var(--ink)] no-underline">
-            <BrandMark size={28} />
-            <span className="font-display font-bold text-[15px] tracking-tight">CCPP Studio</span>
+      <header ref={mobileHeaderRef} className="lg:hidden sticky top-0 z-30 border-b border-[var(--line)] glass-bar no-print">
+        <div className="px-3 sm:px-4 min-h-14 py-1 flex items-center justify-between gap-2">
+          <NavLink to="/" className="flex items-center gap-2 text-[var(--ink)] no-underline min-w-0">
+            <BrandMark size={28} className="shrink-0" />
+            <span className="font-display font-bold text-[15px] tracking-tight truncate">CCPP Studio</span>
           </NavLink>
-          <div className="flex items-center gap-0.5">
+          <div className="flex items-center gap-0.5 shrink-0">
             <button
               type="button"
-              onClick={() => setPaletteOpen(true)}
+              onClick={openPalette}
               aria-label="Quick search"
               className="btn-touch inline-flex items-center justify-center rounded-xl hover:bg-[var(--surface-alt)] text-[var(--ink)] cursor-pointer"
             >
@@ -329,7 +472,7 @@ export function AppShell() {
               className="btn-touch inline-flex items-center justify-center rounded-xl hover:bg-[var(--surface-alt)]"
             >
               <span
-                className="w-7 h-7 rounded-full flex items-center justify-center text-[12px] font-bold text-white bg-[var(--action)]"
+                className="w-7 h-7 rounded-full flex items-center justify-center text-[12px] font-bold text-[var(--on-action)] bg-[var(--action)]"
                 aria-hidden="true"
               >
                 {initials}
@@ -342,7 +485,7 @@ export function AppShell() {
               aria-label="Toggle navigation menu"
               className="btn-touch inline-flex items-center justify-center rounded-xl hover:bg-[var(--surface-alt)] text-[var(--ink)] cursor-pointer"
             >
-              {mobileMenu ? <X size={21} /> : <Menu size={21} />}
+              {mobileMenu ? <X size={21} aria-hidden="true" /> : <Menu size={21} aria-hidden="true" />}
             </button>
           </div>
         </div>
@@ -354,6 +497,7 @@ export function AppShell() {
             {NAV_GROUPS.flatMap(g => g.items).map(item => {
               const Icon = item.icon
               const showDue = item.badgeDue && dueCount > 0
+              const dueLabel = showDue ? `${dueCount} ${dueCount === 1 ? 'item' : 'items'} due` : undefined
               return (
                 <NavLink
                   key={item.to}
@@ -369,13 +513,19 @@ export function AppShell() {
                   }
                 >
                   <span className="flex items-center gap-2 min-w-0">
-                    <Icon size={17} aria-hidden="true" />
-                    <span>{item.label}</span>
+                    <Icon size={17} aria-hidden="true" className="shrink-0" />
+                    <span className="truncate">{item.label}</span>
                   </span>
                   {showDue && (
-                    <span className="px-1.5 py-0.5 rounded-full text-[12px] font-bold bg-[var(--danger)] text-white tabular-nums">
-                      {dueCount}
-                    </span>
+                    <>
+                      <span
+                        className="px-1.5 py-0.5 rounded-full text-[12px] font-bold bg-[var(--danger)] text-[var(--on-danger)] tabular-nums shrink-0"
+                        aria-hidden="true"
+                      >
+                        {dueCount > 99 ? '99+' : dueCount}
+                      </span>
+                      <span className="sr-only">, {dueLabel}</span>
+                    </>
                   )}
                 </NavLink>
               )
@@ -398,11 +548,47 @@ export function AppShell() {
       </header>
 
       <main id="main-content" className="flex-1 min-w-0 pb-24 lg:pb-0">
-        <div
-          key={location.pathname}
-          className="page-enter max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-8"
-        >
-          <Outlet />
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-5">
+          {dbBlocked && (
+            <div className="no-print">
+              <Banner
+                tone="warning"
+                title={dbBlocked === 'versionchange' ? 'App update ready in another tab' : 'Database upgrade waiting'}
+                action={
+                  <Button size="sm" variant="secondary" onClick={() => window.location.reload()}>
+                    Reload page
+                  </Button>
+                }
+              >
+                A newer version of CCPP Aptitude Studio was opened in another tab. Reload when convenient to stay in sync.
+              </Banner>
+            </div>
+          )}
+
+          {auth?.sessionExpired && (
+            <div className="no-print">
+              <Banner
+                tone="warning"
+                title="Session expired"
+                action={
+                  <div className="flex flex-wrap gap-2">
+                    <Button size="sm" variant="secondary" loading={retryingAuth} onClick={handleRecheckSession}>
+                      Retry
+                    </Button>
+                    <Button size="sm" variant="primary" onClick={() => auth.logout()}>
+                      Sign in again
+                    </Button>
+                  </div>
+                }
+              >
+                Your sign-in session expired, but your local answers and notes stay safe on this device.
+              </Banner>
+            </div>
+          )}
+
+          <div key={routeSegmentKey} className="page-enter">
+            <Outlet />
+          </div>
         </div>
       </main>
 
@@ -415,13 +601,14 @@ export function AppShell() {
           {MOBILE_TABS.map(tab => {
             const Icon = tab.icon
             const showDue = 'badgeDue' in tab && tab.badgeDue && dueCount > 0
+            const dueLabel = showDue ? `${dueCount} ${dueCount === 1 ? 'item' : 'items'} due` : undefined
             return (
               <NavLink
                 key={tab.to}
                 to={tab.to}
                 end={tab.end}
                 className={({ isActive }) =>
-                  `relative flex flex-col items-center justify-center gap-0.5 min-h-[48px] rounded-xl text-[12px] font-medium transition-colors no-underline ${
+                  `relative flex flex-col items-center justify-center gap-0.5 min-h-[48px] px-1 rounded-xl text-[12px] font-medium transition-colors no-underline ${
                     isActive ? 'text-[var(--action)] font-semibold' : 'text-[var(--muted)]'
                   }`
                 }
@@ -429,19 +616,27 @@ export function AppShell() {
                 <span className="relative">
                   <Icon size={19} aria-hidden="true" />
                   {showDue && (
-                    <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[var(--danger)] text-white text-[11px] font-bold flex items-center justify-center tabular-nums">
+                    <span
+                      className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[var(--danger)] text-[var(--on-danger)] text-[11px] font-bold flex items-center justify-center tabular-nums"
+                      aria-hidden="true"
+                    >
                       {dueCount > 9 ? '9+' : dueCount}
                     </span>
                   )}
                 </span>
-                <span>{tab.label}</span>
+                <span className="truncate max-w-full">{tab.label}</span>
+                {showDue && <span className="sr-only">, {dueLabel}</span>}
               </NavLink>
             )
           })}
         </div>
       </nav>
 
-      <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
+      {paletteMounted && (
+        <Suspense fallback={null}>
+          <CommandPalette open={paletteOpen} onClose={closePalette} />
+        </Suspense>
+      )}
     </div>
   )
 }

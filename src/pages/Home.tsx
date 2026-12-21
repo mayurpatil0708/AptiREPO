@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
@@ -11,12 +11,13 @@ import {
   Play,
   RotateCcw,
 } from 'lucide-react'
-import type { Snapshot } from '../domain/models.ts'
+import type { Mode, Snapshot } from '../domain/models.ts'
 import { db } from '../store/db.ts'
 import { DEFAULT_SETTINGS } from '../store/preferences.ts'
 import { DEFAULT_PROFILE } from '../store/profile.ts'
-import { createSession, getOpenSession, submitSession } from '../store/repository.ts'
+import { createSession, describeStorageError, getOpenSession, submitSession } from '../store/repository.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
+import { useWriter } from '../hooks/useWriter.ts'
 import { computeAllTimeProgress, computeDailyActivity } from '../features/analytics/aggregate.ts'
 import { resolveDailyPlan, type ResolvedPlanTask } from '../features/dashboard/recommendations.ts'
 import { evaluateAchievements } from '../features/achievements/achievements.ts'
@@ -27,6 +28,7 @@ import { Banner, SkeletonCard } from '../components/Status.tsx'
 import { Button } from '../components/Button.tsx'
 import { useToast } from '../components/Toast.tsx'
 import { daysUntilLocalDate, getGreeting, localDay } from '../utils/dates.ts'
+import { formatPct } from '../utils/format.ts'
 import {
   buildPoolCandidates,
   orderPoolsForAllocation,
@@ -46,30 +48,18 @@ function lastSevenDays(today: string): { day: string; shortLabel: string }[] {
   return out
 }
 
+function sessionRoute(id: string, mode: Mode): string {
+  return mode === 'mock' || mode === 'custom' ? `/exam/${id}` : `/practice/${id}`
+}
+
 export default function Home() {
   const navigate = useNavigate()
   const { push } = useToast()
   const { manifest, loading: catLoading, stale, error, retry } = useCatalog()
 
-  // Track active local day across visibility, focus, and midnight rollover
+  // Track active local day across visibility, focus, and exact midnight rollover
   const [activeDay, setActiveDay] = useState(() => localDay())
-  useEffect(() => {
-    const syncDay = () => {
-      const next = localDay()
-      setActiveDay(prev => (prev === next ? prev : next))
-    }
-    const timer = window.setInterval(syncDay, 30_000)
-    const onVis = () => {
-      if (!document.hidden) syncDay()
-    }
-    window.addEventListener('focus', syncDay)
-    document.addEventListener('visibilitychange', onVis)
-    return () => {
-      window.clearInterval(timer)
-      window.removeEventListener('focus', syncDay)
-      document.removeEventListener('visibilitychange', onVis)
-    }
-  }, [])
+  const [nowTick, setNowTick] = useState(() => Date.now())
 
   // Omit defaults so undefined reliably signals IndexedDB loading (prevents first-visit flash)
   const attempts = useLiveQuery(() => db.attempts.toArray(), [])
@@ -85,6 +75,36 @@ export default function Home() {
     const s = await db.sessions.get(c.openId)
     return s && s.status !== 'submitted' ? s : null
   }, [])
+
+  // Exact midnight / next-dueAt boundary timer (zero 30s polling!)
+  useEffect(() => {
+    const syncClock = () => {
+      const nextDay = localDay()
+      setActiveDay(prev => (prev === nextDay ? prev : nextDay))
+      setNowTick(Date.now())
+    }
+    const now = Date.now()
+    const d = new Date(now)
+    const nextMidnight = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1, 0, 0, 1).getTime()
+    const nextDue = (queue ?? [])
+      .map(q => q.dueAt)
+      .filter(t => t > now)
+      .sort((a, b) => a - b)[0]
+    const wakeAt = nextDue ? Math.min(nextDue + 250, nextMidnight) : nextMidnight
+    const delay = Math.max(500, Math.min(wakeAt - now, 2_147_483_000))
+    const timer = window.setTimeout(syncClock, delay)
+
+    const onVis = () => {
+      if (!document.hidden) syncClock()
+    }
+    window.addEventListener('focus', syncClock)
+    document.addEventListener('visibilitychange', onVis)
+    return () => {
+      window.clearTimeout(timer)
+      window.removeEventListener('focus', syncClock)
+      document.removeEventListener('visibilitychange', onVis)
+    }
+  }, [queue, nowTick])
 
   const localLoaded =
     attempts !== undefined &&
@@ -103,16 +123,26 @@ export default function Home() {
   const [roadmapOpen, setRoadmapOpen] = useState(false)
   const [timeMinutes, setTimeMinutes] = useState<5 | 10 | 15 | 30>(10)
   const [timeCountOverride, setTimeCountOverride] = useState<number | null>(null)
+  const [timeCountDraft, setTimeCountDraft] = useState<string | null>(null)
   const [busyTask, setBusyTask] = useState<string | null>(null)
-  const [conflictId, setConflictId] = useState<string | null>(null)
+  const [conflictSession, setConflictSession] = useState<{ id: string; mode: Mode } | null>(null)
   const busyRef = useRef(false)
   const expiredHandledRef = useRef<string | null>(null)
   const lastPersistedSigRef = useRef<string>('')
 
-  // Handle expired timed exams automatically through the existing submission logic
+  const closeOnboarding = useCallback(() => setOnboardingOpen(false), [])
+  const closeRoadmap = useCallback(() => setRoadmapOpen(false), [])
+  const closeConflict = useCallback(() => setConflictSession(null), [])
+
+  // Only attempt auto-submit if this tab holds the writer lease for the expired session
+  const expiredOpenId =
+    openSession && openSession.deadlineAt !== null && nowTick >= openSession.deadlineAt
+      ? openSession.id
+      : undefined
+  const hasExpiredLease = useWriter(expiredOpenId, Boolean(expiredOpenId))
+
   useEffect(() => {
-    if (!openSession || openSession.deadlineAt === null) return
-    if (Date.now() < openSession.deadlineAt) return
+    if (!expiredOpenId || !openSession || !hasExpiredLease) return
     if (expiredHandledRef.current === openSession.id) return
     expiredHandledRef.current = openSession.id
     submitSession(openSession.id, 'timeout')
@@ -124,10 +154,15 @@ export default function Home() {
         })
         navigate(`/results/${openSession.id}`)
       })
-      .catch(() => {
+      .catch(err => {
         expiredHandledRef.current = null
+        push({
+          tone: 'danger',
+          title: 'Could not auto-submit expired test',
+          description: describeStorageError(err),
+        })
       })
-  }, [openSession, navigate, push])
+  }, [expiredOpenId, openSession, hasExpiredLease, navigate, push])
 
   const progress = useMemo(
     () => (manifest && attempts ? computeAllTimeProgress(attempts, manifest) : null),
@@ -145,6 +180,22 @@ export default function Home() {
       accuracy: gradedToday.length > 0 ? Math.round((100 * rightCount) / gradedToday.length) : null,
     }
   }, [attempts, activeDay])
+
+  const recentSessionSummary = useMemo(() => {
+    const submitted = (sessions ?? [])
+      .filter(s => s.status === 'submitted' && s.submittedAt !== null)
+      .sort((a, b) => (b.submittedAt ?? 0) - (a.submittedAt ?? 0))[0]
+    if (!submitted) return null
+    const sa = (attempts ?? []).filter(a => a.sessionId === submitted.id && a.correct !== null)
+    const right = sa.filter(a => a.correct).length
+    return {
+      id: submitted.id,
+      label: submitted.label,
+      accText: formatPct(right, sa.length),
+      right,
+      answered: sa.length,
+    }
+  }, [sessions, attempts])
 
   const planResult = useMemo(() => {
     if (!manifest || !attempts || !queue) return null
@@ -200,7 +251,7 @@ export default function Home() {
   const daysToExam = profile.examDate ? daysUntilLocalDate(profile.examDate) : null
   const totalDistinct = progress?.totalDistinct ?? 0
 
-  // Phase 5F: Historical solving pace for Smart Practice by Available Time
+  // Historical solving pace for Smart Practice by Available Time
   const paceEstimate = useMemo(() => {
     const graded = (attempts ?? []).filter(a => a.correct !== null && a.activeMs > 0)
     if (graded.length >= 5) {
@@ -211,8 +262,18 @@ export default function Home() {
   }, [attempts])
   const suggestedTimeCount = Math.max(2, Math.min(40, Math.round((timeMinutes * 60) / paceEstimate.secPerQ)))
   const effectiveTimeCount = timeCountOverride ?? suggestedTimeCount
+  const displayedTimeDraft = timeCountDraft ?? String(effectiveTimeCount)
 
-  // Phase 5A: Deterministic roadmap data when examDate is set
+  const commitTimeCountDraft = () => {
+    if (timeCountDraft === null) return
+    const parsed = Math.floor(Number(timeCountDraft.trim()))
+    if (Number.isFinite(parsed) && parsed >= 2 && parsed <= 40) {
+      setTimeCountOverride(parsed)
+    }
+    setTimeCountDraft(null)
+  }
+
+  // Deterministic roadmap data when examDate is set
   const roadmap = useMemo(() => {
     if (!manifest || !progress || daysToExam === null || daysToExam < 0) return null
     const startedTopics = manifest.topics.filter(t => {
@@ -234,7 +295,7 @@ export default function Home() {
     try {
       const existing = await getOpenSession()
       if (existing) {
-        setConflictId(existing.id)
+        setConflictSession({ id: existing.id, mode: existing.mode })
         return
       }
       const qTarget = Math.ceil(totalCount / 2)
@@ -258,6 +319,14 @@ export default function Home() {
         rCount,
       ) : []
       const snaps = await sampleSnapshotsFromPools(manifest, [...qPools, ...rPools], true, true)
+      if (snaps.length === 0) {
+        push({
+          tone: 'danger',
+          title: 'No questions available',
+          description: 'Could not load questions for this set. Please try choosing a topic directly.',
+        })
+        return
+      }
       const sess = await createSession({
         mode: 'practice',
         label,
@@ -273,7 +342,7 @@ export default function Home() {
       push({
         tone: 'danger',
         title: 'Could not start session',
-        description: err instanceof Error ? err.message : 'Please try again.',
+        description: describeStorageError(err),
       })
     } finally {
       setBusyTask(null)
@@ -297,7 +366,7 @@ export default function Home() {
     try {
       const existing = await getOpenSession()
       if (existing) {
-        setConflictId(existing.id)
+        setConflictSession({ id: existing.id, mode: existing.mode })
         return
       }
 
@@ -347,6 +416,14 @@ export default function Home() {
       const allSnaps = await sampleSnapshotsFromPools(manifest, fullPools, true, false)
       const fresh = allSnaps.filter(s => !attemptedSet.has(s.ref.id))
       const chosen = (fresh.length >= count ? fresh : [...fresh, ...allSnaps.filter(s => attemptedSet.has(s.ref.id))]).slice(0, count)
+      if (chosen.length === 0) {
+        push({
+          tone: 'danger',
+          title: 'No questions available',
+          description: 'Open the topic directly to pick another difficulty level.',
+        })
+        return
+      }
       const levelLabel = level === 'easy' ? 'Easy' : level === 'medium' ? 'Medium' : 'Hard'
       const sess = await createSession({
         mode: 'practice',
@@ -363,7 +440,7 @@ export default function Home() {
       push({
         tone: 'danger',
         title: 'Could not launch session',
-        description: err instanceof Error ? err.message : 'Open the topic directly to continue.',
+        description: describeStorageError(err),
       })
     } finally {
       setBusyTask(null)
@@ -388,7 +465,8 @@ export default function Home() {
     )
   }
 
-  const isNewStudent = totalDistinct === 0 && !openSession && (sessions?.length ?? 0) === 0
+  const hasSubmittedWork = (sessions ?? []).some(s => s.status === 'submitted' && s.items.length > 0)
+  const isNewStudent = totalDistinct === 0 && !openSession && !hasSubmittedWork
   const greetingName = profile.name?.trim()
   const greetingText = greetingName ? `${getGreeting()}, ${greetingName}` : getGreeting()
 
@@ -409,7 +487,7 @@ export default function Home() {
           </Banner>
         )}
 
-        <section className="hero-card notebook-paper px-6 py-7 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+        <section className="hero-card notebook-paper px-5 py-7 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
             {manifest && (
               <p className="text-[13px] font-semibold text-[var(--muted)] m-0 tabular-nums">
@@ -445,7 +523,7 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() => setOnboardingOpen(true)}
-                className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 px-0 py-1 min-h-[36px]"
+                className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 px-0 py-2 min-h-[44px]"
               >
                 <span>Personalize your goal &amp; exam date</span>
                 <ArrowRight size={14} aria-hidden="true" />
@@ -460,7 +538,7 @@ export default function Home() {
 
         <OnboardingModal
           open={onboardingOpen}
-          onClose={() => setOnboardingOpen(false)}
+          onClose={closeOnboarding}
           onComplete={() => {
             setOnboardingOpen(false)
             push({ tone: 'success', title: 'Preferences saved', description: 'Saved locally on this device.' })
@@ -471,12 +549,15 @@ export default function Home() {
   }
 
   // =========================================================================
-  // RETURNING STUDENT — 12-Column Focus (8) + Compact Daily Plan (4)
+  // RETURNING STUDENT — Executive Study Overview + 12-Col Focus & Daily Plan
   // =========================================================================
   const dailyGoal = planResult?.dailyGoal ?? settings.dailyGoal
   const distinctToday = planResult?.distinctSolvedToday ?? todayStats.uniqueToday
   const goalRemaining = planResult?.goalRemaining ?? Math.max(0, dailyGoal - distinctToday)
   const goalMet = Boolean(planResult?.goalMet)
+  const dailyPct = dailyGoal > 0 ? Math.min(100, Math.round((100 * distinctToday) / dailyGoal)) : 0
+  const weeklyGoal = profile.weeklyGoal
+  const weeklyPct = weeklyGoal > 0 ? Math.min(100, Math.round((100 * weeklySolved) / weeklyGoal)) : 0
   const nextTask = planResult?.nextTask ?? null
   const dueRevisionTotal = planResult?.dueRevisionTotal ?? 0
   const planTasks = planResult?.tasks ?? []
@@ -485,8 +566,8 @@ export default function Home() {
   const focusTaskId = !openSession && nextTask ? nextTask.id : null
   const sidebarTasks = planTasks.filter(t => t.id !== focusTaskId)
 
-  // Pick one concise, actionable data-backed insight
-  const topWeak = progress?.weakTopics[0] ?? null
+  const weakTopics = progress?.weakTopics.slice(0, 3) ?? []
+  const topWeak = weakTopics[0] ?? null
   const primaryInsight = topWeak
     ? {
         heading: 'Priority: Weak topic',
@@ -508,17 +589,14 @@ export default function Home() {
           to: '/topics',
         }
 
-  const openSessionRoute = openSession
-    ? openSession.mode === 'mock' || openSession.mode === 'custom'
-      ? `/exam/${openSession.id}`
-      : `/practice/${openSession.id}`
-    : ''
+  const openSessionRoute = openSession ? sessionRoute(openSession.id, openSession.mode) : ''
+  const totalTopicCount = manifest?.topics.length ?? 0
 
   return (
-    <div className="space-y-7">
-      {/* Compact Greeting, Exam Countdown & Roadmap */}
-      <header className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 pb-4 border-b border-[var(--line)]">
-        <div className="space-y-0.5">
+    <div className="space-y-6">
+      {/* Compact Greeting, Exam Countdown & Streak */}
+      <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 pb-4 border-b border-[var(--line)]">
+        <div className="space-y-0.5 min-w-0">
           <h1 className="text-2xl sm:text-[1.75rem] font-extrabold text-[var(--ink)] tracking-tight m-0">
             {greetingText}
           </h1>
@@ -535,7 +613,7 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() => setRoadmapOpen(true)}
-                className="font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 p-0 text-[14px]"
+                className="font-semibold text-[var(--action)] hover:underline cursor-pointer bg-transparent border-0 px-1 py-0.5 min-h-[36px] text-[14px]"
               >
                 · View roadmap
               </button>
@@ -543,7 +621,7 @@ export default function Home() {
           </p>
         </div>
         {daily.streak > 0 && (
-          <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[var(--ink)] tabular-nums">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[13px] font-semibold text-[var(--ink)] tabular-nums shrink-0">
             <Flame size={15} className="text-[var(--warning)]" aria-hidden="true" />
             {daily.streak}-day streak
           </span>
@@ -556,8 +634,65 @@ export default function Home() {
         </Banner>
       )}
 
+      {/* Compact Real-Data KPI Strip */}
+      <section aria-label="Study snapshot" className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 tabular-nums">
+        <div className="surface-card p-4 space-y-2">
+          <div className="text-[12px] font-semibold text-[var(--muted)]">Today&apos;s target</div>
+          <div className="text-xl font-bold text-[var(--ink)] leading-tight">
+            {distinctToday} <span className="text-sm font-medium text-[var(--muted)]">/ {dailyGoal}</span>
+          </div>
+          <div className="progress-track !h-[5px]">
+            <div className="progress-fill bg-[var(--action)]" style={{ width: `${dailyPct}%` }} />
+          </div>
+        </div>
+
+        <div className="surface-card p-4 space-y-2">
+          <div className="text-[12px] font-semibold text-[var(--muted)]">Weekly progress</div>
+          <div className="text-xl font-bold text-[var(--ink)] leading-tight">
+            {weeklySolved} <span className="text-sm font-medium text-[var(--muted)]">/ {weeklyGoal}</span>
+          </div>
+          <div className="progress-track !h-[5px]">
+            <div className="progress-fill bg-[var(--progress-accent)]" style={{ width: `${weeklyPct}%` }} />
+          </div>
+        </div>
+
+        <Link
+          to="/revision?tab=due"
+          className="surface-card card-interactive card-lift p-4 space-y-1 no-underline block"
+        >
+          <div className="text-[12px] font-semibold text-[var(--muted)]">Due revision</div>
+          <div className={`text-xl font-bold leading-tight ${dueRevisionTotal > 0 ? 'text-[var(--danger)]' : 'text-[var(--success)]'}`}>
+            {dueRevisionTotal}
+          </div>
+          <div className="text-[12px] text-[var(--muted)]">
+            {dueRevisionTotal > 0 ? 'Ready to review now' : 'All caught up'}
+          </div>
+        </Link>
+
+        {recentSessionSummary ? (
+          <Link
+            to={`/results/${recentSessionSummary.id}`}
+            className="surface-card card-interactive card-lift p-4 space-y-1 no-underline block"
+          >
+            <div className="text-[12px] font-semibold text-[var(--muted)]">Recent session</div>
+            <div className="text-xl font-bold text-[var(--ink)] leading-tight">
+              {recentSessionSummary.accText}
+            </div>
+            <div className="text-[12px] text-[var(--muted)] truncate" title={recentSessionSummary.label}>
+              {recentSessionSummary.right}/{recentSessionSummary.answered} · {recentSessionSummary.label}
+            </div>
+          </Link>
+        ) : (
+          <div className="surface-card p-4 space-y-1">
+            <div className="text-[12px] font-semibold text-[var(--muted)]">Recent session</div>
+            <div className="text-xl font-bold text-[var(--ink)] leading-tight">—</div>
+            <div className="text-[12px] text-[var(--muted)]">Finish a session to track</div>
+          </div>
+        )}
+      </section>
+
       {/* 12-Column Primary Workspace: Focus (8) + Daily Plan (4) */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch">
         {/* 8-Column Focus Area */}
         <section className="lg:col-span-8 hero-card notebook-paper p-5 sm:p-7 flex flex-col justify-between gap-5">
           <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-5 items-center">
@@ -567,7 +702,7 @@ export default function Home() {
                   <p className="text-[13px] font-semibold text-[var(--action)] m-0">
                     {openSession.deadlineAt !== null ? 'Timed test in progress' : 'Continue where you left off'}
                   </p>
-                  <h2 className="text-xl sm:text-2xl font-bold text-[var(--ink)] leading-snug m-0">
+                  <h2 className="text-xl sm:text-2xl font-bold text-[var(--ink)] leading-snug m-0 break-words">
                     Resume {openSession.label}
                   </h2>
                   <p className="text-[14px] text-[var(--muted)] m-0 tabular-nums">
@@ -580,9 +715,9 @@ export default function Home() {
               ) : nextTask ? (
                 <>
                   <p className="text-[13px] font-semibold text-[var(--action)] m-0">
-                    {nextTask.kind === 'revision' ? 'Revision due' : 'Up next'}
+                    {nextTask.kind === 'revision' ? 'Revision due' : 'Recommended next practice'}
                   </p>
-                  <h2 className="text-xl sm:text-2xl font-bold text-[var(--ink)] leading-snug m-0">
+                  <h2 className="text-xl sm:text-2xl font-bold text-[var(--ink)] leading-snug m-0 break-words">
                     {nextTask.kind === 'revision'
                       ? `Revise ${nextTask.launchCount} missed ${nextTask.launchCount === 1 ? 'question' : 'questions'}`
                       : nextTask.title}
@@ -617,7 +752,7 @@ export default function Home() {
                 completedCount={planResult?.completedCheckpoints ?? 0}
                 totalCount={planResult?.totalCheckpoints ?? 3}
                 compact
-                className="w-[168px]"
+                className="w-[164px]"
               />
             </div>
           </div>
@@ -720,12 +855,12 @@ export default function Home() {
 
           <div className="pt-3 border-t border-[var(--line)]">
             <Link
-              to="/builder?preset=mixed-mini"
+              to="/mock"
               className="flex items-center justify-between gap-2 py-2 min-h-[44px] text-[13px] font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline"
             >
               <span className="inline-flex items-center gap-2">
                 <Clock size={15} className="text-[var(--muted)]" aria-hidden="true" />
-                <span>Optional timed mock · 20 min</span>
+                <span>Optional timed mock · 60 min</span>
               </span>
               <ArrowRight size={15} className="text-[var(--muted)] shrink-0" aria-hidden="true" />
             </Link>
@@ -733,19 +868,19 @@ export default function Home() {
         </aside>
       </div>
 
-      {/* Phase 5F: Available-time selector brought directly under Focus when no session is open */}
+      {/* Available-time selector */}
       <section className="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
         <div className="space-y-1 min-w-0">
           <h2 className="text-[15px] font-bold text-[var(--ink)] m-0 flex items-center gap-2">
-            <Clock size={16} className="text-[var(--action)]" aria-hidden="true" />
-            Practice by available time
+            <Clock size={16} className="text-[var(--action)] shrink-0" aria-hidden="true" />
+            <span>Practice by available time</span>
           </h2>
           <p className="text-[13px] text-[var(--muted)] m-0 tabular-nums">
             Estimate: ~{paceEstimate.secPerQ} s/Q ({paceEstimate.source}). Balanced Quant &amp; Reasoning set.
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] p-0.5" role="group" aria-label="Available minutes">
+        <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+          <div className="flex flex-wrap rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] p-0.5" role="group" aria-label="Available minutes">
             {([5, 10, 15, 30] as const).map(mins => (
               <button
                 key={mins}
@@ -754,10 +889,11 @@ export default function Home() {
                 onClick={() => {
                   setTimeMinutes(mins)
                   setTimeCountOverride(null)
+                  setTimeCountDraft(null)
                 }}
-                className={`px-3 min-h-[44px] rounded-lg text-[13px] font-semibold tabular-nums cursor-pointer border-0 transition-colors ${
+                className={`px-3 min-h-[44px] min-w-[44px] rounded-lg text-[13px] font-semibold tabular-nums cursor-pointer border-0 transition-colors ${
                   timeMinutes === mins
-                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-[var(--shadow-sm)]'
+                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-[var(--shadow-xs)]'
                     : 'bg-transparent text-[var(--muted)] hover:text-[var(--ink)]'
                 }`}
               >
@@ -771,10 +907,21 @@ export default function Home() {
               aria-label="Question count for timed practice"
               min={2}
               max={40}
-              value={effectiveTimeCount}
+              value={displayedTimeDraft}
               onChange={e => {
-                const v = Math.floor(Number(e.target.value))
-                if (v >= 2 && v <= 40) setTimeCountOverride(v)
+                const raw = e.target.value
+                setTimeCountDraft(raw)
+                const v = Math.floor(Number(raw))
+                if (raw.trim() !== '' && Number.isFinite(v) && v >= 2 && v <= 40) {
+                  setTimeCountOverride(v)
+                }
+              }}
+              onBlur={commitTimeCountDraft}
+              onKeyDown={e => {
+                if (e.key === 'Enter') {
+                  commitTimeCountDraft()
+                  e.currentTarget.blur()
+                }
               }}
               className="w-16 min-h-[44px] px-2 rounded-lg border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] font-semibold text-center"
             />
@@ -786,49 +933,61 @@ export default function Home() {
             className="min-h-[44px]"
             loading={busyTask === 'time-set'}
             disabled={busyTask !== null || !manifest}
-            onClick={() =>
-              startBalancedSession(
-                effectiveTimeCount,
-                `${timeMinutes}-min focused set (${effectiveTimeCount} Q)`,
+            onClick={() => {
+              const finalCount = (() => {
+                if (timeCountDraft !== null) {
+                  const v = Math.floor(Number(timeCountDraft.trim()))
+                  if (Number.isFinite(v) && v >= 2 && v <= 40) return v
+                }
+                return effectiveTimeCount
+              })()
+              void startBalancedSession(
+                finalCount,
+                `${timeMinutes}-min focused set (${finalCount} Q)`,
                 'time-set',
               )
-            }
+            }}
           >
             Start {effectiveTimeCount} Q
           </Button>
         </div>
       </section>
 
-      {/* Quiet Weekly Trend & Specific Recommendation */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2 border-t border-[var(--line)]">
-        <div className="lg:col-span-7 space-y-3 pt-4">
-          <div className="flex items-baseline justify-between gap-3">
+      {/* Quiet Weekly Trend & Recommendations */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-3 border-t border-[var(--line)]">
+        <div className="lg:col-span-7 space-y-3 pt-2">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="text-[15px] font-bold text-[var(--ink)] m-0">Last 7 days</h2>
             <span className="text-[13px] text-[var(--muted)] tabular-nums">
-              {weeklySolved} solved · Weekly target {profile.weeklyGoal}
+              {weeklySolved} solved · Weekly target {weeklyGoal}
             </span>
           </div>
-          <div className="grid grid-cols-7 gap-2 items-end h-[88px] pt-2" role="img" aria-label={`Last 7 days: ${weekBars.map(b => `${b.shortLabel} ${b.count}`).join(', ')}`}>
+          <div className="grid grid-cols-7 gap-1.5 sm:gap-2 items-end min-h-[116px] pt-2">
             {weekBars.map(b => {
-              const pct = b.count > 0 ? Math.max(12, Math.round((100 * b.count) / maxWeekBar)) : 4
+              const pct = b.count > 0 ? Math.max(14, Math.round((100 * b.count) / maxWeekBar)) : 6
               const isToday = b.day === activeDay
               return (
-                <div key={b.day} className="flex flex-col items-center gap-1.5 h-full justify-end">
-                  <div className="w-full flex-1 flex items-end justify-center">
+                <div key={b.day} className="flex flex-col items-center gap-1 h-full justify-end min-w-0">
+                  <span className={`text-[12px] tabular-nums leading-none ${b.count > 0 ? 'font-semibold text-[var(--ink)]' : 'text-[var(--muted)]'}`}>
+                    {b.count}
+                  </span>
+                  <div className="w-full h-[64px] flex items-end justify-center">
                     <div
                       className={`w-full max-w-[34px] rounded-t-md transition-all ${
                         b.count === 0
                           ? 'bg-[var(--line)]'
                           : isToday
                             ? 'bg-[var(--progress-accent)]'
-                            : 'bg-[var(--action)]/45'
+                            : 'bg-[var(--action)]/50'
                       }`}
                       style={{ height: `${pct}%` }}
                       title={`${b.day}: ${b.count} unique questions`}
+                      aria-hidden="true"
                     />
                   </div>
-                  <span className={`text-[13px] tabular-nums ${isToday ? 'font-bold text-[var(--ink)]' : 'text-[var(--muted)]'}`}>
+                  <span className={`text-[12px] sm:text-[13px] tabular-nums truncate max-w-full ${isToday ? 'font-bold text-[var(--ink)]' : 'text-[var(--muted)]'}`}>
                     {b.shortLabel}
+                    <span className="sr-only"> ({b.count} solved)</span>
                   </span>
                 </div>
               )
@@ -836,33 +995,47 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="lg:col-span-5 pt-4 flex flex-col justify-between gap-4 lg:border-l lg:border-[var(--line)] lg:pl-6">
-          <div className="space-y-1.5">
+        <div className="lg:col-span-5 pt-2 flex flex-col justify-between gap-4 lg:border-l lg:border-[var(--line)] lg:pl-6">
+          <div className="space-y-2">
             <h2 className="text-[15px] font-bold text-[var(--ink)] m-0">{primaryInsight.heading}</h2>
             <p className="text-[14px] text-[var(--muted)] m-0 leading-relaxed">{primaryInsight.text}</p>
             <Link
               to={primaryInsight.to}
-              className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[var(--action)] hover:underline no-underline min-h-[36px]"
+              className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[var(--action)] hover:underline no-underline min-h-[44px]"
             >
               <span>{primaryInsight.cta}</span>
               <ArrowRight size={14} aria-hidden="true" />
             </Link>
+            {weakTopics.length > 1 && (
+              <div className="flex flex-wrap gap-1.5 pt-1">
+                {weakTopics.slice(1).map(wt => (
+                  <Link
+                    key={wt.topicKey}
+                    to={`/topics/${wt.topicKey}`}
+                    className="inline-flex items-center gap-1 px-2.5 min-h-[36px] rounded-lg border border-[var(--line)] bg-[var(--surface)] text-[12px] font-medium text-[var(--ink)] hover:border-[var(--line-strong)] no-underline"
+                  >
+                    <span>{wt.topicName}</span>
+                    <span className="text-[var(--muted)] tabular-nums">{Math.round(wt.mastery)}%</span>
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] pt-2 border-t border-[var(--line)]">
-            <Link to="/analytics" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[36px]">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] pt-2 border-t border-[var(--line)]">
+            <Link to="/analytics" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[44px]">
               <BarChart3 size={14} className="text-[var(--muted)]" aria-hidden="true" />
               Analytics
             </Link>
-            <Link to="/analytics#achievements" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[36px]">
+            <Link to="/analytics#achievements" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[44px]">
               <Award size={14} className="text-[var(--muted)]" aria-hidden="true" />
               Achievements ({unlockedCount}/{achievements.length})
             </Link>
-            <Link to="/mock" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[36px]">
-              Mock tests
+            <Link to="/builder" className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink)] hover:text-[var(--action)] no-underline min-h-[44px]">
+              Test Builder
             </Link>
             {!roadmap && (
-              <Link to="/settings" className="inline-flex items-center gap-1.5 font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[36px]">
+              <Link to="/settings" className="inline-flex items-center gap-1.5 font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[44px]">
                 Set exam date
               </Link>
             )}
@@ -875,16 +1048,16 @@ export default function Home() {
           open={roadmapOpen}
           title="Your study roadmap"
           description={`Adjustable local plan for your exam in ${daysToExam} ${daysToExam === 1 ? 'day' : 'days'} (${profile.examDate}).`}
-          onClose={() => setRoadmapOpen(false)}
+          onClose={closeRoadmap}
           footer={
             <>
               <Link
                 to="/settings"
-                className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--ink)] no-underline"
+                className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--ink)] hover:bg-[var(--surface-alt)] no-underline"
               >
                 Adjust date &amp; goal
               </Link>
-              <Button variant="primary" onClick={() => setRoadmapOpen(false)}>Done</Button>
+              <Button variant="primary" onClick={closeRoadmap}>Done</Button>
             </>
           }
         >
@@ -892,7 +1065,9 @@ export default function Home() {
             <div className="grid grid-cols-2 gap-3 tabular-nums">
               <div className="p-3 rounded-xl bg-[var(--surface-alt)]">
                 <div className="text-[12px] text-[var(--muted)]">Topics started</div>
-                <div className="text-lg font-bold text-[var(--ink)]">{roadmap.startedTopics} / {manifest?.topics.length ?? 28}</div>
+                <div className="text-lg font-bold text-[var(--ink)]">
+                  {roadmap.startedTopics} / {totalTopicCount || roadmap.startedTopics}
+                </div>
               </div>
               <div className="p-3 rounded-xl bg-[var(--surface-alt)]">
                 <div className="text-[12px] text-[var(--muted)]">New topics / week</div>
@@ -914,17 +1089,17 @@ export default function Home() {
       )}
 
       <Dialog
-        open={conflictId !== null}
+        open={conflictSession !== null}
         title="You already have an open session"
         description="Finish or resume your active session before starting a new one."
-        onClose={() => setConflictId(null)}
+        onClose={closeConflict}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setConflictId(null)}>Cancel</Button>
+            <Button variant="secondary" onClick={closeConflict}>Cancel</Button>
             <Button
               variant="primary"
               onClick={() => {
-                if (conflictId) navigate(`/practice/${conflictId}`)
+                if (conflictSession) navigate(sessionRoute(conflictSession.id, conflictSession.mode))
               }}
             >
               Resume active session

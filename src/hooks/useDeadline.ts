@@ -19,16 +19,39 @@ export function useDeadline(
   const [clockJumpWarning, setClockJumpWarning] = useState(false)
   const expireCalledRef = useRef(false)
   const floorRef = useRef(Math.max(Date.now(), lastSavedAt))
+  const lastRemSecRef = useRef<number | null>(null)
+  const prevDeadlineRef = useRef<number | null>(deadlineAt)
+  const prevLastSavedRef = useRef(lastSavedAt)
   const firedRef = useRef<Set<number>>(new Set(alertsFired ?? []))
   const onExpireRef = useRef(onExpire)
   const onThresholdRef = useRef(onThreshold)
   onExpireRef.current = onExpire
   onThresholdRef.current = onThreshold
 
+  const alertsKey = (alertsFired ?? []).join(',')
+
   useEffect(() => {
-    expireCalledRef.current = false
+    const deadlineChanged = prevDeadlineRef.current !== deadlineAt
+    const savedMovedBack = lastSavedAt < prevLastSavedRef.current
+    prevDeadlineRef.current = deadlineAt
+    prevLastSavedRef.current = lastSavedAt
+
+    if (deadlineChanged || savedMovedBack) {
+      const nextFloor = Math.max(Date.now(), lastSavedAt)
+      floorRef.current = nextFloor
+      expireCalledRef.current = false
+      lastRemSecRef.current = null
+      setClockJumpWarning(false)
+      setNow(nextFloor)
+    } else if (lastSavedAt > floorRef.current) {
+      floorRef.current = lastSavedAt
+    }
+  }, [deadlineAt, lastSavedAt])
+
+  useEffect(() => {
     firedRef.current = new Set(alertsFired ?? [])
-  }, [deadlineAt])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [deadlineAt, alertsKey])
 
   useEffect(() => {
     if (!active || deadlineAt === null) return
@@ -40,16 +63,20 @@ export function useDeadline(
       }
       const effective = Math.max(wall, floorRef.current)
       floorRef.current = effective
-      setNow(effective)
 
       const rem = Math.max(0, deadlineAt - effective)
+      const remSec = Math.ceil(rem / 1000)
+      if (remSec !== lastRemSecRef.current) {
+        lastRemSecRef.current = remSec
+        setNow(effective)
+      }
+
       if (rem <= 0 && !expireCalledRef.current) {
         expireCalledRef.current = true
         onExpireRef.current()
         return
       }
       if (timerAlerts && onThresholdRef.current) {
-        const remSec = Math.ceil(rem / 1000)
         const crossed = [300, 60].filter(th => remSec <= th && !firedRef.current.has(th))
         if (crossed.length > 0) {
           const urgent = Math.min(...crossed)

@@ -42,12 +42,20 @@ export function evaluateAchievements(
     }
   }
 
+  const attemptsBySession = new Map<string, { total: number; right: number }>()
+  for (const a of attempts) {
+    if (a.correct === null) continue
+    const stats = attemptsBySession.get(a.sessionId) ?? { total: 0, right: 0 }
+    stats.total++
+    if (a.correct) stats.right++
+    attemptsBySession.set(a.sessionId, stats)
+  }
+
   let bestAccuracy10 = 0
   for (const s of submitted) {
-    const sa = attempts.filter(a => a.sessionId === s.id && a.correct !== null)
-    if (sa.length >= 10) {
-      const right = sa.filter(a => a.correct).length
-      const acc = Math.round((100 * right) / sa.length)
+    const stats = attemptsBySession.get(s.id)
+    if (stats && stats.total >= 10) {
+      const acc = Math.round((100 * stats.right) / stats.total)
       if (acc > bestAccuracy10) bestAccuracy10 = acc
     }
   }

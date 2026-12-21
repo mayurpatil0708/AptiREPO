@@ -1,6 +1,6 @@
 export function Matrix({ rows, caption = 'Number matrix' }: { rows: string[][]; caption?: string }) {
   return (
-    <div className="my-3 overflow-x-auto">
+    <div className="my-3 overflow-x-auto" role="region" tabIndex={0} aria-label={caption}>
       <table className="matrix-grid" aria-label={caption}>
         <caption className="sr-only">{caption}</caption>
         <tbody>

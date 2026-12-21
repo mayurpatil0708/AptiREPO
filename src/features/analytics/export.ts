@@ -1,6 +1,13 @@
 import type { AttemptRecord, Manifest } from '../../domain/models.ts'
-import { csvSafeCell, formatMarks, optionLetter } from '../../utils/format.ts'
+import { csvSafeCell, optionLetter } from '../../utils/format.ts'
 import { localDay } from '../../utils/dates.ts'
+
+function formatCsvMarks(hundredths: number): string {
+  if (!Number.isFinite(hundredths)) return '0'
+  const num = hundredths / 100
+  if (Number.isInteger(num)) return String(num)
+  return num.toFixed(2).replace(/0$/, '')
+}
 
 export function buildAttemptsCsv(attempts: readonly AttemptRecord[], manifest: Manifest): string {
   const topicMap = new Map(manifest.topics.map(t => [t.key, t.topic]))
@@ -23,7 +30,7 @@ export function buildAttemptsCsv(attempts: readonly AttemptRecord[], manifest: M
   const rows = attempts.map(a => {
     const outcome = a.correct === null ? 'Blank' : a.correct ? 'Correct' : 'Wrong'
     const choiceLabel = a.choice === null ? '' : optionLetter(a.choice)
-    return [
+    const textCells = [
       a.sessionId,
       a.ordinal + 1,
       a.day,
@@ -36,11 +43,12 @@ export function buildAttemptsCsv(attempts: readonly AttemptRecord[], manifest: M
       (a.activeMs / 1000).toFixed(1),
       (a.targetMs / 1000).toFixed(1),
       a.flag ?? '',
-      formatMarks(a.marksHundredths),
-    ].map(csvSafeCell).join(',')
+    ].map(csvSafeCell)
+    // Keep marks as a plain ASCII numeric literal (no Unicode minus or formula-guard apostrophe)
+    return [...textCells, formatCsvMarks(a.marksHundredths)].join(',')
   })
 
-  return [header, ...rows].join('\r\n') + '\r\n'
+  return '\uFEFF' + [header, ...rows].join('\r\n') + '\r\n'
 }
 
 export function downloadCsv(csv: string, filename: string = `ccpp-report-${localDay()}.csv`): void {

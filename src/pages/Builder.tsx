@@ -1,21 +1,24 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Copy, Trash2 } from 'lucide-react'
 import type { Difficulty } from '../domain/models.ts'
 import type { SavedTestPreset } from '../domain/extended.ts'
 import { db } from '../store/db.ts'
+import { describeStorageError } from '../store/repository.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
 import { BUILDER_PRESETS, type TestPreset } from '../features/exam/presets.ts'
 import { TestForm } from '../features/exam/TestForm.tsx'
 import { computeAllTimeProgress } from '../features/analytics/aggregate.ts'
 import { Banner, SkeletonCard } from '../components/Status.tsx'
+import { Button } from '../components/Button.tsx'
+import { Dialog } from '../components/Dialog.tsx'
 import { useToast } from '../components/Toast.tsx'
 
 export default function Builder() {
   const [params, setParams] = useSearchParams()
   const { push } = useToast()
-  const { manifest, loading, error } = useCatalog()
+  const { manifest, loading, error, retry } = useCatalog()
   const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
   const savedPresets = useLiveQuery(() => db.customPresets.orderBy('updatedAt').reverse().toArray(), [], [])
 
@@ -27,6 +30,9 @@ export default function Builder() {
 
   const urlPreset = params.get('preset')
   const [activeSavedId, setActiveSavedId] = useState<string | null>(null)
+  const [deleteTarget, setDeleteTarget] = useState<SavedTestPreset | null>(null)
+  const closeDelete = useCallback(() => setDeleteTarget(null), [])
+
   const validPresetId = BUILDER_PRESETS.some(p => p.id === urlPreset)
     ? (urlPreset as TestPreset['id'])
     : 'mixed-mini'
@@ -57,25 +63,35 @@ export default function Builder() {
   }
 
   const handleDuplicateSaved = async (sp: SavedTestPreset) => {
-    const now = Date.now()
-    const copy: SavedTestPreset = {
-      ...sp,
-      id: `preset-${crypto.randomUUID()}`,
-      name: `${sp.name.slice(0, 50)} (copy)`,
-      createdAt: now,
-      updatedAt: now,
+    try {
+      const now = Date.now()
+      const copy: SavedTestPreset = {
+        ...sp,
+        id: `preset-${crypto.randomUUID()}`,
+        name: `${sp.name.slice(0, 50)} (copy)`,
+        createdAt: now,
+        updatedAt: now,
+      }
+      await db.customPresets.put(copy)
+      push({ tone: 'success', title: 'Preset duplicated' })
+    } catch (err) {
+      push({ tone: 'danger', title: 'Could not duplicate preset', description: describeStorageError(err) })
     }
-    await db.customPresets.put(copy)
-    push({ tone: 'success', title: 'Preset duplicated' })
   }
 
-  const handleDeleteSaved = async (id: string) => {
-    await db.customPresets.delete(id)
-    if (activeSavedId === id) setActiveSavedId(null)
-    push({ tone: 'info', title: 'Preset deleted' })
+  const handleConfirmDeleteSaved = async () => {
+    if (!deleteTarget) return
+    const targetId = deleteTarget.id
+    try {
+      await db.customPresets.delete(targetId)
+      if (activeSavedId === targetId) setActiveSavedId(null)
+      setDeleteTarget(null)
+      push({ tone: 'info', title: 'Preset deleted' })
+    } catch (err) {
+      push({ tone: 'danger', title: 'Could not delete preset', description: describeStorageError(err) })
+    }
   }
 
-  // Derive genuine similar-test config from ?from=<sessionId> (#4)
   const fromConfig = useMemo(() => {
     if (!fromSession || !manifest) return null
     const qItems = fromSession.items.filter(i => i.ref.topicKey.startsWith('q-'))
@@ -148,13 +164,19 @@ export default function Builder() {
         </p>
       </div>
 
+      {fromSessionId && fromSession === null && (
+        <Banner tone="warning" title="Previous session not found">
+          We could not find session <strong>{fromSessionId}</strong> on this device. Starting with the selected preset instead.
+        </Banner>
+      )}
+
       {fromConfig && (
         <Banner tone="info" title="Prefilled from your previous session">
           Topics, section counts, difficulty, timer, and marking match <strong>{fromSession?.label}</strong>. Fresh unattempted questions are prioritized by default.
         </Banner>
       )}
 
-      {/* Built-in Presets */}
+      {/* Built-in Presets (use ring instead of border-width swap to avoid layout shift) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" role="group" aria-label="Built-in test presets">
         {BUILDER_PRESETS.map(p => {
           const isActive = !fromConfig && !activeSaved && presetId === p.id
@@ -166,7 +188,7 @@ export default function Builder() {
               onClick={() => selectPreset(p.id)}
               className={`surface-card p-4 text-left cursor-pointer transition-colors ${
                 isActive
-                  ? '!border-2 !border-[var(--action)] bg-[var(--action-soft)]/50'
+                  ? 'border-[var(--action)] ring-2 ring-[var(--action)] bg-[var(--action-soft)]/50'
                   : 'hover:border-[var(--line-strong)]'
               }`}
             >
@@ -199,35 +221,35 @@ export default function Builder() {
                 <div
                   key={sp.id}
                   className={`surface-card p-4 flex items-start justify-between gap-2 ${
-                    isActive ? '!border-2 !border-[var(--action)] bg-[var(--action-soft)]/40' : ''
+                    isActive ? 'border-[var(--action)] ring-2 ring-[var(--action)] bg-[var(--action-soft)]/40' : ''
                   }`}
                 >
                   <button
                     type="button"
                     onClick={() => selectSavedPreset(sp)}
                     aria-pressed={isActive}
-                    className="text-left flex-1 min-w-0 bg-transparent border-0 p-0 cursor-pointer"
+                    className="text-left flex-1 min-w-0 min-h-[44px] bg-transparent border-0 p-0 cursor-pointer"
                   >
-                    <div className="text-[14px] font-bold text-[var(--ink)]">{sp.name}</div>
+                    <div className="text-[14px] font-bold text-[var(--ink)] break-words">{sp.name}</div>
                     <div className="text-[13px] text-[var(--muted)] tabular-nums mt-0.5">
                       {sp.quantCount} Q / {sp.reasonCount} R · {sp.durationMinutes} min ·{' '}
                       {sp.penaltyText === '0.00' ? 'No neg.' : `−${sp.penaltyText}`}
                     </div>
                   </button>
-                  <div className="flex items-center gap-1 shrink-0">
+                  <div className="flex items-center gap-0.5 shrink-0">
                     <button
                       type="button"
                       onClick={() => handleDuplicateSaved(sp)}
                       aria-label={`Duplicate ${sp.name}`}
-                      className="p-2 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg hover:bg-[var(--surface-alt)] text-[var(--muted)] cursor-pointer"
+                      className="btn-touch inline-flex items-center justify-center rounded-lg hover:bg-[var(--surface-alt)] text-[var(--muted)] cursor-pointer bg-transparent border-0"
                     >
                       <Copy size={15} aria-hidden="true" />
                     </button>
                     <button
                       type="button"
-                      onClick={() => handleDeleteSaved(sp.id)}
+                      onClick={() => setDeleteTarget(sp)}
                       aria-label={`Delete ${sp.name}`}
-                      className="p-2 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg hover:bg-[var(--danger-bg)] text-[var(--danger)] cursor-pointer"
+                      className="btn-touch inline-flex items-center justify-center rounded-lg hover:bg-[var(--danger-bg)] text-[var(--danger)] cursor-pointer bg-transparent border-0"
                     >
                       <Trash2 size={15} aria-hidden="true" />
                     </button>
@@ -241,7 +263,11 @@ export default function Builder() {
 
       {!fromConfig && !activeSaved && presetId === 'weak' && weakInfo.note && <Banner tone="info">{weakInfo.note}</Banner>}
       {loading && !manifest && <SkeletonCard lines={6} />}
-      {error && !manifest && <Banner tone="danger">{error}</Banner>}
+      {error && !manifest && (
+        <Banner tone="danger" title="Catalog unavailable" action={<Button size="sm" onClick={retry}>Retry</Button>}>
+          {error}
+        </Banner>
+      )}
 
       {manifest && (
         <TestForm
@@ -250,7 +276,7 @@ export default function Builder() {
               ? `from-${fromSessionId}`
               : activeSaved
                 ? `saved-${activeSaved.id}-${activeSaved.updatedAt}`
-                : `${presetId}-${presetId === 'weak' ? (weakInfo.quantKeys?.length ?? 0) : 0}`
+                : `${presetId}-${presetId === 'weak' ? `${(weakInfo.quantKeys ?? []).join(',')}|${(weakInfo.reasonKeys ?? []).join(',')}` : '0'}`
           }
           manifest={manifest}
           mode="custom"
@@ -283,6 +309,23 @@ export default function Builder() {
           allowSavePreset
         />
       )}
+
+      <Dialog
+        open={deleteTarget !== null}
+        title="Delete saved preset?"
+        description={deleteTarget ? `“${deleteTarget.name}” will be removed from this device.` : undefined}
+        onClose={closeDelete}
+        footer={
+          <>
+            <Button variant="secondary" onClick={closeDelete}>Cancel</Button>
+            <Button variant="danger" onClick={handleConfirmDeleteSaved}>Delete preset</Button>
+          </>
+        }
+      >
+        <p className="text-sm text-[var(--muted)] m-0">
+          Your completed test history will not be affected.
+        </p>
+      </Dialog>
     </div>
   )
 }

@@ -4,24 +4,72 @@
     margin: 12mm;
   }
 
-  html, body {
+  :root,
+  html,
+  body,
+  [data-theme] {
+    --canvas: #ffffff !important;
+    --surface: #ffffff !important;
+    --surface-alt: #f8fafc !important;
+    --surface-elevated: #ffffff !important;
+    --surface-glass: #ffffff !important;
+    --ink: #0f172a !important;
+    --muted: #475569 !important;
+    --line: #cbd5e1 !important;
+    --line-strong: #94a3b8 !important;
+    --action: #1d4ed8 !important;
+    --action-hover: #1e40af !important;
+    --action-soft: #eff6ff !important;
+    --on-action: #ffffff !important;
+    --success: #047857 !important;
+    --success-bg: #ecfdf5 !important;
+    --danger: #b91c1c !important;
+    --danger-bg: #fef2f2 !important;
+    --on-danger: #ffffff !important;
+    --warning: #92400e !important;
+    --warning-bg: #fffbeb !important;
+    --review: #5b21b6 !important;
+    --review-bg: #f5f3ff !important;
+    --indigo: #3730a3 !important;
+    --violet: #4338ca !important;
+    --shadow-xs: none !important;
+    --shadow-sm: none !important;
+    --shadow-md: none !important;
+    --shadow-primary: none !important;
+    color-scheme: light !important;
     background: #ffffff !important;
-    color: #000000 !important;
+    color: #0f172a !important;
+  }
+
+  html, body {
     font-size: 10pt !important;
+    overflow: visible !important;
   }
 
   .no-print,
+  header,
   nav,
   .skip-link,
-  aside {
+  aside,
+  .mobile-bottom-nav {
     display: none !important;
   }
 
+  .hero-card,
+  .notebook-paper,
   .surface-card {
     box-shadow: none !important;
+    background: #ffffff !important;
     border: 1px solid #94a3b8 !important;
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  .overflow-x-auto,
+  .data-table-scroll {
+    overflow: visible !important;
+    max-height: none !important;
+    border-color: #cbd5e1 !important;
   }
 
   table {
@@ -47,7 +95,7 @@
   th, td {
     border: 1px solid #cbd5e1 !important;
     padding: 4pt 6pt !important;
-    color: #000000 !important;
+    color: #0f172a !important;
   }
 
   .report-shell {
@@ -55,5 +103,6 @@
     padding: 0 !important;
     margin: 0 !important;
     background: #ffffff !important;
+    color: #0f172a !important;
   }
 }

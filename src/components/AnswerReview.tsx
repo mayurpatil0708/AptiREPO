@@ -34,7 +34,7 @@ export function AnswerReview({
                 isCorrect
                   ? 'bg-[var(--success)] text-white'
                   : isWrong
-                    ? 'bg-[var(--danger)] text-white'
+                    ? 'bg-[var(--danger)] text-[var(--on-danger)]'
                     : 'bg-[var(--surface-alt)] text-[var(--ink)] border border-[var(--line)]'
               }`}
               aria-hidden="true"

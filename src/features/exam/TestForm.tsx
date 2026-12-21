@@ -1,8 +1,8 @@
-import { useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BookmarkPlus, Check, Play, ShieldAlert } from 'lucide-react'
-import type { Difficulty, Manifest, Mode, Pool, Snapshot } from '../../domain/models.ts'
+import type { AttemptRecord, Difficulty, Manifest, Mode, Pool, Snapshot } from '../../domain/models.ts'
 import type { SavedTestPreset } from '../../domain/extended.ts'
 import { db } from '../../store/db.ts'
 import { loadFilesBounded } from '../../data/catalog.ts'
@@ -56,7 +56,6 @@ export function TestForm({
 }: TestFormProps) {
   const navigate = useNavigate()
   const { push } = useToast()
-  const attempts = useLiveQuery(() => db.attempts.toArray(), [], [])
   const quantTopics = useMemo(
     () => manifest.topics.filter(t => t.section === 'Quantitative Aptitude'),
     [manifest],
@@ -82,6 +81,22 @@ export function TestForm({
   const [showPicker, setShowPicker] = useState<'none' | 'quant' | 'reason'>('none')
   const [saveOpen, setSaveOpen] = useState(false)
   const [presetName, setPresetName] = useState('')
+  const [savingPreset, setSavingPreset] = useState(false)
+
+  const attempts = useLiveQuery(
+    (): Promise<AttemptRecord[]> => (preferUnattempted ? db.attempts.toArray() : Promise.resolve([])),
+    [preferUnattempted],
+    [] as AttemptRecord[],
+  )
+  const prepareSeqRef = useRef(0)
+  const mountedRef = useRef(true)
+
+  useEffect(() => {
+    mountedRef.current = true
+    return () => {
+      mountedRef.current = false
+    }
+  }, [])
 
   const [preparing, setPreparing] = useState(false)
   const [starting, setStarting] = useState(false)
@@ -92,6 +107,10 @@ export function TestForm({
     penaltyH: number
   } | null>(null)
   const [conflictOpen, setConflictOpen] = useState(false)
+
+  const closeSave = useCallback(() => setSaveOpen(false), [])
+  const closeReady = useCallback(() => setReadyData(null), [])
+  const closeConflict = useCallback(() => setConflictOpen(false), [])
 
   const penaltyH = useMemo(() => parsePenaltyToHundredths(penaltyText), [penaltyText])
   const quantCap = useMemo(
@@ -106,6 +125,7 @@ export function TestForm({
   const totalWanted = combinedTarget !== null ? combinedTarget : quantCount + reasonCount
   const validQuant = combinedTarget !== null || (quantCount >= 0 && quantCount <= quantCap)
   const validReason = combinedTarget !== null || (reasonCount >= 0 && reasonCount <= reasonCap)
+  const validDuration = Number.isSafeInteger(duration) && duration >= 1 && duration <= 240
   const sectionCheck =
     combinedTarget !== null
       ? quantCap + reasonCap >= combinedTarget
@@ -116,9 +136,7 @@ export function TestForm({
   const isValid =
     levels.length > 0 &&
     penaltyH !== null &&
-    Number.isSafeInteger(duration) &&
-    duration >= 1 &&
-    duration <= 240 &&
+    validDuration &&
     totalWanted >= (requireBothSections ? 2 : 1) &&
     totalWanted <= 200 &&
     validQuant &&
@@ -157,6 +175,7 @@ export function TestForm({
 
   const prepareReady = async () => {
     if (!isValid || penaltyH === null) return
+    const seq = ++prepareSeqRef.current
     setError(null)
     setPreparing(true)
     try {
@@ -178,7 +197,9 @@ export function TestForm({
       if (preferUnattempted) {
         const reqs = pools.map(p => ({ topic: manifest.topics.find(t => t.key === p.topicKey)!, difficulty: p.difficulty }))
         const loaded = await loadFilesBounded(manifest, reqs, 4)
-        const attemptedIds = new Set(attempts.filter(a => a.correct !== null).map(a => a.ref.id))
+        const latestAttempts = await db.attempts.toArray()
+        const sourceAttempts = latestAttempts.length >= attempts.length ? latestAttempts : attempts
+        const attemptedIds = new Set(sourceAttempts.filter(a => a.correct !== null).map(a => a.ref.id))
         const seen = new Set<string>()
         const picked: Snapshot[] = []
         for (const p of pools) {
@@ -203,11 +224,15 @@ export function TestForm({
       } else {
         snapshots = await sampleSnapshotsFromPools(manifest, pools, shuffle, true)
       }
+      if (!mountedRef.current || prepareSeqRef.current !== seq) return
       setReadyData({ pools, snapshots, penaltyH })
     } catch (err) {
+      if (!mountedRef.current || prepareSeqRef.current !== seq) return
       setError(err instanceof Error ? err.message : 'Unable to prepare test data.')
     } finally {
-      setPreparing(false)
+      if (mountedRef.current && prepareSeqRef.current === seq) {
+        setPreparing(false)
+      }
     }
   }
 
@@ -252,8 +277,10 @@ export function TestForm({
               <span className="font-semibold text-sm text-[var(--ink)]">Quantitative Aptitude</span>
               <button
                 type="button"
+                aria-expanded={showPicker === 'quant'}
+                aria-controls="quant-topic-picker"
                 onClick={() => setShowPicker(p => (p === 'quant' ? 'none' : 'quant'))}
-                className="text-xs font-semibold text-[var(--action)] hover:underline cursor-pointer"
+                className="inline-flex items-center min-h-[44px] px-2 text-xs font-semibold text-[var(--action)] hover:underline cursor-pointer"
               >
                 {showPicker === 'quant' ? 'Hide topics' : `Pick topics (${quantKeys.length}/${quantTopics.length})`}
               </button>
@@ -270,26 +297,28 @@ export function TestForm({
                     min={requireBothSections ? 1 : 0}
                     max={200}
                     value={quantCount}
+                    aria-invalid={!validQuant || undefined}
+                    aria-describedby={!validQuant ? 'quant-count-error' : undefined}
                     onChange={e => setQuantCount(Math.max(0, Math.floor(Number(e.target.value))))}
-                    className="w-24 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+                    className="w-24 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
                   />
                   <span className="text-xs text-[var(--muted)] tabular-nums">/ {quantCap}</span>
                 </div>
               </div>
             )}
             {!validQuant && (
-              <p className="text-xs text-[var(--danger)] m-0">
+              <p id="quant-count-error" className="text-xs text-[var(--danger)] m-0">
                 Requested {quantCount}, available {quantCap}.
               </p>
             )}
             {showPicker === 'quant' && (
-              <div className="pt-2 border-t border-[var(--line)] space-y-2 max-h-56 overflow-y-auto">
-                <div className="flex gap-2 text-xs">
-                  <button type="button" onClick={() => setQuantKeys(quantTopics.map(t => t.key))} className="text-[var(--action)] underline cursor-pointer">Select all</button>
-                  <button type="button" onClick={() => setQuantKeys([])} className="text-[var(--muted)] underline cursor-pointer">Clear</button>
+              <div id="quant-topic-picker" className="pt-2 border-t border-[var(--line)] space-y-2 max-h-56 overflow-y-auto">
+                <div className="flex gap-3 text-xs">
+                  <button type="button" onClick={() => setQuantKeys(quantTopics.map(t => t.key))} className="min-h-[44px] px-1 text-[var(--action)] underline cursor-pointer">Select all</button>
+                  <button type="button" onClick={() => setQuantKeys([])} className="min-h-[44px] px-1 text-[var(--muted)] underline cursor-pointer">Clear</button>
                 </div>
                 {quantTopics.map(t => (
-                  <label key={t.key} className="flex items-center gap-2 text-xs text-[var(--ink)] cursor-pointer py-0.5">
+                  <label key={t.key} className="flex items-center gap-2 text-xs text-[var(--ink)] cursor-pointer py-1">
                     <input
                       type="checkbox"
                       checked={quantKeys.includes(t.key)}
@@ -309,8 +338,10 @@ export function TestForm({
               <span className="font-semibold text-sm text-[var(--ink)]">Reasoning Aptitude</span>
               <button
                 type="button"
+                aria-expanded={showPicker === 'reason'}
+                aria-controls="reason-topic-picker"
                 onClick={() => setShowPicker(p => (p === 'reason' ? 'none' : 'reason'))}
-                className="text-xs font-semibold text-[var(--action)] hover:underline cursor-pointer"
+                className="inline-flex items-center min-h-[44px] px-2 text-xs font-semibold text-[var(--action)] hover:underline cursor-pointer"
               >
                 {showPicker === 'reason' ? 'Hide topics' : `Pick topics (${reasonKeys.length}/${reasonTopics.length})`}
               </button>
@@ -327,26 +358,28 @@ export function TestForm({
                     min={requireBothSections ? 1 : 0}
                     max={200}
                     value={reasonCount}
+                    aria-invalid={!validReason || undefined}
+                    aria-describedby={!validReason ? 'reason-count-error' : undefined}
                     onChange={e => setReasonCount(Math.max(0, Math.floor(Number(e.target.value))))}
-                    className="w-24 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+                    className="w-24 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
                   />
                   <span className="text-xs text-[var(--muted)] tabular-nums">/ {reasonCap}</span>
                 </div>
               </div>
             )}
             {!validReason && (
-              <p className="text-xs text-[var(--danger)] m-0">
+              <p id="reason-count-error" className="text-xs text-[var(--danger)] m-0">
                 Requested {reasonCount}, available {reasonCap}.
               </p>
             )}
             {showPicker === 'reason' && (
-              <div className="pt-2 border-t border-[var(--line)] space-y-2 max-h-56 overflow-y-auto">
-                <div className="flex gap-2 text-xs">
-                  <button type="button" onClick={() => setReasonKeys(reasonTopics.map(t => t.key))} className="text-[var(--action)] underline cursor-pointer">Select all</button>
-                  <button type="button" onClick={() => setReasonKeys([])} className="text-[var(--muted)] underline cursor-pointer">Clear</button>
+              <div id="reason-topic-picker" className="pt-2 border-t border-[var(--line)] space-y-2 max-h-56 overflow-y-auto">
+                <div className="flex gap-3 text-xs">
+                  <button type="button" onClick={() => setReasonKeys(reasonTopics.map(t => t.key))} className="min-h-[44px] px-1 text-[var(--action)] underline cursor-pointer">Select all</button>
+                  <button type="button" onClick={() => setReasonKeys([])} className="min-h-[44px] px-1 text-[var(--muted)] underline cursor-pointer">Clear</button>
                 </div>
                 {reasonTopics.map(t => (
-                  <label key={t.key} className="flex items-center gap-2 text-xs text-[var(--ink)] cursor-pointer py-0.5">
+                  <label key={t.key} className="flex items-center gap-2 text-xs text-[var(--ink)] cursor-pointer py-1">
                     <input
                       type="checkbox"
                       checked={reasonKeys.includes(t.key)}
@@ -364,8 +397,8 @@ export function TestForm({
         {/* Levels, Duration, Penalty */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-3 border-t border-[var(--line)]">
           <div className="space-y-2">
-            <span className="block text-sm font-semibold text-[var(--ink)]">Difficulty mix</span>
-            <div className="flex flex-wrap gap-2">
+            <span id="testform-diff-label" className="block text-sm font-semibold text-[var(--ink)]">Difficulty mix</span>
+            <div className="flex flex-wrap gap-2" role="group" aria-labelledby="testform-diff-label">
               {DIFFICULTY_ORDER.map(lv => {
                 const active = levels.includes(lv)
                 return (
@@ -374,7 +407,7 @@ export function TestForm({
                     type="button"
                     aria-pressed={active}
                     onClick={() => toggleLevel(lv)}
-                    className={`px-3 py-1.5 min-h-[40px] rounded-xl border text-xs font-semibold cursor-pointer ${
+                    className={`px-3.5 py-1.5 min-h-[44px] rounded-xl border text-xs font-semibold cursor-pointer ${
                       active
                         ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
                         : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)]'
@@ -397,9 +430,16 @@ export function TestForm({
               min={1}
               max={240}
               value={duration}
+              aria-invalid={!validDuration || undefined}
+              aria-describedby={!validDuration ? 'exam-duration-error' : undefined}
               onChange={e => setDuration(Math.floor(Number(e.target.value)))}
-              className="w-32 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+              className="w-32 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
             />
+            {!validDuration && (
+              <p id="exam-duration-error" className="text-xs text-[var(--danger)] m-0">
+                Enter a whole number between 1 and 240 minutes.
+              </p>
+            )}
           </div>
 
           <div className="space-y-2">
@@ -413,14 +453,18 @@ export function TestForm({
                 type="text"
                 inputMode="decimal"
                 value={penaltyText}
+                aria-invalid={penaltyH === null || undefined}
+                aria-describedby={penaltyH === null ? 'exam-penalty-error' : undefined}
                 onChange={e => setPenaltyText(e.target.value)}
                 placeholder="0.25"
-                className="w-28 min-h-[42px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
+                className="w-28 min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-semibold tabular-nums"
               />
               <span className="text-xs text-[var(--muted)]">(0.00–1.00)</span>
             </div>
             {penaltyH === null && (
-              <p className="text-xs text-[var(--danger)] m-0">Enter a value between 0.00 and 1.00.</p>
+              <p id="exam-penalty-error" className="text-xs text-[var(--danger)] m-0">
+                Enter a value between 0.00 and 1.00.
+              </p>
             )}
           </div>
         </div>
@@ -497,33 +541,45 @@ export function TestForm({
         open={saveOpen}
         title="Save custom test preset"
         description="Stored locally on this device and included in backups."
-        onClose={() => setSaveOpen(false)}
+        onClose={closeSave}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setSaveOpen(false)}>Cancel</Button>
+            <Button variant="secondary" onClick={closeSave}>Cancel</Button>
             <Button
               variant="primary"
+              loading={savingPreset}
               disabled={!presetName.trim()}
               onClick={async () => {
-                const now = Date.now()
-                const row: SavedTestPreset = {
-                  id: `preset-${crypto.randomUUID()}`,
-                  name: presetName.trim().slice(0, 60),
-                  quantKeys,
-                  reasonKeys,
-                  quantCount: combinedTarget !== null ? Math.ceil(combinedTarget / 2) : quantCount,
-                  reasonCount: combinedTarget !== null ? Math.floor(combinedTarget / 2) : reasonCount,
-                  levels,
-                  durationMinutes: duration,
-                  penaltyText,
-                  shuffle,
-                  preferUnattempted,
-                  createdAt: now,
-                  updatedAt: now,
+                setSavingPreset(true)
+                try {
+                  const now = Date.now()
+                  const row: SavedTestPreset = {
+                    id: `preset-${crypto.randomUUID()}`,
+                    name: presetName.trim().slice(0, 60),
+                    quantKeys,
+                    reasonKeys,
+                    quantCount: combinedTarget !== null ? Math.ceil(combinedTarget / 2) : quantCount,
+                    reasonCount: combinedTarget !== null ? Math.floor(combinedTarget / 2) : reasonCount,
+                    levels,
+                    durationMinutes: duration,
+                    penaltyText,
+                    shuffle,
+                    preferUnattempted,
+                    createdAt: now,
+                    updatedAt: now,
+                  }
+                  await db.customPresets.put(row)
+                  setSaveOpen(false)
+                  push({ tone: 'success', title: 'Preset saved', description: row.name })
+                } catch (err) {
+                  push({
+                    tone: 'danger',
+                    title: 'Could not save preset',
+                    description: err instanceof Error ? err.message : 'Please try again.',
+                  })
+                } finally {
+                  setSavingPreset(false)
                 }
-                await db.customPresets.put(row)
-                setSaveOpen(false)
-                push({ tone: 'success', title: 'Preset saved', description: row.name })
               }}
             >
               Save preset
@@ -550,10 +606,10 @@ export function TestForm({
         open={readyData !== null}
         title="Ready to start your timed test?"
         description="Questions are preloaded and ready on this device."
-        onClose={() => setReadyData(null)}
+        onClose={closeReady}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setReadyData(null)}>Back to setup</Button>
+            <Button variant="secondary" onClick={closeReady}>Back to setup</Button>
             <Button variant="primary" loading={starting} onClick={() => startExam(false)}>
               <Play size={16} aria-hidden="true" /> Start timer & begin
             </Button>
@@ -581,10 +637,10 @@ export function TestForm({
         open={conflictOpen}
         title="Replace active session?"
         description="Only one open session is allowed per browser."
-        onClose={() => setConflictOpen(false)}
+        onClose={closeConflict}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setConflictOpen(false)}>Cancel</Button>
+            <Button variant="secondary" onClick={closeConflict}>Cancel</Button>
             <Button variant="danger" loading={starting} onClick={() => startExam(true)}>
               Finalize old & start exam
             </Button>

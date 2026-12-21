@@ -56,6 +56,7 @@ export function dispatchShortcutEvent(
   if (e.defaultPrevented) return false
 
   if (e.key === 'Escape') {
+    if (e.isComposing || e.repeat) return false
     if (h.onEscape) {
       h.onEscape()
       return true

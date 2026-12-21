@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import type { BackupV1, Manifest } from '../domain/models.ts'
 import type { BackupV2, BackupV3, BackupV4, MistakeTag, SavedTestPreset, StoredDailyPlan, StudentProfile } from '../domain/extended.ts'
-import { BackupV1Schema } from '../domain/schemas.ts'
+import { BackupV1Schema, isValidLocalDate } from '../domain/schemas.ts'
 import { flag, marks } from '../domain/rules.ts'
 import { localDay } from '../utils/dates.ts'
 import { db } from './db.ts'
@@ -14,6 +14,14 @@ import {
 } from './preferences.ts'
 import { ensureControl } from './repository.ts'
 
+export const MAX_BACKUP_BYTES = 25 * 1024 * 1024
+
+function exceedsMaxBackupBytes(rawText: string): boolean {
+  if (rawText.length > MAX_BACKUP_BYTES) return true
+  if (rawText.length * 3 <= MAX_BACKUP_BYTES) return false
+  return new TextEncoder().encode(rawText).byteLength > MAX_BACKUP_BYTES
+}
+
 const MistakeTagSchema = z.object({
   questionId: z.string().min(1),
   category: z.enum(['conceptual', 'calculation', 'misread', 'time-pressure', 'guessing']),
@@ -24,7 +32,7 @@ const ProfileSchema = z.object({
   id: z.literal('profile'),
   name: z.string().max(48),
   goal: z.enum(['cdac-campus', 'service-it', 'product-roles', 'speed-accuracy']),
-  examDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
+  examDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(isValidLocalDate, 'Invalid calendar date').nullable(),
   preferredDifficulty: z.enum(['easy', 'medium', 'hard']),
   weeklyGoal: z.number().int().min(5).max(1000),
   onboardingCompleted: z.boolean(),
@@ -44,7 +52,7 @@ const PlanSlotSchema = z.object({
 }).strict()
 
 const StoredDailyPlanSchema = z.object({
-  day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(isValidLocalDate, 'Invalid calendar date'),
   catalogVersion: z.string().min(1),
   goalAtFreeze: z.number().int().min(1).max(200),
   slots: z.array(PlanSlotSchema),
@@ -92,15 +100,17 @@ export type AnyBackup = BackupV1 | BackupV2 | BackupV3 | BackupV4
 
 export async function exportBackup(): Promise<{ blob: Blob; filename: string; backup: BackupV4 }> {
   const control = await ensureControl()
-  if (control.openId) {
-    const open = await db.sessions.get(control.openId)
-    if (open && open.status === 'active' && open.deadlineAt !== null) {
-      throw new Error('Finish your active timed session before exporting a backup.')
-    }
+  const openTimed = await db.sessions
+    .where('status')
+    .anyOf('active', 'paused')
+    .filter(s => s.status === 'active' && s.deadlineAt !== null)
+    .first()
+  if (openTimed) {
+    throw new Error('Finish your active timed session before exporting a backup.')
   }
   const now = Date.now()
   const backup = await db.transaction(
-    'rw',
+    'r',
     [
       db.settings,
       db.sessions,
@@ -122,13 +132,7 @@ export async function exportBackup(): Promise<{ blob: Blob; filename: string; ba
       const notes = await db.notes.toArray()
       const queue = await db.queue.toArray()
       const snapshots = await db.snapshots.toArray()
-      const existingProfile = await db.profile.get('profile')
-      const profile: StudentProfile | undefined = existingProfile
-        ? { ...existingProfile, lastBackupAt: now, updatedAt: now }
-        : undefined
-      if (profile) {
-        await db.profile.put(profile)
-      }
+      const profile: StudentProfile | undefined = await db.profile.get('profile')
       const mistakeTags: MistakeTag[] = await db.mistakeTags.toArray()
       const dailyPlans: StoredDailyPlan[] = await db.dailyPlans.toArray()
       const customPresets: SavedTestPreset[] = await db.customPresets.toArray()
@@ -153,8 +157,18 @@ export async function exportBackup(): Promise<{ blob: Blob; filename: string; ba
   )
   const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json;charset=utf-8' })
   const filename = `ccpp-progress-${localDay(backup.exportedAt)}.json`
-  broadcastSync('backup-exported')
   return { blob, filename, backup }
+}
+
+export async function markBackupExported(): Promise<void> {
+  const now = Date.now()
+  await db.transaction('rw', db.profile, async () => {
+    const existing = await db.profile.get('profile')
+    if (existing) {
+      await db.profile.put({ ...existing, lastBackupAt: now, updatedAt: now })
+    }
+  })
+  broadcastSync('backup-exported')
 }
 
 export interface BackupValidationReport {
@@ -177,6 +191,13 @@ export interface BackupValidationReport {
 }
 
 export function validateBackupPayload(rawText: string, currentManifest: Manifest | null): BackupValidationReport {
+  if (exceedsMaxBackupBytes(rawText)) {
+    return {
+      valid: false,
+      errors: [`Backup file exceeds maximum allowed size (${Math.round(MAX_BACKUP_BYTES / (1024 * 1024))} MB).`],
+      warnings: [],
+    }
+  }
   let parsed: unknown
   try {
     parsed = JSON.parse(rawText)
@@ -220,7 +241,7 @@ export function validateBackupPayload(rawText: string, currentManifest: Manifest
       }
     }
     b = res.data as BackupV2
-  } else {
+  } else if (schemaNum === 1) {
     const res = BackupV1Schema.safeParse(parsed)
     if (!res.success) {
       return {
@@ -230,10 +251,36 @@ export function validateBackupPayload(rawText: string, currentManifest: Manifest
       }
     }
     b = res.data as BackupV1
+  } else {
+    return {
+      valid: false,
+      errors: [`Unsupported backup schema version: ${String(schemaNum)} (expected 1, 2, 3, or 4)`],
+      warnings: [],
+    }
   }
 
   const errors: string[] = []
   const warnings: string[] = []
+
+  const checkUnique = (label: string, keys: Iterable<string>) => {
+    const seen = new Set<string>()
+    for (const k of keys) {
+      if (seen.has(k)) errors.push(`Duplicate ${label} ${k}`)
+      seen.add(k)
+    }
+  }
+  checkUnique('bookmark', b.bookmarks.map(bm => bm.ref.id))
+  checkUnique('note', b.notes.map(n => n.ref.id))
+  checkUnique('queue item', b.queue.map(q => q.ref.id))
+  if (b.schema === 2 || b.schema === 3 || b.schema === 4) {
+    if (b.mistakeTags) checkUnique('mistake tag', b.mistakeTags.map(mt => mt.questionId))
+  }
+  if (b.schema === 3 || b.schema === 4) {
+    if (b.dailyPlans) checkUnique('daily plan', b.dailyPlans.map(dp => dp.day))
+  }
+  if (b.schema === 4) {
+    if (b.customPresets) checkUnique('custom preset', b.customPresets.map(cp => cp.id))
+  }
 
   const snapMap = new Map<string, typeof b.snapshots[number]>()
   for (const s of b.snapshots) {
@@ -243,20 +290,35 @@ export function validateBackupPayload(rawText: string, currentManifest: Manifest
   }
 
   const sessMap = new Map<string, typeof b.sessions[number]>()
-  let activePausedCount = 0
+  let activePausedUntimedCount = 0
+  let activePausedTimedCount = 0
   for (const s of b.sessions) {
     if (sessMap.has(s.id)) errors.push(`Duplicate session ${s.id}`)
     sessMap.set(s.id, s)
-    if ((s.status === 'active' || s.status === 'paused') && s.deadlineAt === null) {
-      activePausedCount++
+    if (s.status === 'submitted' && s.submittedAt === null) {
+      errors.push(`Submitted session ${s.id} is missing submittedAt`)
+    } else if (s.status !== 'submitted' && s.submittedAt !== null) {
+      errors.push(`Open session ${s.id} must not have submittedAt`)
     }
+    if (s.status === 'active' || s.status === 'paused') {
+      if (s.deadlineAt === null) activePausedUntimedCount++
+      else activePausedTimedCount++
+    }
+    const seenItemIds = new Set<string>()
     for (const item of s.items) {
+      if (seenItemIds.has(item.ref.id)) {
+        errors.push(`Duplicate question ${item.ref.id} in session ${s.id}`)
+      }
+      seenItemIds.add(item.ref.id)
       const k = `${item.ref.id}#${item.ref.sha256}`
       if (!snapMap.has(k)) errors.push(`Missing snapshot ${k} for session ${s.id}`)
     }
   }
-  if (activePausedCount > 1) {
-    errors.push(`Expected at most 1 open untimed session, found ${activePausedCount}`)
+  if (activePausedUntimedCount > 1) {
+    errors.push(`Expected at most 1 open untimed session, found ${activePausedUntimedCount}`)
+  }
+  if (activePausedTimedCount > 1) {
+    errors.push(`Expected at most 1 open timed session, found ${activePausedTimedCount}`)
   }
 
   const seenAttempt = new Set<string>()
@@ -268,6 +330,22 @@ export function validateBackupPayload(rawText: string, currentManifest: Manifest
     if (!sess) {
       errors.push(`Attempt ${ak} references missing session`)
       continue
+    }
+    if (a.ordinal >= sess.items.length) {
+      errors.push(`Attempt ${ak} ordinal out of bounds for session ${sess.id}`)
+      continue
+    }
+    const sessItem = sess.items[a.ordinal]!
+    if (
+      a.ref.id !== sessItem.ref.id ||
+      a.ref.topicKey !== sessItem.ref.topicKey ||
+      a.ref.difficulty !== sessItem.ref.difficulty ||
+      a.ref.sha256 !== sessItem.ref.sha256
+    ) {
+      errors.push(`Attempt ${ak}: ref does not match session item`)
+    }
+    if (a.mode !== sess.mode) {
+      errors.push(`Attempt ${ak}: mode=${a.mode} mismatches session mode=${sess.mode}`)
     }
     const snap = snapMap.get(`${a.ref.id}#${a.ref.sha256}`)
     if (!snap) {
@@ -345,6 +423,7 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
       db.queue,
       db.snapshots,
       db.progress,
+      db.openedFiles,
       db.profile,
       db.mistakeTags,
       db.dailyPlans,
@@ -353,6 +432,12 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
     async () => {
       const control = await db.meta.get('control')
       const nextGen = (control && 'generation' in control ? control.generation : 1) + 1
+      const allMeta = await db.meta.toArray()
+      for (const m of allMeta) {
+        if (m.key.startsWith('writer:')) {
+          await db.meta.delete(m.key)
+        }
+      }
       await Promise.all([
         db.sessions.clear(),
         db.attempts.clear(),
@@ -361,9 +446,11 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
         db.queue.clear(),
         db.snapshots.clear(),
         db.progress.clear(),
-        ...(backup.schema === 2 || backup.schema === 3 || backup.schema === 4 ? [db.mistakeTags.clear()] : []),
-        ...(backup.schema === 3 || backup.schema === 4 ? [db.dailyPlans.clear()] : []),
-        ...(backup.schema === 4 ? [db.customPresets.clear()] : []),
+        db.openedFiles.clear(),
+        db.profile.clear(),
+        db.mistakeTags.clear(),
+        db.dailyPlans.clear(),
+        db.customPresets.clear(),
       ])
       await db.settings.put(backup.settings)
       if (backup.snapshots.length) await db.snapshots.bulkPut(backup.snapshots)
@@ -383,13 +470,22 @@ export async function restoreBackup(backup: AnyBackup): Promise<void> {
         await db.customPresets.bulkPut(backup.customPresets)
       }
 
-      const openSession = backup.sessions.find(s => s.status === 'active' || s.status === 'paused')
+      const openSession =
+        backup.sessions.find(s => (s.status === 'active' || s.status === 'paused') && s.deadlineAt !== null) ??
+        backup.sessions.find(s => s.status === 'active' || s.status === 'paused')
+      const existingCatalogVersion =
+        control && 'catalogVersion' in control && control.catalogVersion
+          ? control.catalogVersion
+          : null
       await db.meta.put({
         key: 'control',
         openId: openSession?.id ?? null,
-        catalogVersion: control && 'catalogVersion' in control ? control.catalogVersion : backup.version,
+        catalogVersion: existingCatalogVersion ?? backup.version,
         generation: nextGen,
         queueBackfilled: true,
+        ...(control && 'catalogStoredAt' in control && control.catalogStoredAt
+          ? { catalogStoredAt: control.catalogStoredAt }
+          : {}),
       })
     },
   )
@@ -447,6 +543,9 @@ export async function resetAllProgress(): Promise<void> {
         catalogVersion: control && 'catalogVersion' in control ? control.catalogVersion : null,
         generation: nextGen,
         queueBackfilled: true,
+        ...(control && 'catalogStoredAt' in control && control.catalogStoredAt
+          ? { catalogStoredAt: control.catalogStoredAt }
+          : {}),
       })
     },
   )

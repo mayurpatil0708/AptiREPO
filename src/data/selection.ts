@@ -55,8 +55,10 @@ export function orderPoolsForAllocation(
   const activeLevels = DIFFICULTY_ORDER.filter(lv => candidates.some(c => c.difficulty === lv))
   if (activeLevels.length === 0) return []
 
-  const shiftedTopics = rotateStart > 0
-    ? topicOrder.map((_, i) => topicOrder[(i + rotateStart) % topicOrder.length]!)
+  const safeRotate = Number.isFinite(rotateStart) ? Math.trunc(rotateStart) : 0
+  const offset = ((safeRotate % topicOrder.length) + topicOrder.length) % topicOrder.length
+  const shiftedTopics = offset > 0
+    ? topicOrder.map((_, i) => topicOrder[(i + offset) % topicOrder.length]!)
     : topicOrder
 
   const out: PoolCandidate[] = []
@@ -159,9 +161,12 @@ export async function sampleSnapshotsFromPools(
       )
     }
     const ordered = shuffle ? shuffleCopy(eligible, rng) : eligible
-    for (const row of ordered.slice(0, pool.count)) {
+    let added = 0
+    for (const row of ordered) {
+      if (added >= pool.count) break
       if (seenIds.has(row.id)) continue
       seenIds.add(row.id)
+      added++
       const cloned: Question = {
         ...row,
         options: [row.options[0], row.options[1], row.options[2], row.options[3]],
@@ -175,6 +180,11 @@ export async function sampleSnapshotsFromPools(
         },
         row: cloned,
       })
+    }
+    if (added < pool.count) {
+      throw new Error(
+        `Insufficient unique questions in ${topic.topic} (${pool.difficulty}): requested ${pool.count}, found ${added}`,
+      )
     }
   }
 

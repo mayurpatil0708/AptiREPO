@@ -1,8 +1,9 @@
 import { lazy, Suspense } from 'react'
 import { createHashRouter } from 'react-router-dom'
-import { AppShell } from './AppShell.tsx'
 import { RouteError } from './RouteError.tsx'
 import { SkeletonCard } from '../components/Status.tsx'
+
+const AppShell = lazy(() => import('./AppShell.tsx').then(m => ({ default: m.AppShell })))
 
 const Home = lazy(() => import('../pages/Home.tsx'))
 const Topics = lazy(() => import('../pages/Topics.tsx'))
@@ -35,7 +36,11 @@ function wrap(node: React.ReactNode) {
 
 export const router = createHashRouter([
   {
-    element: <AppShell />,
+    element: (
+      <Suspense fallback={<div className="min-h-dvh p-6 max-w-4xl mx-auto"><SkeletonCard lines={4} /></div>}>
+        <AppShell />
+      </Suspense>
+    ),
     errorElement: <RouteError />,
     children: [
       { path: '/', element: wrap(<Home />) },

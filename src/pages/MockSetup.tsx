@@ -1,9 +1,10 @@
 import { useCatalog } from '../hooks/useCatalog.ts'
 import { TestForm } from '../features/exam/TestForm.tsx'
 import { Banner, SkeletonCard } from '../components/Status.tsx'
+import { Button } from '../components/Button.tsx'
 
 export default function MockSetup() {
-  const { manifest, loading, error } = useCatalog()
+  const { manifest, loading, error, retry } = useCatalog()
 
   return (
     <div className="space-y-6">
@@ -45,7 +46,11 @@ export default function MockSetup() {
       </section>
 
       {loading && !manifest && <SkeletonCard lines={6} />}
-      {error && !manifest && <Banner tone="danger">{error}</Banner>}
+      {error && !manifest && (
+        <Banner tone="danger" title="Catalog unavailable" action={<Button size="sm" onClick={retry}>Retry</Button>}>
+          {error}
+        </Banner>
+      )}
       {manifest && (
         <TestForm
           manifest={manifest}

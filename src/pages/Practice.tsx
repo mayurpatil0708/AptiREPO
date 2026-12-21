@@ -22,6 +22,7 @@ import { useSettings } from '../hooks/useSettings.ts'
 import { removeMistakeTag, saveMistakeTag } from '../store/profile.ts'
 import {
   checkPracticeItem,
+  describeStorageError,
   pauseUntimedSession,
   resumeSession,
   saveNote,
@@ -48,6 +49,33 @@ import { useToast } from '../components/Toast.tsx'
 import { formatClock, formatElapsed } from '../utils/dates.ts'
 import { diffLabel } from '../utils/format.ts'
 
+function PracticeScratchpad({
+  open,
+  snapKey,
+  onClose,
+  onSaveAsNote,
+}: {
+  open: boolean
+  snapKey: string
+  onClose: () => void
+  onSaveAsNote?: (text: string) => Promise<void>
+}) {
+  const [strokeMap, setStrokeMap] = useState<Record<string, Stroke[]>>({})
+  const [textScratchMap, setTextScratchMap] = useState<Record<string, string>>({})
+
+  return (
+    <Scratchpad
+      open={open}
+      onClose={onClose}
+      strokes={strokeMap[snapKey] ?? []}
+      onStrokesChange={next => setStrokeMap(m => ({ ...m, [snapKey]: next }))}
+      textScratch={textScratchMap[snapKey] ?? ''}
+      onTextChange={next => setTextScratchMap(m => ({ ...m, [snapKey]: next }))}
+      onSaveAsNote={onSaveAsNote}
+    />
+  )
+}
+
 export default function Practice() {
   const { sessionId } = useParams()
   const navigate = useNavigate()
@@ -58,6 +86,7 @@ export default function Practice() {
   const navLockRef = useRef(false)
   const cursorRef = useRef(0)
   const [saveStatus, setSaveStatus] = useState<'saved' | 'saving' | 'error'>('saved')
+  const [actionError, setActionError] = useState<string | null>(null)
   const [announce, setAnnounce] = useState('')
   const [explanationOpen, setExplanationOpen] = useState(false)
   const [scratchOpen, setScratchOpen] = useState(false)
@@ -70,15 +99,21 @@ export default function Practice() {
   const [ending, setEnding] = useState(false)
   const headingRef = useRef<HTMLHeadingElement>(null)
 
-  const [strokeMap, setStrokeMap] = useState<Record<string, Stroke[]>>({})
-  const [textScratchMap, setTextScratchMap] = useState<Record<string, string>>({})
+  const closeNote = useCallback(() => setNoteOpen(false), [])
+  const closeHelp = useCallback(() => setHelpOpen(false), [])
+  const closeEnd = useCallback(() => setEndOpen(false), [])
+  const closeScratch = useCallback(() => setScratchOpen(false), [])
 
   useEffect(() => {
     setSession(loadedSession)
     if (loadedSession?.status === 'paused' && loadedSession.deadlineAt === null) {
-      resumeSession(loadedSession.id).then(s => {
-        if (s) setSession(s)
-      })
+      resumeSession(loadedSession.id)
+        .then(s => {
+          if (s) setSession(s)
+        })
+        .catch(err => {
+          setActionError(describeStorageError(err))
+        })
     }
     if (loadedSession?.status === 'submitted') {
       navigate(`/results/${loadedSession.id}`, { replace: true })
@@ -87,6 +122,28 @@ export default function Practice() {
       navigate(`/exam/${loadedSession.id}`, { replace: true })
     }
   }, [loadedSession, navigate])
+
+  // Keep focusMode synchronized when user exits fullscreen via browser Esc
+  useEffect(() => {
+    const onFsChange = () => {
+      if (!document.fullscreenElement) setFocusMode(false)
+    }
+    document.addEventListener('fullscreenchange', onFsChange)
+    return () => document.removeEventListener('fullscreenchange', onFsChange)
+  }, [])
+
+  // Allow Esc to close navOpen / scratchOpen even when keyboard shortcuts are disabled
+  useEffect(() => {
+    if (!navOpen && !scratchOpen) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !noteOpen && !helpOpen && !endOpen) {
+        if (scratchOpen) setScratchOpen(false)
+        else if (navOpen) setNavOpen(false)
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [navOpen, scratchOpen, noteOpen, helpOpen, endOpen])
 
   const hasLease = useWriter(session?.id, Boolean(session && session.status !== 'submitted'))
   const cursor = session?.cursor ?? 0
@@ -114,6 +171,7 @@ export default function Practice() {
 
   useEffect(() => {
     setExplanationOpen(false)
+    setActionError(null)
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' })
     headingRef.current?.focus({ preventScroll: true })
   }, [cursor])
@@ -121,28 +179,52 @@ export default function Practice() {
   const handleCheckpoint = useCallback(
     (totalMs: number) => {
       if (!session || !item || isLocked || !hasLease) return
-      updateSessionItem(session.id, cursor, { activeMs: totalMs }).catch(() => {})
+      updateSessionItem(session.id, cursorRef.current, { activeMs: totalMs }).catch(() => {
+        setSaveStatus('error')
+      })
     },
-    [session, item, isLocked, cursor, hasLease],
+    [session, item, isLocked, hasLease],
+  )
+
+  const activeTimerRunning = Boolean(
+    session &&
+      session.status === 'active' &&
+      !isLocked &&
+      hasLease &&
+      !endOpen &&
+      !noteOpen &&
+      !helpOpen &&
+      !navOpen &&
+      !scratchOpen,
   )
 
   const { displayMs, getElapsed } = useActiveTime(
     `${session?.id}:${cursor}`,
     item?.activeMs ?? 0,
-    Boolean(session && session.status === 'active' && !isLocked && hasLease && !endOpen),
+    activeTimerRunning,
     handleCheckpoint,
   )
 
   const handleExpire = useCallback(async () => {
-    if (!session) return
+    if (!session || ending) return
+    if (!hasLease) {
+      setActionError('This timed session ended, but another tab currently holds write access. Switch to that tab to finish submitting.')
+      return
+    }
     setEnding(true)
+    setActionError(null)
     try {
       await submitSession(session.id, 'timeout')
       navigate(`/results/${session.id}`, { replace: true })
+    } catch (err) {
+      const msg = describeStorageError(err)
+      setActionError(msg)
+      setSaveStatus('error')
+      push({ tone: 'danger', title: 'Could not submit expired session', description: msg })
     } finally {
       setEnding(false)
     }
-  }, [session, navigate])
+  }, [session, ending, hasLease, navigate, push])
 
   const deadline = useDeadline(
     session?.deadlineAt ?? null,
@@ -153,7 +235,9 @@ export default function Practice() {
       const msg = th === 60 ? 'One minute remaining.' : 'Five minutes remaining.'
       setAnnounce(msg)
       push({ tone: 'warning', title: msg })
-      if (session) updateSessionItem(session.id, cursor, {}, { alertFired: th }).catch(() => {})
+      if (session && hasLease) {
+        updateSessionItem(session.id, cursorRef.current, {}, { alertFired: th }).catch(() => {})
+      }
     },
     session?.alertsFired,
     settings.timerAlerts,
@@ -162,25 +246,30 @@ export default function Practice() {
   const handleSelectChoice = async (choice: Option) => {
     if (!session || !item || isLocked || !hasLease) return
     setSaveStatus('saving')
+    setActionError(null)
     try {
-      const next = await updateSessionItem(session.id, cursor, { choice, activeMs: getElapsed() })
+      const next = await updateSessionItem(session.id, cursorRef.current, { choice, activeMs: getElapsed() })
       setSession(next)
       setSaveStatus('saved')
-    } catch {
+    } catch (err) {
+      const msg = describeStorageError(err)
       setSaveStatus('error')
+      setActionError(msg)
     }
   }
 
   const handleConfidence = async (confidence: Confidence) => {
     if (!session || !item || isLocked || !hasLease) return
     setSaveStatus('saving')
+    setActionError(null)
     try {
       const nextVal = item.confidence === confidence ? null : confidence
-      const next = await updateSessionItem(session.id, cursor, { confidence: nextVal, activeMs: getElapsed() })
+      const next = await updateSessionItem(session.id, cursorRef.current, { confidence: nextVal, activeMs: getElapsed() })
       setSession(next)
       setSaveStatus('saved')
-    } catch {
+    } catch (err) {
       setSaveStatus('error')
+      push({ tone: 'danger', title: 'Could not save confidence', description: describeStorageError(err) })
     }
   }
 
@@ -188,10 +277,11 @@ export default function Practice() {
     if (!session || !item || item.choice === null || isLocked || checking || !hasLease) return
     setChecking(true)
     setSaveStatus('saving')
+    setActionError(null)
     try {
       const { session: next, attempt } = await checkPracticeItem(
         session.id,
-        cursor,
+        cursorRef.current,
         getElapsed(),
         item.choice,
         item.confidence,
@@ -201,15 +291,17 @@ export default function Practice() {
       setExplanationOpen(true)
       setAnnounce(attempt.correct ? 'Correct answer.' : 'Incorrect answer. Explanation shown below.')
     } catch (err) {
+      const msg = describeStorageError(err)
       setSaveStatus('error')
-      setAnnounce(err instanceof Error ? err.message : 'Check failed.')
+      setActionError(msg)
+      setAnnounce(msg)
     } finally {
       setChecking(false)
     }
   }
 
   const goTo = async (nextIdx: number, viaSkip = false) => {
-    if (!session || navLockRef.current) return
+    if (!session || navLockRef.current || !hasLease) return
     const cur = cursorRef.current
     if (nextIdx < 0 || nextIdx >= session.items.length) {
       if (nextIdx >= session.items.length) {
@@ -223,6 +315,7 @@ export default function Practice() {
     const leavingUncheckedDraft = Boolean(curItem && curItem.checkedAt === null && curItem.choice !== null && nextIdx > cur)
     navLockRef.current = true
     setSaveStatus('saving')
+    setActionError(null)
     try {
       const next = await updateSessionItem(
         session.id,
@@ -240,10 +333,12 @@ export default function Practice() {
           : 'Question skipped — you can return anytime'
         setAnnounce(msg)
       }
-    } catch {
+    } catch (err) {
+      const msg = describeStorageError(err)
       setSaveStatus('error')
+      setActionError(msg)
       setAnnounce('Could not save progress. Please try again.')
-      push({ tone: 'danger', title: 'Could not save progress', description: 'Please try navigating again.' })
+      push({ tone: 'danger', title: 'Could not save progress', description: msg })
     } finally {
       navLockRef.current = false
     }
@@ -251,44 +346,91 @@ export default function Practice() {
 
   const handleBookmark = async () => {
     if (!item || !snapshot) return
-    const nowOn = await toggleBookmark(item.ref, snapshot)
-    const msg = nowOn ? 'Saved to bookmarks' : 'Removed from bookmarks'
-    setAnnounce(msg)
-    push({ tone: 'info', title: msg })
+    try {
+      const nowOn = await toggleBookmark(item.ref, snapshot)
+      const msg = nowOn ? 'Saved to bookmarks' : 'Removed from bookmarks'
+      setAnnounce(msg)
+      push({ tone: 'info', title: msg })
+    } catch (err) {
+      push({ tone: 'danger', title: 'Could not update bookmark', description: describeStorageError(err) })
+    }
   }
 
   const handleMistakeTag = async (cat: MistakeCategory) => {
     if (!item) return
-    if (mistakeTag?.category === cat) {
-      await removeMistakeTag(item.ref.id)
-      push({ tone: 'info', title: 'Mistake label cleared' })
-    } else {
-      await saveMistakeTag(item.ref.id, cat)
-      push({ tone: 'success', title: `Tagged as ${MISTAKE_META[cat].label}` })
+    try {
+      if (mistakeTag?.category === cat) {
+        await removeMistakeTag(item.ref.id)
+        push({ tone: 'info', title: 'Mistake label cleared' })
+      } else {
+        await saveMistakeTag(item.ref.id, cat)
+        push({ tone: 'success', title: `Tagged as ${MISTAKE_META[cat].label}` })
+      }
+    } catch (err) {
+      push({ tone: 'danger', title: 'Could not save mistake tag', description: describeStorageError(err) })
     }
   }
 
   const handleExit = async () => {
     if (!session) return
     if (session.deadlineAt === null) {
-      await pauseUntimedSession(session.id, cursor, getElapsed())
-      navigate('/')
+      if (!hasLease) {
+        navigate('/')
+        return
+      }
+      try {
+        await pauseUntimedSession(session.id, cursorRef.current, getElapsed())
+        navigate('/')
+      } catch (err) {
+        const msg = describeStorageError(err)
+        setActionError(msg)
+        setSaveStatus('error')
+        push({ tone: 'danger', title: 'Could not pause session', description: msg })
+      }
     } else {
       setEndOpen(true)
     }
   }
 
   const handleEndSession = async () => {
-    if (!session) return
+    if (!session || ending) return
+    if (!hasLease) {
+      const msg = 'Another tab currently owns this active session. Close it before finishing here.'
+      setActionError(msg)
+      push({ tone: 'warning', title: 'Read-only in this tab', description: msg })
+      return
+    }
     setEnding(true)
+    setActionError(null)
     try {
-      await updateSessionItem(session.id, cursor, isLocked ? {} : { activeMs: getElapsed() })
+      const cur = cursorRef.current
+      const curItem = session.items[cur]
+      await updateSessionItem(session.id, cur, curItem && curItem.checkedAt !== null ? {} : { activeMs: getElapsed() })
       await submitSession(session.id, 'manual')
       navigate(`/results/${session.id}`, { replace: true })
+    } catch (err) {
+      const msg = describeStorageError(err)
+      setActionError(msg)
+      setSaveStatus('error')
+      push({ tone: 'danger', title: 'Could not finish session', description: msg })
     } finally {
       setEnding(false)
     }
   }
+
+  const handleSaveScratchAsNote = useMemo(() => {
+    if (!isLocked || !snapshot || !item) return undefined
+    const targetRef = item.ref
+    const targetSnap = snapshot
+    return async (text: string) => {
+      try {
+        await saveNote(targetRef, text, false, targetSnap)
+        push({ tone: 'success', title: 'Scratchpad saved as note' })
+      } catch (err) {
+        push({ tone: 'danger', title: 'Could not save note', description: describeStorageError(err) })
+      }
+    }
+  }, [isLocked, snapshot, item, push])
 
   useShortcuts({
     enabled: Boolean(settings.shortcuts && session && !endOpen && !noteOpen && !helpOpen && !scratchOpen && !navOpen),
@@ -320,7 +462,7 @@ export default function Practice() {
   if (loading) {
     return (
       <RunnerShell title="Loading session…">
-        <div className="surface-card p-8 text-center text-sm text-[var(--muted)]">
+        <div className="surface-card p-8 text-center text-sm text-[var(--muted)]" role="status" aria-busy="true">
           Loading saved question…
         </div>
       </RunnerShell>
@@ -331,14 +473,15 @@ export default function Practice() {
     return (
       <RunnerShell title="Session unavailable">
         <EmptyState
+          headingAs="h1"
           title="This session is unavailable on this browser"
           description={error ?? 'Required question data was not found on this device.'}
           action={
-            <div className="flex gap-2">
+            <div className="flex flex-wrap justify-center gap-2">
               <Link to="/" className="btn-touch inline-flex items-center px-4 rounded-xl bg-[var(--action)] text-[var(--on-action)] text-sm font-semibold no-underline">
                 Go Home
               </Link>
-              <Link to="/settings" className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] text-sm font-medium no-underline">
+              <Link to="/settings" className="btn-touch inline-flex items-center px-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--surface-alt)] text-sm font-medium no-underline">
                 Import backup
               </Link>
             </div>
@@ -353,19 +496,27 @@ export default function Practice() {
   const checkedCount = session.items.filter(it => it.checkedAt !== null).length
   const isWrongAfterCheck = isLocked && feedback !== null && item.choice !== feedback.correctIndex
   const isLast = cursor >= session.items.length - 1
+  const urgentClock = session.deadlineAt !== null && deadline.remainingMs > 0 && deadline.remainingMs <= 300_000
 
   return (
     <RunnerShell
       title={prompt.topic}
       subtitle={`Question ${cursor + 1} of ${session.items.length} · ${checkedCount} checked`}
       saveStatus={saveStatus}
-      progressPct={((cursor + 1) / session.items.length) * 100}
+      progressPct={((cursor + 1) / Math.max(1, session.items.length)) * 100}
       headerRight={
         <>
           {session.deadlineAt !== null && (
-            <span className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-[var(--line)] bg-[var(--surface-alt)] text-[13px] font-bold tabular-nums">
+            <span
+              className={`inline-flex items-center gap-1 px-2.5 min-h-[38px] rounded-lg border text-[13px] font-bold tabular-nums ${
+                urgentClock
+                  ? 'bg-[var(--danger-bg)] border-[var(--danger)] text-[var(--danger)]'
+                  : 'border-[var(--line)] bg-[var(--surface-alt)] text-[var(--ink)]'
+              }`}
+            >
               <Clock size={14} aria-hidden="true" />
-              {formatClock(deadline.remainingMs)}
+              <span>{formatClock(deadline.remainingMs)}</span>
+              <span className="sr-only"> remaining</span>
             </span>
           )}
           <Button
@@ -413,25 +564,38 @@ export default function Practice() {
         </>
       }
     >
-      <LiveRegion message={announce} />
+      <LiveRegion message={announce} assertive={urgentClock} />
 
       {/* Calm Reading Column (65–75ch) */}
-      <div className="max-w-[70ch] mx-auto space-y-5 pb-36">
+      <div className="max-w-[70ch] mx-auto space-y-5 pb-28 sm:pb-32">
         {!hasLease && (
           <Banner tone="warning" title="Read-only in this tab">
             Another tab currently owns this active session. Close the other tab or wait a few seconds to continue.
           </Banner>
         )}
 
+        {deadline.clockJumpWarning && (
+          <Banner tone="warning" title="Clock adjustment detected">
+            Your system clock moved backward. The session timer keeps the largest observed wall time as a floor.
+          </Banner>
+        )}
+
+        {actionError && (
+          <Banner tone="danger" title="Action could not be completed">
+            {actionError}
+          </Banner>
+        )}
+
         {/* Collapsible Question Navigator */}
         {navOpen && (
-          <div className="surface-card p-4 space-y-2.5 sheet-enter">
-            <div className="flex items-center justify-between">
+          <div className="surface-card p-4 space-y-3 sheet-enter">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-[13px] font-semibold text-[var(--muted)]">Jump to question</span>
               <button
                 type="button"
+                disabled={!hasLease}
                 onClick={() => setEndOpen(true)}
-                className="text-[13px] font-semibold text-[var(--danger)] hover:underline cursor-pointer bg-transparent border-0 p-0"
+                className="min-h-[44px] px-2 text-[13px] font-semibold text-[var(--danger)] hover:underline cursor-pointer bg-transparent border-0 disabled:opacity-50"
               >
                 Finish session
               </button>
@@ -439,6 +603,7 @@ export default function Practice() {
             <div className="flex flex-wrap gap-2">
               {session.items.map((it, idx) => {
                 const isCur = idx === cursor
+                const statusLabel = it.checkedAt !== null ? 'checked' : it.choice !== null ? 'draft saved' : 'unanswered'
                 const cls = it.checkedAt !== null
                   ? 'bg-[var(--success-bg)] text-[var(--success)] border-[var(--success)]/45'
                   : it.choice !== null
@@ -448,9 +613,11 @@ export default function Practice() {
                   <button
                     key={idx}
                     type="button"
+                    disabled={!hasLease}
                     onClick={() => goTo(idx)}
                     aria-current={isCur ? 'step' : undefined}
-                    className={`w-10 h-10 rounded-lg border text-[13px] font-bold tabular-nums cursor-pointer ${cls} ${
+                    aria-label={`Question ${idx + 1}, ${statusLabel}`}
+                    className={`w-11 h-11 rounded-lg border text-[13px] font-bold tabular-nums cursor-pointer disabled:opacity-60 ${cls} ${
                       isCur ? 'ring-2 ring-[var(--action)] ring-offset-2 ring-offset-[var(--surface)]' : ''
                     }`}
                   >
@@ -463,9 +630,9 @@ export default function Practice() {
         )}
 
         {/* Main Notebook Reading Sheet */}
-        <article className="space-y-5">
-          <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-[var(--line)] text-[13px] text-[var(--muted)]">
-            <span className="truncate font-medium">
+        <article className="notebook-paper p-5 sm:p-7 space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--line)] text-[13px] text-[var(--muted)]">
+            <span className="font-medium break-words min-w-0">
               {diffLabel(prompt.difficulty)} · {prompt.subtopic}
             </span>
             <span className="tabular-nums font-medium shrink-0">
@@ -477,7 +644,9 @@ export default function Practice() {
             Question {cursor + 1} of {session.items.length}
           </h2>
 
-          <QuestionBody text={prompt.question} />
+          <div className="space-y-5 leading-relaxed">
+            <QuestionBody text={prompt.question} />
+          </div>
 
           <OptionGroup
             name={`q-${cursor}`}
@@ -521,7 +690,7 @@ export default function Practice() {
                   <div className="text-[13px] font-medium text-[var(--muted)]">
                     What happened? (optional)
                   </div>
-                  <div className="flex flex-wrap gap-1.5">
+                  <div className="flex flex-wrap gap-2" role="group" aria-label="Mistake category">
                     {MISTAKE_CATEGORIES.map(cat => {
                       const active = mistakeTag?.category === cat
                       return (
@@ -530,7 +699,7 @@ export default function Practice() {
                           type="button"
                           aria-pressed={active}
                           onClick={() => handleMistakeTag(cat)}
-                          className={`px-3 py-1.5 min-h-[38px] rounded-lg border text-[13px] font-medium cursor-pointer transition-colors ${
+                          className={`px-3.5 py-2 min-h-[44px] rounded-xl border text-[13px] font-medium cursor-pointer transition-colors ${
                             active
                               ? 'border-[var(--action)] bg-[var(--action)] text-[var(--on-action)]'
                               : 'border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--surface-alt)]'
@@ -557,23 +726,29 @@ export default function Practice() {
 
           {/* Quiet Tools Row: Bookmark, Note, Scratchpad, Optional Confidence */}
           <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[var(--line)]">
-            <div className="flex items-center gap-1.5">
-              <Button size="sm" variant={isBookmarked ? 'primary' : 'ghost'} onClick={handleBookmark} aria-pressed={isBookmarked}>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <Button size="sm" className="min-h-[44px]" variant={isBookmarked ? 'primary' : 'ghost'} onClick={handleBookmark} aria-pressed={isBookmarked}>
                 <Bookmark size={15} fill={isBookmarked ? 'currentColor' : 'none'} aria-hidden="true" />
                 <span>{isBookmarked ? 'Saved' : 'Bookmark'}</span>
               </Button>
-              <Button size="sm" variant="ghost" onClick={() => setNoteOpen(true)}>
+              <Button size="sm" className="min-h-[44px]" variant="ghost" onClick={() => setNoteOpen(true)}>
                 <StickyNote size={15} aria-hidden="true" />
                 <span>Note</span>
               </Button>
-              <Button size="sm" variant={scratchOpen ? 'secondary' : 'ghost'} onClick={() => setScratchOpen(o => !o)}>
+              <Button
+                size="sm"
+                className="min-h-[44px]"
+                variant={scratchOpen ? 'secondary' : 'ghost'}
+                aria-expanded={scratchOpen}
+                onClick={() => setScratchOpen(o => !o)}
+              >
                 <Pencil size={15} aria-hidden="true" />
                 <span>Scratchpad</span>
               </Button>
             </div>
 
             {!isLocked && (
-              <div className="flex items-center gap-1 text-[13px]">
+              <div className="flex flex-wrap items-center gap-1.5 text-[13px]" role="group" aria-label="Confidence level">
                 <span className="text-[var(--muted)] mr-1 hidden sm:inline">Confidence:</span>
                 {(['low', 'medium', 'high'] as const).map(c => (
                   <button
@@ -582,7 +757,7 @@ export default function Practice() {
                     disabled={!hasLease}
                     aria-pressed={item.confidence === c}
                     onClick={() => handleConfidence(c)}
-                    className={`px-2.5 min-h-[36px] rounded-lg border text-[12px] font-medium capitalize cursor-pointer disabled:opacity-50 ${
+                    className={`px-3 min-h-[44px] rounded-xl border text-[13px] font-medium capitalize cursor-pointer disabled:opacity-50 ${
                       item.confidence === c
                         ? 'bg-[var(--action-soft)] border-[var(--action)] text-[var(--action)]'
                         : 'bg-transparent border-[var(--line)] text-[var(--muted)] hover:text-[var(--ink)]'
@@ -596,45 +771,47 @@ export default function Practice() {
           </div>
         </article>
 
-        <Scratchpad
+        <PracticeScratchpad
           open={scratchOpen}
-          onClose={() => setScratchOpen(false)}
-          strokes={strokeMap[snapKey] ?? []}
-          onStrokesChange={next => setStrokeMap(m => ({ ...m, [snapKey]: next }))}
-          textScratch={textScratchMap[snapKey] ?? ''}
-          onTextChange={next => setTextScratchMap(m => ({ ...m, [snapKey]: next }))}
-          onSaveAsNote={
-            isLocked && snapshot
-              ? async text => {
-                  await saveNote(item.ref, text, false, snapshot)
-                  push({ tone: 'success', title: 'Scratchpad saved as note' })
-                }
-              : undefined
-          }
+          snapKey={snapKey}
+          onClose={closeScratch}
+          onSaveAsNote={handleSaveScratchAsNote}
         />
       </div>
 
       {/* Single Predictable Safe-Area-Aware Sticky Bottom Bar */}
-      <div className="fixed bottom-0 inset-x-0 z-30 border-t border-[var(--line)] bg-[var(--surface)]/95 backdrop-blur-sm pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2.5 px-3.5 sm:px-6">
-        <div className="max-w-[70ch] mx-auto flex items-center justify-between gap-2">
-          <Button variant="secondary" disabled={cursor === 0} onClick={() => goTo(cursor - 1)} className="min-h-[46px] px-3 sm:px-4">
+      <div className="fixed bottom-0 inset-x-0 z-30 border-t border-[var(--line)] bg-[var(--surface)]/95 backdrop-blur-sm pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2.5 px-3 sm:px-6">
+        <div className="max-w-[70ch] mx-auto flex flex-wrap sm:flex-nowrap items-center justify-between gap-2">
+          <Button
+            variant="secondary"
+            disabled={cursor === 0 || !hasLease}
+            onClick={() => goTo(cursor - 1)}
+            aria-label="Previous question"
+            className="min-h-[44px] px-3 sm:px-4 shrink-0"
+          >
             <ChevronLeft size={16} aria-hidden="true" />
             <span className="hidden sm:inline">Previous</span>
             {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>}
           </Button>
 
           {settings.shortcuts && (
-            <span className="text-[13px] text-[var(--muted)] hidden md:inline tabular-nums">
-              <kbd className="kbd-pill">1</kbd>–<kbd className="kbd-pill">4</kbd> select · <kbd className="kbd-pill">E</kbd> explain
+            <span className="text-[13px] text-[var(--muted)] hidden md:inline tabular-nums shrink-0">
+              <kbd className="kbd-pill">1</kbd>–<kbd className="kbd-pill">4</kbd> select
+              {isLocked ? (
+                <>
+                  {' '}· <kbd className="kbd-pill">E</kbd> explain
+                </>
+              ) : null}
             </span>
           )}
 
           {!isLocked ? (
-            <div className="flex items-center gap-2 flex-1 sm:flex-none justify-end">
+            <div className="flex items-center gap-2 flex-1 sm:flex-none justify-end min-w-0">
               {!isLast ? (
                 <Button
                   variant="ghost"
-                  className="min-h-[46px] px-3 text-[var(--muted)] hover:text-[var(--ink)]"
+                  disabled={!hasLease}
+                  className="min-h-[44px] px-2.5 sm:px-3 text-[var(--muted)] hover:text-[var(--ink)] shrink-0"
                   onClick={() => goTo(cursor + 1, true)}
                 >
                   <span>Skip</span>
@@ -643,15 +820,18 @@ export default function Practice() {
               ) : (
                 <Button
                   variant="ghost"
-                  className="min-h-[46px] px-3 text-[var(--muted)] hover:text-[var(--ink)]"
+                  disabled={!hasLease}
+                  className="min-h-[44px] px-2.5 sm:px-3 text-[var(--muted)] hover:text-[var(--ink)] shrink-0"
                   onClick={() => setEndOpen(true)}
                 >
-                  Finish session
+                  <span>
+                    Finish<span className="sr-only"> session</span>
+                  </span>
                 </Button>
               )}
               <Button
                 variant="primary"
-                className="brand-button border-0 min-h-[46px] flex-1 sm:flex-none px-5"
+                className="brand-button border-0 min-h-[44px] flex-1 sm:flex-none px-4 sm:px-5 whitespace-nowrap"
                 disabled={item.choice === null || !hasLease}
                 loading={checking}
                 onClick={handleCheck}
@@ -662,17 +842,19 @@ export default function Practice() {
           ) : !isLast ? (
             <Button
               variant="primary"
-              className="brand-button border-0 min-h-[46px] flex-1 sm:flex-none px-5"
+              disabled={!hasLease}
+              className="brand-button border-0 min-h-[44px] flex-1 sm:flex-none px-5"
               onClick={() => goTo(cursor + 1)}
             >
               <span>Next</span>
-              {settings.shortcuts && <kbd className="kbd-pill !bg-white/20 !text-inherit !border-white/30 hidden lg:inline-flex">N</kbd>}
+              {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">N</kbd>}
               <ChevronRight size={16} aria-hidden="true" />
             </Button>
           ) : (
             <Button
               variant="primary"
-              className="brand-button border-0 min-h-[46px] flex-1 sm:flex-none px-5"
+              disabled={!hasLease}
+              className="brand-button border-0 min-h-[44px] flex-1 sm:flex-none px-5"
               onClick={() => setEndOpen(true)}
             >
               Finish session
@@ -682,17 +864,17 @@ export default function Practice() {
       </div>
 
       {/* Note Dialog */}
-      <Dialog open={noteOpen} title="Note & local flag" onClose={() => setNoteOpen(false)}>
+      <Dialog open={noteOpen} title="Note & local flag" onClose={closeNote}>
         <NoteEditor qRef={item.ref} snapshot={snapshot} onSaved={msg => setAnnounce(msg)} />
       </Dialog>
 
       {/* Keyboard Shortcuts Help */}
-      <Dialog open={helpOpen} title="Keyboard shortcuts" description="Single-key shortcuts pause while typing notes, searching, or using the scratchpad." onClose={() => setHelpOpen(false)}>
+      <Dialog open={helpOpen} title="Keyboard shortcuts" description="Single-key shortcuts pause while typing notes, searching, or using the scratchpad." onClose={closeHelp}>
         <div className="space-y-3">
           {!settings.shortcuts && (
             <Banner tone="info" title="Keyboard shortcuts are turned off">
               Turn them back on anytime in{' '}
-              <Link to="/settings" onClick={() => setHelpOpen(false)} className="font-semibold text-[var(--action)] underline">
+              <Link to="/settings" onClick={closeHelp} className="font-semibold text-[var(--action)] underline">
                 Settings
               </Link>
               .
@@ -708,8 +890,8 @@ export default function Practice() {
               ['Esc', 'Close open panel or dialog'],
             ].map(([k, desc]) => (
               <div key={k} className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-[var(--surface-alt)] border border-[var(--line)]">
-                <kbd className="kbd-pill">{k}</kbd>
-                <span className="text-[13px] text-[var(--muted)]">{desc}</span>
+                <kbd className="kbd-pill shrink-0">{k}</kbd>
+                <span className="text-[13px] text-[var(--muted)] text-right">{desc}</span>
               </div>
             ))}
           </div>
@@ -721,11 +903,11 @@ export default function Practice() {
         open={endOpen}
         title="Finish practice session?"
         description="Unchecked selections will be graded and saved now."
-        onClose={() => setEndOpen(false)}
+        onClose={closeEnd}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setEndOpen(false)}>Keep practicing</Button>
-            <Button variant="primary" loading={ending} onClick={handleEndSession}>
+            <Button variant="secondary" onClick={closeEnd}>Keep practicing</Button>
+            <Button variant="primary" loading={ending} disabled={!hasLease} onClick={handleEndSession}>
               Finish &amp; view results
             </Button>
           </>

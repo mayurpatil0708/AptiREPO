@@ -74,17 +74,24 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: false,
+    // Emit fonts as standalone files rather than data: URIs so CSP font-src can stay strict ('self').
+    assetsInlineLimit: 0,
     rollupOptions: {
       output: {
         manualChunks(id) {
-          if (id.includes('node_modules/recharts') || id.includes('node_modules/d3-')) {
-            return 'charts'
-          }
-          if (id.includes('node_modules/dexie')) {
-            return 'db'
-          }
-          if (id.includes('node_modules/react-dom') || id.includes('node_modules/react-router')) {
+          // Keep react, react-dom, scheduler, and react-router together so lazy chart libs
+          // (recharts/d3) never accidentally absorb the React runtime and get modulepreloaded.
+          if (
+            id.includes('/node_modules/react/') ||
+            id.includes('/node_modules/react-dom/') ||
+            id.includes('/node_modules/scheduler/') ||
+            id.includes('/node_modules/react-router/') ||
+            id.includes('/node_modules/react-router-dom/')
+          ) {
             return 'vendor-react'
+          }
+          if (id.includes('/node_modules/dexie')) {
+            return 'db'
           }
         },
       },

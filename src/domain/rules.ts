@@ -3,8 +3,8 @@ import type {
 } from './models.ts'
 
 export function bandScore({n, c, f}: Band): number {
-  if (![n,c,f].every(Number.isSafeInteger) || f < 0 || f > c || c > n || n > 100)
-    throw new RangeError('Expected 0 ≤ f ≤ c ≤ n ≤ 100')
+  if (![n,c,f].every(Number.isSafeInteger) || f < 0 || f > c || c > n)
+    throw new RangeError('Expected 0 ≤ f ≤ c ≤ n')
   return (80*c + 20*f) / Math.max(20, n)
 }
 
@@ -19,6 +19,22 @@ export function readiness(bySection: Record<Section, number[]>): number {
     return values.reduce((a,x) => a+x, 0) / len
   }
   return (mean(bySection['Quantitative Aptitude'],16) + mean(bySection['Reasoning Aptitude'],12)) / 2
+}
+
+export function readinessFlexible(bySection: Record<Section, number[]>): number {
+  function meanFlexible(values: number[]): number | null {
+    if (values.length === 0) return null
+    if (Array.from(values).some(x => !Number.isFinite(x) || x < 0 || x > 100)) {
+      throw new RangeError('Section readiness values must be finite numbers in [0, 100]')
+    }
+    return values.reduce((a, x) => a + x, 0) / values.length
+  }
+  const quant = meanFlexible(bySection['Quantitative Aptitude'])
+  const reason = meanFlexible(bySection['Reasoning Aptitude'])
+  if (quant !== null && reason !== null) return (quant + reason) / 2
+  if (quant !== null) return quant
+  if (reason !== null) return reason
+  return 0
 }
 
 export function flag(correct: boolean | null, ms: number, target: number): Flag | null {

@@ -63,7 +63,7 @@ export function OptionGroup({
                   isCorrectOpt
                     ? 'bg-[var(--success)] text-white border-transparent'
                     : isWrongChosen
-                      ? 'bg-[var(--danger)] text-white border-transparent'
+                      ? 'bg-[var(--danger)] text-[var(--on-danger)] border-transparent'
                       : isSelected
                         ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
                         : 'bg-[var(--surface-alt)] text-[var(--ink)] border-[var(--line)] group-hover:border-[var(--action)]'
@@ -78,13 +78,13 @@ export function OptionGroup({
               {isCorrectOpt && (
                 <span className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--success)] shrink-0 pt-1">
                   <CheckCircle2 size={16} aria-hidden="true" />
-                  <span className="hidden sm:inline">Correct</span>
+                  <span className="sr-only sm:not-sr-only">Correct</span>
                 </span>
               )}
               {isWrongChosen && (
                 <span className="inline-flex items-center gap-1 text-[13px] font-semibold text-[var(--danger)] shrink-0 pt-1">
                   <XCircle size={16} aria-hidden="true" />
-                  <span className="hidden sm:inline">Your choice</span>
+                  <span className="sr-only sm:not-sr-only">Your choice</span>
                 </span>
               )}
               <span

@@ -1,21 +1,28 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type MutableRefObject } from 'react'
 import { acquireWriterLease, releaseWriterLease } from '../store/repository.ts'
 
-function getTabOwnerId(): string {
+const pendingReleases = new Map<string, number>()
+
+function getTabOwnerId(fallbackRef: MutableRefObject<string | null>): string {
   try {
     const key = 'ccpp:tab-owner-id'
     const existing = sessionStorage.getItem(key)
     if (existing) return existing
-    const id = crypto.randomUUID()
+    const id = fallbackRef.current ?? crypto.randomUUID()
+    fallbackRef.current = id
     sessionStorage.setItem(key, id)
     return id
   } catch {
-    return crypto.randomUUID()
+    if (!fallbackRef.current) {
+      fallbackRef.current = crypto.randomUUID()
+    }
+    return fallbackRef.current
   }
 }
 
 export function useWriter(sessionId: string | undefined, enabled: boolean): boolean {
   const [hasLease, setHasLease] = useState(true)
+  const fallbackOwnerRef = useRef<string | null>(null)
 
   useEffect(() => {
     if (!sessionId || !enabled) {
@@ -23,7 +30,15 @@ export function useWriter(sessionId: string | undefined, enabled: boolean): bool
       return
     }
     let active = true
-    const owner = getTabOwnerId()
+    const owner = getTabOwnerId(fallbackOwnerRef)
+    const releaseKey = `${sessionId}:${owner}`
+
+    // Cancel any deferred release from an immediate React StrictMode remount
+    const pending = pendingReleases.get(releaseKey)
+    if (pending !== undefined) {
+      window.clearTimeout(pending)
+      pendingReleases.delete(releaseKey)
+    }
 
     const renew = async () => {
       try {
@@ -34,13 +49,19 @@ export function useWriter(sessionId: string | undefined, enabled: boolean): bool
       }
     }
 
-    renew()
+    void renew()
     const timer = window.setInterval(renew, 3000)
 
     return () => {
       active = false
       window.clearInterval(timer)
-      releaseWriterLease(sessionId, owner).catch(() => {})
+      const prev = pendingReleases.get(releaseKey)
+      if (prev !== undefined) window.clearTimeout(prev)
+      const tid = window.setTimeout(() => {
+        pendingReleases.delete(releaseKey)
+        releaseWriterLease(sessionId, owner).catch(() => {})
+      }, 100)
+      pendingReleases.set(releaseKey, tid)
     }
   }, [sessionId, enabled])
 

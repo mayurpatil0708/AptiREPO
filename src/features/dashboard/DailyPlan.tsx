@@ -57,7 +57,7 @@ export function ActivityHeatmap({
         <button
           type="button"
           onClick={() => setShowTable(s => !s)}
-          className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--line)] bg-[var(--surface-alt)]/60 hover:bg-[var(--surface-alt)] text-xs font-semibold text-[var(--ink)] cursor-pointer transition-colors"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[44px] rounded-lg border border-[var(--line)] bg-[var(--surface-alt)]/60 hover:bg-[var(--surface-alt)] text-xs font-semibold text-[var(--ink)] cursor-pointer transition-colors"
         >
           <Table2 size={13} aria-hidden="true" />
           <span>{showTable ? 'Heatmap' : 'Table'}</span>
@@ -65,7 +65,12 @@ export function ActivityHeatmap({
       </div>
 
       {!showTable ? (
-        <div className="space-y-3 overflow-x-auto pb-1">
+        <div
+          className="space-y-3 overflow-x-auto pb-1"
+          tabIndex={0}
+          role="region"
+          aria-label="12-week activity heatmap"
+        >
           <div
             className="inline-grid grid-cols-[auto_repeat(12,minmax(16px,22px))] gap-1.5 items-center"
             role="img"

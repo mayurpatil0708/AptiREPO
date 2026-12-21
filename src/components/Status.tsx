@@ -1,7 +1,23 @@
-import React from 'react'
+import React, { useEffect, useRef } from 'react'
 import { AlertCircle, CheckCircle2, Info } from 'lucide-react'
 
-export function LiveRegion({ message, assertive = false }: { message: string; assertive?: boolean }) {
+export function LiveRegion({
+  message,
+  assertive = false,
+  seq,
+}: {
+  message: string
+  assertive?: boolean
+  seq?: number
+}) {
+  const flipRef = useRef(false)
+  useEffect(() => {
+    if (message) flipRef.current = !flipRef.current
+  }, [message, seq])
+
+  // Alternate a trailing zero-width space so identical consecutive announcements re-trigger AT
+  const rendered = message ? (flipRef.current ? `${message}\u200B` : message) : ''
+
   return (
     <div
       role={assertive ? 'alert' : 'status'}
@@ -9,7 +25,7 @@ export function LiveRegion({ message, assertive = false }: { message: string; as
       aria-atomic="true"
       className="sr-only"
     >
-      {message}
+      {rendered}
     </div>
   )
 }
@@ -42,7 +58,10 @@ export function Banner({
           : 'text-[var(--action)]'
 
   return (
-    <div className={`rounded-xl border px-4 py-3 flex flex-wrap items-start justify-between gap-3 ${styles[tone]}`}>
+    <div
+      role={tone === 'danger' ? 'alert' : 'status'}
+      className={`rounded-xl border px-4 py-3 flex flex-wrap items-start justify-between gap-3 ${styles[tone]}`}
+    >
       <div className="flex items-start gap-2.5 min-w-0 flex-1">
         <Icon size={18} className={`shrink-0 mt-0.5 ${iconColor}`} aria-hidden="true" />
         <div className="text-sm min-w-0 flex-1 [overflow-wrap:anywhere] break-words">
@@ -78,10 +97,15 @@ export function EmptyState({
 
 export function SkeletonCard({ lines = 3 }: { lines?: number }) {
   return (
-    <div className="surface-card p-5 animate-pulse space-y-3" aria-hidden="true">
-      <div className="h-4 w-1/3 rounded bg-[var(--surface-alt)]" />
+    <div className="surface-card p-5 animate-pulse space-y-3" role="status" aria-label="Loading">
+      <span className="sr-only">Loading…</span>
+      <div className="h-4 w-1/3 rounded bg-[var(--surface-alt)]" aria-hidden="true" />
       {Array.from({ length: lines }).map((_, i) => (
-        <div key={i} className={`h-3 rounded bg-[var(--surface-alt)] ${i === lines - 1 ? 'w-2/3' : 'w-full'}`} />
+        <div
+          key={i}
+          aria-hidden="true"
+          className={`h-3 rounded bg-[var(--surface-alt)] ${i === lines - 1 ? 'w-2/3' : 'w-full'}`}
+        />
       ))}
     </div>
   )

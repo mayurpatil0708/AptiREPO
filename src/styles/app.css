@@ -27,6 +27,7 @@
   --success-bg: #ecfdf5;
   --danger: #b42318;
   --danger-bg: #fef2f2;
+  --on-danger: #ffffff;
   --warning: #92400e;
   --warning-bg: #fffbeb;
   --review: #5b21b6;
@@ -34,9 +35,9 @@
   --focus: #3155e7;
   --brand-gradient: #3155e7;
   --shadow-xs: 0 1px 2px rgba(16, 28, 53, 0.04);
-  --shadow-sm: 0 1px 2px rgba(16, 28, 53, 0.05), 0 4px 12px -4px rgba(16, 28, 53, 0.06);
-  --shadow-md: 0 12px 28px -8px rgba(16, 28, 53, 0.14);
-  --shadow-primary: 0 2px 10px rgba(49, 85, 231, 0.24);
+  --shadow-sm: 0 1px 3px rgba(16, 28, 53, 0.05), 0 4px 14px -6px rgba(16, 28, 53, 0.07);
+  --shadow-md: 0 14px 32px -10px rgba(16, 28, 53, 0.14);
+  --shadow-primary: 0 1px 2px rgba(16, 28, 53, 0.08), 0 3px 10px -2px rgba(49, 85, 231, 0.24);
   --heat-0: #e7ebf4;
   --heat-1: #d1fae5;
   --heat-2: #6ee7b7;
@@ -73,6 +74,7 @@
   --success-bg: rgba(16, 185, 129, 0.14);
   --danger: #fda4af;
   --danger-bg: rgba(225, 29, 72, 0.16);
+  --on-danger: #091021;
   --warning: #fcd34d;
   --warning-bg: rgba(217, 119, 6, 0.16);
   --review: #c4b5fd;
@@ -116,6 +118,7 @@
   --success-bg: #002211;
   --danger: #ff9999;
   --danger-bg: #330000;
+  --on-danger: #000000;
   --warning: #ffff00;
   --warning-bg: #222200;
   --review: #00ffff;
@@ -149,6 +152,8 @@
     line-height: 1.6;
     -webkit-text-size-adjust: 100%;
     scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
   }
 
   body {
@@ -195,8 +200,9 @@
   select:focus-visible,
   textarea:focus-visible {
     border-color: var(--action);
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
     box-shadow: 0 0 0 3px var(--action-glow);
-    outline: none;
   }
 
   [data-theme="contrast"] input:focus-visible,
@@ -334,6 +340,8 @@ select::-ms-expand {
   background-color: var(--surface);
   border: 1px solid var(--line);
   border-radius: 0.875rem;
+  box-shadow: var(--shadow-xs);
+  min-width: 0;
 }
 
 .notebook-paper {
@@ -341,12 +349,14 @@ select::-ms-expand {
   border: 1px solid var(--line);
   border-radius: 1rem;
   box-shadow: var(--shadow-sm);
+  min-width: 0;
 }
 
 .hero-card {
   background-color: var(--surface);
   border: 1px solid var(--line);
   border-radius: 1rem;
+  min-width: 0;
 }
 
 .brand-button {
@@ -360,18 +370,38 @@ select::-ms-expand {
 }
 
 [data-theme="dark"] .brand-button {
+  /* #2563eb with #ffffff = 5.17:1 WCAG AA; hover #1d4ed8 with #ffffff = 6.70:1 WCAG AA */
   background-color: #2563eb !important;
   color: #ffffff !important;
 }
 
 [data-theme="dark"] .brand-button:hover:not(:disabled) {
-  background-color: #3b82f6 !important;
+  background-color: #1d4ed8 !important;
 }
 
 [data-theme="contrast"] .brand-button {
-  background-color: #ffff00 !important;
-  color: #000000 !important;
+  background-color: var(--action) !important;
+  color: var(--on-action) !important;
   box-shadow: none;
+}
+
+[data-theme="contrast"] .brand-button:hover:not(:disabled) {
+  background-color: var(--action-hover) !important;
+  color: var(--on-action) !important;
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.brand-button .kbd-pill {
+  color: inherit;
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+[data-theme="contrast"] .brand-button .kbd-pill {
+  color: #000000;
+  background-color: transparent;
+  border-color: #000000;
 }
 
 .glass-bar {
@@ -433,7 +463,7 @@ select::-ms-expand {
 
 .skip-link {
   position: fixed;
-  top: -100px;
+  top: 0.75rem;
   left: 1rem;
   z-index: 100;
   padding: 0.75rem 1rem;
@@ -442,10 +472,18 @@ select::-ms-expand {
   border-radius: 0.5rem;
   font-weight: 600;
   text-decoration: none;
+  transform: translateY(-200%);
+  opacity: 0;
+  pointer-events: none;
 }
 
-.skip-link:focus {
-  top: 0.75rem;
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
 
 .btn-touch {
@@ -477,21 +515,25 @@ select::-ms-expand {
 
 .matrix-grid {
   display: inline-table;
+  width: max-content;
+  max-width: 100%;
   border-collapse: separate;
   border-spacing: 0;
   border-left: 2.5px solid var(--ink);
   border-right: 2.5px solid var(--ink);
   border-radius: 0.5rem;
-  padding: 0.3rem 0.55rem;
+  padding: 0.25rem 0.5rem;
+  margin: 0.25rem 0;
   background: var(--surface-alt);
 }
 
 .matrix-grid td {
-  padding: 0.55rem 0.95rem;
+  padding: 0.5rem 0.85rem;
   text-align: center;
   font-variant-numeric: tabular-nums;
   font-weight: 600;
   border-bottom: 1px solid var(--line);
+  white-space: nowrap;
 }
 
 .matrix-grid tr:last-child td {
@@ -516,6 +558,13 @@ select::-ms-expand {
 
 .sticky-runner-bar {
   padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Match primary-button keyboard hint cleanly in light/dark/contrast modes */
+[data-theme="contrast"] button[class*="bg-[var(--action)]"] .kbd-pill {
+  color: #000000;
+  background-color: transparent;
+  border-color: #000000;
 }
 
 ::-webkit-scrollbar {

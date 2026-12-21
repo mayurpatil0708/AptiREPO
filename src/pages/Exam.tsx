@@ -13,7 +13,7 @@ import {
 } from 'lucide-react'
 import type { Option, Section } from '../domain/models.ts'
 import { useSettings } from '../hooks/useSettings.ts'
-import { submitSession, updateSessionItem } from '../store/repository.ts'
+import { describeStorageError, submitSession, updateSessionItem } from '../store/repository.ts'
 import { useSession } from '../hooks/useSession.ts'
 import { useActiveTime } from '../hooks/useActiveTime.ts'
 import { useDeadline } from '../hooks/useDeadline.ts'
@@ -31,6 +31,30 @@ import { Banner, EmptyState, LiveRegion } from '../components/Status.tsx'
 import { formatClock } from '../utils/dates.ts'
 import { diffLabel } from '../utils/format.ts'
 
+function ExamScratchpad({
+  open,
+  snapKey,
+  onClose,
+}: {
+  open: boolean
+  snapKey: string
+  onClose: () => void
+}) {
+  const [strokeMap, setStrokeMap] = useState<Record<string, Stroke[]>>({})
+  const [textMap, setTextMap] = useState<Record<string, string>>({})
+
+  return (
+    <Scratchpad
+      open={open}
+      onClose={onClose}
+      strokes={strokeMap[snapKey] ?? []}
+      onStrokesChange={next => setStrokeMap(m => ({ ...m, [snapKey]: next }))}
+      textScratch={textMap[snapKey] ?? ''}
+      onTextChange={next => setTextMap(m => ({ ...m, [snapKey]: next }))}
+    />
+  )
+}
+
 export default function Exam() {
   const { sessionId } = useParams()
   const navigate = useNavigate()
@@ -40,18 +64,21 @@ export default function Exam() {
   const navLockRef = useRef(false)
   const cursorRef = useRef(0)
   const [saveStatus, setSaveStatus] = useState<'saved' | 'saving' | 'error'>('saved')
+  const [actionError, setActionError] = useState<string | null>(null)
   const [announce, setAnnounce] = useState('')
   const [tabWarnVisible, setTabWarnVisible] = useState(false)
   const [submitOpen, setSubmitOpen] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false)
   const [scratchOpen, setScratchOpen] = useState(false)
-  const [strokeMap, setStrokeMap] = useState<Record<string, Stroke[]>>({})
-  const [textMap, setTextMap] = useState<Record<string, string>>({})
   const lastSecIdxRef = useRef<Partial<Record<Section, number>>>({})
   const headingRef = useRef<HTMLHeadingElement>(null)
   const paletteTriggerRef = useRef<HTMLButtonElement>(null)
   const mobilePalettePanelRef = useRef<HTMLDivElement>(null)
+  const mainContentRef = useRef<HTMLDivElement>(null)
+
+  const closeScratch = useCallback(() => setScratchOpen(false), [])
+  const closeSubmit = useCallback(() => setSubmitOpen(false), [])
 
   useEffect(() => {
     setSession(loadedSession)
@@ -91,25 +118,35 @@ export default function Exam() {
   const prompt = snapKey ? prompts.get(snapKey) : undefined
   const activeSection: Section = prompt?.section ?? 'Quantitative Aptitude'
 
+  // Record last visited index per section without triggering scroll/focus jumps
   useEffect(() => {
     if (prompt) lastSecIdxRef.current[prompt.section] = cursor
+  }, [cursor, prompt])
+
+  // Scroll & focus ONLY when cursor actually changes (never on option click / mark / clear!)
+  useEffect(() => {
+    setActionError(null)
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' })
     headingRef.current?.focus({ preventScroll: true })
-  }, [cursor, prompt])
+  }, [cursor])
 
   const handleCheckpoint = useCallback(
     (totalMs: number) => {
       if (!session || !hasLease || session.status === 'submitted') return
-      updateSessionItem(session.id, cursor, { activeMs: totalMs }).catch(() => {})
+      updateSessionItem(session.id, cursorRef.current, { activeMs: totalMs }).catch(() => {
+        setSaveStatus('error')
+      })
     },
-    [session, cursor, hasLease],
+    [session, hasLease],
   )
 
+  // Pass emitDisplayMs = false so Exam doesn't re-render 2x/sec
   const { getElapsed } = useActiveTime(
     `${session?.id}:${cursor}`,
     item?.activeMs ?? 0,
-    Boolean(session && session.status === 'active' && hasLease && !submitOpen),
+    Boolean(session && session.status === 'active' && hasLease && !submitOpen && !scratchOpen && !mobilePaletteOpen),
     handleCheckpoint,
+    false,
   )
 
   // Track visible->hidden transitions once per event
@@ -117,7 +154,7 @@ export default function Exam() {
     if (!session || session.status !== 'active') return
     const onVis = () => {
       if (document.hidden && hasLease) {
-        updateSessionItem(session.id, cursor, { activeMs: getElapsed() }, { hiddenCountDelta: 1 })
+        updateSessionItem(session.id, cursorRef.current, { activeMs: getElapsed() }, { hiddenCountDelta: 1 })
           .then(next => {
             setSession(next)
             setTabWarnVisible(true)
@@ -127,19 +164,28 @@ export default function Exam() {
     }
     document.addEventListener('visibilitychange', onVis)
     return () => document.removeEventListener('visibilitychange', onVis)
-  }, [session, cursor, hasLease, getElapsed])
+  }, [session, hasLease, getElapsed])
 
   const handleExpire = useCallback(async () => {
     if (!session || submitting) return
+    if (!hasLease) {
+      setActionError('Time expired, but another tab currently owns this exam. Close the other tab or switch to it to submit.')
+      return
+    }
     setSubmitting(true)
     setSubmitOpen(false)
+    setActionError(null)
     try {
       await submitSession(session.id, 'timeout')
       navigate(`/results/${session.id}`, { replace: true })
+    } catch (err) {
+      const msg = describeStorageError(err)
+      setActionError(msg)
+      setSaveStatus('error')
     } finally {
       setSubmitting(false)
     }
-  }, [session, submitting, navigate])
+  }, [session, submitting, hasLease, navigate])
 
   const deadline = useDeadline(
     session?.deadlineAt ?? null,
@@ -148,8 +194,8 @@ export default function Exam() {
     handleExpire,
     th => {
       setAnnounce(th === 60 ? 'One minute remaining.' : 'Five minutes remaining.')
-      if (session) {
-        updateSessionItem(session.id, cursor, {}, { alertFired: th }).catch(() => {})
+      if (session && hasLease) {
+        updateSessionItem(session.id, cursorRef.current, {}, { alertFired: th }).catch(() => {})
       }
     },
     session?.alertsFired,
@@ -159,42 +205,48 @@ export default function Exam() {
   const handleSelectChoice = async (choice: Option) => {
     if (!session || !item || !hasLease) return
     setSaveStatus('saving')
+    setActionError(null)
     try {
-      const next = await updateSessionItem(session.id, cursor, { choice, activeMs: getElapsed() })
+      const next = await updateSessionItem(session.id, cursorRef.current, { choice, activeMs: getElapsed() })
       setSession(next)
       setSaveStatus('saved')
-    } catch {
+    } catch (err) {
       setSaveStatus('error')
+      setActionError(describeStorageError(err))
     }
   }
 
   const handleClear = async () => {
     if (!session || !item || !hasLease) return
     setSaveStatus('saving')
+    setActionError(null)
     try {
-      const next = await updateSessionItem(session.id, cursor, { choice: null, activeMs: getElapsed() })
+      const next = await updateSessionItem(session.id, cursorRef.current, { choice: null, activeMs: getElapsed() })
       setSession(next)
       setSaveStatus('saved')
       setAnnounce('Response cleared. Review flag kept.')
-    } catch {
+    } catch (err) {
       setSaveStatus('error')
+      setActionError(describeStorageError(err))
     }
   }
 
   const handleToggleMark = async () => {
     if (!session || !item || !hasLease) return
     setSaveStatus('saving')
+    setActionError(null)
     try {
-      const next = await updateSessionItem(session.id, cursor, { marked: !item.marked, activeMs: getElapsed() })
+      const next = await updateSessionItem(session.id, cursorRef.current, { marked: !item.marked, activeMs: getElapsed() })
       setSession(next)
       setSaveStatus('saved')
-    } catch {
+    } catch (err) {
       setSaveStatus('error')
+      setActionError(describeStorageError(err))
     }
   }
 
   const goTo = async (idx: number) => {
-    if (!session || navLockRef.current) return
+    if (!session || navLockRef.current || !hasLease) return
     const cur = cursorRef.current
     if (idx < 0 || idx >= session.items.length) {
       if (idx >= session.items.length) {
@@ -204,14 +256,17 @@ export default function Exam() {
     }
     navLockRef.current = true
     setSaveStatus('saving')
+    setActionError(null)
     try {
       const next = await updateSessionItem(session.id, cur, { activeMs: getElapsed() }, { cursor: idx })
       cursorRef.current = next.cursor
       setSession(next)
       setSaveStatus('saved')
       setMobilePaletteOpen(false)
-    } catch {
+    } catch (err) {
       setSaveStatus('error')
+      const msg = describeStorageError(err)
+      setActionError(msg)
       setAnnounce('Could not save your exam progress. Please try again.')
     } finally {
       navLockRef.current = false
@@ -219,51 +274,90 @@ export default function Exam() {
   }
 
   const handleMarkAndNext = async () => {
-    if (!session || !item || !hasLease) return
+    if (!session || !item || !hasLease || navLockRef.current) return
+    const cur = cursorRef.current
+    navLockRef.current = true
     setSaveStatus('saving')
+    setActionError(null)
     try {
-      const nextIdx = cursor < session.items.length - 1 ? cursor + 1 : cursor
+      const nextIdx = cur < session.items.length - 1 ? cur + 1 : cur
       const next = await updateSessionItem(
         session.id,
-        cursor,
+        cur,
         { marked: true, activeMs: getElapsed() },
         { cursor: nextIdx },
       )
+      cursorRef.current = next.cursor
       setSession(next)
       setSaveStatus('saved')
-      if (cursor === session.items.length - 1) setSubmitOpen(true)
-    } catch {
+      if (cur === session.items.length - 1) setSubmitOpen(true)
+    } catch (err) {
       setSaveStatus('error')
+      setActionError(describeStorageError(err))
+    } finally {
+      navLockRef.current = false
     }
   }
 
   const handleSaveAndNext = () => {
-    if (!session) return
-    if (cursor < session.items.length - 1) goTo(cursor + 1)
+    if (!session || !hasLease) return
+    if (cursorRef.current < session.items.length - 1) void goTo(cursorRef.current + 1)
     else setSubmitOpen(true)
   }
 
   const jumpSection = (sec: Section) => {
+    if (!hasLease) return
     const indices = sec === 'Quantitative Aptitude' ? quantIndices : reasonIndices
     if (indices.length === 0) return
     const remembered = lastSecIdxRef.current[sec]
     const target = remembered !== undefined && indices.includes(remembered) ? remembered : indices[0]!
-    goTo(target)
+    void goTo(target)
   }
 
   const handleConfirmSubmit = async () => {
     if (!session || submitting) return
+    if (!hasLease) {
+      setSubmitOpen(false)
+      setActionError('Another tab currently owns this exam session. Close it before submitting here.')
+      return
+    }
     setSubmitting(true)
+    setActionError(null)
     try {
-      await updateSessionItem(session.id, cursor, { activeMs: getElapsed() }).catch(() => {})
+      await updateSessionItem(session.id, cursorRef.current, { activeMs: getElapsed() }).catch(() => {})
       await submitSession(session.id, 'manual')
       navigate(`/results/${session.id}`, { replace: true })
+    } catch (err) {
+      const msg = describeStorageError(err)
+      setActionError(msg)
+      setSaveStatus('error')
+      setSubmitOpen(false)
     } finally {
       setSubmitting(false)
     }
   }
 
-  // Accessible focus trap, background scroll lock, Escape, and focus restoration for mobile exam palette (#10)
+  // Keep background inert while mobile palette dialog is open
+  useEffect(() => {
+    const el = mainContentRef.current
+    if (!el) return
+    ;(el as HTMLElement & { inert: boolean }).inert = mobilePaletteOpen
+  }, [mobilePaletteOpen])
+
+  // Accessible Escape handling for Scratchpad even when settings.shortcuts is false
+  useEffect(() => {
+    if (!scratchOpen) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !mobilePaletteOpen && !submitOpen) {
+        e.preventDefault()
+        setScratchOpen(false)
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [scratchOpen, mobilePaletteOpen, submitOpen])
+
+  // Accessible focus trap, background scroll lock, Escape, and focus restoration for mobile exam palette
   useEffect(() => {
     if (!mobilePaletteOpen) return
     const prevOverflow = document.body.style.overflow
@@ -311,7 +405,7 @@ export default function Exam() {
     allowExplanation: false,
     onSelectOption: handleSelectChoice,
     onNext: () => {
-      if (!session) return
+      if (!session || !hasLease) return
       // Keyboard N NEVER opens submit confirmation silently — stop cleanly at last question
       if (cursorRef.current < session.items.length - 1) {
         void goTo(cursorRef.current + 1)
@@ -320,6 +414,7 @@ export default function Exam() {
       }
     },
     onPrev: () => {
+      if (!hasLease) return
       void goTo(cursorRef.current - 1)
     },
     onEscape: () => {
@@ -332,7 +427,7 @@ export default function Exam() {
   if (loading) {
     return (
       <RunnerShell title="Loading exam…">
-        <div className="surface-card p-8 text-center text-sm text-[var(--muted)]">
+        <div className="surface-card p-8 text-center text-sm text-[var(--muted)]" role="status" aria-busy="true">
           Opening sealed exam session…
         </div>
       </RunnerShell>
@@ -343,10 +438,11 @@ export default function Exam() {
     return (
       <RunnerShell title="Exam unavailable">
         <EmptyState
+          headingAs="h1"
           title="This exam session is unavailable"
           description={error ?? 'Required question snapshots are missing from this browser.'}
           action={
-            <Link to="/" className="btn-touch inline-flex items-center px-4 rounded-xl bg-[var(--action)] text-[var(--on-action)] text-sm font-semibold">
+            <Link to="/" className="btn-touch inline-flex items-center px-4 rounded-xl bg-[var(--action)] text-[var(--on-action)] text-sm font-semibold no-underline">
               Home
             </Link>
           }
@@ -359,7 +455,7 @@ export default function Exam() {
   const qAnswered = quantIndices.filter(i => session.items[i]?.choice !== null).length
   const rAnswered = reasonIndices.filter(i => session.items[i]?.choice !== null).length
   const totalAnswered = qAnswered + rAnswered
-  const urgentClock = deadline.remainingMs > 0 && deadline.remainingMs <= 300_000
+  const urgentClock = session.deadlineAt !== null && deadline.remainingMs > 0 && deadline.remainingMs <= 300_000
   const plannedTotalMs = session.deadlineAt !== null ? Math.max(60_000, session.deadlineAt - session.startedAt) : 0
   const elapsedExamMs = session.deadlineAt !== null ? Math.max(0, plannedTotalMs - deadline.remainingMs) : 0
   const expectedDone = plannedTotalMs > 0 ? (elapsedExamMs / plannedTotalMs) * session.items.length : 0
@@ -372,28 +468,44 @@ export default function Exam() {
           ? 'Behind pace'
           : 'On pace'
 
+  const availableSections: Section[] = [
+    ...(quantIndices.length > 0 ? (['Quantitative Aptitude'] as const) : []),
+    ...(reasonIndices.length > 0 ? (['Reasoning Aptitude'] as const) : []),
+  ]
+  const onSectionKeyDown = (e: React.KeyboardEvent, idx: number) => {
+    if (availableSections.length < 2) return
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault()
+      const nextIdx = e.key === 'ArrowRight' ? (idx + 1) % availableSections.length : (idx - 1 + availableSections.length) % availableSections.length
+      jumpSection(availableSections[nextIdx]!)
+    }
+  }
+  const activeTabId = activeSection === 'Quantitative Aptitude' ? 'tab-quant' : 'tab-reason'
+
   return (
     <RunnerShell
       title={session.label}
       subtitle={`Question ${cursor + 1} / ${session.items.length}`}
       saveStatus={saveStatus}
-      progressPct={
-        (session.items.filter(it => it.choice !== null).length / session.items.length) * 100
-      }
+      progressPct={(totalAnswered / Math.max(1, session.items.length)) * 100}
       headerRight={
         <>
           <span
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-sm font-bold tabular-nums ${
+            className={`inline-flex items-center gap-1 px-2.5 min-h-[38px] rounded-xl border text-[13px] font-bold tabular-nums ${
               urgentClock
                 ? 'bg-[var(--danger-bg)] border-[var(--danger)] text-[var(--danger)]'
                 : 'bg-[var(--surface-alt)] border-[var(--line)] text-[var(--ink)]'
             }`}
           >
-            <Clock size={15} aria-hidden="true" />
-            <span>{formatClock(deadline.remainingMs)}<span className="hidden sm:inline"> left</span></span>
+            <Clock size={14} aria-hidden="true" />
+            <span>
+              {formatClock(deadline.remainingMs)}
+              <span className="hidden sm:inline"> left</span>
+              <span className="sr-only sm:hidden"> remaining</span>
+            </span>
           </span>
           {paceLabel && (
-            <span className="hidden md:inline text-[12px] font-semibold text-[var(--muted)] px-2">
+            <span className="hidden md:inline text-[12px] font-semibold text-[var(--muted)] px-1.5 whitespace-nowrap">
               {paceLabel}
             </span>
           )}
@@ -401,14 +513,22 @@ export default function Exam() {
             ref={paletteTriggerRef}
             size="sm"
             variant="secondary"
-            className="xl:hidden"
+            className="xl:hidden min-h-[44px] min-w-[44px] px-2.5"
+            aria-label="Question palette"
             aria-expanded={mobilePaletteOpen}
             aria-controls="mobile-exam-palette"
             onClick={() => setMobilePaletteOpen(o => !o)}
           >
-            <Grid2x2 size={15} aria-hidden="true" /> Palette
+            <Grid2x2 size={15} aria-hidden="true" />
+            <span className="sr-only sm:not-sr-only">Palette</span>
           </Button>
-          <Button size="sm" variant="primary" onClick={() => setSubmitOpen(true)}>
+          <Button
+            size="sm"
+            variant="primary"
+            className="min-h-[44px] px-3"
+            disabled={!hasLease}
+            onClick={() => setSubmitOpen(true)}
+          >
             Submit
           </Button>
         </>
@@ -416,40 +536,48 @@ export default function Exam() {
     >
       <LiveRegion message={announce} assertive={urgentClock} />
 
-      <div className="space-y-4 pb-32">
+      <div ref={mainContentRef} className="space-y-4 pb-28 sm:pb-24">
         {/* Section Tabs */}
         <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Exam sections">
-          {quantIndices.length > 0 && (
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeSection === 'Quantitative Aptitude'}
-              onClick={() => jumpSection('Quantitative Aptitude')}
-              className={`btn-touch px-4 rounded-xl border text-sm font-semibold tabular-nums cursor-pointer ${
-                activeSection === 'Quantitative Aptitude'
-                  ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
-                  : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)]'
-              }`}
-            >
-              Quantitative ({qAnswered}/{quantIndices.length})
-            </button>
-          )}
-          {reasonIndices.length > 0 && (
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeSection === 'Reasoning Aptitude'}
-              onClick={() => jumpSection('Reasoning Aptitude')}
-              className={`btn-touch px-4 rounded-xl border text-sm font-semibold tabular-nums cursor-pointer ${
-                activeSection === 'Reasoning Aptitude'
-                  ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
-                  : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)]'
-              }`}
-            >
-              Reasoning ({rAnswered}/{reasonIndices.length})
-            </button>
-          )}
+          {availableSections.map((sec, idx) => {
+            const isQuant = sec === 'Quantitative Aptitude'
+            const isSelected = activeSection === sec
+            const count = isQuant ? `${qAnswered}/${quantIndices.length}` : `${rAnswered}/${reasonIndices.length}`
+            return (
+              <button
+                key={sec}
+                id={isQuant ? 'tab-quant' : 'tab-reason'}
+                type="button"
+                role="tab"
+                aria-selected={isSelected}
+                aria-controls="exam-question-panel"
+                tabIndex={isSelected ? 0 : -1}
+                disabled={!hasLease}
+                onClick={() => jumpSection(sec)}
+                onKeyDown={e => onSectionKeyDown(e, idx)}
+                className={`btn-touch px-4 rounded-xl border text-sm font-semibold tabular-nums cursor-pointer disabled:opacity-60 ${
+                  isSelected
+                    ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent'
+                    : 'bg-[var(--surface)] text-[var(--ink)] border-[var(--line)] hover:bg-[var(--surface-alt)]'
+                }`}
+              >
+                {isQuant ? 'Quantitative' : 'Reasoning'} ({count})
+              </button>
+            )
+          })}
         </div>
+
+        {!hasLease && (
+          <Banner tone="warning" title="Read-only in this tab">
+            Another tab currently owns this active exam session. Controls and submission are paused here until the other tab closes.
+          </Banner>
+        )}
+
+        {actionError && (
+          <Banner tone="danger" title="Action could not be completed">
+            {actionError}
+          </Banner>
+        )}
 
         {deadline.clockJumpWarning && (
           <Banner tone="warning" title="Clock adjustment detected">
@@ -467,11 +595,16 @@ export default function Exam() {
           </Banner>
         )}
 
-        <div className="grid grid-cols-1 xl:grid-cols-[minmax(0,70ch)_310px] justify-center gap-6 items-start">
+        <div
+          id="exam-question-panel"
+          role="tabpanel"
+          aria-labelledby={activeTabId}
+          className="grid grid-cols-1 xl:grid-cols-[minmax(0,70ch)_310px] justify-center gap-6 items-start"
+        >
           {/* Question Column */}
-          <div className="space-y-4 min-w-0 pb-28">
-            <article className="space-y-5">
-              <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[var(--line)] text-[13px]">
+          <div className="space-y-4 min-w-0">
+            <article className="notebook-paper p-5 sm:p-7 space-y-6">
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--line)] text-[13px]">
                 <div className="flex flex-wrap items-center gap-2 text-[var(--muted)]">
                   <span className="font-bold text-[var(--ink)] tabular-nums">Question {cursor + 1}</span>
                   <span>· {diffLabel(prompt.difficulty)}</span>
@@ -500,59 +633,36 @@ export default function Exam() {
 
               <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[var(--line)]">
                 <div className="flex flex-wrap gap-2">
-                  <Button size="sm" variant="secondary" disabled={item.choice === null || !hasLease} onClick={handleClear}>
-                    <Eraser size={15} aria-hidden="true" /> Clear response
+                  <Button size="sm" className="min-h-[44px]" variant="secondary" disabled={item.choice === null || !hasLease} onClick={handleClear}>
+                    <Eraser size={15} aria-hidden="true" />
+                    <span className="hidden sm:inline">Clear response</span>
+                    <span className="sm:hidden">Clear</span>
                   </Button>
                   <Button
                     size="sm"
+                    className="min-h-[44px]"
                     variant={item.marked ? 'primary' : 'secondary'}
                     disabled={!hasLease}
                     onClick={handleToggleMark}
                     aria-pressed={item.marked}
                   >
                     <Star size={15} fill={item.marked ? 'currentColor' : 'none'} aria-hidden="true" />
-                    {item.marked ? 'Unmark' : 'Mark for review'}
+                    <span>{item.marked ? 'Unmark' : 'Mark for review'}</span>
                   </Button>
                 </div>
-                <Button size="sm" variant="secondary" onClick={() => setScratchOpen(o => !o)}>
+                <Button
+                  size="sm"
+                  className="min-h-[44px]"
+                  variant={scratchOpen ? 'primary' : 'secondary'}
+                  aria-expanded={scratchOpen}
+                  onClick={() => setScratchOpen(o => !o)}
+                >
                   <PenTool size={15} aria-hidden="true" /> Scratchpad
                 </Button>
               </div>
             </article>
 
-            <Scratchpad
-              open={scratchOpen}
-              onClose={() => setScratchOpen(false)}
-              strokes={strokeMap[snapKey] ?? []}
-              onStrokesChange={next => setStrokeMap(m => ({ ...m, [snapKey]: next }))}
-              textScratch={textMap[snapKey] ?? ''}
-              onTextChange={next => setTextMap(m => ({ ...m, [snapKey]: next }))}
-            />
-
-            <div className="fixed bottom-0 inset-x-0 z-30 border-t border-[var(--line)] bg-[var(--surface)]/95 backdrop-blur-sm pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2.5 px-3.5 sm:px-6">
-              <div className="max-w-[1200px] mx-auto flex items-center justify-between gap-2">
-                <Button variant="secondary" disabled={cursor === 0} onClick={() => goTo(cursor - 1)} className="min-h-[44px]">
-                  <ChevronLeft size={16} aria-hidden="true" /> <span className="hidden sm:inline">Previous</span>
-                  {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>}
-                </Button>
-                <div className="flex items-center gap-2">
-                  <Button variant="secondary" disabled={!hasLease} onClick={handleMarkAndNext} className="min-h-[44px]">
-                    Mark &amp; next
-                  </Button>
-                  <Button variant="primary" disabled={!hasLease} onClick={handleSaveAndNext} className="brand-button border-0 min-h-[44px]">
-                    {cursor < session.items.length - 1 ? (
-                      <>
-                        <span>Save &amp; next</span>
-                        {settings.shortcuts && <kbd className="kbd-pill !bg-white/20 !text-inherit !border-white/30 hidden lg:inline-flex">N</kbd>}
-                        <ChevronRight size={16} aria-hidden="true" />
-                      </>
-                    ) : (
-                      'Review & submit'
-                    )}
-                  </Button>
-                </div>
-              </div>
-            </div>
+            <ExamScratchpad open={scratchOpen} snapKey={snapKey} onClose={closeScratch} />
           </div>
 
           {/* Desktop Right Palette */}
@@ -572,9 +682,54 @@ export default function Exam() {
             )}
           </aside>
         </div>
+
+        {/* Safe-area-aware Sticky Bottom Bar */}
+        <div className="fixed bottom-0 inset-x-0 z-30 border-t border-[var(--line)] bg-[var(--surface)]/95 backdrop-blur-sm pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2.5 px-3 sm:px-6">
+          <div className="max-w-[1200px] mx-auto flex flex-wrap sm:flex-nowrap items-center justify-between gap-2">
+            <Button
+              variant="secondary"
+              disabled={cursor === 0 || !hasLease}
+              onClick={() => goTo(cursor - 1)}
+              aria-label="Previous question"
+              className="min-h-[44px] px-3 sm:px-4 shrink-0"
+            >
+              <ChevronLeft size={16} aria-hidden="true" />
+              <span className="hidden sm:inline">Previous</span>
+              {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">P</kbd>}
+            </Button>
+            <div className="flex items-center gap-2 flex-1 sm:flex-none justify-end min-w-0">
+              <Button
+                variant="secondary"
+                disabled={!hasLease}
+                onClick={handleMarkAndNext}
+                className="min-h-[44px] px-3 sm:px-4 whitespace-nowrap"
+              >
+                <span className="hidden sm:inline">Mark &amp; next</span>
+                <span className="sm:hidden">Mark</span>
+              </Button>
+              <Button
+                variant="primary"
+                disabled={!hasLease}
+                onClick={handleSaveAndNext}
+                className="brand-button border-0 min-h-[44px] px-3.5 sm:px-5 whitespace-nowrap"
+              >
+                {cursor < session.items.length - 1 ? (
+                  <>
+                    <span className="hidden sm:inline">Save &amp; next</span>
+                    <span className="sm:hidden">Next</span>
+                    {settings.shortcuts && <kbd className="kbd-pill hidden lg:inline-flex">N</kbd>}
+                    <ChevronRight size={16} aria-hidden="true" />
+                  </>
+                ) : (
+                  <span>Review &amp; submit</span>
+                )}
+              </Button>
+            </div>
+          </div>
+        </div>
       </div>
 
-      {/* Accessible Mobile Palette Dialog (#10) */}
+      {/* Accessible Mobile Palette Dialog */}
       {mobilePaletteOpen && (
         <div
           className="xl:hidden fixed inset-0 z-40 bg-black/55 backdrop-blur-[2px] flex items-end"
@@ -619,7 +774,7 @@ export default function Exam() {
         remainingMs={deadline.remainingMs}
         timed={session.deadlineAt !== null}
         submitting={submitting}
-        onClose={() => setSubmitOpen(false)}
+        onClose={closeSubmit}
         onConfirm={handleConfirmSubmit}
       />
     </RunnerShell>

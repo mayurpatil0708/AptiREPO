@@ -12,6 +12,18 @@ export const FlagSchema = z.enum([
   'Slow & Wrong',
 ])
 
+export function isValidLocalDate(day: string): boolean {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day)
+  if (!match) return false
+  const y = Number(match[1])
+  const m = Number(match[2])
+  const d = Number(match[3])
+  if (y < 1 || m < 1 || m > 12 || d < 1 || d > 31) return false
+  const dt = new Date(0)
+  dt.setUTCFullYear(y, m - 1, d)
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d
+}
+
 const NonEmptyStr = z.string().refine(s => s.trim().length > 0, 'Must be non-empty')
 const Hex64 = z.string().regex(/^[0-9a-f]{64}$/)
 const SafeMs = z.number().int().min(0).max(Number.MAX_SAFE_INTEGER)
@@ -101,7 +113,7 @@ export const AttemptRecordSchema = z.object({
   flag: FlagSchema.nullable(),
   marksHundredths: z.number().int().min(-100).max(100),
   gradedAt: SafeMs,
-  day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(isValidLocalDate, 'Invalid calendar date'),
 }).strict()
 
 export const BookmarkSchema = z.object({

@@ -38,30 +38,49 @@ function parse(bytes, path) {
   catch (e) { throw new Error(`${path}: invalid UTF-8 or JSON: ${e.message}`) }
 }
 
-function scan(root) {
+function scan(root, flexible = false) {
   const topics = [], payloads = [], keys = new Set(), seen = new Map()
   let bytes = 0
   entries(root, true, sections.map(([s]) => s))
   for (const [section, count, prefix] of sections) {
     const base = join(root, section)
     const folders = entries(base, true)
-    check(folders.length === count, `${base}: expected ${count} folders, found ${folders.length}`)
-    if (prefix === 'r-') check(folders.includes(seriesFolder), `${base}: missing ${seriesFolder}`)
+    if (!flexible) {
+      check(folders.length === count, `${base}: expected ${count} folders, found ${folders.length}`)
+    } else {
+      check(folders.length >= 1, `${base}: expected at least 1 topic folder`)
+    }
+    if (prefix === 'r-' && !flexible) check(folders.includes(seriesFolder), `${base}: missing ${seriesFolder}`)
     for (const folder of folders) {
       const dir = join(base, folder)
       const key = prefix + digest(JSON.stringify([section, folder])).slice(0, 16)
       check(!keys.has(key), `${dir}: duplicate topic key ${key}`)
       keys.add(key)
-      entries(dir, false, levels.map(d => d + '.json'))
+      const expectedFiles = flexible ? null : levels.map(d => d + '.json')
+      const presentFiles = entries(dir, false, expectedFiles)
+      const activeLevels = flexible
+        ? levels.filter(d => presentFiles.includes(d + '.json'))
+        : levels
+      if (flexible) {
+        check(activeLevels.length >= 1, `${dir}: expected at least one difficulty JSON file`)
+        check(
+          presentFiles.every(f => levels.map(d => d + '.json').includes(f)),
+          `${dir}: unexpected file(s) ${JSON.stringify(presentFiles)}`,
+        )
+      }
       const alias = prefix === 'r-' && folder === seriesFolder
       let topic = alias ? seriesLabel : undefined
       const files = []
-      for (const difficulty of levels) {
+      for (const difficulty of activeLevels) {
         const name = difficulty + '.json'
         const path = join(dir, name)
         const raw = readFileSync(path)
         const rows = parse(raw, path)
-        check(Array.isArray(rows) && rows.length === 100, `${path}: expected an array of 100 questions`)
+        if (!flexible) {
+          check(Array.isArray(rows) && rows.length === 100, `${path}: expected an array of 100 questions`)
+        } else {
+          check(Array.isArray(rows) && rows.length >= 1, `${path}: expected a non-empty array of questions`)
+        }
         const counts = new Map()
         for (const [i, row] of rows.entries()) {
           const at = `${path}[${i}]`
@@ -90,7 +109,11 @@ function scan(root) {
       topics.push({ key, section, folder, topic, files })
     }
   }
-  check(seen.size === 8400 && payloads.length === 84, 'Expected 84 files and 8400 unique questions')
+  if (!flexible) {
+    check(seen.size === 8400 && payloads.length === 84, 'Expected 84 files and 8400 unique questions')
+  } else {
+    check(seen.size >= 1 && payloads.length >= 1, 'Expected at least 1 file and 1 question')
+  }
   const total = seen.size
   const version = digest(JSON.stringify({ schema: 1, bytes, total, topics }))
   return { manifest: { schema: 1, version, bytes, total, topics }, payloads }
@@ -105,10 +128,10 @@ function contains(a, b) {
   return !isAbsolute(rel) && rel !== '..' && !rel.startsWith('..' + sep)
 }
 
-function build(source = 'APTI WEBSITE', output = 'public/data') {
+function build(source = 'APTI WEBSITE', output = 'public/data', flexible = false) {
   const src = realpathSync(resolve(source)), dst = canonical(resolve(output))
   check(!contains(src, dst) && !contains(dst, src), 'Source and output must be disjoint')
-  const { manifest, payloads } = scan(src)
+  const { manifest, payloads } = scan(src, flexible)
   const index = join(dst, 'manifest.json'), target = join(dst, manifest.version)
   if (stat(index)) {
     check(stat(index).isFile(), `${index}: expected regular file`)
@@ -120,7 +143,7 @@ function build(source = 'APTI WEBSITE', output = 'public/data') {
   const stage = mkdtempSync(join(dst, '.build-'))
   try {
     if (stat(target)) {
-      check(stat(target).isDirectory() && scan(target).manifest.version === manifest.version,
+      check(stat(target).isDirectory() && scan(target, flexible).manifest.version === manifest.version,
         `${target}: existing release is corrupt, refusing to overwrite`)
     } else {
       for (const { section, folder, name, raw } of payloads) {
@@ -139,8 +162,11 @@ function build(source = 'APTI WEBSITE', output = 'public/data') {
 }
 
 try {
-  check(process.argv.length <= 4, 'Usage: node scripts/build-data.mjs [sourceRoot] [outputRoot]')
-  build(...process.argv.slice(2))
+  const rawArgs = process.argv.slice(2)
+  const flexible = rawArgs.includes('--flexible')
+  const positional = rawArgs.filter(a => a !== '--flexible')
+  check(positional.length <= 2, 'Usage: node scripts/build-data.mjs [--flexible] [sourceRoot] [outputRoot]')
+  build(positional[0], positional[1], flexible)
 } catch (e) {
   console.error(e.message)
   process.exitCode = 1

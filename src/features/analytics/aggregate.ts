@@ -7,7 +7,7 @@ import type {
   Section,
   TopicProgress,
 } from '../../domain/models.ts'
-import { mastery, readiness } from '../../domain/rules.ts'
+import { mastery, readinessFlexible } from '../../domain/rules.ts'
 import { addDaysLocal, computeStreak, localDay } from '../../utils/dates.ts'
 
 export interface AnalyticsFilter {
@@ -56,6 +56,7 @@ export function computeSummaryStats(attempts: readonly AttemptRecord[]) {
 
   for (const a of attempts) {
     const bd = byDiff[a.ref.difficulty]
+    if (!bd) continue
     if (a.correct === null) {
       blank++
       bd.b++
@@ -181,6 +182,7 @@ export function computeAllTimeProgress(
     const tp = byTopic.get(a.ref.topicKey)
     if (!tp) continue
     const b = tp.byDifficulty[a.ref.difficulty]
+    if (!b) continue
     b.n++
     if (a.correct) {
       b.c++
@@ -202,7 +204,7 @@ export function computeAllTimeProgress(
     .filter(t => t.section === 'Reasoning Aptitude')
     .map(t => byTopic.get(t.key)?.mastery ?? 0)
 
-  const readinessScore = readiness({
+  const readinessScore = readinessFlexible({
     'Quantitative Aptitude': quantVals,
     'Reasoning Aptitude': reasonVals,
   })

@@ -50,13 +50,13 @@ export function FilterChips({
             onChange={e => setQuery(e.target.value)}
             placeholder={placeholder}
             aria-label={placeholder}
-            className="w-full min-h-[42px] pl-9 pr-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)] placeholder:text-[var(--muted)]"
+            className="w-full min-h-[44px] pl-9 pr-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm text-[var(--ink)] placeholder:text-[var(--muted)]"
           />
         </div>
         <button
           type="button"
           onClick={onClear}
-          className="btn-touch px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--ink)] hover:bg-[var(--surface-alt)] cursor-pointer"
+          className="btn-touch min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--ink)] hover:bg-[var(--surface-alt)] cursor-pointer"
         >
           All ({items.length})
         </button>
@@ -64,7 +64,7 @@ export function FilterChips({
           <button
             type="button"
             onClick={onSelectAll}
-            className="btn-touch px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--muted)] hover:text-[var(--ink)] cursor-pointer"
+            className="btn-touch min-h-[44px] px-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] text-sm font-medium text-[var(--muted)] hover:text-[var(--ink)] cursor-pointer"
           >
             Select visible
           </button>
@@ -79,11 +79,11 @@ export function FilterChips({
               key={label}
               type="button"
               onClick={() => onToggle(label)}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--action)] text-[var(--on-action)] font-medium cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[44px] rounded-full bg-[var(--action)] text-[var(--on-action)] font-medium cursor-pointer"
               aria-label={`Remove subtopic ${label}`}
             >
               <span>{label}</span>
-              <X size={12} aria-hidden="true" />
+              <X size={13} aria-hidden="true" />
             </button>
           ))}
         </div>
@@ -100,7 +100,7 @@ export function FilterChips({
               aria-pressed={isSel}
               disabled={disabled}
               onClick={() => onToggle(item.label)}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[38px] rounded-xl border text-sm transition-colors cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed ${
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[44px] rounded-xl border text-sm transition-colors cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed ${
                 isSel
                   ? 'bg-[var(--action-soft)] border-[var(--action)] text-[var(--ink)] font-semibold'
                   : 'bg-[var(--surface)] border-[var(--line)] text-[var(--ink)] hover:bg-[var(--surface-alt)]'
@@ -122,7 +122,7 @@ export function FilterChips({
         <button
           type="button"
           onClick={() => setExpanded(true)}
-          className="text-sm font-medium text-[var(--action)] hover:underline cursor-pointer"
+          className="inline-flex items-center min-h-[44px] text-sm font-medium text-[var(--action)] hover:underline cursor-pointer"
         >
           Show all {filtered.length} subtopics ({hiddenCount} more)
         </button>
@@ -131,7 +131,7 @@ export function FilterChips({
         <button
           type="button"
           onClick={() => setExpanded(false)}
-          className="text-sm font-medium text-[var(--action)] hover:underline cursor-pointer"
+          className="inline-flex items-center min-h-[44px] text-sm font-medium text-[var(--action)] hover:underline cursor-pointer"
         >
           Show fewer
         </button>

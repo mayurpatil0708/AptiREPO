@@ -59,13 +59,17 @@ export function QuestionBody({
                 <div className="flex justify-end">
                   <button
                     type="button"
+                    aria-pressed={wrapPre}
                     onClick={() => setWrapPre(w => !w)}
-                    className="text-xs font-medium text-[var(--action)] hover:underline cursor-pointer"
+                    className="inline-flex items-center min-h-[44px] px-2 text-xs font-medium text-[var(--action)] hover:underline cursor-pointer"
                   >
                     {wrapPre ? 'Preserve columns' : 'Wrap text'}
                   </button>
                 </div>
                 <pre
+                  tabIndex={wrapPre ? undefined : 0}
+                  role={wrapPre ? undefined : 'region'}
+                  aria-label={wrapPre ? undefined : 'Formatted question block'}
                   className={`mono-block text-sm p-3.5 rounded-xl border border-[var(--line)] bg-[var(--surface-alt)] text-[var(--ink)] overflow-x-auto ${
                     wrapPre ? 'whitespace-pre-wrap [overflow-wrap:anywhere]' : 'whitespace-pre'
                   }`}

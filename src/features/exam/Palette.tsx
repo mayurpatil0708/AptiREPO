@@ -46,14 +46,14 @@ export function Palette({
         </span>
       </div>
 
-      <div className="flex flex-wrap gap-1.5 text-xs">
+      <div className="flex flex-wrap gap-1.5 text-xs" role="group" aria-label="Filter palette questions">
         {(['all', 'unanswered', 'marked'] as const).map(f => (
           <button
             key={f}
             type="button"
             aria-pressed={filter === f}
             onClick={() => setFilter(f)}
-            className={`px-3 min-h-[40px] rounded-lg border cursor-pointer ${
+            className={`px-3 min-h-[44px] rounded-lg border cursor-pointer ${
               filter === f
                 ? 'bg-[var(--action)] text-[var(--on-action)] border-transparent font-semibold'
                 : 'bg-[var(--surface)] text-[var(--muted)] border-[var(--line)]'
@@ -106,19 +106,19 @@ export function Palette({
 
       <div className="pt-3 border-t border-[var(--line)] grid grid-cols-1 gap-1.5 text-xs tabular-nums">
         <div className="flex justify-between text-[var(--success)]">
-          <span>✓ Answered</span><strong>{counts.Answered}</strong>
+          <span><span aria-hidden="true">✓ </span>Answered</span><strong>{counts.Answered}</strong>
         </div>
         <div className="flex justify-between text-[var(--review)]">
-          <span>★✓ Answered & marked</span><strong>{counts['Answered & marked']}</strong>
+          <span><span aria-hidden="true">★✓ </span>Answered & marked</span><strong>{counts['Answered & marked']}</strong>
         </div>
         <div className="flex justify-between text-[var(--review)]">
-          <span>☆ Marked for review</span><strong>{counts['Marked for review']}</strong>
+          <span><span aria-hidden="true">☆ </span>Marked for review</span><strong>{counts['Marked for review']}</strong>
         </div>
         <div className="flex justify-between text-[var(--danger)]">
-          <span>– Visited, unanswered</span><strong>{counts['Visited, unanswered']}</strong>
+          <span><span aria-hidden="true">– </span>Visited, unanswered</span><strong>{counts['Visited, unanswered']}</strong>
         </div>
         <div className="flex justify-between text-[var(--muted)]">
-          <span>○ Not visited</span><strong>{counts['Not visited']}</strong>
+          <span><span aria-hidden="true">○ </span>Not visited</span><strong>{counts['Not visited']}</strong>
         </div>
       </div>
     </div>

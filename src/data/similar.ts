@@ -52,15 +52,19 @@ export async function findSimilarQuestions(
   const blocked = new Set(excludeIds)
   blocked.add(source.ref.id)
 
+  const safeLimit = Number.isFinite(limit) ? Math.max(0, Math.floor(limit)) : 3
   const seen = new Set<string>()
+  const seenBroader = new Set<string>()
   const exactMatches = rows.filter(r => {
-    if (blocked.has(r.id) || seen.has(r.id)) return false
+    if (blocked.has(r.id)) return false
+    seenBroader.add(r.id)
+    if (seen.has(r.id)) return false
     if (r.subtopic !== source.row.subtopic) return false
     seen.add(r.id)
     return true
   })
 
-  const broaderCount = rows.filter(r => !blocked.has(r.id)).length
+  const broaderCount = seenBroader.size
   if (exactMatches.length === 0) {
     return {
       scope: 'none',
@@ -73,7 +77,10 @@ export async function findSimilarQuestions(
     }
   }
 
-  const picked = shuffleCopy(exactMatches).slice(0, Math.max(1, Math.min(limit, exactMatches.length)))
+  const picked =
+    safeLimit === 0
+      ? []
+      : shuffleCopy(exactMatches).slice(0, Math.min(safeLimit, exactMatches.length))
   return {
     scope: 'exact-subtopic',
     availableExact: exactMatches.length,
@@ -112,8 +119,15 @@ export async function findBroaderTopicQuestions(
   const rows = await loadTopicFile(manifest, topic, source.ref.difficulty)
   const blocked = new Set(excludeIds)
   blocked.add(source.ref.id)
-  const eligible = rows.filter(r => !blocked.has(r.id))
-  const picked = shuffleCopy(eligible).slice(0, Math.max(1, Math.min(limit, eligible.length)))
+  const safeLimit = Number.isFinite(limit) ? Math.max(0, Math.floor(limit)) : 3
+  if (safeLimit === 0) return []
+  const seen = new Set<string>()
+  const eligible = rows.filter(r => {
+    if (blocked.has(r.id) || seen.has(r.id)) return false
+    seen.add(r.id)
+    return true
+  })
+  const picked = shuffleCopy(eligible).slice(0, Math.min(safeLimit, eligible.length))
   return picked.map(row => ({
     ref: {
       id: row.id,

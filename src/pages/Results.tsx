@@ -5,13 +5,14 @@ import { ArrowLeft, FileText, Printer, RotateCcw, TrendingDown, TrendingUp } fro
 import type { AttemptRecord, Difficulty, TestSession } from '../domain/models.ts'
 import { db } from '../store/db.ts'
 import { useCatalog } from '../hooks/useCatalog.ts'
-import { createSession } from '../store/repository.ts'
+import { createSession, describeStorageError } from '../store/repository.ts'
 import { formatDateTime, formatElapsed } from '../utils/dates.ts'
 import { diffLabel, formatMarks, formatPct, modeLabel } from '../utils/format.ts'
 import { HeroIllustration } from '../components/HeroIllustration.tsx'
 import { SimilarQuestionsButton } from '../components/SimilarQuestionsPanel.tsx'
 import { Button } from '../components/Button.tsx'
-import { EmptyState } from '../components/Status.tsx'
+import { EmptyState, SkeletonCard } from '../components/Status.tsx'
+import { useToast } from '../components/Toast.tsx'
 
 function isComparableSession(current: TestSession, candidate: TestSession): boolean {
   if (candidate.id === current.id || candidate.status !== 'submitted') return false
@@ -46,6 +47,7 @@ export default function Results() {
   const { sessionId } = useParams()
   const navigate = useNavigate()
   const { manifest } = useCatalog()
+  const { push } = useToast()
   const [retrying, setRetrying] = useState(false)
 
   const session = useLiveQuery(
@@ -190,7 +192,7 @@ export default function Results() {
       )
       return new Map(pairs)
     },
-    [mistakeGroups.map(g => g.key).join(',')],
+    [mistakeGroups.map(g => `${g.rep.ref.id}:${g.rep.ref.sha256}`).join(',')],
   )
 
   const sessionItemIds = useMemo(
@@ -212,6 +214,7 @@ export default function Results() {
     const pAcc = (100 * pRight) / pa.length
     return {
       label: prev.label,
+      answered: pa.length,
       accuracy: pAcc,
       deltaPp: summary.accuracyVal - pAcc,
     }
@@ -222,11 +225,13 @@ export default function Results() {
     if (summary.answered === 0) {
       return 'No questions were answered before submitting. Answer a few questions next time to see your strengths and pace.'
     }
-    const strongest = summary.topicRows.filter(r => r.answered >= 1 && r.c > 0).sort((a, b) => (b.acc ?? 0) - (a.acc ?? 0))[0]
+    const strongest = summary.topicRows
+      .filter(r => r.answered >= 2 && r.c > 0)
+      .sort((a, b) => (b.acc ?? 0) - (a.acc ?? 0) || b.answered - a.answered)[0]
     const weakest = summary.topicRows.find(r => r.answered >= 1 && r.w > 0)
     const parts = [`You answered ${summary.correct} of ${summary.answered} correctly.`]
     if (strongest && summary.topicRows.length > 1 && strongest.acc !== null && strongest.acc >= 70) {
-      parts.push(`${strongest.name} was your strongest topic.`)
+      parts.push(`${strongest.name} was your strongest topic (${strongest.c}/${strongest.answered}).`)
     }
     if (weakest) {
       parts.push(`${weakest.name} needs additional practice (${weakest.c}/${weakest.answered} right).`)
@@ -237,7 +242,15 @@ export default function Results() {
   }, [summary])
 
   if (session === undefined) {
-    return <div className="surface-card p-8 text-center text-sm text-[var(--muted)]">Loading results…</div>
+    return (
+      <div className="space-y-6" role="status" aria-busy="true" aria-label="Loading results">
+        <SkeletonCard lines={4} />
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <SkeletonCard lines={3} />
+          <SkeletonCard lines={3} />
+        </div>
+      </div>
+    )
   }
 
   if (!session) {
@@ -279,7 +292,14 @@ export default function Results() {
         summary.wrongRefs.map(a => db.snapshots.get([a.ref.id, a.ref.sha256])),
       )
       const valid = snaps.filter((s): s is NonNullable<typeof s> => Boolean(s))
-      if (valid.length === 0) return
+      if (valid.length === 0) {
+        push({
+          tone: 'warning',
+          title: 'Questions unavailable',
+          description: 'Saved snapshots for those missed items were not found on this device.',
+        })
+        return
+      }
       const newSess = await createSession({
         mode: 'practice',
         label: `Retry misses · ${session.label}`,
@@ -291,6 +311,12 @@ export default function Results() {
         penaltyHundredths: 0,
       })
       navigate(`/practice/${newSess.id}`)
+    } catch (err) {
+      push({
+        tone: 'danger',
+        title: 'Could not start retry session',
+        description: describeStorageError(err),
+      })
     } finally {
       setRetrying(false)
     }
@@ -315,7 +341,7 @@ export default function Results() {
   return (
     <div className="space-y-7 pb-8">
       <div className="flex flex-wrap items-center justify-between gap-2 no-print">
-        <Link to="/" className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[36px]">
+        <Link to="/" className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[var(--muted)] hover:text-[var(--ink)] no-underline min-h-[44px]">
           <ArrowLeft size={16} aria-hidden="true" /> Home
         </Link>
         <div className="flex flex-wrap gap-2">
@@ -334,16 +360,21 @@ export default function Results() {
       {/* Focused Learning Debrief Hero */}
       <section className="hero-card notebook-paper p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div className="lg:col-span-8 space-y-4">
-          <div className="text-[13px] font-semibold text-[var(--muted)]">
-            {modeLabel(session.mode)} · {session.finish === 'timeout' ? 'Auto-submitted at time limit' : 'Completed'}{' '}
-            {session.submittedAt ? `· ${formatDateTime(session.submittedAt)}` : ''}
+          <div className="space-y-1">
+            <div className="text-[13px] font-semibold text-[var(--muted)]">
+              {modeLabel(session.mode)} · {session.finish === 'timeout' ? 'Auto-submitted at time limit' : 'Completed'}{' '}
+              {session.submittedAt ? `· ${formatDateTime(session.submittedAt)}` : ''}
+            </div>
+            <h1 className="text-xl sm:text-2xl font-extrabold text-[var(--ink)] m-0 leading-snug break-words">
+              {session.label}
+            </h1>
           </div>
 
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 tabular-nums">
-            <h1 className="text-4xl sm:text-5xl font-extrabold text-[var(--ink)] tracking-tight m-0">
+            <div className="text-4xl sm:text-5xl font-extrabold text-[var(--ink)] tracking-tight m-0">
               {formatMarks(summary.marksH)}
               <span className="text-2xl sm:text-3xl font-semibold text-[var(--muted)]"> / {summary.total}</span>
-            </h1>
+            </div>
             <span className="text-lg font-bold text-[var(--action)]">
               {formatPct(summary.correct, summary.answered)} accuracy
             </span>
@@ -357,14 +388,14 @@ export default function Results() {
 
           {previousComparable && (
             <div
-              className={`inline-flex items-center gap-1.5 text-[13px] font-semibold tabular-nums ${
+              className={`inline-flex flex-wrap items-center gap-1.5 text-[13px] font-semibold tabular-nums ${
                 previousComparable.deltaPp >= 0 ? 'text-[var(--success)]' : 'text-[var(--danger)]'
               }`}
             >
               {previousComparable.deltaPp >= 0 ? <TrendingUp size={14} aria-hidden="true" /> : <TrendingDown size={14} aria-hidden="true" />}
               <span>
                 {previousComparable.deltaPp >= 0 ? '+' : ''}
-                {previousComparable.deltaPp.toFixed(1)} pp vs comparable prior attempt
+                {previousComparable.deltaPp.toFixed(1)} pp vs “{previousComparable.label}” ({previousComparable.answered} Q)
               </span>
             </div>
           )}
@@ -533,7 +564,7 @@ export default function Results() {
                     <td className="py-2.5 px-2 text-right text-[var(--muted)]">{r.b}</td>
                     <td className="py-2.5 px-2 text-right text-[var(--muted)]">{r.answered > 0 ? formatElapsed(r.ms / r.answered) : '—'}</td>
                     <td className="py-2.5 pl-2 text-right no-print">
-                      <Link to={`/topics/${r.key}`} className="text-[var(--action)] font-semibold hover:underline no-underline">
+                      <Link to={`/topics/${r.key}`} className="inline-flex items-center min-h-[44px] px-1 text-[var(--action)] font-semibold hover:underline no-underline">
                         Practice
                       </Link>
                     </td>
